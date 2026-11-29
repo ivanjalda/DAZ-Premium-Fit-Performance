@@ -358,7 +358,7 @@
       </div>
     </div>
     <header class="daz-header">
-      <a href="index.html" class="daz-brand"><img class="daz-brand-logo" src="assets/logo-192.png" alt="DAZ Premium Fit" width="38" height="38" />
+      <a href="index.html" class="daz-brand"><img class="daz-brand-logo" src="assets/logo-192.png" alt="DAZ Performance" width="38" height="38" />
         <span>DAZ <span class="gold">PERFORMANCE</span></span>
       </a>
       <nav class="daz-nav">
@@ -423,7 +423,7 @@
       </div>
     </section>
     <footer class="daz-footer">
-      <p><strong>DAZ PREMIUM FIT PERFORMANCE</strong> • División Científica de <a href="${STORE_DPF}" target="_blank" style="color:var(--gold); text-decoration:none;">DAZ Premium Fit®</a> • Community16 LLC</p>
+      <p><strong>DAZ PERFORMANCE</strong> • División Científica de <a href="${STORE_DPF}" target="_blank" style="color:var(--gold); text-decoration:none;">DAZ Premium Fit®</a> • Community16 LLC</p>
     </footer>
   `;
 
