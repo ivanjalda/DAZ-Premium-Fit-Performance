@@ -107,6 +107,8 @@ html[data-lang="en"] [data-l="es"],html:not([data-lang="en"]) [data-l="en"]{disp
 .t-side{position:sticky;top:90px}
 .t-side .t-block a{display:block;color:#e5e7eb;text-decoration:none;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.06);font-weight:600}
 .t-side .t-block a:hover{color:#f3d266}
+.t-side .t-block a.btn-primary,.t-side .t-block a.btn-outline{border-bottom:0;text-align:center;padding:12px 14px}
+.t-side .t-block a.btn-primary{color:#0b0b0b}
 .t-cta{display:flex;flex-direction:column;gap:10px}
 .t-crumbs{color:#9ca3af;font-size:.85rem;margin-bottom:14px}
 .t-crumbs a{color:#f3d266;text-decoration:none}
