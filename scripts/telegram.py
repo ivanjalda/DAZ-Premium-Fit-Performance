@@ -35,7 +35,7 @@ def main():
 
     top_post = blog["posts"][0]
     msg = (
-        f"🏆 <b>DAZ PREMIUM FIT PERFORMANCE • INFORME DIARIO</b>\n\n"
+        f"🏆 <b>DAZ PERFORMANCE • INFORME DIARIO</b>\n\n"
         f"📌 <b>{top_post['category']}</b>\n"
         f"<b>{top_post['title']}</b>\n\n"
         f"{top_post['summary']}\n\n"

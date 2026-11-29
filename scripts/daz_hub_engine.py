@@ -441,7 +441,7 @@ def build_supplements_matrix():
 def build_marketing_showcase():
     campaigns = [
         {
-            "badge": "DIVISIÓN CIENTÍFICA • DAZ PREMIUM FIT PERFORMANCE",
+            "badge": "DIVISIÓN CIENTÍFICA • DAZ PERFORMANCE",
             "headline": "INGENIERÍA TEXTIL Y CIENCIA PARA EL FÍSICO DE ÉLITE",
             "subheadline": "Cortes anatómicos diseñados para resaltar la proporción hombro-cintura, tejidos de alto gramaje y suplementación clínica respaldada por datos reales.",
             "cta_text": "EXPLORAR TIENDA OFICIAL DAZ PREMIUM FIT",
@@ -542,7 +542,7 @@ def run_integrity_audit(files_map):
     if os.path.exists("index.html"):
         with open("index.html", "r", encoding="utf-8") as f:
             html_content = f.read()
-        required_markers = ["DAZ PREMIUM FIT", "tab-planner", "tab-training", "tab-nutrition", "tab-supplements", "tab-blog", "</html>"]
+        required_markers = ["DAZ", "tab-planner", "tab-training", "tab-nutrition", "tab-supplements", "tab-blog", "</html>"]
         for marker in required_markers:
             if marker not in html_content:
                 errors.append(f"Falta marcador crítico en index.html: {marker}")
