@@ -2,6 +2,8 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8" />
+<script>(function(){var l='es';try{l=localStorage.getItem('daz_lang')||'es'}catch(x){}document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l;})();</script>
+<style>html[data-lang="en"] [data-l="es"],html:not([data-lang="en"]) [data-l="en"]{display:none!important}</style>
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Crea tu rutina de gimnasio personalizada gratis (PPL, Torso/Pierna, Full Body) | DAZ Performance</title>
 <meta name="description" content="Generador de rutinas de gimnasio: elige objetivo, días, división (Push Pull Legs frecuencia 2, Torso/Pierna, Weider, Arnold, Full Body) y músculo a priorizar. 3–4 ejercicios por músculo con vídeo de técnica, series, descansos, cardio y nutrición." />
@@ -71,47 +73,63 @@ table.vol th{color:var(--gold)}
 </head>
 <body>
 <section class="daz-page-banner">
-<span class="kicker">GENERADOR PROFESIONAL • GRATIS</span>
-<h1>Crea tu rutina de gimnasio</h1>
-<p>Elige tu objetivo, los días que entrenas, la división y el músculo que quieres priorizar. Te creamos la rutina completa con 3–4 ejercicios por músculo, demostración animada de cada ejercicio, series, repeticiones, descansos, técnicas de intensidad, cardio y nutrición alrededor del entreno.</p>
+<span class="kicker"><span data-l="es">GENERADOR PROFESIONAL • GRATIS</span><span data-l="en">PRO WORKOUT GENERATOR • FREE</span></span>
+<h1><span data-l="es">Crea tu rutina de gimnasio</span><span data-l="en">Build Your Gym Workout Plan</span></h1>
+<p><span data-l="es">Elige tu objetivo, los días que entrenas, la división y el músculo que quieres priorizar. Te creamos la rutina completa con 3–4 ejercicios por músculo, demostración animada de cada ejercicio, series, repeticiones, descansos, técnicas de intensidad, cardio y nutrición alrededor del entreno.</span><span data-l="en">Choose your goal, how many days you train, your split and the muscle group you want to prioritize. We'll build your complete program with 3–4 exercises per muscle group, an animated demo of every exercise, sets, reps, rest periods, intensity techniques, cardio and pre/post-workout nutrition.</span></p>
 </section>
 
 <main class="daz-container">
 <section class="card gen-card">
 <div class="gen-form">
-<div><label>Objetivo</label><select id="f_goal">
+<div><label><span data-l="es">Objetivo</span><span data-l="en">Goal</span></label><select id="f_goal">
 <option value="musculo">Ganar músculo (hipertrofia)</option>
 <option value="definir">Definir (perder grasa manteniendo músculo)</option>
 <option value="recomp">Recomposición</option>
 <option value="fuerza">Fuerza</option>
 <option value="resistencia">Resistencia muscular</option></select></div>
-<div><label>Días por semana</label><select id="f_days">
+<div><label><span data-l="es">Días por semana</span><span data-l="en">Days per week</span></label><select id="f_days">
 <option value="3">3 días</option><option value="4">4 días</option><option value="5">5 días</option><option value="6" selected>6 días (lunes a sábado)</option></select></div>
-<div><label>División</label><select id="f_split"></select></div>
-<div><label>Enfoque</label><select id="f_focus">
+<div><label><span data-l="es">División</span><span data-l="en">Split</span></label><select id="f_split"></select></div>
+<div><label><span data-l="es">Enfoque</span><span data-l="en">Focus</span></label><select id="f_focus">
 <option value="">Todos los músculos por igual</option>
 <option value="pecho">Priorizar pecho</option><option value="espalda">Priorizar espalda</option>
 <option value="hombro">Priorizar hombro</option><option value="brazos">Priorizar brazos</option>
 <option value="pierna">Priorizar pierna (cuádriceps)</option><option value="gluteo">Priorizar glúteo y femoral</option></select></div>
-<div><label>Nivel</label><select id="f_level">
+<div><label><span data-l="es">Nivel</span><span data-l="en">Experience level</span></label><select id="f_level">
 <option value="ini">Principiante (menos de 1 año)</option><option value="int" selected>Intermedio (1–3 años)</option><option value="avz">Avanzado (más de 3 años)</option></select></div>
-<div><label>Material</label><select id="f_eq">
+<div><label><span data-l="es">Material</span><span data-l="en">Equipment</span></label><select id="f_eq">
 <option value="gym">Gimnasio completo</option><option value="db">Solo mancuernas y peso corporal</option></select></div>
-<div><label>Momento del cardio</label><select id="f_cardio">
+<div><label><span data-l="es">Momento del cardio</span><span data-l="en">Cardio timing</span></label><select id="f_cardio">
 <option value="post">Al terminar las pesas (recomendado)</option><option value="sep">En otro momento del día</option><option value="no">Sin cardio</option></select></div>
 </div>
 <div class="gen-actions">
-<button class="btn-primary" onclick="build()">Crear mi rutina</button>
-<button class="btn-outline" onclick="window.print()">Guardar en PDF / Imprimir</button>
-<a class="btn-outline" href="https://t.me/DPFPerformance_bot" target="_blank" rel="noopener">Recibirla cada día en Telegram</a>
+<button class="btn-primary" onclick="build()"><span data-l="es">Crear mi rutina</span><span data-l="en">Build my plan</span></button>
+<button class="btn-outline" onclick="window.print()"><span data-l="es">Guardar en PDF / Imprimir</span><span data-l="en">Save as PDF / Print</span></button>
+<a class="btn-outline" href="https://t.me/DPFPerformance_bot" target="_blank" rel="noopener"><span data-l="es">Recibirla cada día en Telegram</span><span data-l="en">Get it daily on Telegram</span></a>
 </div>
 </section>
 
 <div id="out"></div>
-<p class="credit">Demostraciones de ejercicios: imágenes de dominio público de Free Exercise DB.</p>
+<p class="credit"><span data-l="es">Demostraciones de ejercicios: imágenes de dominio público de Free Exercise DB.</span><span data-l="en">Exercise demos: public-domain images from Free Exercise DB.</span></p>
 </main>
 
 <script>
+/* ===== Idioma (es / en) ===== */
+const EN=(function(){try{return localStorage.getItem('daz_lang')==='en'}catch(x){return false}})();
+function T(es,en){return EN?en:es}
+if(EN){
+ document.title="Free Custom Gym Workout Plan Generator (PPL, Upper/Lower, Full Body) | DAZ Performance";
+ const OPT_EN={
+  f_goal:{musculo:"Build muscle (hypertrophy)",definir:"Get lean (lose fat, keep muscle)",recomp:"Body recomposition",fuerza:"Strength",resistencia:"Muscular endurance"},
+  f_days:{"3":"3 days","4":"4 days","5":"5 days","6":"6 days (Monday to Saturday)"},
+  f_focus:{"":"All muscle groups equally",pecho:"Prioritize chest",espalda:"Prioritize back",hombro:"Prioritize shoulders",brazos:"Prioritize arms",pierna:"Prioritize legs (quads)",gluteo:"Prioritize glutes & hamstrings"},
+  f_level:{ini:"Beginner (under 1 year)",int:"Intermediate (1–3 years)",avz:"Advanced (3+ years)"},
+  f_eq:{gym:"Full gym",db:"Dumbbells & bodyweight only"},
+  f_cardio:{post:"After lifting (recommended)",sep:"At another time of day",no:"No cardio"}
+ };
+ Object.entries(OPT_EN).forEach(([id,m])=>{const el=document.getElementById(id); if(el)[...el.options].forEach(o=>{if(o.value in m)o.text=m[o.value]})});
+}
+
 /* ===== Base de ejercicios: [nombre, id imagen, tipo C=compuesto/I=aislamiento, d=apto mancuernas/peso corporal, clave técnica] ===== */
 const EX = {
  pecho:[["Press de banca con barra","Barbell_Bench_Press_-_Medium_Grip","C",0,"Escápulas juntas, barra a la parte baja del pecho, pies firmes."],
@@ -210,6 +228,100 @@ const SCHEME={
  resistencia:{c:"15-15-12",i:"20-20-15",cs:3,is:3,rc:"60–90 s",ri:"30–45 s",rir:"0–1 repeticiones en reserva",kc:"mantenimiento",cardio:[30,45,"intervalos y ritmo constante"]}
 };
 
+/* ===== Traducción al inglés (EE. UU.) ===== */
+if(EN){
+ const EX_EN={
+  "Press de banca con barra":["Barbell Bench Press","Squeeze your shoulder blades together, lower the bar to your lower chest, feet planted."],
+  "Press inclinado con mancuernas (30°)":["Incline Dumbbell Press (30°)","Lower for 2–3 s until you feel the stretch; don't clang the dumbbells together at the top."],
+  "Press plano con mancuernas":["Flat Dumbbell Bench Press","Elbows at about 45–60°, full range of motion, stay in control."],
+  "Press inclinado con barra":["Incline Barbell Bench Press","Bench at 30°, lower the bar to your upper chest."],
+  "Press en máquina":["Machine Chest Press","Ideal for pushing close to failure safely."],
+  "Press declinado":["Decline Barbell Bench Press","Emphasizes the lower chest."],
+  "Aperturas con mancuernas":["Dumbbell Flyes","Elbows slightly bent and locked; stretch without pain."],
+  "Aperturas inclinadas":["Incline Dumbbell Flyes","Targets the upper chest; slow negative."],
+  "Contractor (peck deck)":["Pec Deck Fly","Squeeze for 1 s in the middle."],
+  "Cruces en polea":["Cable Crossover","Bring your hands down and in toward the center."],
+  "Fondos para pecho":["Chest Dips","Lean your torso forward."],
+  "Jalón al pecho agarre ancho":["Wide-Grip Lat Pulldown","Drive your elbows down to your sides, chest up."],
+  "Remo con barra":["Barbell Bent-Over Row","Torso at 45°, pull the bar to your belly button, neutral spine."],
+  "Remo a una mano con mancuerna":["One-Arm Dumbbell Row","Pull with your elbow toward your hip."],
+  "Remo en polea baja":["Seated Cable Row","Squeeze your shoulder blades at the end; don't swing your torso."],
+  "Dominadas":["Pull-Ups","Full range of motion; use assistance if needed."],
+  "Remo en punta (T)":["T-Bar Row","Chest out, pull toward your stomach."],
+  "Jalón agarre cerrado":["Close-Grip Lat Pulldown","Neutral grip; get a full stretch at the top."],
+  "Remo en máquina":["Machine Row","Perfect for sets to failure."],
+  "Pullover en polea alta":["Straight-Arm Cable Pulldown","Arms nearly straight; feel it in your lats."],
+  "Pullover con cuerda":["Rope Straight-Arm Pulldown","Bring the rope all the way down to your thighs."],
+  "Peso muerto":["Barbell Deadlift","Keep the bar close to your body and your spine neutral."],
+  "Press militar de pie":["Standing Overhead Press","Squeeze your glutes and abs; press the bar in a straight line."],
+  "Press de hombro con mancuernas sentado":["Seated Dumbbell Shoulder Press","Lower to ear level."],
+  "Elevaciones laterales":["Dumbbell Lateral Raise","Raise to shoulder height, no momentum."],
+  "Elevaciones laterales en polea":["Cable Lateral Raise","Constant tension through the full range of motion."],
+  "Pájaro (deltoides posterior)":["Rear Delt Fly","Hinge forward and open your arms with your elbows locked."],
+  "Face pull":["Face Pull","Pull toward your forehead, spreading the rope apart."],
+  "Press Arnold":["Arnold Press","Rotate your palms as you press up."],
+  "Press de hombro en máquina":["Machine Shoulder Press","Ideal for the last set to failure."],
+  "Elevaciones frontales":["Dumbbell Front Raise","Raise to eye level, no swinging."],
+  "Remo al cuello":["Barbell Upright Row","Medium grip, elbows above your hands."],
+  "Encogimientos con barra":["Barbell Shrug","Shrug your shoulders up toward your ears and pause for 1 s."],
+  "Curl con barra":["Barbell Curl","Elbows tucked, no swinging."],
+  "Curl alterno con mancuernas":["Alternating Dumbbell Curl","Rotate your palm up as you curl."],
+  "Curl martillo":["Hammer Curl","Neutral grip: hits the brachialis and forearms."],
+  "Curl en banco Scott":["Preacher Curl","Get a full stretch at the bottom without bouncing."],
+  "Curl concentrado":["Concentration Curl","Squeeze for 1 s at the top."],
+  "Curl martillo en polea con cuerda":["Cable Rope Hammer Curl","Constant tension."],
+  "Extensión en polea alta con barra":["Straight-Bar Triceps Pushdown","Keep your elbows pinned to your sides."],
+  "Extensión en polea con cuerda":["Rope Triceps Pushdown","Spread the rope apart at the bottom."],
+  "Press francés con barra Z":["EZ-Bar Skull Crusher","Lower the bar toward your forehead under control."],
+  "Extensión por encima de la cabeza":["Overhead Dumbbell Triceps Extension","Get a deep stretch on the long head of the triceps."],
+  "Fondos para tríceps":["Triceps Dips","Torso upright, elbows back."],
+  "Press de banca agarre cerrado":["Close-Grip Bench Press","Hands shoulder-width apart."],
+  "Sentadilla con barra":["Barbell Back Squat","Controlled depth, knees tracking over your toes."],
+  "Prensa 45°":["45° Leg Press","Keep your lower back flat against the pad."],
+  "Hack squat":["Hack Squat","Feet mid-to-low on the platform for more quad focus."],
+  "Extensión de cuádriceps":["Leg Extension","Pause for 1 s at the top."],
+  "Sentadilla búlgara":["Bulgarian Split Squat","Keep your torso upright to target the quads."],
+  "Zancadas con mancuernas":["Dumbbell Lunges","Take a long step and bring your back knee almost to the floor."],
+  "Sentadilla goblet":["Goblet Squat","Hold the dumbbell tight to your chest."],
+  "Sentadilla en Smith":["Smith Machine Squat","Feet slightly forward."],
+  "Peso muerto rumano":["Romanian Deadlift","Hips back, neutral spine, bar close to your legs."],
+  "Curl femoral tumbado":["Lying Leg Curl","Lower over 3 s."],
+  "Curl femoral sentado":["Seated Leg Curl","Lean slightly forward for a deeper stretch."],
+  "Peso muerto sumo":["Sumo Deadlift","Wide stance, knees out."],
+  "Hip thrust":["Barbell Hip Thrust","Pause for 1 s at the top, squeezing your glutes."],
+  "Patada de glúteo":["Glute Kickback","Extend your hip without arching your lower back."],
+  "Abductor en máquina":["Machine Hip Abduction","Lean your torso slightly forward to hit the glute medius harder."],
+  "Sentadilla búlgara (enfoque glúteo)":["Bulgarian Split Squat (Glute Focus)","Lean your torso forward."],
+  "Gemelo de pie":["Standing Calf Raise","Pause in the stretched position at the bottom and at the top."],
+  "Gemelo sentado":["Seated Calf Raise","Targets the soleus."],
+  "Crunch abdominal":["Crunch","Curl your torso up; don't pull on your neck."],
+  "Elevación de piernas colgado":["Hanging Leg Raise","No swinging; curl your pelvis up."],
+  "Crunch en polea":["Cable Crunch","Bring your elbows toward your knees."],
+  "Plancha":["Plank","Body in a straight line, glutes and abs tight."],
+  "Giros rusos":["Russian Twist","Rotate from your torso."]
+ };
+ Object.values(EX).forEach(list=>list.forEach(e=>{const t=EX_EN[e[0]]; if(t){e[0]=t[0]; e[4]=t[1];}}));
+ Object.assign(NAMES,{pecho:"Chest",espalda:"Back",hombro:"Shoulders",trapecio:"Traps",biceps:"Biceps",triceps:"Triceps",cuadriceps:"Quads",femoral:"Hamstrings",gluteo:"Glutes",gemelo:"Calves",abdomen:"Abs"});
+ const SPLITS_EN={
+  ppl2:["Push / Pull / Legs · 2x frequency",["Push A","Pull A","Legs A","Push B","Pull B","Legs B"]],
+  arnold:["Arnold split · 2x frequency",["Chest & Back A","Shoulders & Arms A","Legs A","Chest & Back B","Shoulders & Arms B","Legs B"]],
+  bro6:["Body-part split (6 days)",["Legs (Quads)","Chest & Shoulders","Back & Biceps","Chest & Triceps","Hamstrings & Glutes","Back & Shoulders"]],
+  pplul:["Push / Pull / Legs + Upper / Lower",["Push","Pull","Legs","Upper","Lower"]],
+  weider5:["Classic bro split (5 days)",["Chest","Back","Legs","Shoulders","Arms"]],
+  tp4:["Upper / Lower · 2x frequency",["Upper A","Lower A","Upper B","Lower B"]],
+  ppl4:["Push / Pull / Legs / Shoulders & Arms",["Push","Pull","Legs","Shoulders & Arms"]],
+  fb3:["Full Body",["Full Body A","Full Body B","Full Body C"]],
+  ppl3:["Push / Pull / Legs (3 days)",["Push","Pull","Legs"]]
+ };
+ Object.entries(SPLITS_EN).forEach(([k,[n,t]])=>{SPLITS[k].n=n; SPLITS[k].days.forEach((d,i)=>{d[0]=t[i]})});
+ WEEK.splice(0,7,"Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday");
+ Object.assign(SCHEME.musculo,{rir:"1–2 reps in reserve",kc:"200–300 kcal surplus",cardio:[15,25,"easy (zone 2: you can hold a conversation)"]});
+ Object.assign(SCHEME.definir,{rir:"1–2 reps in reserve",kc:"300–500 kcal deficit",cardio:[30,45,"moderate (zone 2) or 15–20 min HIIT 2 days a week"]});
+ Object.assign(SCHEME.recomp,{rir:"1–2 reps in reserve",kc:"maintenance calories",cardio:[20,30,"moderate (zone 2)"]});
+ Object.assign(SCHEME.fuerza,{rir:"1–2 reps in reserve (no failure on compound lifts)",kc:"maintenance or a slight surplus",cardio:[10,20,"very easy, for recovery"]});
+ Object.assign(SCHEME.resistencia,{rir:"0–1 reps in reserve",kc:"maintenance",cardio:[30,45,"intervals and steady state"]});
+}
+
 function opt(v){return document.getElementById(v).value}
 function fillSplits(){
  const d=+opt("f_days"), s=document.getElementById("f_split"), prev=s.value;
@@ -221,7 +333,7 @@ fillSplits();
 
 function demo(id){
  const L="assets/ejercicios/", R="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/";
- return `<div class="demo"><img loading="lazy" alt="" src="${L}${id}-0.jpg" onerror="this.onerror=null;this.src='${R}${id}/0.jpg'"><img class="b" loading="lazy" alt="" src="${L}${id}-1.jpg" onerror="this.onerror=null;this.src='${R}${id}/1.jpg'"><span class="play">▶ TÉCNICA</span></div>`;
+ return `<div class="demo"><img loading="lazy" alt="" src="${L}${id}-0.jpg" onerror="this.onerror=null;this.src='${R}${id}/0.jpg'"><img class="b" loading="lazy" alt="" src="${L}${id}-1.jpg" onerror="this.onerror=null;this.src='${R}${id}/1.jpg'"><span class="play">▶ ${T("TÉCNICA","FORM")}</span></div>`;
 }
 
 function pick(muscle, n, variant, eq){
@@ -241,17 +353,17 @@ function build(){
  const focusSet={pecho:["pecho"],espalda:["espalda"],hombro:["hombro"],brazos:["biceps","triceps"],pierna:["cuadriceps"],gluteo:["gluteo","femoral"]}[focus]||[];
  const seen={}, vol={};
  let html=`<div class="summary">
-  <div><span>Objetivo</span><b>${document.getElementById("f_goal").selectedOptions[0].text.split(" (")[0]}</b></div>
-  <div><span>División</span><b>${split.n}</b></div>
-  <div><span>Intensidad</span><b>${S.rir}</b></div>
-  <div><span>Descansos</span><b>${S.rc} básicos · ${S.ri} aislamiento</b></div>
-  <div><span>Nutrición</span><b>${S.kc}</b></div></div>`;
+  <div><span>${T("Objetivo","Goal")}</span><b>${document.getElementById("f_goal").selectedOptions[0].text.split(" (")[0]}</b></div>
+  <div><span>${T("División","Split")}</span><b>${split.n}</b></div>
+  <div><span>${T("Intensidad","Intensity")}</span><b>${S.rir}</b></div>
+  <div><span>${T("Descansos","Rest")}</span><b>${S.rc} ${T("básicos","compounds")} · ${S.ri} ${T("aislamiento","isolation")}</b></div>
+  <div><span>${T("Nutrición","Nutrition")}</span><b>${S.kc}</b></div></div>`;
  html+=`<div class="daytabs">`+split.days.map((d,i)=>`<button class="${i?'':'on'}" onclick="showDay(${i})">${WEEK[DAYMAP[days][i]]} · ${d[0]}</button>`).join("")+`</div>`;
  const absDays=new Set(days>=5?[0,2,4]:[0,days-1]);
  split.days.forEach(([title,muscles],di)=>{
   let order=[...muscles]; order.sort((a,b)=>(focusSet.includes(b)?1:0)-(focusSet.includes(a)?1:0));
   html+=`<section class="day" id="day${di}" style="display:${di?'none':'block'}"><h2>${WEEK[DAYMAP[days][di]]} · ${title}</h2>
-  <p class="muscles">${order.map(m=>NAMES[m]).join(" · ")} — Calentamiento: 5–8 min de cardio suave + movilidad + 2–3 series de aproximación del primer ejercicio (50 %, 70 %, 85 %).</p>`;
+  <p class="muscles">${order.map(m=>NAMES[m]).join(" · ")} — ${T("Calentamiento: 5–8 min de cardio suave + movilidad + 2–3 series de aproximación del primer ejercicio (50 %, 70 %, 85 %).","Warm-up: 5–8 min of easy cardio + mobility + 2–3 ramp-up sets of your first exercise (50%, 70%, 85%).")}</p>`;
   order.forEach((m,mi)=>{
    const first=mi===0, big=BIG.has(m)||m==="femoral"||m==="gluteo";
    let n = big ? (lvl==="ini"?3:4) : (m==="trapecio"?1:(m==="gemelo"?2:(lvl==="ini"?2:3)));
@@ -259,37 +371,52 @@ function build(){
    if(focusSet.includes(m)) n+=1;
    seen[m]=(seen[m]||0)+1;
    const exs=pick(m,n,seen[m]-1,eq);
-   html+=`<div class="block"><h3>${NAMES[m]}<small>${exs.length} EJERCICIOS${focusSet.includes(m)?" · PRIORIDAD":""}</small></h3>`;
+   html+=`<div class="block"><h3>${NAMES[m]}<small>${exs.length} ${T("EJERCICIOS","EXERCISES")}${focusSet.includes(m)?T(" · PRIORIDAD"," · PRIORITY"):""}</small></h3>`;
    exs.forEach((e,k)=>{
     const comp=e[2]==="C";
     let sets=(comp?S.cs:S.is)+(focusSet.includes(m)&&k===0?1:0); if(lvl==="ini") sets=Math.min(sets,3);
     let reps=comp?S.c:S.i; const rp=reps.split("-"); while(rp.length<sets) rp.push(rp[rp.length-1]); reps=rp.slice(0,sets).join("·");
     let tech="";
-    if(lvl==="avz" && goal!=="fuerza" && k===exs.length-1) tech=["1 descendente en la última serie","Rest-pause en la última serie (3 pausas de 10 s)","Biserie con el ejercicio anterior","Isométrica de 5 s en la última repetición"][(di+mi)%4];
-    if(lvl==="int" && goal!=="fuerza" && k===exs.length-1 && !comp) tech="Última serie al fallo técnico";
-    if(goal==="resistencia" && k>0) tech="Circuito: sin descanso entre este y el anterior";
+    if(lvl==="avz" && goal!=="fuerza" && k===exs.length-1) tech=(EN?["1 drop set on the last set","Rest-pause on the last set (3 × 10 s pauses)","Superset with the previous exercise","5 s isometric hold on the last rep"]:["1 descendente en la última serie","Rest-pause en la última serie (3 pausas de 10 s)","Biserie con el ejercicio anterior","Isométrica de 5 s en la última repetición"])[(di+mi)%4];
+    if(lvl==="int" && goal!=="fuerza" && k===exs.length-1 && !comp) tech=T("Última serie al fallo técnico","Take the last set to technical failure");
+    if(goal==="resistencia" && k>0) tech=T("Circuito: sin descanso entre este y el anterior","Circuit: no rest between this and the previous exercise");
     vol[m]=(vol[m]||0)+sets;
     html+=`<div class="ex">${demo(e[1])}<div><h4>${k+1}. ${e[0]}</h4><p>${e[4]}</p>${tech?`<span class="tech">⚡ ${tech}</span>`:""}</div>
-     <div class="sets">${sets} series<br>${reps} reps<span>Descanso ${comp?S.rc:S.ri}</span></div></div>`;
+     <div class="sets">${sets} ${T("series","sets")}<br>${reps} reps<span>${T("Descanso","Rest")} ${comp?S.rc:S.ri}</span></div></div>`;
    });
    html+=`</div>`;
   });
   if(absDays.has(di)){
    const ab=pick("abdomen",2,di,eq);
-   html+=`<div class="block"><h3>Abdomen<small>BISERIE · 4 SERIES</small></h3>`+ab.map((e,k)=>`<div class="ex">${demo(e[1])}<div><h4>${k+1}. ${e[0]}</h4><p>${e[4]}</p></div><div class="sets">4 series<br>15 reps<span>Biserie, 60 s al final</span></div></div>`).join("")+`</div>`;
+   html+=`<div class="block"><h3>${NAMES.abdomen}<small>${T("BISERIE · 4 SERIES","SUPERSET · 4 SETS")}</small></h3>`+ab.map((e,k)=>`<div class="ex">${demo(e[1])}<div><h4>${k+1}. ${e[0]}</h4><p>${e[4]}</p></div><div class="sets">${T("4 series","4 sets")}<br>15 reps<span>${T("Biserie, 60 s al final","Superset, 60 s rest after")}</span></div></div>`).join("")+`</div>`;
    vol.abdomen=(vol.abdomen||0)+8;
   }
   if(cardio!=="no"){
    const [a,b,t]=S.cardio;
-   html+=`<div class="block"><h3>Cardio<small>${cardio==="post"?"AL TERMINAR LAS PESAS":"EN OTRO MOMENTO DEL DÍA"}</small></h3>
-   <p style="color:#d1d5db">${a}–${b} minutos · ${t}. ${cardio==="post"?"Hacerlo después de las pesas tiene dos ventajas: no te resta fuerza para tus series y, con el glucógeno más bajo, una mayor parte de la energía del cardio sale de la grasa. La pérdida de grasa total depende del déficit calórico de todo el día.":"Sepáralo al menos 6 horas de las pesas de pierna para no perder rendimiento."}</p></div>`;
+   html+=`<div class="block"><h3>Cardio<small>${cardio==="post"?T("AL TERMINAR LAS PESAS","AFTER LIFTING"):T("EN OTRO MOMENTO DEL DÍA","AT ANOTHER TIME OF DAY")}</small></h3>
+   <p style="color:#d1d5db">${a}–${b} ${T("minutos","minutes")} · ${t}. ${cardio==="post"?T("Hacerlo después de las pesas tiene dos ventajas: no te resta fuerza para tus series y, con el glucógeno más bajo, una mayor parte de la energía del cardio sale de la grasa. La pérdida de grasa total depende del déficit calórico de todo el día.","Doing it after lifting has two benefits: it doesn't sap strength from your sets, and with glycogen lower, more of the energy for your cardio comes from fat. Total fat loss still depends on your calorie deficit across the whole day."):T("Sepáralo al menos 6 horas de las pesas de pierna para no perder rendimiento.","Keep it at least 6 hours away from leg training so your performance doesn't suffer.")}</p></div>`;
   }
   html+=`</section>`;
  });
  // Volumen semanal
- html+=`<div class="tips"><div class="card"><h3>Series por músculo a la semana</h3><table class="vol"><tr><th>Músculo</th><th>Series</th><th>Rango recomendado</th></tr>`+
+ html+=`<div class="tips"><div class="card"><h3>${T("Series por músculo a la semana","Weekly sets per muscle group")}</h3><table class="vol"><tr><th>${T("Músculo","Muscle")}</th><th>${T("Series","Sets")}</th><th>${T("Rango recomendado","Recommended range")}</th></tr>`+
   Object.entries(vol).map(([m,v])=>`<tr><td>${NAMES[m]}</td><td>${v}</td><td>${m==="abdomen"?"8–16":(m==="trapecio"||m==="gemelo"?"6–12":"10–20")}</td></tr>`).join("")+`</table></div>
- <div class="card"><h3>Antes de entrenar: ¿comido o en ayunas?</h3><ul>
+ ${EN?`<div class="card"><h3>Before training: fed or fasted?</h3><ul>
+  <li>Ideal for lifting: a meal with protein and carbs 1.5–3 h before (e.g. rice or oatmeal + chicken, eggs or Greek yogurt).</li>
+  <li>If you eat shortly before (30–60 min): something light, like a banana with a protein shake.</li>
+  <li>Training fasted is fine if it works for you, but lifting performance is usually lower. Fasted cardio doesn't burn more fat by the end of the day than the same cardio done fed.</li>
+  <li>During: water (16–32 oz / 0.5–1 L). For sessions over 75 min you can add electrolytes.</li>
+  <li>After: 30–40 g of protein plus carbs within the next 2 hours.</li>
+  <li>Caffeine 3–6 mg/kg 30–60 min before, and creatine 3–5 g a day, at any time.</li></ul></div>
+ <div class="card"><h3>How to progress</h3><ul>
+  <li>Once you hit the top of the rep range on every set, add weight (+5 lb / 2.5 kg for legs, +2–5 lb / 1–2 kg for upper body).</li>
+  <li>Use a controlled 2–3 second lowering phase on every rep.</li>
+  <li>Log your weights and reps every session.</li>
+  <li>Every 6–8 weeks (or whenever you stall), take a deload week: half the sets and stay well short of failure.</li>
+  <li>Sleep 7–9 hours: that's when you grow.</li></ul></div></div>
+ <section class="card" style="margin-top:22px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+  <div><h3>Want us to adjust it for you every week?</h3><p style="color:var(--text-muted)">With the Training Pack you get each day's session every morning, and a weekly review adjusts your loads, volume and deloads based on your progress.</p></div>
+  <div><a class="btn-primary" href="https://t.me/DPFPerformance_bot" target="_blank" rel="noopener">Start your 7-day free trial</a> <a class="btn-outline" href="premium.html">See packs</a></div></section>`:`<div class="card"><h3>Antes de entrenar: ¿comido o en ayunas?</h3><ul>
   <li>Lo ideal para pesas: una comida con proteína e hidratos 1,5–3 h antes (ej. arroz o avena + pollo, huevos o skyr).</li>
   <li>Si comes poco antes (30–60 min): algo ligero, como un plátano con un batido de proteína.</li>
   <li>Entrenar en ayunas es posible si te sienta bien, pero en pesas suele rendirse menos. El cardio en ayunas no hace perder más grasa al final del día que el mismo cardio comido.</li>
@@ -304,7 +431,7 @@ function build(){
   <li>Duerme 7–9 horas: es cuando creces.</li></ul></div></div>
  <section class="card" style="margin-top:22px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
   <div><h3>¿Quieres que te la ajustemos cada semana?</h3><p style="color:var(--text-muted)">Con el Pack Entrenamiento recibes cada mañana la sesión del día y la revisión semanal ajusta cargas, volumen y descargas según tu progreso.</p></div>
-  <div><a class="btn-primary" href="https://t.me/DPFPerformance_bot" target="_blank" rel="noopener">Empezar 7 días gratis</a> <a class="btn-outline" href="premium.html">Ver packs</a></div></section>`;
+  <div><a class="btn-primary" href="https://t.me/DPFPerformance_bot" target="_blank" rel="noopener">Empezar 7 días gratis</a> <a class="btn-outline" href="premium.html">Ver packs</a></div></section>`}`;
  document.getElementById("out").innerHTML=html;
  document.getElementById("out").scrollIntoView({behavior:"smooth"});
 }

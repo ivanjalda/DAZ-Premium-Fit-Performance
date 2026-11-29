@@ -3,6 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>(function(){var l='es';try{l=localStorage.getItem('daz_lang')||'es'}catch(x){}document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l;})();</script>
+<style>html[data-lang="en"] [data-l="es"],html:not([data-lang="en"]) [data-l="en"]{display:none!important}</style>
 <title>Calculadoras Fitness Gratis: Calorías, Macros, 1RM, Grasa Corporal | DAZ Performance</title>
 <meta name="description" content="Calculadoras gratuitas con base científica: calorías diarias y macros, repetición máxima (1RM), porcentaje de grasa, proteína, agua y zonas de frecuencia cardiaca." />
 <style>
@@ -43,160 +45,179 @@
 </head>
 <body>
 <section class="daz-page-banner">
-<span class="kicker">HERRAMIENTAS GRATUITAS • BASE CIENTÍFICA</span>
-<h1>Calculadoras de Rendimiento</h1>
-<p>Calcula tus calorías, macros, fuerza máxima, grasa corporal, proteína, agua y zonas de entrenamiento con las fórmulas que usan los profesionales. Gratis y al instante.</p>
+<span class="kicker"><span data-l="es">HERRAMIENTAS GRATUITAS • BASE CIENTÍFICA</span><span data-l="en">FREE TOOLS • SCIENCE-BASED</span></span>
+<h1><span data-l="es">Calculadoras de Rendimiento</span><span data-l="en">Performance Calculators</span></h1>
+<p><span data-l="es">Calcula tus calorías, macros, fuerza máxima, grasa corporal, proteína, agua y zonas de entrenamiento con las fórmulas que usan los profesionales. Gratis y al instante.</span><span data-l="en">Calculate your calories, macros, max strength, body fat, protein, water and training zones with the formulas the pros use. Free and instant.</span></p>
 </section>
 
 <main class="daz-container">
 <div class="calc-grid">
 
 <article class="card calc">
-<span class="tag">Nutrición</span>
-<h3>Calorías diarias y macros</h3>
-<p style="color:var(--text-muted)">Fórmula Mifflin-St Jeor, la más precisa en adultos.</p>
-<div class="row"><div><label>Sexo</label><select id="k_sex"><option value="h">Hombre</option><option value="m">Mujer</option></select></div>
-<div><label>Edad</label><input id="k_age" type="number" value="30"></div></div>
-<div class="row"><div><label>Peso (kg)</label><input id="k_w" type="number" value="80"></div>
-<div><label>Altura (cm)</label><input id="k_h" type="number" value="178"></div></div>
-<label>Actividad</label><select id="k_act">
+<span class="tag"><span data-l="es">Nutrición</span><span data-l="en">Nutrition</span></span>
+<h3><span data-l="es">Calorías diarias y macros</span><span data-l="en">Daily calories and macros</span></h3>
+<p style="color:var(--text-muted)"><span data-l="es">Fórmula Mifflin-St Jeor, la más precisa en adultos.</span><span data-l="en">Mifflin-St Jeor formula, the most accurate for adults.</span></p>
+<div class="row"><div><label><span data-l="es">Sexo</span><span data-l="en">Sex</span></label><select id="k_sex"><option value="h">Hombre</option><option value="m">Mujer</option></select></div>
+<div><label><span data-l="es">Edad</span><span data-l="en">Age</span></label><input id="k_age" type="number" value="30"></div></div>
+<div class="row"><div><label><span data-l="es">Peso (kg)</span><span data-l="en">Weight (kg)</span></label><input id="k_w" type="number" value="80"></div>
+<div><label><span data-l="es">Altura (cm)</span><span data-l="en">Height (cm)</span></label><input id="k_h" type="number" value="178"></div></div>
+<label><span data-l="es">Actividad</span><span data-l="en">Activity</span></label><select id="k_act">
 <option value="1.2">Sedentario</option><option value="1.375">Ligera (1–3 días)</option>
 <option value="1.55" selected>Moderada (3–5 días)</option><option value="1.725">Alta (6–7 días)</option><option value="1.9">Muy alta (doble sesión)</option></select>
-<label>Objetivo</label><select id="k_goal"><option value="-400">Definición (perder grasa)</option><option value="0" selected>Mantenimiento / recomposición</option><option value="250">Volumen limpio</option></select>
-<button class="btn-primary" onclick="kcal()">Calcular</button>
+<label><span data-l="es">Objetivo</span><span data-l="en">Goal</span></label><select id="k_goal"><option value="-400">Definición (perder grasa)</option><option value="0" selected>Mantenimiento / recomposición</option><option value="250">Volumen limpio</option></select>
+<button class="btn-primary" onclick="kcal()"><span data-l="es">Calcular</span><span data-l="en">Calculate</span></button>
 <div class="out" id="k_out"></div>
 </article>
 
 <article class="card calc">
-<span class="tag">Fuerza</span>
-<h3>Repetición máxima (1RM)</h3>
-<p style="color:var(--text-muted)">Estima tu máximo sin arriesgarte, con las fórmulas de Epley y Brzycki.</p>
-<div class="row"><div><label>Peso levantado (kg)</label><input id="r_w" type="number" value="100"></div>
-<div><label>Repeticiones</label><input id="r_r" type="number" value="5"></div></div>
-<button class="btn-primary" onclick="rm()">Calcular</button>
+<span class="tag"><span data-l="es">Fuerza</span><span data-l="en">Strength</span></span>
+<h3><span data-l="es">Repetición máxima (1RM)</span><span data-l="en">One-rep max (1RM)</span></h3>
+<p style="color:var(--text-muted)"><span data-l="es">Estima tu máximo sin arriesgarte, con las fórmulas de Epley y Brzycki.</span><span data-l="en">Estimate your max without the risk, using the Epley and Brzycki formulas.</span></p>
+<div class="row"><div><label><span data-l="es">Peso levantado (kg)</span><span data-l="en">Weight lifted (kg)</span></label><input id="r_w" type="number" value="100"></div>
+<div><label><span data-l="es">Repeticiones</span><span data-l="en">Reps</span></label><input id="r_r" type="number" value="5"></div></div>
+<button class="btn-primary" onclick="rm()"><span data-l="es">Calcular</span><span data-l="en">Calculate</span></button>
 <div class="out" id="r_out"></div>
 </article>
 
 <article class="card calc">
-<span class="tag">Composición</span>
-<h3>Porcentaje de grasa (método Marina EE. UU.)</h3>
-<p style="color:var(--text-muted)">Solo necesitas una cinta métrica.</p>
-<div class="row"><div><label>Sexo</label><select id="g_sex" onchange="document.getElementById('g_hipw').style.display=this.value==='m'?'block':'none'"><option value="h">Hombre</option><option value="m">Mujer</option></select></div>
-<div><label>Altura (cm)</label><input id="g_h" type="number" value="178"></div></div>
-<div class="row"><div><label>Cuello (cm)</label><input id="g_n" type="number" value="39"></div>
-<div><label>Cintura a la altura del ombligo (cm)</label><input id="g_c" type="number" value="86"></div></div>
-<div id="g_hipw" style="display:none"><label>Cadera (cm)</label><input id="g_hip" type="number" value="98"></div>
-<button class="btn-primary" onclick="grasa()">Calcular</button>
+<span class="tag"><span data-l="es">Composición</span><span data-l="en">Body composition</span></span>
+<h3><span data-l="es">Porcentaje de grasa (método Marina EE. UU.)</span><span data-l="en">Body fat percentage (U.S. Navy method)</span></h3>
+<p style="color:var(--text-muted)"><span data-l="es">Solo necesitas una cinta métrica.</span><span data-l="en">All you need is a measuring tape.</span></p>
+<div class="row"><div><label><span data-l="es">Sexo</span><span data-l="en">Sex</span></label><select id="g_sex" onchange="document.getElementById('g_hipw').style.display=this.value==='m'?'block':'none'"><option value="h">Hombre</option><option value="m">Mujer</option></select></div>
+<div><label><span data-l="es">Altura (cm)</span><span data-l="en">Height (cm)</span></label><input id="g_h" type="number" value="178"></div></div>
+<div class="row"><div><label><span data-l="es">Cuello (cm)</span><span data-l="en">Neck (cm)</span></label><input id="g_n" type="number" value="39"></div>
+<div><label><span data-l="es">Cintura a la altura del ombligo (cm)</span><span data-l="en">Waist at navel level (cm)</span></label><input id="g_c" type="number" value="86"></div></div>
+<div id="g_hipw" style="display:none"><label><span data-l="es">Cadera (cm)</span><span data-l="en">Hips (cm)</span></label><input id="g_hip" type="number" value="98"></div>
+<button class="btn-primary" onclick="grasa()"><span data-l="es">Calcular</span><span data-l="en">Calculate</span></button>
 <div class="out" id="g_out"></div>
 </article>
 
 <article class="card calc">
-<span class="tag">Proteína</span>
-<h3>Proteína diaria</h3>
-<div class="row"><div><label>Peso (kg)</label><input id="p_w" type="number" value="80"></div>
-<div><label>Situación</label><select id="p_s"><option value="1.6">Ganar músculo (mínimo eficaz)</option><option value="2.0" selected>Ganar músculo (óptimo)</option><option value="2.3">Definición (proteger músculo)</option></select></div></div>
-<label>Comidas al día</label><input id="p_m" type="number" value="4">
-<button class="btn-primary" onclick="prot()">Calcular</button>
+<span class="tag"><span data-l="es">Proteína</span><span data-l="en">Protein</span></span>
+<h3><span data-l="es">Proteína diaria</span><span data-l="en">Daily protein</span></h3>
+<div class="row"><div><label><span data-l="es">Peso (kg)</span><span data-l="en">Weight (kg)</span></label><input id="p_w" type="number" value="80"></div>
+<div><label><span data-l="es">Situación</span><span data-l="en">Situation</span></label><select id="p_s"><option value="1.6">Ganar músculo (mínimo eficaz)</option><option value="2.0" selected>Ganar músculo (óptimo)</option><option value="2.3">Definición (proteger músculo)</option></select></div></div>
+<label><span data-l="es">Comidas al día</span><span data-l="en">Meals per day</span></label><input id="p_m" type="number" value="4">
+<button class="btn-primary" onclick="prot()"><span data-l="es">Calcular</span><span data-l="en">Calculate</span></button>
 <div class="out" id="p_out"></div>
 </article>
 
 <article class="card calc">
-<span class="tag">Hidratación</span>
-<h3>Agua diaria</h3>
-<div class="row"><div><label>Peso (kg)</label><input id="a_w" type="number" value="80"></div>
-<div><label>Minutos de entreno hoy</label><input id="a_t" type="number" value="60"></div></div>
-<label>Clima</label><select id="a_c"><option value="0">Normal</option><option value="0.5">Caluroso</option></select>
-<button class="btn-primary" onclick="agua()">Calcular</button>
+<span class="tag"><span data-l="es">Hidratación</span><span data-l="en">Hydration</span></span>
+<h3><span data-l="es">Agua diaria</span><span data-l="en">Daily water</span></h3>
+<div class="row"><div><label><span data-l="es">Peso (kg)</span><span data-l="en">Weight (kg)</span></label><input id="a_w" type="number" value="80"></div>
+<div><label><span data-l="es">Minutos de entreno hoy</span><span data-l="en">Training minutes today</span></label><input id="a_t" type="number" value="60"></div></div>
+<label><span data-l="es">Clima</span><span data-l="en">Weather</span></label><select id="a_c"><option value="0">Normal</option><option value="0.5">Caluroso</option></select>
+<button class="btn-primary" onclick="agua()"><span data-l="es">Calcular</span><span data-l="en">Calculate</span></button>
 <div class="out" id="a_out"></div>
 </article>
 
 <article class="card calc">
 <span class="tag">Cardio</span>
-<h3>Zonas de frecuencia cardiaca</h3>
-<p style="color:var(--text-muted)">Método Karvonen (con tus pulsaciones en reposo).</p>
-<div class="row"><div><label>Edad</label><input id="z_a" type="number" value="30"></div>
-<div><label>Pulsaciones en reposo</label><input id="z_r" type="number" value="60"></div></div>
-<button class="btn-primary" onclick="zonas()">Calcular</button>
+<h3><span data-l="es">Zonas de frecuencia cardiaca</span><span data-l="en">Heart rate zones</span></h3>
+<p style="color:var(--text-muted)"><span data-l="es">Método Karvonen (con tus pulsaciones en reposo).</span><span data-l="en">Karvonen method (using your resting heart rate).</span></p>
+<div class="row"><div><label><span data-l="es">Edad</span><span data-l="en">Age</span></label><input id="z_a" type="number" value="30"></div>
+<div><label><span data-l="es">Pulsaciones en reposo</span><span data-l="en">Resting heart rate</span></label><input id="z_r" type="number" value="60"></div></div>
+<button class="btn-primary" onclick="zonas()"><span data-l="es">Calcular</span><span data-l="en">Calculate</span></button>
 <div class="out" id="z_out"></div>
 </article>
 
 <article class="card calc">
-<span class="tag">Salud</span>
-<h3>Índice de masa corporal (IMC)</h3>
-<div class="row"><div><label>Peso (kg)</label><input id="i_w" type="number" value="80"></div>
-<div><label>Altura (cm)</label><input id="i_h" type="number" value="178"></div></div>
-<button class="btn-primary" onclick="imc()">Calcular</button>
+<span class="tag"><span data-l="es">Salud</span><span data-l="en">Health</span></span>
+<h3><span data-l="es">Índice de masa corporal (IMC)</span><span data-l="en">Body mass index (BMI)</span></h3>
+<div class="row"><div><label><span data-l="es">Peso (kg)</span><span data-l="en">Weight (kg)</span></label><input id="i_w" type="number" value="80"></div>
+<div><label><span data-l="es">Altura (cm)</span><span data-l="en">Height (cm)</span></label><input id="i_h" type="number" value="178"></div></div>
+<button class="btn-primary" onclick="imc()"><span data-l="es">Calcular</span><span data-l="en">Calculate</span></button>
 <div class="out" id="i_out"></div>
-<small>El IMC no distingue músculo de grasa: en personas musculadas sobreestima. Úsalo junto al % de grasa.</small>
+<small><span data-l="es">El IMC no distingue músculo de grasa: en personas musculadas sobreestima. Úsalo junto al % de grasa.</span><span data-l="en">BMI can't tell muscle from fat, so it overestimates in muscular people. Use it together with your body fat %.</span></small>
 </article>
 
 <article class="card calc">
-<span class="tag">Suplementos</span>
-<h3>Creatina y cafeína</h3>
-<label>Peso (kg)</label><input id="s_w" type="number" value="80">
-<button class="btn-primary" onclick="supl()">Calcular</button>
+<span class="tag"><span data-l="es">Suplementos</span><span data-l="en">Supplements</span></span>
+<h3><span data-l="es">Creatina y cafeína</span><span data-l="en">Creatine and caffeine</span></h3>
+<label><span data-l="es">Peso (kg)</span><span data-l="en">Weight (kg)</span></label><input id="s_w" type="number" value="80">
+<button class="btn-primary" onclick="supl()"><span data-l="es">Calcular</span><span data-l="en">Calculate</span></button>
 <div class="out" id="s_out"></div>
-<small>Si tienes alguna condición médica o tomas medicación, consulta antes con un profesional sanitario.</small>
+<small><span data-l="es">Si tienes alguna condición médica o tomas medicación, consulta antes con un profesional sanitario.</span><span data-l="en">If you have a medical condition or take medication, check with a healthcare professional first.</span></small>
 </article>
 
 </div>
 
 <section class="card" style="margin-top:26px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between">
-<div><h3>¿Quieres que lo calculemos y ajustemos cada semana por ti?</h3>
-<p style="color:var(--text-muted)">Sesión diaria, menú en gramos y revisión semanal de peso, sueño y agua en Telegram. 7 días gratis.</p></div>
-<div><a class="btn-primary" href="https://t.me/DPFPerformance_bot" target="_blank" rel="noopener">Empezar gratis</a>
-<a class="btn-outline" href="premium.html" style="margin-left:8px">Packs desde 1,99 €/mes</a></div>
+<div><h3><span data-l="es">¿Quieres que lo calculemos y ajustemos cada semana por ti?</span><span data-l="en">Want us to calculate and adjust it for you every week?</span></h3>
+<p style="color:var(--text-muted)"><span data-l="es">Sesión diaria, menú en gramos y revisión semanal de peso, sueño y agua en Telegram. 7 días gratis.</span><span data-l="en">Daily workout, meal plan in grams and a weekly check-in on weight, sleep and water on Telegram. 7 days free.</span></p></div>
+<div><a class="btn-primary" href="https://t.me/DPFPerformance_bot" target="_blank" rel="noopener"><span data-l="es">Empezar gratis</span><span data-l="en">Start free</span></a>
+<a class="btn-outline" href="premium.html" style="margin-left:8px"><span data-l="es">Packs desde 1,99 €/mes</span><span data-l="en">Packs from €1.99/month</span></a></div>
 </section>
 </main>
 
 <script>
+const EN=(function(){try{return localStorage.getItem('daz_lang')==='en'}catch(x){return false}})();
+const T=(es,en)=>EN?en:es;
 const v = id => parseFloat(document.getElementById(id).value) || 0;
 const out = (id, h) => document.getElementById(id).innerHTML = h;
-const r0 = x => Math.round(x).toLocaleString('es-ES');
+const r0 = x => Math.round(x).toLocaleString(EN?'en-US':'es-ES');
+const LB = kg => EN?` (${r0(kg*2.20462)} lb)`:'';
+if(EN){
+  const OPT={
+    k_sex:['Male','Female'],
+    k_act:['Sedentary','Light (1–3 days)','Moderate (3–5 days)','High (6–7 days)','Very high (two-a-days)'],
+    k_goal:['Cut (lose fat)','Maintenance / recomp','Lean bulk'],
+    g_sex:['Male','Female'],
+    p_s:['Build muscle (effective minimum)','Build muscle (optimal)','Cut (protect muscle)'],
+    a_c:['Normal','Hot']
+  };
+  Object.keys(OPT).forEach(id=>{const el=document.getElementById(id);if(!el)return;Array.prototype.forEach.call(el.options,(o,i)=>{if(OPT[id][i])o.text=OPT[id][i];});});
+}
 function kcal(){
   const s=document.getElementById('k_sex').value, w=v('k_w'), h=v('k_h'), a=v('k_age');
   const bmr = 10*w + 6.25*h - 5*a + (s==='h'?5:-161);
   const tdee = bmr*v('k_act'); const goal = parseFloat(document.getElementById('k_goal').value);
   const k = tdee+goal, p = w*(goal<0?2.2:2), f = w*0.9, c = Math.max(0,(k-p*4-f*9)/4);
-  out('k_out',`Metabolismo basal: <b>${r0(bmr)} kcal</b><br>Mantenimiento: <b>${r0(tdee)} kcal</b><br>Tu objetivo: <b>${r0(k)} kcal/día</b><br>Proteína <b>${r0(p)} g</b> · Hidratos <b>${r0(c)} g</b> · Grasas <b>${r0(f)} g</b>`);
+  out('k_out',T(`Metabolismo basal: <b>${r0(bmr)} kcal</b><br>Mantenimiento: <b>${r0(tdee)} kcal</b><br>Tu objetivo: <b>${r0(k)} kcal/día</b><br>Proteína <b>${r0(p)} g</b> · Hidratos <b>${r0(c)} g</b> · Grasas <b>${r0(f)} g</b>`,
+    `Basal metabolic rate: <b>${r0(bmr)} kcal</b><br>Maintenance: <b>${r0(tdee)} kcal</b><br>Your target: <b>${r0(k)} kcal/day</b><br>Protein <b>${r0(p)} g</b> · Carbs <b>${r0(c)} g</b> · Fat <b>${r0(f)} g</b><br><small>Based on ${r0(w)} kg${LB(w)} body weight.</small>`));
 }
 function rm(){
   const w=v('r_w'), r=Math.max(1,v('r_r'));
   const e=w*(1+r/30), b=r<37? w*36/(37-r):e, m=(e+b)/2;
-  const t=[95,90,85,80,75,70].map(p=>`${p}%: ${r0(m*p/100)} kg`).join(' · ');
-  out('r_out',`1RM estimado: <b>${r0(m)} kg</b><br><small>${t}</small>`);
+  const t=[95,90,85,80,75,70].map(p=>`${p}%: ${r0(m*p/100)} kg${LB(m*p/100)}`).join(' · ');
+  out('r_out',`${T('1RM estimado','Estimated 1RM')}: <b>${r0(m)} kg${LB(m)}</b><br><small>${t}</small>`);
 }
 function grasa(){
   const s=document.getElementById('g_sex').value, h=v('g_h'), n=v('g_n'), c=v('g_c'), hip=v('g_hip');
   let bf = s==='h' ? 495/(1.0324-0.19077*Math.log10(c-n)+0.15456*Math.log10(h))-450
                    : 495/(1.29579-0.35004*Math.log10(c+hip-n)+0.22100*Math.log10(h))-450;
-  if(!isFinite(bf)||bf<2) return out('g_out','Revisa las medidas.');
-  const cat = s==='h' ? (bf<6?'Competición':bf<14?'Atlético':bf<18?'En forma':bf<25?'Promedio':'Elevado')
-                      : (bf<14?'Competición':bf<21?'Atlético':bf<25?'En forma':bf<32?'Promedio':'Elevado');
-  out('g_out',`Grasa corporal: <b>${bf.toFixed(1)} %</b> · Categoría: <b>${cat}</b>`);
+  if(!isFinite(bf)||bf<2) return out('g_out',T('Revisa las medidas.','Please check your measurements.'));
+  const cat = s==='h' ? (bf<6?T('Competición','Contest'):bf<14?T('Atlético','Athletic'):bf<18?T('En forma','Fit'):bf<25?T('Promedio','Average'):T('Elevado','High'))
+                      : (bf<14?T('Competición','Contest'):bf<21?T('Atlético','Athletic'):bf<25?T('En forma','Fit'):bf<32?T('Promedio','Average'):T('Elevado','High'));
+  out('g_out',T(`Grasa corporal: <b>${bf.toFixed(1)} %</b> · Categoría: <b>${cat}</b>`,`Body fat: <b>${bf.toFixed(1)}%</b> · Category: <b>${cat}</b>`));
 }
 function prot(){
   const w=v('p_w'), f=parseFloat(document.getElementById('p_s').value), m=Math.max(1,v('p_m'));
-  out('p_out',`Proteína diaria: <b>${r0(w*f)} g</b><br>Por comida: <b>${r0(w*f/m)} g</b> en ${m} tomas`);
+  out('p_out',T(`Proteína diaria: <b>${r0(w*f)} g</b><br>Por comida: <b>${r0(w*f/m)} g</b> en ${m} tomas`,
+    `Daily protein: <b>${r0(w*f)} g</b><br>Per meal: <b>${r0(w*f/m)} g</b> across ${m} meals<br><small>About ${(f/2.20462).toFixed(2)} g per lb of body weight · ${r0(w)} kg = ${r0(w*2.20462)} lb.</small>`));
 }
 function agua(){
   const w=v('a_w'), t=v('a_t'), c=parseFloat(document.getElementById('a_c').value);
   const l = w*0.035 + t/60*0.6 + c;
-  out('a_out',`Agua recomendada hoy: <b>${l.toFixed(1).replace('.',',')} L</b><br><small>Orina amarilla clara = buena hidratación.</small>`);
+  out('a_out',T(`Agua recomendada hoy: <b>${l.toFixed(1).replace('.',',')} L</b><br><small>Orina amarilla clara = buena hidratación.</small>`,
+    `Recommended water today: <b>${l.toFixed(1)} L</b> (${r0(l*33.814)} fl oz)<br><small>Pale yellow urine = well hydrated.</small>`));
 }
 function zonas(){
   const max=208-0.7*v('z_a'), rest=v('z_r'), res=max-rest;
-  const z=[[50,60,'Z1 Recuperación'],[60,70,'Z2 Quema de grasa / base'],[70,80,'Z3 Aeróbico'],[80,90,'Z4 Umbral'],[90,100,'Z5 Máximo']];
-  out('z_out',`Pulso máximo estimado: <b>${r0(max)}</b> ppm<br>`+z.map(([a,b,n])=>`${n}: <b>${r0(rest+res*a/100)}–${r0(rest+res*b/100)}</b> ppm`).join('<br>'));
+  const z=[[50,60,T('Z1 Recuperación','Z1 Recovery')],[60,70,T('Z2 Quema de grasa / base','Z2 Fat burn / base')],[70,80,T('Z3 Aeróbico','Z3 Aerobic')],[80,90,T('Z4 Umbral','Z4 Threshold')],[90,100,T('Z5 Máximo','Z5 Max')]];
+  const u=T('ppm','bpm');
+  out('z_out',`${T('Pulso máximo estimado','Estimated max heart rate')}: <b>${r0(max)}</b> ${u}<br>`+z.map(([a,b,n])=>`${n}: <b>${r0(rest+res*a/100)}–${r0(rest+res*b/100)}</b> ${u}`).join('<br>'));
 }
 function imc(){
   const w=v('i_w'), h=v('i_h')/100, i=w/(h*h);
-  const c=i<18.5?'Bajo peso':i<25?'Normal':i<30?'Sobrepeso':'Obesidad';
-  out('i_out',`IMC: <b>${i.toFixed(1)}</b> · <b>${c}</b>`);
+  const c=i<18.5?T('Bajo peso','Underweight'):i<25?T('Normal','Normal'):i<30?T('Sobrepeso','Overweight'):T('Obesidad','Obese');
+  out('i_out',`${T('IMC','BMI')}: <b>${i.toFixed(1)}</b> · <b>${c}</b>`+(EN?`<br><small>${r0(w)} kg${LB(w)} · ${Math.floor(Math.round(h*100/2.54)/12)} ft ${Math.round(h*100/2.54)%12} in</small>`:''));
 }
 function supl(){
   const w=v('s_w');
-  out('s_out',`Creatina monohidrato: <b>${w>=60?5:3} g/día</b>, todos los días<br>Cafeína pre-entreno: <b>${r0(w*3)}–${r0(w*6)} mg</b>, 30–60 min antes (empieza por lo bajo)`);
+  out('s_out',T(`Creatina monohidrato: <b>${w>=60?5:3} g/día</b>, todos los días<br>Cafeína pre-entreno: <b>${r0(w*3)}–${r0(w*6)} mg</b>, 30–60 min antes (empieza por lo bajo)`,
+    `Creatine monohydrate: <b>${w>=60?5:3} g/day</b>, every day<br>Pre-workout caffeine: <b>${r0(w*3)}–${r0(w*6)} mg</b>, 30–60 min before (start low)`));
 }
 </script>
 <script src="nav.js"></script>

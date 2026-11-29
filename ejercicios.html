@@ -59,70 +59,94 @@
   <meta name="twitter:image" content="https://dazperformance.com/assets/og-image.jpg" />
   <script src="/premium.js" defer></script><script src="/store-links.js" defer></script><script src="/support.js" defer></script>
 <!-- DAZ-BRAND:END -->
+<script>(function(){var l='es';try{l=localStorage.getItem('daz_lang')||'es'}catch(x){}document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l;})();</script>
+<style>html[data-lang="en"] [data-l="es"],html:not([data-lang="en"]) [data-l="en"]{display:none!important}
+.tdaz{margin-top:16px;background:linear-gradient(135deg,rgba(239,68,68,.14),rgba(212,175,55,.10));border:1px solid #d4af37;border-radius:12px;padding:14px 16px}
+.tdaz h3{color:#f3d266;margin:0 0 8px;font-size:1.05rem}.tdaz ul{padding-left:18px;color:#e5e7eb;line-height:1.7}</style>
 </head>
 <body>
 <section class="daz-page-banner">
-<span class="kicker">ENCICLOPEDIA DE EJERCICIOS • TÉCNICA ANIMADA</span>
-<h1>Todos los ejercicios por músculo</h1>
-<p>Elige un músculo y verás todos sus ejercicios: con barra, mancuernas, polea, máquina o peso corporal. Cada uno con demostración animada, músculos que trabaja, material y nivel. Y cuando lo tengas claro, crea tu plan en un clic.</p>
+<span class="kicker"><span data-l="es">ENCICLOPEDIA DE EJERCICIOS • TÉCNICA ANIMADA</span><span data-l="en">EXERCISE ENCYCLOPEDIA • ANIMATED TECHNIQUE</span></span>
+<h1><span data-l="es">Todos los ejercicios por músculo</span><span data-l="en">Every exercise by muscle</span></h1>
+<p><span data-l="es">Elige un músculo y verás todos sus ejercicios: con barra, mancuernas, polea, máquina o peso corporal. Cada uno con demostración animada, paso a paso, músculos que trabaja, material y nivel. Y cuando lo tengas claro, crea tu plan en un clic.</span><span data-l="en">Pick a muscle and see all its exercises: barbell, dumbbells, cable, machine or bodyweight. Each one with an animated demo, step-by-step technique, muscles worked, equipment and level. Then build your plan in one click.</span></p>
 </section>
 <main class="daz-container">
 <div class="mus-grid" id="mus"></div>
 <div class="filters">
-<input id="q" placeholder="Buscar ejercicio (ej. press, remo, curl, sentadilla…)">
-<select id="feq"><option value="">Todo el material</option></select>
-<select id="flv"><option value="">Todos los niveles</option><option>principiante</option><option>intermedio</option><option>avanzado</option></select>
-<select id="ft"><option value="">Compuestos y aislamiento</option><option value="compuesto">Solo compuestos</option><option value="aislamiento">Solo aislamiento</option></select>
-<select id="fc"><option value="fuerza">Fuerza</option><option value="">Todo (incluye estiramientos)</option><option value="estiramiento">Estiramientos</option><option value="pliometría">Pliometría</option></select>
+<input id="q">
+<select id="feq"></select>
+<select id="flv"></select>
+<select id="ft"></select>
+<select id="fc"></select>
 </div>
 <p class="count" id="count"></p>
 <div class="ex-grid" id="grid"></div>
-<div class="more"><button class="btn-outline" id="moreBtn" onclick="more()">Ver más ejercicios</button></div>
+<div class="more"><button class="btn-outline" id="moreBtn" onclick="more()"><span data-l="es">Ver más ejercicios</span><span data-l="en">Show more exercises</span></button></div>
 <section class="card" style="margin-top:22px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
-<div><h3>Convierte estos ejercicios en tu plan</h3><p style="color:var(--text-muted)">Elige objetivo, días y músculo a priorizar y te creamos la rutina completa con series, descansos, cardio y nutrición.</p></div>
-<a class="btn-primary" href="rutina.html">Crear mi plan de entrenamiento</a></section>
-<p style="color:var(--text-muted);font-size:.75rem;margin-top:16px">Imágenes de técnica: Free Exercise DB (dominio público).</p>
+<div><h3><span data-l="es">Convierte estos ejercicios en tu plan</span><span data-l="en">Turn these exercises into your plan</span></h3><p style="color:var(--text-muted)"><span data-l="es">Elige objetivo, días y músculo a priorizar y te creamos la rutina completa con series, descansos, cardio y nutrición.</span><span data-l="en">Choose your goal, days and priority muscle and get a full routine with sets, rest, cardio and nutrition.</span></p></div>
+<div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn-primary" href="rutina.html"><span data-l="es">Crear mi plan de entrenamiento</span><span data-l="en">Build my training plan</span></a><a class="btn-outline" href="guia.html"><span data-l="es">Guía DAZ</span><span data-l="en">DAZ Guide</span></a></div></section>
+<p style="color:var(--text-muted);font-size:.75rem;margin-top:16px"><span data-l="es">Imágenes de técnica: Free Exercise DB (dominio público). Técnica DAZ: elaborada por entrenadores certificados.</span><span data-l="en">Technique images: Free Exercise DB (public domain). DAZ technique: written by certified coaches.</span></p>
 </main>
 <div id="modal" onclick="if(event.target.id==='modal')closeM()"><div class="box" id="mbox"></div></div>
 <script>
-const MUS=[["pecho","Pecho"],["espalda","Espalda"],["hombro","Hombro"],["biceps","Bíceps"],["triceps","Tríceps"],["antebrazo","Antebrazo"],["trapecio","Trapecio"],["cuadriceps","Cuádriceps"],["femoral","Femoral"],["gluteo","Glúteo"],["gemelo","Gemelo"],["abdomen","Abdomen"],["lumbar","Lumbar"],["aductores","Aductores"],["abductores","Abductores"],["cuello","Cuello"]];
-let ALL=[], cur="pecho", shown=24, list=[];
+const EN=(function(){try{return (localStorage.getItem('daz_lang')||'es')==='en'}catch(x){return false}})();
+const T=(es,en)=>EN?en:es;
+const MUS=[["pecho","Pecho","Chest"],["espalda","Espalda","Back"],["hombro","Hombro","Shoulders"],["biceps","Bíceps","Biceps"],["triceps","Tríceps","Triceps"],["antebrazo","Antebrazo","Forearms"],["trapecio","Trapecio","Traps"],["cuadriceps","Cuádriceps","Quads"],["femoral","Femoral","Hamstrings"],["gluteo","Glúteo","Glutes"],["gemelo","Gemelo","Calves"],["abdomen","Abdomen","Abs"],["lumbar","Lumbar","Lower back"],["aductores","Aductores","Adductors"],["abductores","Abductores","Abductors"],["cuello","Cuello","Neck"]];
+const W={"abdomen":"abs","abductores":"abductors","aductores":"adductors","antebrazo":"forearms","bíceps":"biceps","cuello":"neck","cuádriceps":"quads","dorsal":"lats","espalda media":"middle back","femoral":"hamstrings","gemelo":"calves","glúteo":"glutes","hombro":"shoulders","lumbar":"lower back","pectoral":"chest","trapecio":"traps","tríceps":"triceps",
+"barra":"barbell","mancuernas":"dumbbells","peso corporal":"bodyweight","otro":"other","polea":"cable","sin material":"no equipment","máquina":"machine","kettlebell":"kettlebell","bandas":"bands","balón medicinal":"medicine ball","fitball":"exercise ball","rodillo":"foam roller","barra Z":"EZ bar",
+"principiante":"beginner","intermedio":"intermediate","avanzado":"advanced","compuesto":"compound","aislamiento":"isolation","empuje":"push","tirón":"pull","estático":"static","fuerza":"strength","estiramiento":"stretching","pliometría":"plyometrics"};
+const w=s=>EN?(W[s]||s):s;
+let ALL=[], TEC={}, cur="pecho", shown=24, list=[];
 const R="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/";
 function img(id,n){return `<img loading="lazy" alt="" ${n?'class="b"':''} src="assets/ejercicios/${id}-${n}.jpg" onerror="this.onerror=null;this.src='${R}${id}/${n}.jpg'">`}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
-fetch("data/ejercicios.json").then(r=>r.json()).then(d=>{
- ALL=d.items;
+const nm=e=>EN?(e.en||e.n):e.n;
+document.getElementById("q").placeholder=T("Buscar ejercicio (ej. press, remo, curl, sentadilla…)","Search exercise (e.g. press, row, curl, squat…)");
+document.getElementById("flv").innerHTML=`<option value="">${T("Todos los niveles","All levels")}</option>`+["principiante","intermedio","avanzado"].map(v=>`<option value="${v}">${w(v)}</option>`).join("");
+document.getElementById("ft").innerHTML=`<option value="">${T("Compuestos y aislamiento","Compound & isolation")}</option><option value="compuesto">${T("Solo compuestos","Compound only")}</option><option value="aislamiento">${T("Solo aislamiento","Isolation only")}</option>`;
+document.getElementById("fc").innerHTML=`<option value="fuerza">${w("fuerza")}</option><option value="">${T("Todo (incluye estiramientos)","All (incl. stretching)")}</option><option value="estiramiento">${w("estiramiento")}</option><option value="pliometría">${w("pliometría")}</option>`;
+Promise.all([fetch("data/ejercicios.json").then(r=>r.json()),fetch("data/tecnica_daz.json").then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(([d,t])=>{
+ ALL=d.items; TEC=t||{};
  const eqs=[...new Set(ALL.map(e=>e.eq))].filter(Boolean).sort();
- document.getElementById("feq").innerHTML+=eqs.map(e=>`<option>${e}</option>`).join("");
+ document.getElementById("feq").innerHTML=`<option value="">${T("Todo el material","All equipment")}</option>`+eqs.map(e=>`<option value="${esc(e)}">${esc(w(e))}</option>`).join("");
  const h=location.hash.slice(1); if(MUS.some(m=>m[0]===h)) cur=h;
  drawMus(); render();
 });
 function drawMus(){
- document.getElementById("mus").innerHTML=MUS.map(([k,n])=>{const c=ALL.filter(e=>e.g===k&&e.cat==="fuerza").length;return c?`<button class="${k===cur?'on':''}" onclick="setM('${k}')">${n}<span>${c} ejercicios</span></button>`:""}).join("");
+ document.getElementById("mus").innerHTML=MUS.map(([k,n,ne])=>{const c=ALL.filter(e=>e.g===k&&e.cat==="fuerza").length;return c?`<button class="${k===cur?'on':''}" onclick="setM('${k}')">${EN?ne:n}<span>${c} ${T("ejercicios","exercises")}</span></button>`:""}).join("");
 }
 function setM(k){cur=k;shown=24;location.hash=k;drawMus();render();}
 ["q","feq","flv","ft","fc"].forEach(id=>document.getElementById(id).addEventListener("input",()=>{shown=24;render();}));
+function norm(s){return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");}
 function render(){
- const q=document.getElementById("q").value.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
+ const q=norm(document.getElementById("q").value);
  const eq=document.getElementById("feq").value, lv=document.getElementById("flv").value, t=document.getElementById("ft").value, c=document.getElementById("fc").value;
- list=ALL.filter(e=>(q? (e.n+" "+e.en).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").includes(q) : e.g===cur)&&(!eq||e.eq===eq)&&(!lv||e.lv===lv)&&(!t||e.t===t)&&(!c||e.cat===c));
- const name=(MUS.find(m=>m[0]===cur)||[,""])[1];
- document.getElementById("count").textContent=q?`${list.length} resultados`:`${list.length} ejercicios de ${name.toLowerCase()}`;
- document.getElementById("grid").innerHTML=list.slice(0,shown).map((e,i)=>`<div class="exc" onclick="openM(${i})"><div class="demo">${img(e.id,0)}${img(e.id,1)}</div><div class="body"><h3>${esc(e.n)}</h3><div class="chips"><span class="g">${esc(e.eq)}</span><span>${esc(e.t)}</span>${e.lv?`<span>${esc(e.lv)}</span>`:""}</div></div></div>`).join("");
+ list=ALL.filter(e=>(q? norm(e.n+" "+e.en).includes(q) : e.g===cur)&&(!eq||e.eq===eq)&&(!lv||e.lv===lv)&&(!t||e.t===t)&&(!c||e.cat===c));
+ const m=MUS.find(x=>x[0]===cur)||[,"",""];
+ document.getElementById("count").textContent=q?`${list.length} ${T("resultados","results")}`:(EN?`${list.length} ${m[2].toLowerCase()} exercises`:`${list.length} ejercicios de ${m[1].toLowerCase()}`);
+ document.getElementById("grid").innerHTML=list.slice(0,shown).map((e,i)=>`<div class="exc" onclick="openM(${i})"><div class="demo">${img(e.id,0)}${img(e.id,1)}</div><div class="body"><h3>${esc(nm(e))}</h3><div class="chips"><span class="g">${esc(w(e.eq))}</span><span>${esc(w(e.t))}</span>${e.lv?`<span>${esc(w(e.lv))}</span>`:""}${TEC[e.id]?`<span class="g">★ DAZ</span>`:""}</div></div></div>`).join("");
  document.getElementById("moreBtn").style.display=list.length>shown?"inline-block":"none";
 }
 function more(){shown+=24;render();}
 function openM(i){
- const e=list[i];
- const steps=e.p&&e.p.length?`<h3 style="margin-top:14px">Cómo se hace</h3><ol>${e.p.map(s=>`<li>${esc(s)}</li>`).join("")}</ol>`:`<h3 style="margin-top:14px">Claves de técnica</h3><ol><li>Calienta con 1–2 series ligeras antes de las series efectivas.</li><li>Controla la bajada en 2–3 segundos y haz el recorrido completo sin dolor.</li><li>Mantén la espalda neutra y el abdomen firme en todo el movimiento.</li><li>Termina cada serie a 1–2 repeticiones del fallo con buena técnica.</li></ol>`;
- document.getElementById("mbox").innerHTML=`<div class="demo" style="aspect-ratio:auto;min-height:320px">${img(e.id,0)}${img(e.id,1)}</div><div class="info"><button class="close" onclick="closeM()">×</button><h2>${esc(e.n)}</h2>
- <div class="chips"><span class="g">${esc(e.eq)}</span><span>${esc(e.t)}</span>${e.lv?`<span>${esc(e.lv)}</span>`:""}${e.f?`<span>${esc(e.f)}</span>`:""}</div>
- <p style="margin-top:12px;color:#d1d5db"><b style="color:var(--gold)">Músculo principal:</b> ${esc(e.m.join(", "))}${e.s.length?`<br><b style="color:var(--gold)">También trabaja:</b> ${esc(e.s.join(", "))}`:""}</p>${steps}
- <p style="margin-top:14px"><a class="btn-primary" href="rutina.html">Añadirlo a mi plan</a></p></div>`;
+ const e=list[i], td=TEC[e.id];
+ const st=EN?(e.pe||[]):(e.p||[]);
+ const generic=EN?["Warm up with 1–2 light sets before your working sets.","Lower the weight in 2–3 seconds and use a full, pain-free range of motion.","Keep a neutral spine and braced core throughout.","Stop each set 1–2 reps short of failure with good form."]:["Calienta con 1–2 series ligeras antes de las series efectivas.","Controla la bajada en 2–3 segundos y haz el recorrido completo sin dolor.","Mantén la espalda neutra y el abdomen firme en todo el movimiento.","Termina cada serie a 1–2 repeticiones del fallo con buena técnica."];
+ const steps=`<h3 style="margin-top:14px">${st.length?T("Cómo se hace","How to do it"):T("Claves de técnica","Technique keys")}</h3><ol>${(st.length?st:generic).map(s=>`<li>${esc(s)}</li>`).join("")}</ol>`;
+ let daz="";
+ if(td){
+  const ps=(EN?td.pasos_en:td.pasos_es)||[], er=(EN?td.errores_en:td.errores_es)||[], rs=EN?td.respiracion_en:td.respiracion_es;
+  daz=`<div class="tdaz"><h3>★ ${T("Técnica DAZ (entrenador certificado)","DAZ technique (certified coach)")}</h3>${ps.length?`<ul>${ps.map(s=>`<li>${esc(s)}</li>`).join("")}</ul>`:""}${er.length?`<p style="margin:8px 0 4px;color:#fca5a5;font-weight:800">${T("Errores frecuentes","Common mistakes")}</p><ul>${er.map(s=>`<li>${esc(s)}</li>`).join("")}</ul>`:""}${rs?`<p style="margin-top:8px;color:#d1d5db"><b style="color:#f3d266">${T("Respiración:","Breathing:")}</b> ${esc(rs)}</p>`:""}</div>`;
+ }
+ document.getElementById("mbox").innerHTML=`<div class="demo" style="aspect-ratio:auto;min-height:320px">${img(e.id,0)}${img(e.id,1)}</div><div class="info"><button class="close" onclick="closeM()">×</button><h2>${esc(nm(e))}</h2>
+ <div class="chips"><span class="g">${esc(w(e.eq))}</span><span>${esc(w(e.t))}</span>${e.lv?`<span>${esc(w(e.lv))}</span>`:""}${e.f?`<span>${esc(w(e.f))}</span>`:""}</div>
+ <p style="margin-top:12px;color:#d1d5db"><b style="color:var(--gold)">${T("Músculo principal:","Main muscle:")}</b> ${esc(e.m.map(w).join(", "))}${e.s.length?`<br><b style="color:var(--gold)">${T("También trabaja:","Also works:")}</b> ${esc(e.s.map(w).join(", "))}`:""}</p>${daz}${steps}
+ <p style="margin-top:14px"><a class="btn-primary" href="rutina.html">${T("Añadirlo a mi plan","Add it to my plan")}</a></p></div>`;
  document.getElementById("modal").style.display="flex";
 }
 function closeM(){document.getElementById("modal").style.display="none";}
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeM();});
+document.addEventListener('click',function(ev){if(ev.target.closest('.lang-switch'))setTimeout(function(){location.reload()},80);});
 </script>
 <script src="nav.js"></script>
 <script src="self-heal.js"></script>
