@@ -43,8 +43,8 @@
     "5. Elige tu pack en /premium para seguir después de la prueba.",
     "6. Escribe /guia en el bot cuando quieras para ver tu siguiente paso."
   ];
-  var css = "#dz-sup-b{position:fixed;right:18px;bottom:18px;z-index:99998;background:#d4111e;color:#fff;border:0;border-radius:30px;padding:12px 18px;font:600 15px system-ui,sans-serif;box-shadow:0 6px 20px rgba(0,0,0,.35);cursor:pointer}" +
-    "#dz-sup{position:fixed;right:18px;bottom:76px;z-index:99999;width:min(370px,calc(100vw - 36px));max-height:min(560px,calc(100vh - 100px));display:none;flex-direction:column;background:#111;color:#eee;border:1px solid #333;border-radius:14px;overflow:hidden;font:14px/1.45 system-ui,sans-serif;box-shadow:0 10px 40px rgba(0,0,0,.5)}" +
+  var css = "#dz-sup-b{position:fixed;left:18px;bottom:18px;z-index:99998;background:#d4111e;color:#fff;border:0;border-radius:30px;padding:12px 18px;font:600 15px system-ui,sans-serif;box-shadow:0 6px 20px rgba(0,0,0,.35);cursor:pointer}" +
+    "#dz-sup{position:fixed;left:18px;bottom:76px;z-index:99999;width:min(370px,calc(100vw - 36px));max-height:min(560px,calc(100vh - 100px));display:none;flex-direction:column;background:#111;color:#eee;border:1px solid #333;border-radius:14px;overflow:hidden;font:14px/1.45 system-ui,sans-serif;box-shadow:0 10px 40px rgba(0,0,0,.5)}" +
     "#dz-sup header{display:flex;align-items:center;gap:10px;padding:12px 14px;background:#000;border-bottom:2px solid #d4111e;font-weight:700}#dz-sup header img{width:30px;height:30px;border-radius:50%}" +
     "#dz-sup header button{margin-left:auto;background:none;border:0;color:#aaa;font-size:20px;cursor:pointer}" +
     "#dz-log{flex:1;overflow:auto;padding:12px;display:flex;flex-direction:column;gap:8px}.dz-m{padding:9px 12px;border-radius:12px;max-width:88%;white-space:pre-line}.dz-a{background:#222;align-self:flex-start}.dz-u{background:#d4111e;color:#fff;align-self:flex-end}" +
