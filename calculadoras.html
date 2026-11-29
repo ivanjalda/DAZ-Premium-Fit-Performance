@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Calculadoras Fitness Gratis: Calorías, Macros, 1RM, Grasa Corporal | DAZ Performance</title>
+<meta name="description" content="Calculadoras gratuitas con base científica: calorías diarias y macros, repetición máxima (1RM), porcentaje de grasa, proteína, agua y zonas de frecuencia cardiaca." />
+<style>
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:22px}
+@media(max-width:860px){.calc-grid{grid-template-columns:1fr}}
+.calc label{display:block;font-size:.8rem;font-weight:700;color:var(--text-muted);margin:10px 0 4px;text-transform:uppercase;letter-spacing:.6px}
+.calc input,.calc select{width:100%;padding:11px 12px;border-radius:8px;border:1px solid var(--border);background:#0b0d12;color:#fff;font-size:1rem}
+.calc .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.calc button{margin-top:14px}
+.calc .out{margin-top:16px;padding:14px;border-radius:8px;background:var(--gold-soft);border:1px solid var(--border-gold);min-height:52px;line-height:1.7}
+.calc .out b{color:var(--gold-light)}
+.calc small{color:var(--text-muted);display:block;margin-top:10px}
+</style>
+</head>
+<body>
+<section class="daz-page-banner">
+<span class="kicker">HERRAMIENTAS GRATUITAS • BASE CIENTÍFICA</span>
+<h1>Calculadoras de Rendimiento</h1>
+<p>Calcula tus calorías, macros, fuerza máxima, grasa corporal, proteína, agua y zonas de entrenamiento con las fórmulas que usan los profesionales. Gratis y al instante.</p>
+</section>
+
+<main class="daz-container">
+<div class="calc-grid">
+
+<article class="card calc">
+<span class="tag">Nutrición</span>
+<h3>Calorías diarias y macros</h3>
+<p style="color:var(--text-muted)">Fórmula Mifflin-St Jeor, la más precisa en adultos.</p>
+<div class="row"><div><label>Sexo</label><select id="k_sex"><option value="h">Hombre</option><option value="m">Mujer</option></select></div>
+<div><label>Edad</label><input id="k_age" type="number" value="30"></div></div>
+<div class="row"><div><label>Peso (kg)</label><input id="k_w" type="number" value="80"></div>
+<div><label>Altura (cm)</label><input id="k_h" type="number" value="178"></div></div>
+<label>Actividad</label><select id="k_act">
+<option value="1.2">Sedentario</option><option value="1.375">Ligera (1–3 días)</option>
+<option value="1.55" selected>Moderada (3–5 días)</option><option value="1.725">Alta (6–7 días)</option><option value="1.9">Muy alta (doble sesión)</option></select>
+<label>Objetivo</label><select id="k_goal"><option value="-400">Definición (perder grasa)</option><option value="0" selected>Mantenimiento / recomposición</option><option value="250">Volumen limpio</option></select>
+<button class="btn-primary" onclick="kcal()">Calcular</button>
+<div class="out" id="k_out"></div>
+</article>
+
+<article class="card calc">
+<span class="tag">Fuerza</span>
+<h3>Repetición máxima (1RM)</h3>
+<p style="color:var(--text-muted)">Estima tu máximo sin arriesgarte, con las fórmulas de Epley y Brzycki.</p>
+<div class="row"><div><label>Peso levantado (kg)</label><input id="r_w" type="number" value="100"></div>
+<div><label>Repeticiones</label><input id="r_r" type="number" value="5"></div></div>
+<button class="btn-primary" onclick="rm()">Calcular</button>
+<div class="out" id="r_out"></div>
+</article>
+
+<article class="card calc">
+<span class="tag">Composición</span>
+<h3>Porcentaje de grasa (método Marina EE. UU.)</h3>
+<p style="color:var(--text-muted)">Solo necesitas una cinta métrica.</p>
+<div class="row"><div><label>Sexo</label><select id="g_sex" onchange="document.getElementById('g_hipw').style.display=this.value==='m'?'block':'none'"><option value="h">Hombre</option><option value="m">Mujer</option></select></div>
+<div><label>Altura (cm)</label><input id="g_h" type="number" value="178"></div></div>
+<div class="row"><div><label>Cuello (cm)</label><input id="g_n" type="number" value="39"></div>
+<div><label>Cintura a la altura del ombligo (cm)</label><input id="g_c" type="number" value="86"></div></div>
+<div id="g_hipw" style="display:none"><label>Cadera (cm)</label><input id="g_hip" type="number" value="98"></div>
+<button class="btn-primary" onclick="grasa()">Calcular</button>
+<div class="out" id="g_out"></div>
+</article>
+
+<article class="card calc">
+<span class="tag">Proteína</span>
+<h3>Proteína diaria</h3>
+<div class="row"><div><label>Peso (kg)</label><input id="p_w" type="number" value="80"></div>
+<div><label>Situación</label><select id="p_s"><option value="1.6">Ganar músculo (mínimo eficaz)</option><option value="2.0" selected>Ganar músculo (óptimo)</option><option value="2.3">Definición (proteger músculo)</option></select></div></div>
+<label>Comidas al día</label><input id="p_m" type="number" value="4">
+<button class="btn-primary" onclick="prot()">Calcular</button>
+<div class="out" id="p_out"></div>
+</article>
+
+<article class="card calc">
+<span class="tag">Hidratación</span>
+<h3>Agua diaria</h3>
+<div class="row"><div><label>Peso (kg)</label><input id="a_w" type="number" value="80"></div>
+<div><label>Minutos de entreno hoy</label><input id="a_t" type="number" value="60"></div></div>
+<label>Clima</label><select id="a_c"><option value="0">Normal</option><option value="0.5">Caluroso</option></select>
+<button class="btn-primary" onclick="agua()">Calcular</button>
+<div class="out" id="a_out"></div>
+</article>
+
+<article class="card calc">
+<span class="tag">Cardio</span>
+<h3>Zonas de frecuencia cardiaca</h3>
+<p style="color:var(--text-muted)">Método Karvonen (con tus pulsaciones en reposo).</p>
+<div class="row"><div><label>Edad</label><input id="z_a" type="number" value="30"></div>
+<div><label>Pulsaciones en reposo</label><input id="z_r" type="number" value="60"></div></div>
+<button class="btn-primary" onclick="zonas()">Calcular</button>
+<div class="out" id="z_out"></div>
+</article>
+
+<article class="card calc">
+<span class="tag">Salud</span>
+<h3>Índice de masa corporal (IMC)</h3>
+<div class="row"><div><label>Peso (kg)</label><input id="i_w" type="number" value="80"></div>
+<div><label>Altura (cm)</label><input id="i_h" type="number" value="178"></div></div>
+<button class="btn-primary" onclick="imc()">Calcular</button>
+<div class="out" id="i_out"></div>
+<small>El IMC no distingue músculo de grasa: en personas musculadas sobreestima. Úsalo junto al % de grasa.</small>
+</article>
+
+<article class="card calc">
+<span class="tag">Suplementos</span>
+<h3>Creatina y cafeína</h3>
+<label>Peso (kg)</label><input id="s_w" type="number" value="80">
+<button class="btn-primary" onclick="supl()">Calcular</button>
+<div class="out" id="s_out"></div>
+<small>Si tienes alguna condición médica o tomas medicación, consulta antes con un profesional sanitario.</small>
+</article>
+
+</div>
+
+<section class="card" style="margin-top:26px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between">
+<div><h3>¿Quieres que lo calculemos y ajustemos cada semana por ti?</h3>
+<p style="color:var(--text-muted)">Sesión diaria, menú en gramos y revisión semanal de peso, sueño y agua en Telegram. 7 días gratis.</p></div>
+<div><a class="btn-primary" href="https://t.me/DPFPerformance_bot" target="_blank" rel="noopener">Empezar gratis</a>
+<a class="btn-outline" href="premium.html" style="margin-left:8px">Packs desde 1,99 €/mes</a></div>
+</section>
+</main>
+
+<script>
+const v = id => parseFloat(document.getElementById(id).value) || 0;
+const out = (id, h) => document.getElementById(id).innerHTML = h;
+const r0 = x => Math.round(x).toLocaleString('es-ES');
+function kcal(){
+  const s=document.getElementById('k_sex').value, w=v('k_w'), h=v('k_h'), a=v('k_age');
+  const bmr = 10*w + 6.25*h - 5*a + (s==='h'?5:-161);
+  const tdee = bmr*v('k_act'); const goal = parseFloat(document.getElementById('k_goal').value);
+  const k = tdee+goal, p = w*(goal<0?2.2:2), f = w*0.9, c = Math.max(0,(k-p*4-f*9)/4);
+  out('k_out',`Metabolismo basal: <b>${r0(bmr)} kcal</b><br>Mantenimiento: <b>${r0(tdee)} kcal</b><br>Tu objetivo: <b>${r0(k)} kcal/día</b><br>Proteína <b>${r0(p)} g</b> · Hidratos <b>${r0(c)} g</b> · Grasas <b>${r0(f)} g</b>`);
+}
+function rm(){
+  const w=v('r_w'), r=Math.max(1,v('r_r'));
+  const e=w*(1+r/30), b=r<37? w*36/(37-r):e, m=(e+b)/2;
+  const t=[95,90,85,80,75,70].map(p=>`${p}%: ${r0(m*p/100)} kg`).join(' · ');
+  out('r_out',`1RM estimado: <b>${r0(m)} kg</b><br><small>${t}</small>`);
+}
+function grasa(){
+  const s=document.getElementById('g_sex').value, h=v('g_h'), n=v('g_n'), c=v('g_c'), hip=v('g_hip');
+  let bf = s==='h' ? 495/(1.0324-0.19077*Math.log10(c-n)+0.15456*Math.log10(h))-450
+                   : 495/(1.29579-0.35004*Math.log10(c+hip-n)+0.22100*Math.log10(h))-450;
+  if(!isFinite(bf)||bf<2) return out('g_out','Revisa las medidas.');
+  const cat = s==='h' ? (bf<6?'Competición':bf<14?'Atlético':bf<18?'En forma':bf<25?'Promedio':'Elevado')
+                      : (bf<14?'Competición':bf<21?'Atlético':bf<25?'En forma':bf<32?'Promedio':'Elevado');
+  out('g_out',`Grasa corporal: <b>${bf.toFixed(1)} %</b> · Categoría: <b>${cat}</b>`);
+}
+function prot(){
+  const w=v('p_w'), f=parseFloat(document.getElementById('p_s').value), m=Math.max(1,v('p_m'));
+  out('p_out',`Proteína diaria: <b>${r0(w*f)} g</b><br>Por comida: <b>${r0(w*f/m)} g</b> en ${m} tomas`);
+}
+function agua(){
+  const w=v('a_w'), t=v('a_t'), c=parseFloat(document.getElementById('a_c').value);
+  const l = w*0.035 + t/60*0.6 + c;
+  out('a_out',`Agua recomendada hoy: <b>${l.toFixed(1).replace('.',',')} L</b><br><small>Orina amarilla clara = buena hidratación.</small>`);
+}
+function zonas(){
+  const max=208-0.7*v('z_a'), rest=v('z_r'), res=max-rest;
+  const z=[[50,60,'Z1 Recuperación'],[60,70,'Z2 Quema de grasa / base'],[70,80,'Z3 Aeróbico'],[80,90,'Z4 Umbral'],[90,100,'Z5 Máximo']];
+  out('z_out',`Pulso máximo estimado: <b>${r0(max)}</b> ppm<br>`+z.map(([a,b,n])=>`${n}: <b>${r0(rest+res*a/100)}–${r0(rest+res*b/100)}</b> ppm`).join('<br>'));
+}
+function imc(){
+  const w=v('i_w'), h=v('i_h')/100, i=w/(h*h);
+  const c=i<18.5?'Bajo peso':i<25?'Normal':i<30?'Sobrepeso':'Obesidad';
+  out('i_out',`IMC: <b>${i.toFixed(1)}</b> · <b>${c}</b>`);
+}
+function supl(){
+  const w=v('s_w');
+  out('s_out',`Creatina monohidrato: <b>${w>=60?5:3} g/día</b>, todos los días<br>Cafeína pre-entreno: <b>${r0(w*3)}–${r0(w*6)} mg</b>, 30–60 min antes (empieza por lo bajo)`);
+}
+</script>
+<script src="nav.js"></script>
+<script src="self-heal.js"></script>
+</body>
+</html>
