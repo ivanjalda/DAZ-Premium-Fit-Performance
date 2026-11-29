@@ -3,8 +3,6 @@
   "estado": "OK",
   "archivos_verificados": 5,
   "paginas_verificadas": 6,
-  "cambios_detectados": [
-    "data/marketing_showcase.json"
-  ],
+  "cambios_detectados": [],
   "errores": []
 }
