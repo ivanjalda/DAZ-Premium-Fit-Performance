@@ -19,6 +19,7 @@ import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from articulos import ARTICULOS  # noqa: E402
+from biblioteca import EJERCICIOS, RECETAS  # noqa: E402
 
 SITE = "https://dazperformance.com"
 TOKEN = os.environ.get("TELEGRAM_TOKEN", "").strip()
@@ -175,6 +176,151 @@ def patch_ciencia() -> None:
         hechos.append("Blog: cada artículo enlaza a su página completa")
 
 
+# ---------------------------------------------------------------- ejercicios y recetas
+LIB = "data/biblioteca.json"
+PAGE_CSS = """<style>
+.daz-article{width:100%;max-width:none;padding:32px clamp(16px,4vw,64px) 56px;box-sizing:border-box}
+.daz-article .grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(260px,1fr);gap:28px}
+@media(max-width:900px){.daz-article .grid{grid-template-columns:1fr}}
+.daz-article ol,.daz-article ul{line-height:1.9;padding-left:22px}
+.macro{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}
+.macro div{background:var(--gold-soft,#221c08);border:1px solid var(--border-gold,#6b5a1e);border-radius:8px;padding:10px;text-align:center}
+.macro b{display:block;font-size:1.3rem;color:var(--gold-light,#f3d266)}
+.cta a{display:inline-block;margin:6px 8px 0 0}
+</style>"""
+
+
+def simple_page(title, desc, kicker, main_html, ld) -> str:
+    return f"""<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>{html.escape(title)} | DAZ Performance</title>
+<meta name="description" content="{html.escape(desc)}" />
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+{PAGE_CSS}
+</head>
+<body>
+<section class="daz-page-banner">
+<span class="kicker">{html.escape(kicker)}</span>
+<h1>{html.escape(title)}</h1>
+<p>{html.escape(desc)}</p>
+</section>
+<main class="daz-article">
+<div class="grid">
+<article class="card">{main_html}</article>
+<aside class="card cta">
+<h3 style="margin-top:0">Tu plan, cada día</h3>
+<p style="color:var(--text-muted)">Sesión de entrenamiento, menú en gramos y revisión semanal personalizada en Telegram. 7 días gratis.</p>
+<a class="btn-primary" href="{BOT}" target="_blank" rel="noopener">Empezar gratis</a>
+<a class="btn-outline" href="premium.html">Packs desde 1,99 €/mes</a>
+<p style="margin-top:16px"><a class="btn-outline" href="biblioteca.html">← Biblioteca completa</a></p>
+</aside>
+</div>
+</main>
+<script src="nav.js"></script>
+<script src="self-heal.js"></script>
+</body>
+</html>
+"""
+
+
+def publish_library() -> None:
+    lib = load(LIB, {"ejercicios": [], "recetas": []})
+    today = hoy().isoformat()
+    fecha = hoy().strftime("%d/%m/%Y")
+    # Ejercicio del día
+    if not any(e.get("iso") == today for e in lib["ejercicios"]):
+        done_ids = {e["id"] for e in lib["ejercicios"]}
+        nxt = next((e for e in EJERCICIOS if e[0] not in done_ids), None)
+        if nxt:
+            eid, name, musc, mat, pasos, errores, reps = nxt
+            body = (f"<span class='tag'>{html.escape(musc)}</span> <span class='tag'>{html.escape(mat)}</span>"
+                    f"<h2>Cómo se hace</h2><ol>{''.join(f'<li>{html.escape(x)}</li>' for x in pasos)}</ol>"
+                    f"<h3>Errores que debes evitar</h3><ul>{''.join(f'<li>{html.escape(x)}</li>' for x in errores)}</ul>"
+                    f"<h3>Series recomendadas</h3><p>{html.escape(reps)}</p>")
+            ld = {"@context": "https://schema.org", "@type": "HowTo", "name": f"Cómo hacer {name}",
+                  "step": [{"@type": "HowToStep", "text": x} for x in pasos]}
+            page = f"ejercicio-{eid}.html"
+            open(page, "w", encoding="utf-8").write(simple_page(
+                f"{name}: técnica correcta paso a paso", f"Guía de {name.lower()} para {musc.lower()}: pasos, errores comunes y series recomendadas.",
+                f"BIBLIOTECA DE EJERCICIOS • {musc.upper()}", body, ld))
+            lib["ejercicios"].insert(0, {"id": eid, "name": name, "musc": musc, "page": page, "iso": today, "date": fecha})
+            hechos.append(f"Ejercicio nuevo: {name}")
+    # Receta del día
+    if not any(r.get("iso") == today for r in lib["recetas"]):
+        done_ids = {r["id"] for r in lib["recetas"]}
+        nxt = next((r for r in RECETAS if r[0] not in done_ids), None)
+        if nxt:
+            rid, name, obj, kc, pr, hc, gr, ingr, pasos = nxt
+            body = (f"<span class='tag'>{html.escape(obj)}</span>"
+                    f"<div class='macro'><div><b>{kc}</b>kcal</div><div><b>{pr} g</b>proteína</div>"
+                    f"<div><b>{hc} g</b>hidratos</div><div><b>{gr} g</b>grasas</div></div>"
+                    f"<h2>Ingredientes (1 ración)</h2><ul>{''.join(f'<li>{html.escape(x)}</li>' for x in ingr)}</ul>"
+                    f"<h3>Preparación</h3><ol>{''.join(f'<li>{html.escape(x)}</li>' for x in pasos)}</ol>"
+                    "<p style='color:var(--text-muted);font-size:.9rem'>Valores aproximados por ración.</p>")
+            ld = {"@context": "https://schema.org", "@type": "Recipe", "name": name, "recipeYield": "1 ración",
+                  "recipeIngredient": ingr, "recipeInstructions": [{"@type": "HowToStep", "text": x} for x in pasos],
+                  "nutrition": {"@type": "NutritionInformation", "calories": f"{kc} kcal", "proteinContent": f"{pr} g",
+                                "carbohydrateContent": f"{hc} g", "fatContent": f"{gr} g"},
+                  "author": {"@type": "Organization", "name": "DAZ Performance"}}
+            page = f"receta-{rid}.html"
+            open(page, "w", encoding="utf-8").write(simple_page(
+                name, f"Receta fitness: {name.lower()}. {kc} kcal y {pr} g de proteína por ración. Ideal para {obj.lower()}.",
+                f"RECETAS FITNESS • {obj.upper()}", body, ld))
+            lib["recetas"].insert(0, {"id": rid, "name": name, "obj": obj, "kcal": kc, "prot": pr, "page": page,
+                                      "iso": today, "date": fecha})
+            hechos.append(f"Receta nueva: {name}")
+    save(LIB, lib)
+    build_biblioteca(lib)
+
+
+def build_biblioteca(lib) -> None:
+    arts = load(HISTORY, [])
+    def cards(items, sub):
+        return "".join(f"<a class='card' href='{i['page']}' style='text-decoration:none;display:block'>"
+                       f"<span class='tag'>{html.escape(sub(i))}</span><h3>{html.escape(i.get('name') or i.get('title'))}</h3>"
+                       f"<p style='color:var(--text-muted)'>{i['date']}</p></a>" for i in items) or "<p>Muy pronto.</p>"
+    body = f"""<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Biblioteca DAZ: ejercicios, recetas fitness y artículos | DAZ Performance</title>
+<meta name="description" content="Biblioteca que crece cada día: técnica de ejercicios paso a paso, recetas fitness con macros y artículos con base científica." />
+</head>
+<body>
+<section class="daz-page-banner">
+<span class="kicker">BIBLIOTECA • NUEVO CONTENIDO CADA DÍA</span>
+<h1>Biblioteca DAZ Performance</h1>
+<p>{len(lib['ejercicios'])} ejercicios, {len(lib['recetas'])} recetas y {len(arts)} artículos con base científica. Cada día se añade contenido nuevo.</p>
+</section>
+<main class="daz-container">
+<h2 style="margin:6px 0 14px">🏋️ Ejercicios</h2><div class="grid-4">{cards(lib['ejercicios'], lambda i: i['musc'])}</div>
+<h2 style="margin:30px 0 14px">🍽️ Recetas fitness</h2><div class="grid-4">{cards(lib['recetas'], lambda i: f"{i['kcal']} kcal · {i['prot']} g proteína")}</div>
+<h2 style="margin:30px 0 14px">📚 Artículos</h2><div class="grid-4">{cards(arts, lambda i: i['category'])}</div>
+</main>
+<script src="nav.js"></script>
+<script src="self-heal.js"></script>
+</body>
+</html>
+"""
+    old = open("biblioteca.html", encoding="utf-8").read() if os.path.exists("biblioteca.html") else ""
+    import re as _re
+    if _re.sub(r"<!-- DAZ-BRAND:START -->.*?<!-- DAZ-BRAND:END -->\n?", "", old, flags=_re.S) != body:
+        open("biblioteca.html", "w", encoding="utf-8").write(body)
+    # Novedades para la portada
+    nov = []
+    if arts:
+        nov.append({"t": "Artículo", "n": arts[0]["title"], "u": arts[0]["page"]})
+    if lib["ejercicios"]:
+        nov.append({"t": "Ejercicio", "n": lib["ejercicios"][0]["name"], "u": lib["ejercicios"][0]["page"]})
+    if lib["recetas"]:
+        nov.append({"t": "Receta", "n": lib["recetas"][0]["name"], "u": lib["recetas"][0]["page"]})
+    save("data/novedades.json", {"fecha": hoy().strftime("%d/%m/%Y"), "items": nov})
+
+
 # ---------------------------------------------------------------- calidad web
 def quality_pass() -> None:
     pages = sorted(p for p in glob.glob("*.html") if not p.startswith("google"))
@@ -214,8 +360,13 @@ def patch_nav() -> None:
     if "calculadoras.html" not in js and anchor in js and os.path.exists("calculadoras.html"):
         js = js.replace(anchor, '{ href: "calculadoras.html", label: currentLang === "en" ? "Calculators" : "Calculadoras" },\n'
                         '{ href: "faq.html", label: currentLang === "en" ? "FAQ" : "Preguntas" },\n' + anchor, 1)
-        open(path, "w", encoding="utf-8").write(js)
         hechos.append("Menú ampliado: Calculadoras y Preguntas frecuentes")
+    if "biblioteca.html" not in js and anchor in js and os.path.exists("biblioteca.html"):
+        js = js.replace(anchor, '{ href: "biblioteca.html", label: currentLang === "en" ? "Library" : "Biblioteca" },\n' + anchor, 1)
+        hechos.append("Menú ampliado: Biblioteca")
+    if "novedades.js" not in js:
+        js = js.replace("})();", 'if (path === "index.html") { const s = document.createElement("script"); s.src = "novedades.js"; document.body.appendChild(s); }\n})();', 1) if js.rstrip().endswith("})();") else js
+    open(path, "w", encoding="utf-8").write(js)
 
 
 def brand_and_sitemap() -> None:
@@ -260,6 +411,7 @@ def weekly_report() -> str:
 
 if __name__ == "__main__":
     publish_article()
+    publish_library()
     merge_blog()
     patch_ciencia()
     quality_pass()
