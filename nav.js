@@ -157,6 +157,8 @@
       text-transform: uppercase;
     }
     .daz-container { width: 100%; padding: 36px 2.5% 60px; }
+    .t-side .t-block a.btn-primary, .t-side .t-block a.btn-outline { border-bottom: 0; text-align: center; padding: 12px 14px; }
+    .t-side .t-block a.btn-primary { color: #0b0b0b !important; }
     .daz-page-banner {
       width: 100%;
       padding: 40px 2.5%;
