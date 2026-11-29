@@ -361,12 +361,35 @@ def patch_nav() -> None:
         js = js.replace(anchor, '{ href: "calculadoras.html", label: currentLang === "en" ? "Calculators" : "Calculadoras" },\n'
                         '{ href: "faq.html", label: currentLang === "en" ? "FAQ" : "Preguntas" },\n' + anchor, 1)
         hechos.append("Menú ampliado: Calculadoras y Preguntas frecuentes")
+    first = '{ href: "entrenamiento.html", label: t.nav_training }'
+    if "rutina.html" not in js and first in js and os.path.exists("rutina.html"):
+        js = js.replace(first, '{ href: "rutina.html", label: currentLang === "en" ? "🏋️ Build your routine" : "🏋️ Crea tu rutina" },\n' + first, 1)
+        hechos.append("Menú ampliado: Crea tu rutina")
     if "biblioteca.html" not in js and anchor in js and os.path.exists("biblioteca.html"):
         js = js.replace(anchor, '{ href: "biblioteca.html", label: currentLang === "en" ? "Library" : "Biblioteca" },\n' + anchor, 1)
         hechos.append("Menú ampliado: Biblioteca")
     if "novedades.js" not in js:
         js = js.replace("})();", 'if (path === "index.html") { const s = document.createElement("script"); s.src = "novedades.js"; document.body.appendChild(s); }\n})();', 1) if js.rstrip().endswith("})();") else js
     open(path, "w", encoding="utf-8").write(js)
+
+
+def promo_generator() -> None:
+    """Enlace destacado al generador de rutinas en la página de entrenamiento."""
+    path = "entrenamiento.html"
+    if not (os.path.exists(path) and os.path.exists("rutina.html")):
+        return
+    c = open(path, encoding="utf-8").read()
+    if "daz-gen-promo" in c or "</section>" not in c:
+        return
+    promo = ('\n<section id="daz-gen-promo" style="width:100%;padding:22px 2.5%;background:linear-gradient(90deg,#1a1206,#0b0d12);'
+             'border-bottom:1px solid rgba(212,175,55,.38);display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">'
+             '<div><strong style="color:#f3d266;font-size:1.15rem">NUEVO · Crea tu rutina a medida</strong>'
+             '<p style="color:#9ca3af;margin:4px 0 0">Push/Pull/Legs frecuencia 2, Torso/Pierna, Weider, Arnold o Full Body. '
+             'Elige objetivo, días y músculo a priorizar: 3–4 ejercicios por músculo con vídeo de técnica, cardio y nutrición.</p></div>'
+             '<a class="btn-primary" href="rutina.html">Crear mi rutina</a></section>')
+    c = c.replace("</section>", "</section>" + promo, 1)
+    open(path, "w", encoding="utf-8").write(c)
+    hechos.append("Entrenamiento: acceso destacado al generador de rutinas")
 
 
 def brand_and_sitemap() -> None:
@@ -416,6 +439,7 @@ if __name__ == "__main__":
     patch_ciencia()
     quality_pass()
     patch_nav()
+    promo_generator()
     brand_and_sitemap()
     rep = weekly_report()
     lines = ["🚀 Mejora diaria DAZ Performance"] + [f"✅ {h}" for h in hechos]
