@@ -318,6 +318,10 @@ def build_biblioteca(lib) -> None:
         nov.append({"t": "Ejercicio", "n": lib["ejercicios"][0]["name"], "u": lib["ejercicios"][0]["page"]})
     if lib["recetas"]:
         nov.append({"t": "Receta", "n": lib["recetas"][0]["name"], "u": lib["recetas"][0]["page"]})
+    guia = load("data/guia_index.json", [])
+    if guia:
+        g = guia[hoy().toordinal() % len(guia)]
+        nov.insert(0, {"t": "Guía", "n": g["es"], "u": f"guia-{g['id']}.html"})
     save("data/novedades.json", {"fecha": hoy().strftime("%d/%m/%Y"), "items": nov})
 
 
@@ -368,6 +372,9 @@ def patch_nav() -> None:
     if "ejercicios.html" not in js and first in js and os.path.exists("ejercicios.html"):
         js = js.replace(first, '{ href: "ejercicios.html", label: currentLang === "en" ? "Exercises" : "Ejercicios" },\n' + first, 1)
         hechos.append("Menú ampliado: Ejercicios")
+    if "guia.html" not in js and first in js and os.path.exists("guia.html"):
+        js = js.replace(first, '{ href: "guia.html", label: currentLang === "en" ? "📚 Guide" : "📚 Guía" },\n' + first, 1)
+        hechos.append("Menú ampliado: Guía DAZ")
     if "biblioteca.html" not in js and anchor in js and os.path.exists("biblioteca.html"):
         js = js.replace(anchor, '{ href: "biblioteca.html", label: currentLang === "en" ? "Library" : "Biblioteca" },\n' + anchor, 1)
         hechos.append("Menú ampliado: Biblioteca")

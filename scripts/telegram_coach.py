@@ -308,7 +308,7 @@ def build_rest_message(lang: str, name: str, weight_kg: float, goal: str) -> str
             "",
             f"🍽️ Today's target: ~{kcal} kcal · P {p} g · C {c} g · F {f} g",
             f"💊 Creatine {5 if float(weight_kg or 80) >= 60 else 3} g (also on rest days)",
-        ])
+        ] + lesson_lines("en"))
     return "\n".join([
         f"🧘 DAZ PERFORMANCE — {day_label} · DÍA DE RECUPERACIÓN",
         f"👤 {who}: el músculo crece mientras descansas. Hoy:",
@@ -318,7 +318,25 @@ def build_rest_message(lang: str, name: str, weight_kg: float, goal: str) -> str
         "",
         f"🍽️ Objetivo de hoy: ~{kcal} kcal · P {p} g · H {c} g · G {f} g",
         f"💊 Creatina {5 if float(weight_kg or 80) >= 60 else 3} g (también en descanso)",
-    ])
+    ] + lesson_lines("es"))
+
+
+def lesson_lines(lang: str) -> list[str]:
+    """Lección del día de la Guía DAZ (temario de entrenador, nutrición, suplementación y coaching)."""
+    try:
+        idx = json.load(open("data/guia_index.json", encoding="utf-8"))
+    except Exception:
+        return []
+    if not idx:
+        return []
+    t = idx[datetime.date.today().toordinal() % len(idx)]
+    en = str(lang).lower().startswith("en")
+    title = (t.get("en") if en else t.get("es")) or t.get("es", "")
+    keys = (t.get("k_en") if en else t.get("k_es")) or []
+    out = ["", ("📚 LESSON OF THE DAY: " if en else "📚 LECCIÓN DEL DÍA: ") + title]
+    out += [f"   • {k}" for k in keys[:3]]
+    out.append(f"   👉 https://dazperformance.com/guia-{t.get('id')}.html")
+    return out
 
 
 WEEKLY_ROTATION = [
@@ -409,6 +427,7 @@ def build_workout_message(
                      else f"🛒 Ropa y Suplementos: {BRAND_WEB_DPF}")
         lines.append(f"🖤 DAZMOND®: {BRAND_WEB_DAZMOND} | 📈 Valmont & Co.: {BRAND_WEB_VALMONT}")
 
+    lines += lesson_lines(lang)
     return "\n".join(lines)
 
 
