@@ -335,7 +335,8 @@
 
   const pages = [
     { href: "index.html", label: t.nav_planner },
-    { href: "entrenamiento.html", label: t.nav_training },
+    { href: "rutina.html", label: currentLang === "en" ? "🏋️ Build your routine" : "🏋️ Crea tu rutina" },
+{ href: "entrenamiento.html", label: t.nav_training },
     { href: "nutricion.html", label: t.nav_nutrition },
     { href: "suplementacion.html", label: t.nav_supps },
     { href: "ciencia.html", label: t.nav_blog },
