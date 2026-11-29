@@ -204,6 +204,20 @@ def quality_pass() -> None:
         hechos.append(f"Calidad mejorada en {fixed} página(s): imágenes, idioma, enlaces y móvil")
 
 
+def patch_nav() -> None:
+    """Añade al menú las páginas nuevas (calculadoras y preguntas frecuentes)."""
+    path = "nav.js"
+    if not os.path.exists(path):
+        return
+    js = open(path, encoding="utf-8").read()
+    anchor = '{ href: "premium.html", label: "⭐ Premium" }'
+    if "calculadoras.html" not in js and anchor in js and os.path.exists("calculadoras.html"):
+        js = js.replace(anchor, '{ href: "calculadoras.html", label: currentLang === "en" ? "Calculators" : "Calculadoras" },\n'
+                        '{ href: "faq.html", label: currentLang === "en" ? "FAQ" : "Preguntas" },\n' + anchor, 1)
+        open(path, "w", encoding="utf-8").write(js)
+        hechos.append("Menú ampliado: Calculadoras y Preguntas frecuentes")
+
+
 def brand_and_sitemap() -> None:
     try:
         import brand_assets
@@ -249,6 +263,7 @@ if __name__ == "__main__":
     merge_blog()
     patch_ciencia()
     quality_pass()
+    patch_nav()
     brand_and_sitemap()
     rep = weekly_report()
     lines = ["🚀 Mejora diaria DAZ Performance"] + [f"✅ {h}" for h in hechos]

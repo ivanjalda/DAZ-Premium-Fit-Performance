@@ -127,7 +127,7 @@ def center(d, y, text, f, fill, W):
     return y + (b[3] - b[1]) + int(f.size * 0.28)
 
 
-def render(path, kicker, title, body, bullets, W, H):
+def render(path, kicker, title, body, bullets, W, H, upto=None, cta=True, show_title=True):
     im = background(W, H)
     d = ImageDraw.Draw(im)
     logo = Image.open("assets/logo-transparent.png").convert("RGBA")
@@ -137,27 +137,39 @@ def render(path, kicker, title, body, bullets, W, H):
     im.paste(logo, ((W - ls) // 2, top), logo)
     y = top + ls + int(H * 0.015)
     y = center(d, y, kicker, font(30, 800), GOLD, W) + 6
-    tf = font(84 if H == W else 92, 900)
-    for line in wrap(d, title, tf, W * 0.88):
-        y = center(d, y, line, tf, WHITE, W)
-    d.rectangle(((W - 160) / 2, y + 16, (W + 160) / 2, y + 22), fill=RED)
+    if H > W * 1.6:
+        y += int(H * 0.04)
+    tf = font(84 if H == W else (100 if H > W * 1.6 else 92), 900)
+    if show_title:
+        for line in wrap(d, title, tf, W * 0.88):
+            y = center(d, y, line, tf, WHITE, W)
+        d.rectangle(((W - 160) / 2, y + 16, (W + 160) / 2, y + 22), fill=RED)
     y += 46
-    if bullets:
-        bf = font(36, 700, False)
-        for b in bullets:
+    if H > W * 1.6:
+        y += int(H * 0.03)
+    if upto == 0:
+        pass
+    elif bullets:
+        bf = font(36 if H <= W * 1.6 else 44, 700, False)
+        for b in bullets[: (upto if upto is not None else len(bullets))]:
             for i, line in enumerate(wrap(d, b, bf, W * 0.76)):
                 x = W * 0.13
                 if i == 0:
                     d.ellipse((x - 6, y + 14, x + 10, y + 30), fill=GOLD)
                 d.text((x + 30, y), line, font=bf, fill=WHITE)
-                y += 50
+                y += 50 if bf.size <= 36 else 64
             y += 6
     else:
-        bf = font(36, 600, False)
+        bf = font(36 if H <= W * 1.6 else 46, 600, False)
         for line in wrap(d, body, bf, W * 0.82):
             y = center(d, y, line, bf, GREY, W)
+    if not cta:
+        im.save(path, quality=92)
+        return
     bh = int(H * 0.105) if H == W else int(H * 0.075)
     by = H - bh - int(H * 0.045)
+    if H > W * 1.6:
+        center(d, by - 110, "7 DÍAS GRATIS · TU PLAN DIARIO EN TELEGRAM", font(38, 800), GOLD, W)
     d.rounded_rectangle((W * 0.08, by, W * 0.92, by + bh), radius=bh // 2, fill=RED)
     cf = font(40, 900)
     t = "PACKS DESDE 1,99 €/MES  ·  dazperformance.com"
@@ -166,6 +178,49 @@ def render(path, kicker, title, body, bullets, W, H):
     bb = cf.getbbox(t)
     d.text(((W - d.textlength(t, font=cf)) / 2, by + (bh - (bb[3] - bb[1])) / 2 - bb[1]), t, font=cf, fill=WHITE)
     im.save(path, quality=90, optimize=True)
+
+
+def render_video(path, kicker, title, body, bullets):
+    """Vídeo vertical 1080x1920 (Reels, TikTok, Shorts) de unos 14 s con el logo y animación suave."""
+    import shutil
+    import subprocess
+    import tempfile
+    if not shutil.which("ffmpeg"):
+        return False
+    W, H = 1080, 1920
+    tmp = tempfile.mkdtemp()
+    frames = []  # (archivo, segundos)
+    f = f"{tmp}/0.png"; render(f, kicker, title, body, bullets, W, H, upto=0, cta=False, show_title=False); frames.append((f, 1.6))
+    f = f"{tmp}/1.png"; render(f, kicker, title, body, bullets, W, H, upto=0, cta=False); frames.append((f, 2.2))
+    steps = len(bullets) if bullets else 1
+    for i in range(1, steps + 1):
+        f = f"{tmp}/b{i}.png"
+        render(f, kicker, title, body, bullets, W, H, upto=i if bullets else None, cta=False)
+        frames.append((f, 1.7))
+    f = f"{tmp}/end.png"; render(f, kicker, title, body, bullets, W, H); frames.append((f, 3.5))
+    fade = 0.35
+    inputs, filters = [], []
+    for i, (fp, dur) in enumerate(frames):
+        inputs += ["-loop", "1", "-framerate", "30", "-t", f"{dur + fade:.2f}", "-i", fp]
+        filters.append(f"[{i}:v]scale={W}:{H},setsar=1,fps=30,format=yuv420p[v{i}]")
+    last, offset = "v0", frames[0][1]
+    for i in range(1, len(frames)):
+        out = f"x{i}"
+        filters.append(f"[{last}][v{i}]xfade=transition=fade:duration={fade}:offset={offset:.2f}[{out}]")
+        last = out
+        offset += frames[i][1]
+    total = sum(d for _, d in frames) + fade
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", *inputs,
+           "-f", "lavfi", "-t", f"{total:.2f}", "-i", "anullsrc=r=44100:cl=stereo",
+           "-filter_complex", ";".join(filters), "-map", f"[{last}]", "-map", f"{len(frames)}:a",
+           "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p", "-r", "30",
+           "-c:a", "aac", "-shortest", "-movflags", "+faststart", path]
+    r = subprocess.run(cmd, capture_output=True, text=True)
+    shutil.rmtree(tmp, ignore_errors=True)
+    if r.returncode != 0:
+        print("[SOCIAL] Vídeo no generado:", r.stderr[-400:])
+        return False
+    return True
 
 
 def build_feed(posts):
@@ -206,6 +261,11 @@ def run():
     sq, pin = f"{OUT}/img/{day}.jpg", f"{OUT}/img/{day}-pin.jpg"
     render(sq, kicker, title, body, bullets, 1080, 1080)
     render(pin, kicker, title, body, bullets, 1000, 1500)
+    os.makedirs(f"{OUT}/video", exist_ok=True)
+    story = f"{OUT}/img/{day}-story.jpg"
+    render(story, kicker, title, body, bullets, 1080, 1920)
+    vid = f"{OUT}/video/{day}.mp4"
+    has_video = render_video(vid, kicker, title, body, bullets)
     link = f"{PREMIUM}?utm_source=social&utm_medium=post&utm_campaign={day}"
     caption = f"{title.capitalize()}\n\n{lead}\n\n⭐ Packs desde 1,99 €/mes · 7 días gratis · {PREMIUM}\n\n{HASHTAGS}"
 
@@ -219,16 +279,18 @@ def run():
     posts = [p for p in posts if p.get("date") != day]
     posts.insert(0, {
         "date": day, "title": title, "caption": caption, "link": link,
-        "image": f"{SITE}/{sq}", "image_pin": f"{SITE}/{pin}",
+        "image": f"{SITE}/{sq}", "image_pin": f"{SITE}/{pin}", "image_story": f"{SITE}/{story}",
+        "video": f"{SITE}/{vid}" if has_video else "",
     })
     posts = posts[:KEEP_DAYS]
     json.dump(posts, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     open(f"{OUT}/feed.xml", "w", encoding="utf-8").write(build_feed(posts))
 
     keep = {p["date"] for p in posts}
-    for f in os.listdir(f"{OUT}/img"):
-        if f[:10] not in keep:
-            os.remove(f"{OUT}/img/{f}")
+    for folder, days in ((f"{OUT}/img", keep), (f"{OUT}/video", {p["date"] for p in posts[:7]})):
+        for f in os.listdir(folder):
+            if f[:10] not in days:
+                os.remove(f"{folder}/{f}")
     print(f"[SOCIAL] {day}: {title}")
 
 
