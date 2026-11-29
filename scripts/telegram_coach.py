@@ -181,14 +181,86 @@ SPLIT_SCHEDULES = {
 GOAL_KCAL_PER_KG = {"volumen": 35, "definicion": 26, "recomposicion": 30}
 
 
+KCAL_ADJ = {"value": 0}  # ajuste semanal del cliente (lo calcula la revisión semanal del bot)
+
+
 def daily_macros(weight_kg: float, goal: str) -> tuple[int, int, int, int]:
     """Devuelve kcal, proteína, carbohidratos y grasas (g) orientativos."""
     w = max(40.0, min(220.0, float(weight_kg or 80)))
-    kcal = int(round(w * GOAL_KCAL_PER_KG.get(str(goal).lower(), 32) / 50.0) * 50)
+    kcal = int(round((w * GOAL_KCAL_PER_KG.get(str(goal).lower(), 32) + KCAL_ADJ["value"]) / 50.0) * 50)
     protein = int(round(w * 2.0))
     fat = int(round(w * 0.9))
     carbs = max(50, int(round((kcal - protein * 4 - fat * 9) / 4)))
     return kcal, protein, carbs, fat
+
+
+# Alimentos por 100 g: kcal, proteína, hidratos, grasa
+FOODS = {
+    "pollo": ("Pechuga de pollo", "Chicken breast", 165, 31, 0, 3.6),
+    "pavo": ("Pechuga de pavo", "Turkey breast", 135, 29, 0, 1.5),
+    "ternera": ("Ternera magra", "Lean beef", 170, 26, 0, 7),
+    "salmon": ("Salmón", "Salmon", 208, 20, 0, 13),
+    "merluza": ("Merluza", "Hake", 90, 18, 0, 1.3),
+    "atun": ("Atún al natural", "Canned tuna", 116, 26, 0, 1),
+    "huevos": ("Huevos", "Eggs", 143, 13, 1, 10),
+    "claras": ("Claras de huevo", "Egg whites", 52, 11, 0.7, 0.2),
+    "skyr": ("Yogur skyr / griego 0%", "Skyr / 0% Greek yogurt", 63, 11, 4, 0.2),
+    "batido": ("Queso fresco batido 0%", "Low-fat quark", 46, 8, 3.5, 0.2),
+    "tofu": ("Tofu firme", "Firm tofu", 144, 15, 3, 9),
+    "arroz": ("Arroz (peso en crudo)", "Rice (raw weight)", 360, 7, 79, 0.6),
+    "pasta": ("Pasta integral (en crudo)", "Wholegrain pasta (raw)", 350, 13, 68, 2.5),
+    "avena": ("Copos de avena", "Rolled oats", 380, 13, 60, 7),
+    "patata": ("Patata", "Potato", 77, 2, 17, 0.1),
+    "boniato": ("Boniato", "Sweet potato", 86, 1.6, 20, 0.1),
+    "pan": ("Pan integral", "Wholegrain bread", 250, 10, 43, 3.5),
+    "quinoa": ("Quinoa (en crudo)", "Quinoa (raw)", 368, 14, 64, 6),
+    "platano": ("Plátano", "Banana", 89, 1.1, 23, 0.3),
+    "fruta": ("Fruta de temporada", "Seasonal fruit", 52, 0.4, 13, 0.2),
+    "garbanzos": ("Garbanzos cocidos", "Cooked chickpeas", 164, 9, 27, 2.6),
+    "aceite": ("Aceite de oliva virgen extra", "Extra virgin olive oil", 884, 0, 0, 100),
+    "aguacate": ("Aguacate", "Avocado", 160, 2, 9, 15),
+    "nueces": ("Nueces", "Walnuts", 654, 15, 14, 65),
+    "cacahuete": ("Crema de cacahuete", "Peanut butter", 588, 25, 20, 50),
+}
+# Menús de la semana (desayuno, comida, merienda, cena): (proteína, hidrato, grasa)
+WEEK_MENUS = [
+    [("claras", "avena", "cacahuete"), ("pollo", "arroz", "aceite"), ("skyr", "fruta", "nueces"), ("merluza", "patata", "aceite")],
+    [("huevos", "pan", "aguacate"), ("ternera", "pasta", "aceite"), ("batido", "platano", "nueces"), ("salmon", "boniato", "aceite")],
+    [("skyr", "avena", "nueces"), ("pavo", "quinoa", "aceite"), ("atun", "pan", "aguacate"), ("pollo", "patata", "aceite")],
+    [("claras", "pan", "aguacate"), ("salmon", "arroz", "aceite"), ("skyr", "fruta", "cacahuete"), ("ternera", "boniato", "aceite")],
+    [("huevos", "avena", "nueces"), ("pollo", "garbanzos", "aceite"), ("batido", "platano", "nueces"), ("merluza", "arroz", "aceite")],
+    [("skyr", "avena", "cacahuete"), ("ternera", "patata", "aceite"), ("atun", "pan", "aguacate"), ("tofu", "quinoa", "aceite")],
+    [("claras", "pan", "aguacate"), ("pavo", "pasta", "aceite"), ("skyr", "fruta", "nueces"), ("salmon", "patata", "aceite")],
+]
+MEAL_SPLIT = (0.25, 0.35, 0.15, 0.25)
+
+
+def _r5(x: float) -> int:
+    return max(5, int(round(x / 5.0) * 5))
+
+
+def meal_plan_lines(lang: str, weight_kg: float, goal: str, day_seed: int) -> list[str]:
+    """Menú del día en gramos para cuadrar calorías y macros del cliente."""
+    en = str(lang).lower().startswith("en")
+    kcal, prot, carbs, fat = daily_macros(weight_kg, goal)
+    menu = WEEK_MENUS[day_seed % len(WEEK_MENUS)]
+    names = (["Breakfast", "Lunch", "Snack", "Dinner"] if en else ["Desayuno", "Comida", "Merienda", "Cena"])
+    out = [f"🍽️ {'MEAL PLAN' if en else 'MENÚ DE HOY'} · {kcal} kcal · P {prot} g · {'C' if en else 'H'} {carbs} g · G {fat} g"]
+    for name, share, (pk, ck, fk) in zip(names, MEAL_SPLIT, menu):
+        P = FOODS[pk]; C = FOODS[ck]; F = FOODS[fk]
+        g_p = prot * share / (P[3] / 100.0)
+        g_c = max(0.0, carbs * share - g_p * P[4] / 100.0) / (C[4] / 100.0)
+        fat_left = fat * share - g_p * P[5] / 100.0 - g_c * C[5] / 100.0
+        g_f = max(0.0, fat_left) / (F[5] / 100.0)
+        pn, cn, fn = (P[1], C[1], F[1]) if en else (P[0], C[0], F[0])
+        p_txt = f"{max(1, round(g_p / 60))} {pn.lower()} (~{_r5(g_p)} g)" if pk == "huevos" else f"{_r5(g_p)} g {pn.lower()}"
+        parts = [p_txt, f"{_r5(g_c)} g {cn.lower()}"]
+        if g_f >= 3:
+            parts.append(f"{max(3, int(round(g_f)))} g {fn.lower()}")
+        if share >= 0.25 and name not in ("Desayuno", "Breakfast"):
+            parts.append("verduras libres" if not en else "free vegetables")
+        out.append(f"🍽️ {name}: " + " + ".join(parts))
+    return out
 
 
 def supplements_live() -> bool:
@@ -508,6 +580,71 @@ def run() -> None:
                 goal=u_goal,
                 routine_key=u_routine,
             )
+
+        # Revisión semanal: ajuste de calorías y semana de recuperación
+        try:
+            KCAL_ADJ["value"] = int(user.get("kcal_adj") or 0)
+        except (TypeError, ValueError):
+            KCAL_ADJ["value"] = 0
+        week_n = max(1, days_used // 7 + 1)
+        is_rest = schedule is not None and u_routine is None
+        lines0 = personal_msg.split("\n")
+        if not is_rest:
+            phase = (week_n - 1) % 3
+            phases_es = ["Fuerza base: usa el rango bajo de repeticiones y sube +2,5 kg si completas todas las series",
+                         "Hipertrofia: rango medio, bajada lenta en 3 segundos y 1 segundo de pausa abajo",
+                         "Densidad: descansos un 20% más cortos y la última serie al fallo técnico"]
+            phases_en = ["Base strength: low end of the rep range, add 2.5 kg if you complete every set",
+                         "Hypertrophy: mid rep range, 3-second lowering and a 1-second pause at the bottom",
+                         "Density: 20% shorter rests and last set to technical failure"]
+            ptxt = (phases_en if is_en else phases_es)[phase]
+            if user.get("deload"):
+                ptxt = ("Recovery week (from your review): 1 set less per exercise, stop 2 reps before failure" if is_en
+                        else "Semana de recuperación (según tu revisión): 1 serie menos por ejercicio y para 2 repeticiones antes del fallo")
+                import re as _re
+                lines0 = [_re.sub(r"(•\s*)(\d+)(\s*x)", lambda m: f"{m.group(1)}{max(2, int(m.group(2)) - 1)}{m.group(3)}", l) for l in lines0]
+            insert_at = 3 if len(lines0) > 3 else len(lines0)
+            lines0.insert(insert_at, f"📈 {'Week' if is_en else 'Semana'} {week_n} · {ptxt}")
+        # Menú del día en gramos en lugar de la línea simple de macros
+        day_seed = datetime.datetime.now(datetime.timezone.utc).timetuple().tm_yday + int(str(chat_id)[-2:] or 0)
+        menu = meal_plan_lines(u_lang, u_weight, u_goal, day_seed)
+        mi = next((i for i, l in enumerate(lines0) if l.startswith("🍽️")), None)
+        if mi is not None:
+            lines0 = lines0[:mi] + menu + [l for l in lines0[mi + 1:] if not l.startswith("🍽️")]
+        else:
+            lines0 += [""] + menu
+        # Hábitos personalizados con su última revisión
+        try:
+            w_now = float(u_weight)
+        except (TypeError, ValueError):
+            w_now = 80.0
+        water = round(w_now * 0.035, 1)
+        hist = user.get("history") or []
+        last = hist[-1] if hist else {}
+        habit = (f"💧 Water today: {water} L" if is_en else f"💧 Agua hoy: {str(water).replace('.', ',')} L")
+        if last.get("water") and last["water"] < water:
+            habit += (f" (last week {last['water']} L: one big glass with every meal)" if is_en
+                      else f" (la semana pasada {str(last['water']).replace('.', ',')} L: un vaso grande con cada comida)")
+        sleep = "😴 " + ("Sleep 7-9 h" if is_en else "Dormir 7-9 h")
+        if last.get("sleep") and last["sleep"] < 7:
+            sleep += (f" (your average was {last['sleep']} h: same bedtime every night)" if is_en
+                      else f" (tu media fue {last['sleep']} h: misma hora de dormir cada noche)")
+        si = next((i for i, l in enumerate(lines0) if l.startswith("💊")), len(lines0))
+        lines0 = lines0[:si] + [habit, sleep] + lines0[si:]
+        # Domingo: revisión semanal
+        if today_idx == 6:
+            recent = False
+            try:
+                lc = datetime.datetime.fromisoformat(str(user.get("last_checkin", "")).replace("Z", "+00:00"))
+                recent = (datetime.datetime.now(datetime.timezone.utc) - lc).days < 2
+            except ValueError:
+                recent = False
+            if not recent:
+                lines0 += ["", ("📋 TODAY: WEEKLY REVIEW — send /revision (2 min): weight, sleep, water, workouts and energy. "
+                                "With your answers we adjust next week's diet and training." if is_en else
+                                "📋 HOY TOCA TU REVISIÓN SEMANAL — escribe /revision (2 min): peso, sueño, agua, entrenos y energía. "
+                                "Con tus respuestas ajustamos la dieta y el entrenamiento de la semana que viene.")]
+        personal_msg = "\n".join(lines0)
 
         # Suplementación completa en lugar de la línea simple de creatina
         stack = supplement_lines(u_lang, u_weight, u_goal, training_day=not (schedule is not None and u_routine is None))
