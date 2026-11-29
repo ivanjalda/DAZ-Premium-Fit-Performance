@@ -1,0 +1,24 @@
+{
+  "ejercicios": [
+    {
+      "id": "sentadilla-barra",
+      "name": "Sentadilla con barra",
+      "musc": "Cuádriceps y glúteo",
+      "page": "ejercicio-sentadilla-barra.html",
+      "iso": "2026-11-29",
+      "date": "29/11/2026"
+    }
+  ],
+  "recetas": [
+    {
+      "id": "bowl-pollo-arroz",
+      "name": "Bowl de pollo, arroz y verduras",
+      "obj": "Volumen y mantenimiento",
+      "kcal": 620,
+      "prot": 48,
+      "page": "receta-bowl-pollo-arroz.html",
+      "iso": "2026-11-29",
+      "date": "29/11/2026"
+    }
+  ]
+}
