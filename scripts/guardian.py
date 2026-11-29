@@ -135,6 +135,52 @@ def check_supplements_store() -> None:
             json.dump(status, f, ensure_ascii=False)
 
 
+def check_brand_and_blog() -> None:
+    """Logo, ayuda y packs en todas las páginas; blog sin contenidos erróneos."""
+    pages = sorted(p for p in glob.glob("*.html") if not p.startswith("google"))
+    missing = [p for p in pages if "support.js" not in open(p, encoding="utf-8", errors="ignore").read()]
+    if missing:
+        try:
+            import sys
+            sys.path.insert(0, "scripts")
+            import brand_assets
+            brand_assets.write_sitemap(brand_assets.patch_pages())
+            fixes.append(f"Logo, ayuda y packs restaurados en {len(missing)} página(s)")
+        except Exception as e:
+            problems.append(f"No se pudo restaurar la marca en {len(missing)} página(s): {e.__class__.__name__}")
+    try:
+        import sys
+        sys.path.insert(0, "scripts")
+        import mejora_diaria
+        mejora_diaria.merge_blog()
+        if mejora_diaria.hechos:
+            fixes.append("Blog revisado: contenidos corregidos")
+    except Exception as e:
+        problems.append(f"Revisión del blog no completada: {e.__class__.__name__}")
+
+
+def check_services() -> None:
+    """Bot de pagos, enlaces de pago y publicación de redes del día."""
+    worker = os.environ.get("CF_WORKER_URL", "https://daz-performance-bot.community16jalda.workers.dev").rstrip("/")
+    if not http_ok(worker + "/"):
+        problems.append("El bot de suscripciones (Cloudflare) no responde")
+    for name, url in {
+        "Entrenamiento": "https://buy.stripe.com/cNi3cw87acKU8ay22a1gZ0X",
+        "Nutrición": "https://buy.stripe.com/4gM8wQ7365is9eC5em1gZ0Y",
+        "Suplementos": "https://buy.stripe.com/9B614oafibGQbmKgX41gZ0Z",
+        "Completo": "https://buy.stripe.com/fZueVefzC9yI0I66iq1gY2W",
+    }.items():
+        if not http_ok(url):
+            problems.append(f"El enlace de pago del Pack {name} no abre")
+    today = datetime.datetime.utcnow().date().isoformat()
+    if datetime.datetime.utcnow().hour >= 9 and not os.path.exists(f"social/img/{today}.jpg"):
+        r = subprocess.run(["python", "scripts/social_daily.py"], capture_output=True, text=True)
+        if r.returncode == 0:
+            fixes.append("Imagen diaria para redes generada (no había salido)")
+        else:
+            problems.append("No se pudo generar la imagen diaria para redes")
+
+
 def notify() -> None:
     if not (fixes or problems) or not TOKEN or not OWNER_CHAT:
         return
@@ -160,6 +206,8 @@ if __name__ == "__main__":
     check_bot()
     ensure_daily_post()
     check_supplements_store()
+    check_brand_and_blog()
+    check_services()
     notify()
     print("[GUARDIAN] Reparado:", fixes or "nada")
     print("[GUARDIAN] Revisar:", problems or "nada")
