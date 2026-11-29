@@ -30,6 +30,11 @@ jobs:
       - name: Imágenes de técnica de los ejercicios
         run: python scripts/ejercicio_imgs.py
 
+      - name: Enciclopedia de ejercicios
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/ejercicios_build.py
+
       - name: Mejorar la web
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
