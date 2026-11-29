@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Todos los ejercicios de gimnasio por músculo, con técnica animada | DAZ Performance</title>
+<meta name="description" content="Enciclopedia de ejercicios de gimnasio: más de 800 ejercicios de pecho, espalda, hombro, bíceps, tríceps, pierna, glúteo, gemelo y abdomen con demostración animada, músculos trabajados, material y nivel." />
+<style>
+.mus-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:20px}
+.mus-grid button{background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:16px 12px;color:#fff;font-weight:900;font-size:1rem;cursor:pointer;text-align:left}
+.mus-grid button span{display:block;color:var(--gold);font-size:.78rem;font-weight:800;margin-top:4px}
+.mus-grid button.on{border-color:var(--gold);background:var(--gold-soft)}
+.filters{display:grid;grid-template-columns:2fr repeat(4,1fr);gap:12px;margin-bottom:18px}
+@media(max-width:900px){.filters{grid-template-columns:1fr 1fr}}
+.filters input,.filters select{width:100%;padding:12px;border-radius:8px;background:#0b0d12;border:1px solid var(--border);color:#fff;font-size:.95rem}
+.ex-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.exc{background:var(--bg-card);border:1px solid var(--border);border-radius:12px;overflow:hidden;cursor:pointer;transition:border-color .2s}
+.exc:hover{border-color:var(--gold)}
+.demo{position:relative;width:100%;aspect-ratio:4/3;background:#fff;overflow:hidden}
+.demo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff}
+.demo img.b{animation:daz-move 1.8s ease-in-out infinite}
+@keyframes daz-move{0%,35%{opacity:0}50%,85%{opacity:1}100%{opacity:0}}
+.exc .body{padding:12px 14px}
+.exc h3{font-size:1rem;color:#fff;margin:0 0 6px;line-height:1.3}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:.7rem;font-weight:800;padding:3px 8px;border-radius:5px;background:#151922;color:#d1d5db;text-transform:uppercase;letter-spacing:.4px}
+.chips span.g{background:var(--gold-soft);color:var(--gold)}
+#modal{position:fixed;inset:0;background:rgba(0,0,0,.8);display:none;align-items:center;justify-content:center;z-index:9999;padding:16px}
+#modal .box{background:#0b0d12;border:1px solid var(--border-gold);border-radius:14px;max-width:980px;width:100%;max-height:92vh;overflow:auto;display:grid;grid-template-columns:1fr 1fr;gap:0}
+@media(max-width:800px){#modal .box{grid-template-columns:1fr}}
+#modal .info{padding:22px}
+#modal h2{font-size:1.4rem;margin-bottom:10px}
+#modal ol{padding-left:20px;line-height:1.8;color:#d1d5db}
+#modal .close{position:sticky;top:0;float:right;background:none;border:0;color:#fff;font-size:28px;cursor:pointer}
+.more{text-align:center;margin:20px 0}
+.count{color:var(--text-muted);margin-bottom:12px}
+</style>
+</head>
+<body>
+<section class="daz-page-banner">
+<span class="kicker">ENCICLOPEDIA DE EJERCICIOS • TÉCNICA ANIMADA</span>
+<h1>Todos los ejercicios por músculo</h1>
+<p>Elige un músculo y verás todos sus ejercicios: con barra, mancuernas, polea, máquina o peso corporal. Cada uno con demostración animada, músculos que trabaja, material y nivel. Y cuando lo tengas claro, crea tu plan en un clic.</p>
+</section>
+<main class="daz-container">
+<div class="mus-grid" id="mus"></div>
+<div class="filters">
+<input id="q" placeholder="Buscar ejercicio (ej. press, remo, curl, sentadilla…)">
+<select id="feq"><option value="">Todo el material</option></select>
+<select id="flv"><option value="">Todos los niveles</option><option>principiante</option><option>intermedio</option><option>avanzado</option></select>
+<select id="ft"><option value="">Compuestos y aislamiento</option><option value="compuesto">Solo compuestos</option><option value="aislamiento">Solo aislamiento</option></select>
+<select id="fc"><option value="fuerza">Fuerza</option><option value="">Todo (incluye estiramientos)</option><option value="estiramiento">Estiramientos</option><option value="pliometría">Pliometría</option></select>
+</div>
+<p class="count" id="count"></p>
+<div class="ex-grid" id="grid"></div>
+<div class="more"><button class="btn-outline" id="moreBtn" onclick="more()">Ver más ejercicios</button></div>
+<section class="card" style="margin-top:22px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+<div><h3>Convierte estos ejercicios en tu plan</h3><p style="color:var(--text-muted)">Elige objetivo, días y músculo a priorizar y te creamos la rutina completa con series, descansos, cardio y nutrición.</p></div>
+<a class="btn-primary" href="rutina.html">Crear mi plan de entrenamiento</a></section>
+<p style="color:var(--text-muted);font-size:.75rem;margin-top:16px">Imágenes de técnica: Free Exercise DB (dominio público).</p>
+</main>
+<div id="modal" onclick="if(event.target.id==='modal')closeM()"><div class="box" id="mbox"></div></div>
+<script>
+const MUS=[["pecho","Pecho"],["espalda","Espalda"],["hombro","Hombro"],["biceps","Bíceps"],["triceps","Tríceps"],["antebrazo","Antebrazo"],["trapecio","Trapecio"],["cuadriceps","Cuádriceps"],["femoral","Femoral"],["gluteo","Glúteo"],["gemelo","Gemelo"],["abdomen","Abdomen"],["lumbar","Lumbar"],["aductores","Aductores"],["abductores","Abductores"],["cuello","Cuello"]];
+let ALL=[], cur="pecho", shown=24, list=[];
+const R="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/";
+function img(id,n){return `<img loading="lazy" alt="" ${n?'class="b"':''} src="assets/ejercicios/${id}-${n}.jpg" onerror="this.onerror=null;this.src='${R}${id}/${n}.jpg'">`}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+fetch("data/ejercicios.json").then(r=>r.json()).then(d=>{
+ ALL=d.items;
+ const eqs=[...new Set(ALL.map(e=>e.eq))].filter(Boolean).sort();
+ document.getElementById("feq").innerHTML+=eqs.map(e=>`<option>${e}</option>`).join("");
+ const h=location.hash.slice(1); if(MUS.some(m=>m[0]===h)) cur=h;
+ drawMus(); render();
+});
+function drawMus(){
+ document.getElementById("mus").innerHTML=MUS.map(([k,n])=>{const c=ALL.filter(e=>e.g===k&&e.cat==="fuerza").length;return c?`<button class="${k===cur?'on':''}" onclick="setM('${k}')">${n}<span>${c} ejercicios</span></button>`:""}).join("");
+}
+function setM(k){cur=k;shown=24;location.hash=k;drawMus();render();}
+["q","feq","flv","ft","fc"].forEach(id=>document.getElementById(id).addEventListener("input",()=>{shown=24;render();}));
+function render(){
+ const q=document.getElementById("q").value.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
+ const eq=document.getElementById("feq").value, lv=document.getElementById("flv").value, t=document.getElementById("ft").value, c=document.getElementById("fc").value;
+ list=ALL.filter(e=>(q? (e.n+" "+e.en).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").includes(q) : e.g===cur)&&(!eq||e.eq===eq)&&(!lv||e.lv===lv)&&(!t||e.t===t)&&(!c||e.cat===c));
+ const name=(MUS.find(m=>m[0]===cur)||[,""])[1];
+ document.getElementById("count").textContent=q?`${list.length} resultados`:`${list.length} ejercicios de ${name.toLowerCase()}`;
+ document.getElementById("grid").innerHTML=list.slice(0,shown).map((e,i)=>`<div class="exc" onclick="openM(${i})"><div class="demo">${img(e.id,0)}${img(e.id,1)}</div><div class="body"><h3>${esc(e.n)}</h3><div class="chips"><span class="g">${esc(e.eq)}</span><span>${esc(e.t)}</span>${e.lv?`<span>${esc(e.lv)}</span>`:""}</div></div></div>`).join("");
+ document.getElementById("moreBtn").style.display=list.length>shown?"inline-block":"none";
+}
+function more(){shown+=24;render();}
+function openM(i){
+ const e=list[i];
+ const steps=e.p&&e.p.length?`<h3 style="margin-top:14px">Cómo se hace</h3><ol>${e.p.map(s=>`<li>${esc(s)}</li>`).join("")}</ol>`:`<h3 style="margin-top:14px">Claves de técnica</h3><ol><li>Calienta con 1–2 series ligeras antes de las series efectivas.</li><li>Controla la bajada en 2–3 segundos y haz el recorrido completo sin dolor.</li><li>Mantén la espalda neutra y el abdomen firme en todo el movimiento.</li><li>Termina cada serie a 1–2 repeticiones del fallo con buena técnica.</li></ol>`;
+ document.getElementById("mbox").innerHTML=`<div class="demo" style="aspect-ratio:auto;min-height:320px">${img(e.id,0)}${img(e.id,1)}</div><div class="info"><button class="close" onclick="closeM()">×</button><h2>${esc(e.n)}</h2>
+ <div class="chips"><span class="g">${esc(e.eq)}</span><span>${esc(e.t)}</span>${e.lv?`<span>${esc(e.lv)}</span>`:""}${e.f?`<span>${esc(e.f)}</span>`:""}</div>
+ <p style="margin-top:12px;color:#d1d5db"><b style="color:var(--gold)">Músculo principal:</b> ${esc(e.m.join(", "))}${e.s.length?`<br><b style="color:var(--gold)">También trabaja:</b> ${esc(e.s.join(", "))}`:""}</p>${steps}
+ <p style="margin-top:14px"><a class="btn-primary" href="rutina.html">Añadirlo a mi plan</a></p></div>`;
+ document.getElementById("modal").style.display="flex";
+}
+function closeM(){document.getElementById("modal").style.display="none";}
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeM();});
+</script>
+<script src="nav.js"></script>
+<script src="self-heal.js"></script>
+</body>
+</html>
