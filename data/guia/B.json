@@ -1,0 +1,2664 @@
+[
+ {
+  "id": "variables-del-entrenamiento",
+  "seccion": "entrenamiento",
+  "titulo_es": "Las variables del entrenamiento: volumen, intensidad, densidad y frecuencia",
+  "titulo_en": "Training Variables: Volume, Intensity, Density and Frequency",
+  "resumen_es": "Todo programa de gimnasio se construye combinando cuatro palancas: cuánto trabajas, lo duro que trabajas, cuánto descansas y cada cuánto repites el estímulo. Entenderlas te permite ajustar cualquier rutina a tu objetivo y a tu capacidad real de recuperación.",
+  "resumen_en": "Every gym program is built by combining four levers: how much you do, how hard you work, how much you rest and how often you repeat the stimulus. Understanding them lets you adjust any routine to your goal and to your real recovery capacity.",
+  "bloques": [
+   {
+    "h_es": "Volumen: la cantidad de trabajo",
+    "h_en": "Volume: the amount of work",
+    "p_es": "El volumen indica cuánto trabajo haces. En el gimnasio se suele contar en series efectivas por grupo muscular y semana, aunque también puede medirse en repeticiones totales o en tonelaje (series x repeticiones x kilos). Para ganar músculo es la variable con más peso, pero la relación no es infinita: llega un punto en el que añadir más series no suma resultados y solo aumenta la fatiga. Por eso el volumen se ajusta de forma individual y se va aumentando poco a poco dentro de cada bloque de entrenamiento.",
+    "p_en": "Volume tells you how much work you do. In the gym it is usually counted as hard sets per muscle group per week, although it can also be measured as total reps or tonnage (sets x reps x weight). For muscle growth it is the most influential variable, but the relationship is not endless: there comes a point where extra sets add no results and only add fatigue. That is why volume is set individually and increased gradually within each training block."
+   },
+   {
+    "h_es": "Intensidad: la calidad del esfuerzo",
+    "h_en": "Intensity: the quality of effort",
+    "p_es": "La intensidad no es solo el peso que levantas. Combina tres elementos: la carga respecto a tu máximo (porcentaje de 1RM), lo cerca del fallo que terminas la serie y la intención con la que mueves la barra. Cinco repeticiones con 100 kg no suponen el mismo estímulo si te sobran tres repeticiones que si te sobra una, ni si las haces lentas o a máxima velocidad intencional. Por eso conviene controlar la intensidad tanto con porcentajes como con escalas de esfuerzo percibido, como el RIR o el RPE.",
+    "p_en": "Intensity is not just the weight you lift. It combines three elements: the load relative to your max (percentage of 1RM), how close to failure you end the set and the intent with which you move the bar. Five reps with 100 kg are not the same stimulus if you have three reps left in the tank versus one, or if you move slowly versus with maximal intended speed. That is why intensity should be tracked both with percentages and with perceived effort scales such as RIR or RPE."
+   },
+   {
+    "h_es": "Densidad: trabajo en relación con el tiempo",
+    "h_en": "Density: work relative to time",
+    "p_es": "La densidad relaciona el trabajo realizado con el tiempo que tardas en completarlo, es decir, con los descansos. Dos personas pueden hacer un 5x5 al 80 % y vivir sesiones totalmente distintas si una termina en 30 minutos y otra en 10. Aumentar la densidad sirve para mejorar la resistencia o ahorrar tiempo, pero en el trabajo de fuerza e hipertrofia recortar descansos suele bajar el rendimiento de las series siguientes. Como regla, respeta descansos suficientes en los ejercicios grandes y reserva los descansos cortos para ejercicios de aislamiento.",
+    "p_en": "Density relates the work you complete to the time it takes, in other words, to your rest periods. Two people can perform 5x5 at 80 percent and have completely different sessions if one finishes in 30 minutes and the other in 10. Raising density helps build conditioning or save time, but in strength and hypertrophy work cutting rest usually lowers performance in the following sets. As a rule, keep adequate rest on big compound lifts and save short rests for isolation exercises."
+   },
+   {
+    "h_es": "Frecuencia: cada cuánto repites el estímulo",
+    "h_en": "Frequency: how often you repeat the stimulus",
+    "p_es": "La frecuencia es el número de veces que entrenas un músculo, un ejercicio o una capacidad a la semana. Su mayor utilidad es repartir el volumen: si necesitas 16 series semanales para un grupo muscular, hacerlas en dos o tres sesiones permite que cada serie se haga con mejor calidad. La recuperación del daño muscular y de la capacidad de producir fuerza tarda de dos a cinco días según el volumen, así que entrenar cada músculo unas dos veces por semana es un punto de partida muy razonable para la mayoría.",
+    "p_en": "Frequency is the number of times you train a muscle, an exercise or a capacity per week. Its main use is to distribute volume: if you need 16 weekly sets for a muscle group, splitting them across two or three sessions lets each set be performed with better quality. Recovery from muscle damage and of force production takes two to five days depending on volume, so training each muscle about twice a week is a very sensible starting point for most people."
+   }
+  ],
+  "claves_es": [
+   "El volumen se cuenta mejor en series efectivas por músculo y semana.",
+   "Intensidad es carga, cercanía al fallo e intención de velocidad a la vez.",
+   "Más volumen no siempre es mejor: existe un máximo que puedes recuperar.",
+   "Recortar descansos en ejercicios básicos suele restar calidad a las series.",
+   "Usa la frecuencia para repartir el volumen, no como un fin en sí misma.",
+   "Cambia solo una o dos variables a la vez para saber qué funciona."
+  ],
+  "claves_en": [
+   "Volume is best counted as hard sets per muscle per week.",
+   "Intensity means load, proximity to failure and intended speed together.",
+   "More volume is not always better: there is a maximum you can recover from.",
+   "Cutting rest on big lifts usually lowers set quality.",
+   "Use frequency to distribute volume, not as a goal in itself.",
+   "Change only one or two variables at a time so you know what works."
+  ],
+  "tabla": {
+   "titulo_es": "Resumen de las variables y cómo medirlas",
+   "titulo_en": "Summary of the variables and how to measure them",
+   "cols_es": [
+    "Variable",
+    "Qué mide",
+    "Cómo se controla"
+   ],
+   "cols_en": [
+    "Variable",
+    "What it measures",
+    "How to track it"
+   ],
+   "filas": [
+    [
+     "Volumen / Volume",
+     "Cantidad de trabajo / Amount of work",
+     "Series efectivas por músculo y semana / Hard sets per muscle per week"
+    ],
+    [
+     "Intensidad / Intensity",
+     "Calidad del esfuerzo / Quality of effort",
+     "% 1RM, RIR, RPE"
+    ],
+    [
+     "Densidad / Density",
+     "Trabajo por unidad de tiempo / Work per unit of time",
+     "Descansos y duración de la sesión / Rest periods and session length"
+    ],
+    [
+     "Frecuencia / Frequency",
+     "Repeticiones del estímulo / How often the stimulus repeats",
+     "Sesiones por músculo y semana / Sessions per muscle per week"
+    ]
+   ]
+  },
+  "consejo_es": "Apunta en tu libreta o app las series, repeticiones, kilos y el RIR de cada serie. Sin registro no hay forma de saber si estás progresando.",
+  "consejo_en": "Log the sets, reps, weight and RIR of every set in a notebook or app. Without records there is no way to know whether you are progressing.",
+  "modulo": "8. Periodización del Entrenamiento de Fuerza"
+ },
+ {
+  "id": "rir-y-rpe-medir-el-esfuerzo",
+  "seccion": "entrenamiento",
+  "titulo_es": "RIR y RPE: cómo medir lo duro que entrenas",
+  "titulo_en": "RIR and RPE: How to Measure How Hard You Train",
+  "resumen_es": "El RIR (repeticiones en reserva) y el RPE (esfuerzo percibido) traducen a números la sensación de cada serie. Son la herramienta más práctica para autorregular la carga según cómo llegas cada día.",
+  "resumen_en": "RIR (reps in reserve) and RPE (rating of perceived exertion) turn the feeling of each set into numbers. They are the most practical tool to autoregulate load according to how you feel each day.",
+  "bloques": [
+   {
+    "h_es": "Qué son el RIR y el RPE",
+    "h_en": "What RIR and RPE are",
+    "p_es": "El RIR indica cuántas repeticiones más podrías haber hecho con buena técnica al terminar una serie. Si acabas 8 repeticiones y crees que podrías haber hecho 2 más, has trabajado a RIR 2. El RPE es la misma idea expresada en una escala del 1 al 10, donde 10 es un esfuerzo máximo sin repeticiones de sobra. Así, RIR 0 equivale a RPE 10, RIR 1 a RPE 9 y RIR 2 a RPE 8. Ambas escalas permiten programar el esfuerzo sin depender solo de porcentajes del máximo.",
+    "p_en": "RIR tells you how many more reps you could have done with good form at the end of a set. If you finish 8 reps and think you could have done 2 more, you trained at RIR 2. RPE expresses the same idea on a scale from 1 to 10, where 10 is a maximal effort with no reps left. So RIR 0 equals RPE 10, RIR 1 equals RPE 9 and RIR 2 equals RPE 8. Both scales let you program effort without relying only on percentages of your max."
+   },
+   {
+    "h_es": "Por qué son tan útiles",
+    "h_en": "Why they are so useful",
+    "p_es": "Tu fuerza real cambia de un día a otro según el sueño, el estrés, la dieta o la fatiga acumulada. Un porcentaje fijo del 1RM puede ser fácil un día y excesivo otro. Programar con RIR ajusta la carga automáticamente: si te sientes fuerte usarás algo más de peso para llegar al RIR pedido, y si estás cansado usarás menos. Además, las repeticiones más cercanas al fallo son las que más estímulo aportan para la hipertrofia, así que controlar el RIR te asegura que las series cuentan de verdad.",
+    "p_en": "Your actual strength changes from day to day depending on sleep, stress, diet or accumulated fatigue. A fixed percentage of 1RM can feel easy one day and too heavy another. Programming with RIR adjusts the load automatically: if you feel strong you will use a bit more weight to reach the target RIR, and if you are tired you will use less. Also, the reps closest to failure provide the most stimulus for hypertrophy, so controlling RIR makes sure your sets really count."
+   },
+   {
+    "h_es": "Cómo usarlos en un mesociclo",
+    "h_en": "How to use them across a mesocycle",
+    "p_es": "Una estrategia sencilla y eficaz es empezar el bloque lejos del fallo, alrededor de RIR 3 o 4, e ir acercándote semana a semana hasta RIR 1 o incluso 0 en la última semana de carga. Después llega una semana de descarga. Quedarse a más de 4 repeticiones del fallo suele ser poco efectivo para ganar músculo, mientras que ir siempre al fallo genera tanta fatiga que obliga a reducir el volumen. El punto medio, con aproximación progresiva, combina estímulo y recuperación.",
+    "p_en": "A simple and effective strategy is to start the block far from failure, around RIR 3 or 4, and move closer week by week until RIR 1 or even 0 in the last loading week. Then a deload week follows. Staying more than 4 reps away from failure tends to be ineffective for muscle growth, while always training to failure creates so much fatigue that you must cut volume. The middle ground, with a progressive approach, balances stimulus and recovery."
+   },
+   {
+    "h_es": "Aprender a calibrar",
+    "h_en": "Learning to calibrate",
+    "p_es": "Los principiantes suelen subestimar cuántas repeticiones les quedan, sobre todo en series largas. Para calibrar, de vez en cuando haz la última serie de un ejercicio seguro, como una máquina o una polea, hasta el fallo técnico y compara el resultado con lo que habías estimado. En ejercicios con barra libre y cargas altas hazlo solo con compañero o con barras de seguridad. Con unas semanas de práctica la estimación mejora mucho y el registro se vuelve fiable.",
+    "p_en": "Beginners tend to underestimate how many reps they have left, especially on long sets. To calibrate, now and then take the last set of a safe exercise, such as a machine or cable, to technical failure and compare the result with your estimate. On free barbell lifts with heavy loads, do this only with a spotter or safety bars. After a few weeks of practice your estimates improve a lot and your logs become reliable."
+   }
+  ],
+  "claves_es": [
+   "RIR = repeticiones que te quedan; RPE 10 = RIR 0.",
+   "Trabaja casi siempre entre RIR 1 y RIR 4.",
+   "Empieza el bloque a RIR 3-4 y acércate al fallo semana a semana.",
+   "El RIR ajusta la carga a cómo estás ese día.",
+   "Calibra tu percepción llevando al fallo ejercicios seguros de vez en cuando.",
+   "En series largas solemos creer que estamos más cerca del fallo de lo que estamos."
+  ],
+  "claves_en": [
+   "RIR = reps left in the tank; RPE 10 = RIR 0.",
+   "Train mostly between RIR 1 and RIR 4.",
+   "Start a block at RIR 3-4 and move closer to failure week by week.",
+   "RIR matches the load to how you feel that day.",
+   "Calibrate your perception by taking safe exercises to failure now and then.",
+   "On long sets we tend to think we are closer to failure than we really are."
+  ],
+  "tabla": {
+   "titulo_es": "Equivalencia entre RPE, RIR y sensación",
+   "titulo_en": "RPE, RIR and feel equivalence",
+   "cols_es": [
+    "RPE",
+    "RIR",
+    "Sensación"
+   ],
+   "cols_en": [
+    "RPE",
+    "RIR",
+    "Feel"
+   ],
+   "filas": [
+    [
+     "10",
+     "0",
+     "Esfuerzo máximo, no sale otra / Max effort, no more reps possible"
+    ],
+    [
+     "9,5 / 9.5",
+     "0-1",
+     "Quizá una más, o más kilos / Maybe one more, or more weight"
+    ],
+    [
+     "9",
+     "1",
+     "Seguro que salía una más / Definitely one more rep"
+    ],
+    [
+     "8",
+     "2",
+     "Dos repeticiones de sobra / Two reps left"
+    ],
+    [
+     "7",
+     "3",
+     "Tres de sobra, velocidad aún buena / Three left, speed still good"
+    ],
+    [
+     "5-6",
+     "4-6",
+     "Esfuerzo moderado, típico de aproximación / Moderate effort, typical of warm-up sets"
+    ]
+   ]
+  },
+  "consejo_es": "Anota el RIR justo al terminar cada serie, no al final de la sesión: la memoria del esfuerzo se distorsiona en pocos minutos.",
+  "consejo_en": "Write down the RIR right after each set, not at the end of the session: your memory of effort gets distorted within minutes.",
+  "modulo": "7. Periodización del Entrenamiento Orientado a la Hipertrofia Muscular"
+ },
+ {
+  "id": "estructura-de-la-planificacion",
+  "seccion": "entrenamiento",
+  "titulo_es": "Cómo se organiza un plan: macrociclo, mesociclo, microciclo y sesión",
+  "titulo_en": "How a Plan Is Organized: Macrocycle, Mesocycle, Microcycle and Session",
+  "resumen_es": "Planificar es trazar una ruta realista desde tu punto de partida hasta tu objetivo. Esa ruta se divide en bloques de distinta duración que encajan unos dentro de otros.",
+  "resumen_en": "Planning means drawing a realistic route from your starting point to your goal. That route is split into blocks of different lengths that fit inside one another.",
+  "bloques": [
+   {
+    "h_es": "Antes de planificar: analiza el contexto",
+    "h_en": "Before planning: analyze the context",
+    "p_es": "Un buen plan empieza por conocer a la persona: su nivel de forma actual, su historial deportivo, cómo ha entrenado hasta ahora, cuánto tiempo y material tiene disponible y lo constante que ha sido con objetivos anteriores. Con esa información se fijan metas claras, realistas, medibles y concretas, y se acuerdan con el propio cliente. Si la meta final está lejos, conviene marcar objetivos intermedios que sirvan de control y permitan corregir el rumbo a tiempo.",
+    "p_en": "A good plan starts by getting to know the person: current fitness level, sports background, how they have trained so far, how much time and equipment they have and how consistent they have been with previous goals. With that information you set clear, realistic, measurable and specific goals, agreed with the client. If the final goal is far away, set intermediate checkpoints that act as controls and allow you to correct course in time."
+   },
+   {
+    "h_es": "Macrociclo y mesociclo",
+    "h_en": "Macrocycle and mesocycle",
+    "p_es": "El macrociclo es la estructura grande, normalmente de 2 a 5 meses, que agrupa varios mesociclos y marca cómo evolucionan las cargas: de forma regular y creciente, acentuando ciertas capacidades o concentrando el trabajo en una o dos cualidades. El mesociclo es una etapa con un objetivo parcial concreto, por ejemplo acumular volumen para ganar músculo. Se compone de un mínimo de 2 y, casi nunca, más de 6 a 8 microciclos. En el gimnasio, lo habitual son mesociclos de 4 a 6 semanas.",
+    "p_en": "The macrocycle is the large structure, usually 2 to 5 months long, that groups several mesocycles and sets how loads evolve: in a steady rising way, emphasizing certain qualities or concentrating work on one or two of them. The mesocycle is a stage with a specific partial goal, for example building volume to gain muscle. It contains at least 2 and rarely more than 6 to 8 microcycles. In the gym, mesocycles of 4 to 6 weeks are the most common."
+   },
+   {
+    "h_es": "Microciclo y sesión",
+    "h_en": "Microcycle and session",
+    "p_es": "El microciclo es un conjunto corto de sesiones, casi siempre una semana. Para diseñarlo se decide su objetivo, la carga total (volumen, intensidad, densidad y frecuencia), qué métodos se usan cada día y qué días se entrena según el trabajo y la vida del cliente. Existen microciclos de carga, de impacto, de ajuste, de activación, de competición y de recuperación. La sesión es la unidad básica: cada una debe tener un objetivo, una orientación de la carga, un nivel de exigencia y un tiempo estimado de recuperación.",
+    "p_en": "The microcycle is a short group of sessions, almost always one week. To design it you decide its goal, the total load (volume, intensity, density and frequency), which methods are used each day and which days training happens according to the client's job and life. There are loading, shock, adjustment, activation, competition and recovery microcycles. The session is the basic unit: each one should have a goal, a load focus, a demand level and an estimated recovery time."
+   },
+   {
+    "h_es": "Ejecutar y evaluar",
+    "h_en": "Execute and evaluate",
+    "p_es": "Ningún plan vale nada si no se lleva a la práctica, y casi siempre surgirán imprevistos: lesiones, viajes, estrés o falta de tiempo. Por eso la planificación es dinámica. Hay que evaluar antes, durante y al final del proceso con registros de carga, test de rendimiento y cuestionarios de sensaciones. Al terminar, revisa si se cumplieron los objetivos, qué decisiones funcionaron y cuáles no, y cómo de satisfecho está el cliente. Esa revisión es la base del siguiente ciclo.",
+    "p_en": "No plan is worth anything unless it is put into practice, and surprises will almost always appear: injuries, travel, stress or lack of time. That is why planning is dynamic. You should evaluate before, during and at the end of the process with load logs, performance tests and wellbeing questionnaires. When finished, review whether goals were met, which decisions worked and which did not, and how satisfied the client is. That review is the basis for the next cycle."
+   }
+  ],
+  "claves_es": [
+   "Empieza siempre por analizar el punto de partida y los recursos reales.",
+   "Objetivos claros, realistas, medibles y acordados con el cliente.",
+   "Macrociclo: 2-5 meses. Mesociclo: 2-8 semanas. Microciclo: normalmente 1 semana.",
+   "Cada sesión necesita un objetivo y un tiempo de recuperación previsto.",
+   "El plan es flexible: se ajusta ante imprevistos.",
+   "Evalúa antes, durante y al final para aprender de cada ciclo."
+  ],
+  "claves_en": [
+   "Always start by analyzing the starting point and real resources.",
+   "Goals should be clear, realistic, measurable and agreed with the client.",
+   "Macrocycle: 2-5 months. Mesocycle: 2-8 weeks. Microcycle: usually 1 week.",
+   "Every session needs a goal and an expected recovery time.",
+   "The plan is flexible: it adapts to the unexpected.",
+   "Evaluate before, during and after to learn from every cycle."
+  ],
+  "tabla": {
+   "titulo_es": "Niveles de la planificación",
+   "titulo_en": "Levels of planning",
+   "cols_es": [
+    "Estructura",
+    "Duración típica",
+    "Función"
+   ],
+   "cols_en": [
+    "Structure",
+    "Typical length",
+    "Purpose"
+   ],
+   "filas": [
+    [
+     "Macrociclo / Macrocycle",
+     "2-5 meses / 2-5 months",
+     "Marca la dinámica general de las cargas / Sets the overall load trend"
+    ],
+    [
+     "Mesociclo / Mesocycle",
+     "2-8 microciclos (gimnasio: 4-6 semanas) / 2-8 microcycles (gym: 4-6 weeks)",
+     "Objetivo parcial concreto / Specific partial goal"
+    ],
+    [
+     "Microciclo / Microcycle",
+     "Normalmente 1 semana / Usually 1 week",
+     "Organiza las sesiones y su carga / Organizes sessions and their load"
+    ],
+    [
+     "Sesión / Session",
+     "45-90 minutos / 45-90 minutes",
+     "Unidad básica con un objetivo / Basic unit with one goal"
+    ]
+   ]
+  },
+  "consejo_es": "Planifica a grandes rasgos a largo plazo, pero detalla solo el próximo mesociclo: lo que pase en él decidirá cómo será el siguiente.",
+  "consejo_en": "Plan the long term in broad strokes, but detail only the next mesocycle: what happens in it will decide what the next one looks like.",
+  "modulo": "5. Planificación del Entrenamiento Deportivo"
+ },
+ {
+  "id": "periodizacion-lineal-ondulante-y-por-bloques",
+  "seccion": "entrenamiento",
+  "titulo_es": "Periodización lineal, ondulante y por bloques",
+  "titulo_en": "Linear, Undulating and Block Periodization",
+  "resumen_es": "Periodizar es variar el entrenamiento de forma ordenada para seguir progresando sin acumular fatiga excesiva. Hay tres grandes enfoques y ninguno es el mejor para todo el mundo.",
+  "resumen_en": "Periodizing means varying training in an organized way to keep progressing without excessive fatigue. There are three main approaches and none is best for everyone.",
+  "bloques": [
+   {
+    "h_es": "Periodización lineal (tradicional)",
+    "h_en": "Linear (traditional) periodization",
+    "p_es": "Es el modelo clásico, inspirado en Matveev. Se empieza con mucho volumen e intensidad moderada y, semana a semana, se reduce el volumen mientras sube la carga, hasta llegar a fases de fuerza máxima o de pico de forma. Su punto fuerte es la sencillez y funciona muy bien en principiantes e intermedios, que mejoran con casi cualquier estímulo bien dosificado. Su debilidad es que trabaja varias capacidades a la vez y, en personas avanzadas, puede no acumular suficiente estímulo específico. También existe la versión inversa, de más intensidad a más volumen.",
+    "p_en": "This is the classic model, inspired by Matveev. You start with high volume and moderate intensity and, week after week, volume goes down while load goes up, ending in maximal strength or peaking phases. Its strength is simplicity, and it works very well for beginners and intermediates, who improve with almost any well-dosed stimulus. Its weakness is that it trains several qualities at once and, in advanced lifters, may not accumulate enough specific stimulus. There is also a reverse version that moves from higher intensity to higher volume."
+   },
+   {
+    "h_es": "Periodización ondulante (DUP)",
+    "h_en": "Undulating periodization (DUP)",
+    "p_es": "En la periodización ondulante el volumen y la intensidad cambian dentro de la misma semana. Por ejemplo, el lunes se trabaja un día de fuerza con pocas repeticiones, el miércoles un día de hipertrofia con repeticiones medias y el viernes un día más ligero y con más repeticiones. Este enfoque permite tocar varias cualidades a la vez sin abandonar ninguna, mantiene el entrenamiento variado y es muy útil para quien entrena un músculo o un ejercicio dos o tres veces por semana.",
+    "p_en": "In undulating periodization, volume and intensity change within the same week. For example, Monday is a strength day with low reps, Wednesday a hypertrophy day with moderate reps and Friday a lighter day with higher reps. This approach lets you train several qualities at once without dropping any, keeps training varied and is very useful for anyone who trains a muscle or lift two or three times a week."
+   },
+   {
+    "h_es": "Periodización por bloques y modelo ATR",
+    "h_en": "Block periodization and the ATR model",
+    "p_es": "Los modelos por bloques concentran el trabajo en pocas capacidades durante 2 a 4 semanas y las encadenan en un orden lógico. El más popular es el ATR: Acumulación (mucho volumen, base general), Transformación (trabajo más específico e intenso) y Realización (pico de rendimiento antes de una prueba). Se apoya en los efectos residuales: lo que entrenas en un bloque se mantiene un tiempo mientras trabajas el siguiente. Es especialmente útil en deportistas avanzados que necesitan grandes dosis de un estímulo concreto para seguir mejorando.",
+    "p_en": "Block models concentrate work on a few qualities for 2 to 4 weeks and chain them in a logical order. The most popular is ATR: Accumulation (high volume, general base), Transmutation (more specific and intense work) and Realization (performance peak before a test). It relies on residual effects: what you train in one block lingers for a while as you train the next. It is especially useful for advanced athletes who need large doses of a specific stimulus to keep improving."
+   },
+   {
+    "h_es": "Cuál elegir",
+    "h_en": "Which one to choose",
+    "p_es": "No existe una secuencia perfecta que funcione para todas las personas. Cuanto más principiante eres, más cualidades puedes entrenar a la vez con buenos resultados. Cuanto más avanzado, más necesitas concentrar el trabajo y separar objetivos, primero por días, luego por semanas y después por bloques enteros: lo que se conoce como saturar y separar. Lo sensato es elegir el modelo que encaja con tu nivel y tu calendario, aplicarlo, medir la respuesta y decidir el siguiente bloque según lo que haya funcionado.",
+    "p_en": "There is no perfect sequence that works for everyone. The more of a beginner you are, the more qualities you can train at once with good results. The more advanced you are, the more you need to concentrate work and separate goals, first by days, then by weeks and later by whole blocks, an idea known as saturate and separate. The sensible approach is to choose the model that fits your level and schedule, apply it, measure the response and decide the next block based on what worked."
+   }
+  ],
+  "claves_es": [
+   "Lineal: de más volumen a más intensidad; ideal para empezar.",
+   "Ondulante: varía volumen e intensidad dentro de la semana.",
+   "Por bloques: concentra pocas capacidades durante 2-4 semanas.",
+   "ATR = Acumulación, Transformación y Realización.",
+   "A más nivel, más necesidad de concentrar el estímulo.",
+   "Mide resultados al final de cada bloque y decide el siguiente con datos."
+  ],
+  "claves_en": [
+   "Linear: from more volume to more intensity; ideal for starting out.",
+   "Undulating: varies volume and intensity within the week.",
+   "Block: focuses on a few qualities for 2-4 weeks.",
+   "ATR = Accumulation, Transmutation and Realization.",
+   "The more advanced you are, the more you need to concentrate the stimulus.",
+   "Measure results at the end of each block and plan the next one with data."
+  ],
+  "tabla": {
+   "titulo_es": "Comparativa de modelos de periodización",
+   "titulo_en": "Periodization models compared",
+   "cols_es": [
+    "Modelo",
+    "Cómo funciona",
+    "Mejor para"
+   ],
+   "cols_en": [
+    "Model",
+    "How it works",
+    "Best for"
+   ],
+   "filas": [
+    [
+     "Lineal / Linear",
+     "Volumen baja y carga sube semana a semana / Volume drops and load rises week by week",
+     "Principiantes e intermedios / Beginners and intermediates"
+    ],
+    [
+     "Ondulante (DUP) / Undulating (DUP)",
+     "Días de fuerza, hipertrofia y ligeros en la misma semana / Strength, hypertrophy and light days in the same week",
+     "Quien entrena cada músculo 2-3 veces / People training each muscle 2-3 times"
+    ],
+    [
+     "Bloques (ATR) / Block (ATR)",
+     "Bloques concentrados de 2-4 semanas encadenados / Chained concentrated 2-4 week blocks",
+     "Avanzados y preparación de pruebas / Advanced lifters and test preparation"
+    ]
+   ]
+  },
+  "consejo_es": "Si llevas menos de un año entrenando, no compliques: una progresión lineal bien hecha te dará más resultados que el modelo más sofisticado.",
+  "consejo_en": "If you have been training for less than a year, keep it simple: a well-run linear progression will beat the most sophisticated model.",
+  "modulo": "6. Modelos de Planificación del Entrenamiento Deportivo"
+ },
+ {
+  "id": "mesociclos-y-semanas-de-descarga",
+  "seccion": "recuperacion",
+  "titulo_es": "Mesociclos y semanas de descarga",
+  "titulo_en": "Mesocycles and Deload Weeks",
+  "resumen_es": "Un mesociclo bien diseñado sube la exigencia de forma gradual durante varias semanas y termina con una descarga que elimina la fatiga. Así el cuerpo asimila el trabajo y vuelve a estar listo para progresar.",
+  "resumen_en": "A well-designed mesocycle gradually raises the demand over several weeks and ends with a deload that clears fatigue. This way the body absorbs the work and gets ready to progress again.",
+  "bloques": [
+   {
+    "h_es": "La lógica del mesociclo",
+    "h_en": "The logic of the mesocycle",
+    "p_es": "El entrenamiento produce dos efectos a la vez: mejora la forma física, que crece despacio y se pierde despacio, y genera fatiga, que sube rápido y también se va rápido. Durante un mesociclo se acumula estímulo y fatiga a propósito, aumentando poco a poco el volumen o la cercanía al fallo. Cuando la fatiga empieza a tapar las mejoras, se reduce la carga unos días. Al desaparecer la fatiga, la forma física que habías ganado sale a la luz y rindes más que al principio.",
+    "p_en": "Training produces two effects at once: it improves fitness, which builds slowly and fades slowly, and it creates fatigue, which rises fast and also disappears fast. During a mesocycle you deliberately accumulate stimulus and fatigue by gradually increasing volume or proximity to failure. When fatigue starts to mask your improvements, you reduce the load for a few days. Once fatigue clears, the fitness you gained shows up and you perform better than at the start."
+   },
+   {
+    "h_es": "Cómo se estructura",
+    "h_en": "How it is structured",
+    "p_es": "En el gimnasio un mesociclo típico dura de 4 a 6 semanas. La primera semana se trabaja cerca del volumen mínimo eficaz y lejos del fallo, alrededor de RIR 3 o 4. Cada semana se añade una o dos series por grupo muscular o se reduce el RIR, hasta llegar en la última semana de carga a un volumen alto y RIR 0 o 1. Después llega la descarga. Cuando cambias de rutina, ten en cuenta que los ejercicios nuevos generan más agujetas y fatiga las primeras semanas, así que conviene empezar con algo menos de volumen.",
+    "p_en": "In the gym a typical mesocycle lasts 4 to 6 weeks. In the first week you train near the minimum effective volume and far from failure, around RIR 3 or 4. Each week you add one or two sets per muscle group or lower the RIR, until the last loading week reaches high volume and RIR 0 or 1. Then the deload comes. When you change your routine, remember that new exercises cause more soreness and fatigue in the first weeks, so it is wise to start with somewhat less volume."
+   },
+   {
+    "h_es": "Qué es una descarga y cómo hacerla",
+    "h_en": "What a deload is and how to do it",
+    "p_es": "La descarga es una semana de entrenamiento más suave para disipar la fatiga acumulada sin perder lo ganado. Lo más habitual es reducir el volumen aproximadamente a la mitad, manteniendo ejercicios y una carga similar pero lejos del fallo, en torno a RIR 4 o 5. Otra opción es mantener series y bajar el peso. No se trata de dejar de entrenar, sino de seguir moviéndose con menos estrés. Muchas personas notan que vuelven con más ganas, mejores articulaciones y más fuerza.",
+    "p_en": "A deload is an easier training week to clear accumulated fatigue without losing what you gained. The most common approach is to cut volume roughly in half, keeping the same exercises and a similar load but far from failure, around RIR 4 or 5. Another option is to keep the sets and lower the weight. It is not about stopping training, but about continuing to move with less stress. Many people notice they come back more motivated, with happier joints and more strength."
+   },
+   {
+    "h_es": "Señales de que necesitas descargar antes",
+    "h_en": "Signs you need to deload sooner",
+    "p_es": "Además de programar la descarga, vigila las señales del cuerpo: el rendimiento baja dos sesiones seguidas con la misma carga, el esfuerzo percibido de la sesión es más alto de lo normal, duermes peor, tienes molestias articulares persistentes o te cuesta mucho motivarte. Un registro sencillo con el RPE de la sesión, cómo te recuperas al día siguiente y las incidencias de la semana ayuda a distinguir si es fatiga del entrenamiento o cansancio por causas externas, como dormir poco.",
+    "p_en": "Besides scheduling the deload, watch for your body's signals: performance drops two sessions in a row with the same load, session effort feels higher than usual, you sleep worse, you have persistent joint aches or you struggle to get motivated. A simple log with session RPE, how you recover the next day and any issues during the week helps you tell whether it is training fatigue or tiredness from outside causes, such as poor sleep."
+   }
+  ],
+  "claves_es": [
+   "Mesociclo típico: 3-5 semanas de carga + 1 de descarga.",
+   "Empieza lejos del fallo y con volumen moderado.",
+   "Añade 1-2 series por músculo o baja el RIR cada semana.",
+   "Descarga: mitad de volumen y RIR 4-5.",
+   "Descargar no es parar: es entrenar con menos estrés.",
+   "Si el rendimiento cae dos sesiones seguidas, adelanta la descarga."
+  ],
+  "claves_en": [
+   "Typical mesocycle: 3-5 loading weeks + 1 deload week.",
+   "Start far from failure and with moderate volume.",
+   "Add 1-2 sets per muscle or lower the RIR each week.",
+   "Deload: half the volume and RIR 4-5.",
+   "Deloading is not stopping: it is training with less stress.",
+   "If performance drops two sessions in a row, deload earlier."
+  ],
+  "tabla": {
+   "titulo_es": "Ejemplo de mesociclo de hipertrofia de 5 semanas (series por músculo)",
+   "titulo_en": "Sample 5-week hypertrophy mesocycle (sets per muscle)",
+   "cols_es": [
+    "Semana",
+    "Series semanales",
+    "RIR objetivo",
+    "Nota"
+   ],
+   "cols_en": [
+    "Week",
+    "Weekly sets",
+    "Target RIR",
+    "Note"
+   ],
+   "filas": [
+    [
+     "1",
+     "10",
+     "3-4",
+     "Adaptación / Adaptation"
+    ],
+    [
+     "2",
+     "12",
+     "2-3",
+     "Subir volumen / Increase volume"
+    ],
+    [
+     "3",
+     "14",
+     "2",
+     "Carga progresiva / Progressive loading"
+    ],
+    [
+     "4",
+     "16",
+     "0-1",
+     "Semana más dura / Hardest week"
+    ],
+    [
+     "5",
+     "8",
+     "4-5",
+     "Descarga / Deload"
+    ]
+   ]
+  },
+  "consejo_es": "Programa la descarga en el calendario desde el principio. Si esperas a sentirte destrozado, ya habrás perdido varias sesiones de calidad.",
+  "consejo_en": "Put the deload on the calendar from day one. If you wait until you feel wrecked, you will already have lost several quality sessions.",
+  "modulo": "7. Periodización del Entrenamiento Orientado a la Hipertrofia Muscular"
+ },
+ {
+  "id": "volumen-para-hipertrofia-mev-mav-mrv",
+  "seccion": "entrenamiento",
+  "titulo_es": "Cuántas series hacer para ganar músculo: MEV, MAV y MRV",
+  "titulo_en": "How Many Sets to Build Muscle: MEV, MAV and MRV",
+  "resumen_es": "El volumen es la variable que más influye en la hipertrofia, pero cada persona tiene un rango propio entre lo mínimo que funciona y lo máximo que puede recuperar. Conocer ese rango es la clave de una buena rutina.",
+  "resumen_en": "Volume is the variable with the biggest impact on hypertrophy, but each person has their own range between the minimum that works and the maximum they can recover from. Knowing that range is the key to a good routine.",
+  "bloques": [
+   {
+    "h_es": "Los cuatro puntos de referencia",
+    "h_en": "The four landmarks",
+    "p_es": "El volumen de mantenimiento (MV) es lo mínimo para no perder músculo. El volumen mínimo efectivo (MEV) es lo mínimo con lo que sigues progresando. El volumen adaptativo máximo (MAV) es la zona dulce donde mejor relación hay entre esfuerzo y resultados. Y el volumen máximo recuperable (MRV) es lo máximo que puedes hacer y aún recuperarte; por encima, las ganancias se frenan o incluso retroceden. Un buen mesociclo empieza cerca del MEV y se va acercando al MRV, tocándolo solo al final.",
+    "p_en": "Maintenance volume (MV) is the minimum to avoid losing muscle. Minimum effective volume (MEV) is the least you can do and still progress. Maximum adaptive volume (MAV) is the sweet spot with the best ratio of effort to results. And maximum recoverable volume (MRV) is the most you can do and still recover; above it, gains stall or even reverse. A good mesocycle starts near MEV and moves toward MRV, only touching it at the end."
+   },
+   {
+    "h_es": "Qué hace que tu MRV sea mayor o menor",
+    "h_en": "What makes your MRV higher or lower",
+    "p_es": "El MRV es muy individual. Lo reducen la genética de recuperación, tener más fibras rápidas, extremidades largas, mucha fuerza o mucha masa muscular, los ejercicios con gran componente excéntrico como el peso muerto, ir con frecuencia al fallo, dormir poco, comer por debajo de tus necesidades, un trabajo físico exigente y el estrés. Lo aumentan la experiencia y la capacidad de trabajo acumulada, una buena dieta y descanso, y los ejercicios en máquina. Por eso copiar la rutina de un culturista profesional rara vez funciona.",
+    "p_en": "MRV is very individual. It is lowered by recovery genetics, having more fast-twitch fibers, long limbs, high strength or high muscle mass, exercises with a big eccentric component such as deadlifts, frequently training to failure, poor sleep, eating below your needs, a physically demanding job and stress. It is raised by experience and accumulated work capacity, good diet and rest, and machine-based exercises. That is why copying a pro bodybuilder's routine rarely works."
+   },
+   {
+    "h_es": "Volumen por sesión y volumen indirecto",
+    "h_en": "Volume per session and indirect volume",
+    "p_es": "Hacer muchas series de un músculo en un solo día tiene un límite: a partir de unas 8 a 10 series efectivas por grupo muscular en una sesión, la calidad cae y el resto aporta poco. Si necesitas más volumen, repártelo en más días. Además, los ejercicios compuestos trabajan varios músculos: una sentadilla suma para cuádriceps y glúteos, y un press de banca también estimula tríceps y hombro anterior. Una regla práctica es cubrir cerca de la mitad del volumen de un músculo con ejercicios directos y la otra mitad con ejercicios compuestos.",
+    "p_en": "Doing many sets for one muscle in a single day has a limit: beyond about 8 to 10 hard sets per muscle group in one session, quality drops and the rest adds little. If you need more volume, spread it over more days. Also, compound exercises train several muscles: a squat counts for quads and glutes, and a bench press also stimulates triceps and front delts. A practical rule is to cover about half of a muscle's volume with direct exercises and the other half with compound lifts."
+   },
+   {
+    "h_es": "Cómo encontrar tu volumen",
+    "h_en": "How to find your volume",
+    "p_es": "Empieza con un volumen moderado, por ejemplo 10 series semanales por grupo muscular, y súbelo de forma progresiva cada semana. Al final de cada sesión anota el esfuerzo percibido, al día siguiente cómo te has recuperado y al final de la semana las incidencias. Cuando el rendimiento deja de subir, el esfuerzo se dispara o no llegas recuperado a la siguiente sesión, te estás acercando al MRV. Ese dato te sirve para planificar los siguientes mesociclos con mucha más precisión.",
+    "p_en": "Start with a moderate volume, for example 10 weekly sets per muscle group, and increase it progressively each week. At the end of every session log the perceived effort, the next day how well you recovered and at the end of the week any issues. When performance stops rising, effort spikes or you are not recovered for the next session, you are approaching your MRV. That information lets you plan your next mesocycles much more precisely."
+   }
+  ],
+  "claves_es": [
+   "La mayoría progresa con 10-20 series semanales por grupo muscular.",
+   "Empieza el bloque cerca del MEV y termina cerca del MRV.",
+   "No pases de 8-10 series efectivas por músculo y sesión.",
+   "Los compuestos cuentan como volumen indirecto para varios músculos.",
+   "Dormir y comer bien sube tu volumen recuperable.",
+   "Para priorizar un músculo, deja el resto en volumen de mantenimiento."
+  ],
+  "claves_en": [
+   "Most people progress with 10-20 weekly sets per muscle group.",
+   "Start the block near MEV and finish near MRV.",
+   "Do not exceed 8-10 hard sets per muscle per session.",
+   "Compound lifts count as indirect volume for several muscles.",
+   "Good sleep and nutrition raise your recoverable volume.",
+   "To prioritize one muscle, keep the rest at maintenance volume."
+  ],
+  "tabla": {
+   "titulo_es": "Rangos orientativos de series semanales por grupo muscular",
+   "titulo_en": "Approximate weekly set ranges per muscle group",
+   "cols_es": [
+    "Grupo muscular",
+    "Mantenimiento",
+    "MEV",
+    "MAV",
+    "MRV"
+   ],
+   "cols_en": [
+    "Muscle group",
+    "Maintenance",
+    "MEV",
+    "MAV",
+    "MRV"
+   ],
+   "filas": [
+    [
+     "Pecho / Chest",
+     "4-6",
+     "8",
+     "12-20",
+     "22+"
+    ],
+    [
+     "Espalda / Back",
+     "6-8",
+     "10",
+     "14-22",
+     "25+"
+    ],
+    [
+     "Hombro lateral y posterior / Side and rear delts",
+     "0-6",
+     "8",
+     "16-22",
+     "26+"
+    ],
+    [
+     "Bíceps / Biceps",
+     "4-6",
+     "8",
+     "14-20",
+     "26+"
+    ],
+    [
+     "Tríceps / Triceps",
+     "4-6",
+     "6",
+     "10-14",
+     "18+"
+    ],
+    [
+     "Cuádriceps / Quads",
+     "6",
+     "8",
+     "12-18",
+     "20+"
+    ],
+    [
+     "Isquiotibiales / Hamstrings",
+     "3-4",
+     "6",
+     "10-16",
+     "20+"
+    ],
+    [
+     "Glúteo / Glutes",
+     "0-4",
+     "4",
+     "8-12",
+     "16+"
+    ],
+    [
+     "Gemelos / Calves",
+     "6",
+     "8",
+     "12-16",
+     "20+"
+    ]
+   ]
+  },
+  "consejo_es": "Estos valores son promedios orientativos. Tu trabajo es encontrar tus propios números observando cómo rindes y te recuperas.",
+  "consejo_en": "These values are rough averages. Your job is to find your own numbers by watching how you perform and recover.",
+  "modulo": "7. Periodización del Entrenamiento Orientado a la Hipertrofia Muscular"
+ },
+ {
+  "id": "frecuencia-de-entrenamiento-por-musculo",
+  "seccion": "entrenamiento",
+  "titulo_es": "Frecuencia: cuántas veces por semana entrenar cada músculo",
+  "titulo_en": "Frequency: How Many Times per Week to Train Each Muscle",
+  "resumen_es": "La ciencia apunta a que entrenar cada músculo unas dos veces por semana es una base sólida para la mayoría. Más allá de eso, la frecuencia sirve sobre todo para repartir mejor el volumen.",
+  "resumen_en": "Research suggests that training each muscle about twice a week is a solid base for most people. Beyond that, frequency is mainly a tool to distribute volume better.",
+  "bloques": [
+   {
+    "h_es": "Lo que dice la síntesis de proteínas",
+    "h_en": "What protein synthesis tells us",
+    "p_es": "Tras una sesión de fuerza, la síntesis de proteína muscular sube con rapidez, alcanza su pico en las primeras horas y se mantiene elevada, en menor medida, durante unas 48 a 72 horas. En personas entrenadas el pico es más pequeño, pero el tiempo de respuesta es parecido al de los principiantes. Esto sugiere que volver a estimular un músculo cada dos o tres días es coherente para seguir construyendo tejido nuevo, en lugar de esperar una semana entera.",
+    "p_en": "After a strength session, muscle protein synthesis rises quickly, peaks within the first hours and stays elevated, to a lesser degree, for about 48 to 72 hours. In trained people the peak is smaller, but the time course is similar to beginners. This suggests that stimulating a muscle again every two or three days makes sense to keep building new tissue, instead of waiting a whole week."
+   },
+   {
+    "h_es": "Daño muscular y recuperación de la fuerza",
+    "h_en": "Muscle damage and strength recovery",
+    "p_es": "Después de un volumen moderado o alto, recuperar por completo el daño muscular y la capacidad de producir fuerza lleva entre 3 y 5 días. Las sesiones con poco volumen se recuperan en 2 o 3 días, y las muy voluminosas pueden necesitar 4. Por eso, trabajar cada músculo dos veces por semana encaja bien con la mayoría de personas. Hay que recordar que, a medida que te adaptas a una rutina, el daño muscular disminuye y la recuperación se acelera.",
+    "p_en": "After moderate or high volume, fully recovering from muscle damage and regaining force production takes 3 to 5 days. Low-volume sessions recover in 2 or 3 days, while very high-volume ones may need 4. That is why training each muscle twice a week suits most people. Keep in mind that as you adapt to a routine, muscle damage decreases and recovery speeds up."
+   },
+   {
+    "h_es": "Frecuencia como herramienta para el volumen",
+    "h_en": "Frequency as a tool for volume",
+    "p_es": "Los estudios no muestran grandes diferencias entre entrenar un músculo una vez o varias veces por semana si el volumen total es el mismo. Pero cuando el volumen es alto, la frecuencia marca la diferencia: hacer 20 series de hombro en un solo día haría que las últimas fueran de muy mala calidad. Repartirlas en dos o tres sesiones permite que cada serie se haga fresco. Al subir la frecuencia, cuida el solapamiento: pecho, hombro y tríceps trabajan juntos en todos los empujes.",
+    "p_en": "Studies show no big differences between training a muscle once or several times a week when total volume is equal. But when volume is high, frequency makes the difference: doing 20 shoulder sets in a single day would make the last ones very poor quality. Splitting them over two or three sessions lets each set be done fresh. When you increase frequency, watch the overlap: chest, shoulders and triceps all work together in every pressing movement."
+   },
+   {
+    "h_es": "Ejemplos de distribuciones",
+    "h_en": "Sample splits",
+    "p_es": "Con 3 días a la semana, un cuerpo completo permite entrenar cada músculo tres veces con pocas series por sesión. Con 4 días, una rutina torso-pierna da frecuencia 2. Con 6 días, un empuje-tirón-pierna repetido dos veces también da frecuencia 2 con sesiones más cortas por músculo. La rutina clásica de un músculo por día puede funcionar, pero obliga a concentrar mucho volumen en una sola sesión. Elige la distribución que puedas cumplir de forma constante: la adherencia pesa más que el detalle.",
+    "p_en": "With 3 days a week, a full-body routine trains each muscle three times with few sets per session. With 4 days, an upper-lower split gives frequency 2. With 6 days, a push-pull-legs routine repeated twice also gives frequency 2 with shorter workouts per muscle. The classic one-muscle-per-day split can work, but it forces you to pack a lot of volume into a single session. Choose the split you can follow consistently: adherence matters more than the details."
+   }
+  ],
+  "claves_es": [
+   "Frecuencia 2 por músculo es una base sólida para casi todos.",
+   "La síntesis de proteínas se mantiene elevada unas 48-72 horas.",
+   "Recuperar fuerza tras volumen alto lleva 3-5 días.",
+   "Si el volumen es alto, repártelo en más sesiones.",
+   "Cuida el solapamiento entre músculos de empuje o de tirón.",
+   "Elige la distribución que puedas cumplir siempre."
+  ],
+  "claves_en": [
+   "Frequency 2 per muscle is a solid base for almost everyone.",
+   "Protein synthesis stays elevated for about 48-72 hours.",
+   "Recovering strength after high volume takes 3-5 days.",
+   "If volume is high, spread it over more sessions.",
+   "Watch the overlap between pushing or pulling muscles.",
+   "Choose the split you can always stick to."
+  ],
+  "tabla": {
+   "titulo_es": "Distribuciones según días disponibles",
+   "titulo_en": "Splits by available days",
+   "cols_es": [
+    "Días/semana",
+    "Distribución",
+    "Frecuencia por músculo"
+   ],
+   "cols_en": [
+    "Days/week",
+    "Split",
+    "Frequency per muscle"
+   ],
+   "filas": [
+    [
+     "2-3",
+     "Cuerpo completo / Full body",
+     "2-3"
+    ],
+    [
+     "4",
+     "Torso / Pierna x2 / Upper / Lower x2",
+     "2"
+    ],
+    [
+     "5",
+     "Torso / Pierna + Empuje / Tirón / Pierna / Upper / Lower + Push / Pull / Legs",
+     "1,5-2 / 1.5-2"
+    ],
+    [
+     "6",
+     "Empuje / Tirón / Pierna x2 / Push / Pull / Legs x2",
+     "2"
+    ]
+   ]
+  },
+  "consejo_es": "Si un músculo va rezagado, no le añadas un día entero: suma 2-4 series directas en otra sesión de la semana y comprueba cómo responde.",
+  "consejo_en": "If a muscle is lagging, do not add a whole day for it: add 2-4 direct sets in another session of the week and see how it responds.",
+  "modulo": "7. Periodización del Entrenamiento Orientado a la Hipertrofia Muscular"
+ },
+ {
+  "id": "repeticiones-descansos-y-orden-de-ejercicios",
+  "seccion": "entrenamiento",
+  "titulo_es": "Repeticiones, descansos y orden de los ejercicios para hipertrofia",
+  "titulo_en": "Reps, Rest Periods and Exercise Order for Hypertrophy",
+  "resumen_es": "Para ganar músculo importa menos el número exacto de repeticiones que lo cerca del fallo termines cada serie. Los descansos suficientes y un orden lógico de ejercicios hacen que cada serie rinda al máximo.",
+  "resumen_en": "For muscle growth, the exact number of reps matters less than how close to failure you finish each set. Adequate rest and a logical exercise order make every set count.",
+  "bloques": [
+   {
+    "h_es": "El rango de repeticiones",
+    "h_en": "The rep range",
+    "p_es": "Se puede ganar músculo con cargas altas y bajas siempre que la serie llegue cerca del fallo, porque las últimas repeticiones son las que más estímulo aportan. En la práctica, la mayoría del trabajo funciona bien entre 6 y 12 repeticiones, con algo de trabajo de 12 a 20 en ejercicios de aislamiento y una parte de 1 a 5 para ganar fuerza. Una propuesta útil es dedicar un 60-70 % del volumen al rango de hipertrofia y un 30-40 % al de fuerza: ser más fuerte te permite mover más carga y acumular más estímulo.",
+    "p_en": "You can build muscle with both heavy and light loads as long as the set ends close to failure, because the last reps provide the most stimulus. In practice, most work fits well between 6 and 12 reps, with some 12 to 20 rep work on isolation exercises and a portion of 1 to 5 reps to build strength. A useful approach is to devote 60-70 percent of volume to the hypertrophy range and 30-40 percent to the strength range: being stronger lets you move more load and accumulate more stimulus."
+   },
+   {
+    "h_es": "Cuánto descansar entre series",
+    "h_en": "How long to rest between sets",
+    "p_es": "Los descansos muy cortos, de menos de 60 segundos, reducen el rendimiento en las series siguientes de los ejercicios grandes, y con ello el estímulo. En ejercicios multiarticulares como sentadilla, press o remo, descansar de 2 a 3 minutos, o incluso más en series pesadas, permite repetir la calidad. En ejercicios de aislamiento la fatiga general es menor, así que basta con 60 a 90 segundos. Técnicas como las series descendentes funcionan bien en aislamiento, pero no tanto en compuestos.",
+    "p_en": "Very short rests, under 60 seconds, lower performance in the following sets of big exercises, and with it the stimulus. On multi-joint exercises such as squats, presses or rows, resting 2 to 3 minutes, or even longer on heavy sets, lets you repeat quality. On isolation exercises overall fatigue is lower, so 60 to 90 seconds is enough. Techniques such as drop sets work well on isolation movements, but not so much on compound ones."
+   },
+   {
+    "h_es": "El orden de los ejercicios",
+    "h_en": "Exercise order",
+    "p_es": "Primero va lo que más te interesa mejorar. Después, por norma general, los ejercicios multiarticulares antes que los de aislamiento: los compuestos generan más fatiga general y los de aislamiento más fatiga local, así que si cansas primero el cuádriceps con extensiones rendirás peor en la sentadilla. Hay excepciones útiles: en el press de banca el tríceps no llega a trabajar al máximo, así que una extensión de tríceps previa puede aumentar su estímulo. También ayuda activar suavemente un músculo antes del ejercicio principal.",
+    "p_en": "What you most want to improve goes first. After that, as a general rule, multi-joint exercises come before isolation ones: compound lifts create more overall fatigue and isolation moves more local fatigue, so if you pre-tire your quads with leg extensions you will perform worse on squats. There are useful exceptions: in the bench press the triceps are not fully worked, so a triceps extension beforehand can increase their stimulus. Lightly activating a muscle before the main lift also helps."
+   },
+   {
+    "h_es": "Recorrido completo",
+    "h_en": "Full range of motion",
+    "p_es": "Los estudios que comparan repeticiones parciales con recorridos completos muestran mayor hipertrofia con el rango completo. Además, cambiar la profundidad modifica qué músculos trabajan más: en la parte baja de la sentadilla el glúteo tiene más protagonismo que en la parte alta. Esto no significa que todos deban hacer el mismo recorrido, porque cada persona tiene una estructura ósea y una movilidad distintas. La regla es usar el máximo rango activo que puedas controlar con buena técnica.",
+    "p_en": "Studies comparing partial reps with full range of motion show greater hypertrophy with full range. Also, changing depth changes which muscles work most: in the bottom of a squat the glutes play a bigger role than at the top. This does not mean everyone should use the same range, because each person has different bone structure and mobility. The rule is to use the largest active range you can control with good technique."
+   }
+  ],
+  "claves_es": [
+   "La cercanía al fallo importa más que el número exacto de repeticiones.",
+   "Grueso del trabajo: 6-12 repeticiones; aislamiento hasta 20.",
+   "Reserva un 30-40 % del volumen para rangos de fuerza (1-5).",
+   "Descansa 2-3 minutos en compuestos y 60-90 segundos en aislamiento.",
+   "Compuestos antes que aislamiento, salvo objetivos concretos.",
+   "Usa el máximo recorrido que controles con buena técnica."
+  ],
+  "claves_en": [
+   "Proximity to failure matters more than the exact rep count.",
+   "Bulk of the work: 6-12 reps; isolation up to 20.",
+   "Keep 30-40 percent of volume in strength ranges (1-5).",
+   "Rest 2-3 minutes on compounds and 60-90 seconds on isolation.",
+   "Compounds before isolation, except for specific goals.",
+   "Use the largest range you can control with good form."
+  ],
+  "tabla": {
+   "titulo_es": "Guía rápida de repeticiones y descansos",
+   "titulo_en": "Quick guide to reps and rest",
+   "cols_es": [
+    "Tipo de ejercicio",
+    "Repeticiones",
+    "RIR",
+    "Descanso"
+   ],
+   "cols_en": [
+    "Exercise type",
+    "Reps",
+    "RIR",
+    "Rest"
+   ],
+   "filas": [
+    [
+     "Compuesto pesado / Heavy compound",
+     "3-6",
+     "2-3",
+     "3-5 min"
+    ],
+    [
+     "Compuesto de hipertrofia / Hypertrophy compound",
+     "6-12",
+     "1-3",
+     "2-3 min"
+    ],
+    [
+     "Aislamiento / Isolation",
+     "10-20",
+     "0-2",
+     "60-90 s"
+    ],
+    [
+     "Técnicas avanzadas / Advanced techniques",
+     "Variable",
+     "0",
+     "5-30 s entre bloques / between mini-sets"
+    ]
+   ]
+  },
+  "consejo_es": "Usa un cronómetro para los descansos. Casi todo el mundo descansa menos de lo que cree en los ejercicios básicos y más en los de aislamiento.",
+  "consejo_en": "Use a timer for rest periods. Almost everyone rests less than they think on big lifts and more than they think on isolation work.",
+  "modulo": "7. Periodización del Entrenamiento Orientado a la Hipertrofia Muscular"
+ },
+ {
+  "id": "sobrecarga-progresiva-y-doble-progresion",
+  "seccion": "entrenamiento",
+  "titulo_es": "Sobrecarga progresiva y doble progresión",
+  "titulo_en": "Progressive Overload and Double Progression",
+  "resumen_es": "Para seguir mejorando, el estímulo tiene que crecer al mismo ritmo que tu capacidad. Hay varias formas de hacerlo y conviene elegir la adecuada para cada tipo de ejercicio.",
+  "resumen_en": "To keep improving, the stimulus must grow at the same pace as your capacity. There are several ways to do it, and you should pick the right one for each type of exercise.",
+  "bloques": [
+   {
+    "h_es": "Qué variables progresar",
+    "h_en": "Which variables to progress",
+    "p_es": "En teoría puedes progresar cualquier variable, pero para ganar músculo las más útiles son la intensidad, el volumen y la frecuencia ligada al volumen. Subir la densidad, es decir, recortar descansos, suele aumentar la fatiga y reducir la fuerza que produces en cada serie, así que no es la mejor vía para la hipertrofia. La intensidad puede progresarse añadiendo kilos o acercándote más al fallo, y el volumen añadiendo series a lo largo del mesociclo.",
+    "p_en": "In theory you can progress any variable, but for muscle growth the most useful ones are intensity, volume and frequency linked to volume. Increasing density, meaning cutting rest, tends to raise fatigue and reduce the force you produce in each set, so it is not the best route for hypertrophy. Intensity can be progressed by adding weight or getting closer to failure, and volume by adding sets across the mesocycle."
+   },
+   {
+    "h_es": "Progresión de carga en ejercicios compuestos",
+    "h_en": "Load progression on compound lifts",
+    "p_es": "En ejercicios como sentadilla, peso muerto o press de banca puedes subir kilos con relativa facilidad. Un método sencillo es elegir un peso con el que hagas 3 series de 8 repeticiones sin llegar al fallo, y en las semanas siguientes ir subiendo un poco el peso mientras bajas una o dos repeticiones. Otra opción es mantener el peso y sumar repeticiones hasta un objetivo antes de subir. En compuestos es realista ganar unos pocos kilos por mesociclo durante bastante tiempo.",
+    "p_en": "On lifts such as squats, deadlifts or bench press you can add weight fairly easily. A simple method is to choose a weight you can lift for 3 sets of 8 reps without reaching failure, and in the following weeks raise the weight a little while dropping one or two reps. Another option is to keep the weight and add reps up to a target before increasing it. On compound lifts it is realistic to add a few kilos per mesocycle for quite a long time."
+   },
+   {
+    "h_es": "Doble progresión para aislamiento",
+    "h_en": "Double progression for isolation work",
+    "p_es": "En ejercicios como el curl de bíceps o las elevaciones laterales no puedes subir kilos cada semana: en un año no pasarás de 30 a 90 kg de curl. Aquí funciona la doble progresión. Eliges un rango, por ejemplo 12 a 15 repeticiones, y un peso con el que hagas 3 series de 12. Cada sesión intentas sumar repeticiones hasta lograr 3 series de 15. Entonces subes el peso al mínimo incremento disponible, vuelves a 3 series de 12 y repites el proceso.",
+    "p_en": "On exercises like biceps curls or lateral raises you cannot add weight every week: in one year you will not go from 30 to 90 kg on curls. This is where double progression works. You choose a range, for example 12 to 15 reps, and a weight you can lift for 3 sets of 12. Each session you try to add reps until you reach 3 sets of 15. Then you raise the weight by the smallest available increment, go back to 3 sets of 12 and repeat the process."
+   },
+   {
+    "h_es": "Progresar el volumen con cabeza",
+    "h_en": "Progressing volume wisely",
+    "p_es": "Dentro de un mesociclo el volumen puede subir desde el mínimo eficaz hasta cerca del máximo recuperable. Tres normas ayudan: no superes unas 8 a 10 series por músculo y sesión, y si necesitas más, sube la frecuencia; si a la vez reduces el RIR y subes el volumen, el bloque será más corto porque llegarás antes al límite; y en personas avanzadas, la distancia entre lo mínimo y lo máximo se estrecha, así que conviene priorizar unos pocos músculos por bloque y mantener el resto.",
+    "p_en": "Within a mesocycle, volume can rise from the minimum effective level to near the maximum recoverable level. Three rules help: do not exceed about 8 to 10 sets per muscle per session, and if you need more, increase frequency; if you lower RIR and raise volume at the same time, the block will be shorter because you will hit the limit sooner; and in advanced lifters the gap between minimum and maximum narrows, so it is best to prioritize a few muscles per block and maintain the rest."
+   }
+  ],
+  "claves_es": [
+   "Progresa sobre todo intensidad y volumen, no densidad.",
+   "En compuestos, sube kilos poco a poco.",
+   "En aislamiento, usa doble progresión: primero repeticiones, luego peso.",
+   "Sube el peso solo cuando completes todas las series en el tope del rango.",
+   "Máximo 8-10 series por músculo y sesión.",
+   "Si eres avanzado, prioriza pocos músculos por bloque."
+  ],
+  "claves_en": [
+   "Progress mainly intensity and volume, not density.",
+   "On compound lifts, add weight gradually.",
+   "On isolation work, use double progression: reps first, then weight.",
+   "Raise the weight only when you hit the top of the range on every set.",
+   "Maximum 8-10 sets per muscle per session.",
+   "If you are advanced, prioritize a few muscles per block."
+  ],
+  "tabla": {
+   "titulo_es": "Ejemplo de doble progresión en curl (rango 12-15)",
+   "titulo_en": "Double progression example on curls (12-15 range)",
+   "cols_es": [
+    "Semana",
+    "Peso",
+    "Serie 1",
+    "Serie 2",
+    "Serie 3"
+   ],
+   "cols_en": [
+    "Week",
+    "Weight",
+    "Set 1",
+    "Set 2",
+    "Set 3"
+   ],
+   "filas": [
+    [
+     "1",
+     "12 kg",
+     "12",
+     "12",
+     "12"
+    ],
+    [
+     "2",
+     "12 kg",
+     "14",
+     "13",
+     "12"
+    ],
+    [
+     "3",
+     "12 kg",
+     "15",
+     "14",
+     "14"
+    ],
+    [
+     "4",
+     "12 kg",
+     "15",
+     "15",
+     "15"
+    ],
+    [
+     "5",
+     "14 kg",
+     "12",
+     "12",
+     "12"
+    ]
+   ]
+  },
+  "consejo_es": "Si no tienes discos pequeños, progresa añadiendo una repetición o un segundo de bajada controlada. Pequeños avances sostenidos ganan a grandes saltos.",
+  "consejo_en": "If you lack small plates, progress by adding one rep or one second of controlled lowering. Small steady gains beat big jumps.",
+  "modulo": "7. Periodización del Entrenamiento Orientado a la Hipertrofia Muscular"
+ },
+ {
+  "id": "mecanismos-de-la-hipertrofia",
+  "seccion": "entrenamiento",
+  "titulo_es": "Por qué crece el músculo: tensión mecánica, estrés metabólico y daño",
+  "titulo_en": "Why Muscle Grows: Mechanical Tension, Metabolic Stress and Damage",
+  "resumen_es": "La hipertrofia es el aumento de tamaño de las fibras musculares gracias a una mayor síntesis de proteínas. Se activa principalmente con tensión mecánica, apoyada por el estrés metabólico y, en menor medida, por el daño muscular.",
+  "resumen_en": "Hypertrophy is the increase in muscle fiber size driven by greater protein synthesis. It is triggered mainly by mechanical tension, supported by metabolic stress and, to a lesser extent, by muscle damage.",
+  "bloques": [
+   {
+    "h_es": "Qué es la hipertrofia",
+    "h_en": "What hypertrophy is",
+    "p_es": "Hipertrofiar es hacer más grande cada fibra muscular, sobre todo añadiendo más proteínas contráctiles. Puede ocurrir en grosor, con sarcómeros en paralelo, o en longitud, con sarcómeros en serie; el trabajo concéntrico favorece lo primero y el excéntrico con el músculo estirado favorece lo segundo. La hiperplasia, o aumento del número de fibras, solo se ha demostrado en animales. Más músculo no es solo estética: mejora el rendimiento, protege frente a la diabetes y es clave para envejecer con calidad de vida.",
+    "p_en": "Hypertrophy means making each muscle fiber bigger, mainly by adding more contractile proteins. It can happen in thickness, with sarcomeres in parallel, or in length, with sarcomeres in series; concentric work favors the former and eccentric work with the muscle stretched favors the latter. Hyperplasia, an increase in the number of fibers, has only been shown in animals. More muscle is not just about looks: it improves performance, protects against diabetes and is key to aging with good quality of life."
+   },
+   {
+    "h_es": "Tensión mecánica: el motor principal",
+    "h_en": "Mechanical tension: the main driver",
+    "p_es": "La tensión mecánica es la fuerza que soportan las fibras al contraerse contra una resistencia. Es el estímulo más importante para crecer. Para lograrla necesitas reclutar el máximo de unidades motoras, algo que ocurre con cargas pesadas o con cargas moderadas llevadas cerca del fallo, cuando el cuerpo se ve obligado a activar las fibras más grandes. Por eso las últimas repeticiones de una serie exigente son las más valiosas. También ayuda usar ejercicios estables, donde puedas aplicar mucha fuerza al músculo objetivo.",
+    "p_en": "Mechanical tension is the force the fibers withstand when contracting against resistance. It is the most important growth stimulus. To achieve it you need to recruit as many motor units as possible, which happens with heavy loads or with moderate loads taken close to failure, when the body is forced to activate its largest fibers. That is why the last reps of a hard set are the most valuable. Stable exercises, where you can apply a lot of force to the target muscle, also help."
+   },
+   {
+    "h_es": "Estrés metabólico y daño muscular",
+    "h_en": "Metabolic stress and muscle damage",
+    "p_es": "El estrés metabólico es la acumulación de metabolitos que produce la sensación de quemazón y congestión en series largas o con poco descanso. Contribuye al crecimiento, sobre todo porque obliga a reclutar más fibras a medida que llega la fatiga. El daño muscular, ligado a las agujetas, aparece con estímulos nuevos o con mucho trabajo excéntrico. Un poco es normal, pero buscarlo no es buena idea: gran parte de la síntesis de proteínas se dedica entonces a reparar en lugar de a construir músculo nuevo.",
+    "p_en": "Metabolic stress is the buildup of metabolites that causes the burning and pump feeling in long sets or with short rest. It contributes to growth, mainly because it forces more fibers to be recruited as fatigue sets in. Muscle damage, linked to soreness, appears with new stimuli or lots of eccentric work. A little is normal, but chasing it is not a good idea: much of the protein synthesis then goes toward repair instead of building new muscle."
+   },
+   {
+    "h_es": "Qué significa en la práctica",
+    "h_en": "What it means in practice",
+    "p_es": "Prioriza ejercicios en los que puedas cargar con seguridad y llevar las series cerca del fallo con buena técnica. Usa recorridos completos, controla la bajada y mantén la tensión en el músculo que quieres trabajar. Las técnicas de estrés metabólico, como series largas o descendentes, son un buen complemento al final de la sesión, no la base. Y no midas la calidad del entrenamiento por las agujetas: si progresas en carga o repeticiones a lo largo de las semanas, el músculo está recibiendo estímulo.",
+    "p_en": "Prioritize exercises you can load safely and take close to failure with good technique. Use full range of motion, control the lowering phase and keep tension on the muscle you want to train. Metabolic stress techniques, such as long sets or drop sets, are a good add-on at the end of a session, not the foundation. And do not judge training quality by soreness: if you progress in load or reps over the weeks, the muscle is getting the stimulus."
+   }
+  ],
+  "claves_es": [
+   "La tensión mecánica es el estímulo principal para crecer.",
+   "Las repeticiones cercanas al fallo reclutan las fibras más grandes.",
+   "La congestión ayuda, pero es un complemento.",
+   "Las agujetas no indican que el entrenamiento haya sido mejor.",
+   "Recorrido completo y bajada controlada.",
+   "Si progresas en kilos o repeticiones, estás estimulando el músculo."
+  ],
+  "claves_en": [
+   "Mechanical tension is the main growth stimulus.",
+   "Reps close to failure recruit the largest fibers.",
+   "The pump helps, but it is a complement.",
+   "Soreness does not mean the workout was better.",
+   "Full range of motion and controlled lowering.",
+   "If you progress in weight or reps, you are stimulating the muscle."
+  ],
+  "tabla": null,
+  "consejo_es": "Cuando cambies de ejercicio, espera agujetas la primera semana y no subas el volumen hasta que desaparezcan.",
+  "consejo_en": "When you switch exercises, expect soreness the first week and do not raise volume until it fades.",
+  "modulo": "7. Periodización del Entrenamiento Orientado a la Hipertrofia Muscular"
+ },
+ {
+  "id": "tecnicas-avanzadas-de-musculacion",
+  "seccion": "entrenamiento",
+  "titulo_es": "Técnicas avanzadas: series descendentes, rest-pause, superseries, clusters y pirámides",
+  "titulo_en": "Advanced Techniques: Drop Sets, Rest-Pause, Supersets, Clusters and Pyramids",
+  "resumen_es": "Las técnicas avanzadas permiten acumular más repeticiones efectivas o ahorrar tiempo, pero generan mucha fatiga. Úsalas en momentos concretos del plan y casi siempre en ejercicios de aislamiento.",
+  "resumen_en": "Advanced techniques let you accumulate more effective reps or save time, but they generate a lot of fatigue. Use them at specific points in the plan and almost always on isolation exercises.",
+  "bloques": [
+   {
+    "h_es": "Series descendentes (drop sets)",
+    "h_en": "Drop sets",
+    "p_es": "Consisten en hacer una serie hasta el fallo, bajar el peso de inmediato y seguir hasta el fallo otra vez, repitiendo las bajadas que se hayan programado. Un ejemplo: 12 repeticiones con tu 12RM, bajas el peso y sacas 8, bajas otra vez y sacas 5, y una última bajada para 3. Así acumulas mucho trabajo en poco tiempo. Son útiles cuando necesitas más volumen y tienes poco tiempo, y funcionan mejor en máquinas, poleas y mancuernas ligeras que en ejercicios básicos con barra.",
+    "p_en": "They consist of doing a set to failure, immediately lowering the weight and continuing to failure again, repeating as many drops as programmed. For example: 12 reps with your 12RM, drop the weight and get 8, drop again and get 5, and a final drop for 3. This way you accumulate a lot of work in little time. They are useful when you need more volume and have little time, and work best on machines, cables and light dumbbells rather than barbell compound lifts."
+   },
+   {
+    "h_es": "Rest-pause y clusters",
+    "h_en": "Rest-pause and clusters",
+    "p_es": "En el rest-pause haces una serie al fallo, descansas entre 5 y 30 segundos y vuelves a ir al fallo con el mismo peso. Por ejemplo, con tu 8RM: 8 repeticiones, 30 segundos de pausa, 2 más, otra pausa y 1 más; son 11 repeticiones con una carga que solo te permitía 8. Es muy eficaz, pero muy fatigante, así que reduce el volumen cuando lo uses. Los clusters son parecidos pero sin ir al fallo: divides la serie en mini bloques con pausas de 10 a 30 segundos para mantener la velocidad, muy útiles en cargas pesadas.",
+    "p_en": "In rest-pause you do a set to failure, rest 5 to 30 seconds and go to failure again with the same weight. For example, with your 8RM: 8 reps, a 30-second pause, 2 more, another pause and 1 more; that is 11 reps with a load that only allowed 8. It is very effective but very fatiguing, so reduce volume when you use it. Clusters are similar but without reaching failure: you split the set into mini-sets with 10 to 30 second pauses to keep bar speed high, which is very useful with heavy loads."
+   },
+   {
+    "h_es": "Superseries y pre-fatiga",
+    "h_en": "Supersets and pre-exhaustion",
+    "p_es": "Las superseries antagonistas encadenan dos ejercicios de músculos opuestos, como un press de banca seguido de un remo. Ahorran tiempo sin perjudicar mucho el rendimiento, porque mientras un músculo trabaja el otro descansa. La pre-fatiga consiste en hacer primero un ejercicio de aislamiento y después un compuesto del mismo patrón. Bien usada sirve para dirigir el trabajo: por ejemplo, una extensión de tríceps antes del press de banca hace que el pectoral y el hombro asuman más protagonismo en el press.",
+    "p_en": "Antagonist supersets chain two exercises for opposing muscles, such as a bench press followed by a row. They save time without hurting performance much, because while one muscle works the other rests. Pre-exhaustion means doing an isolation exercise first and then a compound lift of the same pattern. Used well, it helps steer the work: for example, a triceps extension before the bench press makes the chest and front delts take on a bigger role in the press."
+   },
+   {
+    "h_es": "Pirámides y cuándo usar cada técnica",
+    "h_en": "Pyramids and when to use each technique",
+    "p_es": "En una pirámide ascendente subes el peso y bajas las repeticiones en cada serie, por ejemplo 12, 10, 8 y 6. En la descendente empiezas con la serie más pesada, cuando estás más fresco, y luego bajas peso y subes repeticiones; es una forma práctica de combinar fuerza e hipertrofia. Como norma general, reserva rest-pause y descendentes para las últimas semanas del mesociclo o para ejercicios de aislamiento al final de la sesión, y no apliques más de una o dos técnicas avanzadas por entrenamiento.",
+    "p_en": "In an ascending pyramid you raise the weight and lower the reps each set, for example 12, 10, 8 and 6. In a descending pyramid you start with the heaviest set, when you are freshest, and then lower the weight and raise the reps; it is a practical way to combine strength and hypertrophy. As a general rule, save rest-pause and drop sets for the last weeks of the mesocycle or for isolation exercises at the end of the session, and do not use more than one or two advanced techniques per workout."
+   }
+  ],
+  "claves_es": [
+   "Son un complemento, no la base del entrenamiento.",
+   "Descendentes y rest-pause, mejor en aislamiento.",
+   "Rest-pause: pausas de 5-30 segundos entre mini series al fallo.",
+   "Clusters: pausas de 10-30 segundos sin ir al fallo, para cargas pesadas.",
+   "Superseries antagonistas: ahorran tiempo sin perder mucho rendimiento.",
+   "Cuando las uses, reduce el volumen total."
+  ],
+  "claves_en": [
+   "They are a complement, not the foundation of training.",
+   "Drop sets and rest-pause work best on isolation exercises.",
+   "Rest-pause: 5-30 second pauses between mini-sets to failure.",
+   "Clusters: 10-30 second pauses without failure, for heavy loads.",
+   "Antagonist supersets save time without losing much performance.",
+   "When you use them, reduce total volume."
+  ],
+  "tabla": {
+   "titulo_es": "Resumen de técnicas avanzadas",
+   "titulo_en": "Advanced techniques summary",
+   "cols_es": [
+    "Técnica",
+    "Ejemplo",
+    "Mejor uso"
+   ],
+   "cols_en": [
+    "Technique",
+    "Example",
+    "Best use"
+   ],
+   "filas": [
+    [
+     "Drop set",
+     "12 + 8 + 5 + 3 bajando peso / lowering weight",
+     "Aislamiento con poco tiempo / Isolation when short on time"
+    ],
+    [
+     "Rest-pause",
+     "8RM: 8 + 2 + 1 con 30 s / with 30 s",
+     "Final de mesociclo / End of mesocycle"
+    ],
+    [
+     "Cluster",
+     "2 + 2 con 15 s a 4RM / at 4RM",
+     "Fuerza con buena velocidad / Strength with good bar speed"
+    ],
+    [
+     "Superserie antagonista / Antagonist superset",
+     "Press banca + remo / Bench press + row",
+     "Ahorrar tiempo / Saving time"
+    ],
+    [
+     "Pre-fatiga / Pre-exhaustion",
+     "Extensión tríceps + press banca / Triceps extension + bench press",
+     "Dirigir el estímulo / Steering the stimulus"
+    ],
+    [
+     "Pirámide descendente / Reverse pyramid",
+     "6 - 8 - 10 reps bajando peso / lowering weight",
+     "Fuerza e hipertrofia / Strength and hypertrophy"
+    ]
+   ]
+  },
+  "consejo_es": "Si notas que tus básicos empeoran la semana que añades técnicas avanzadas, has pasado de dosis: quita una y vuelve a medir.",
+  "consejo_en": "If your main lifts get worse the week you add advanced techniques, the dose is too high: remove one and measure again.",
+  "modulo": "7. Periodización del Entrenamiento Orientado a la Hipertrofia Muscular"
+ },
+ {
+  "id": "tabla-de-porcentajes-del-1rm",
+  "seccion": "entrenamiento",
+  "titulo_es": "Programar la fuerza: tabla de porcentajes del 1RM",
+  "titulo_en": "Programming Strength: 1RM Percentage Chart",
+  "resumen_es": "El 1RM es el peso máximo que puedes levantar una vez con buena técnica. Trabajar con porcentajes de ese máximo, combinados con el RIR, permite programar la fuerza de forma precisa y segura.",
+  "resumen_en": "Your 1RM is the maximum weight you can lift once with good technique. Training with percentages of that max, combined with RIR, lets you program strength precisely and safely.",
+  "bloques": [
+   {
+    "h_es": "Repeticiones y porcentaje están unidos",
+    "h_en": "Reps and percentage go together",
+    "p_es": "Cuanto más pesado es el peso respecto a tu máximo, menos repeticiones puedes hacer. Con el 100 % haces una; con un 85 % aproximadamente seis; con un 75 % unas diez. Esta relación varía según la persona y el ejercicio, ya que en máquinas o ejercicios pequeños se suelen hacer más repeticiones con el mismo porcentaje. Por eso los porcentajes son una referencia que conviene ajustar con el RIR: si el programa pide un 80 % a RIR 2 y ese día te sale RIR 0, el peso era demasiado alto para ti.",
+    "p_en": "The heavier the weight relative to your max, the fewer reps you can do. At 100 percent you do one; at 85 percent roughly six; at 75 percent about ten. This relationship varies by person and exercise, since on machines or small-muscle exercises people usually get more reps at the same percentage. That is why percentages are a reference you should fine-tune with RIR: if the program calls for 80 percent at RIR 2 and that day it ends up RIR 0, the weight was too heavy for you."
+   },
+   {
+    "h_es": "Zonas de trabajo según el objetivo",
+    "h_en": "Training zones by goal",
+    "p_es": "La fuerza máxima se trabaja sobre todo entre el 85 y el 100 % del 1RM con pocas repeticiones y descansos largos. La hipertrofia, entre el 65 y el 85 % con 6 a 12 repeticiones. La resistencia muscular, por debajo del 65 % con series largas. La potencia se entrena con cargas ligeras o medias, del 30 al 60 %, moviéndolas a la máxima velocidad. Por debajo del 50 % el trabajo normalmente no se cuenta como volumen de fuerza, salvo en métodos específicos de velocidad.",
+    "p_en": "Maximal strength is trained mostly between 85 and 100 percent of 1RM with low reps and long rest. Hypertrophy, between 65 and 85 percent with 6 to 12 reps. Muscular endurance, below 65 percent with long sets. Power is trained with light to moderate loads, 30 to 60 percent, moved at maximal speed. Below 50 percent the work is usually not counted as strength volume, except in specific speed methods."
+   },
+   {
+    "h_es": "Cómo se escribe una prescripción",
+    "h_en": "How a prescription is written",
+    "p_es": "En los programas de fuerza verás anotaciones como 3x5 al 80 %, que significa 3 series de 5 repeticiones con el 80 % del 1RM. Se puede añadir el esfuerzo: 3x5 al 80 % a RIR 2. Y también rangos flexibles: 3 a 5 series de 6 a 8 repeticiones al 70-80 %, RIR 2 a 4. A veces se incluye el tempo, como 1-0-3, que indica 1 segundo subiendo, 0 de pausa y 3 bajando. Entender esta notación te permite seguir cualquier plan profesional.",
+    "p_en": "In strength programs you will see notations like 3x5 at 80 percent, meaning 3 sets of 5 reps with 80 percent of 1RM. Effort can be added: 3x5 at 80 percent, RIR 2. Flexible ranges are also used: 3 to 5 sets of 6 to 8 reps at 70-80 percent, RIR 2 to 4. Sometimes tempo is included, such as 1-0-3, which means 1 second lifting, 0 pause and 3 seconds lowering. Understanding this notation lets you follow any professional plan."
+   },
+   {
+    "h_es": "Sumar series extra con criterio",
+    "h_en": "Adding extra sets wisely",
+    "p_es": "Algunos métodos añaden series después de las principales. La serie plus consiste en hacer el máximo de repeticiones posibles en la última serie, lo que sirve como test integrado para estimar tu máximo. Las joker sets añaden alguna serie individual más pesada si ese día te sientes muy fresco, por ejemplo una al 80 %, otra al 85 % y otra al 90 % tras un 5x5 al 75 %. Las series descendentes suman volumen bajando el porcentaje. Todas son útiles de forma puntual, pero si abusas de ellas acumularás fatiga.",
+    "p_en": "Some methods add sets after the main ones. A plus set means doing as many reps as possible on the last set, which works as a built-in test to estimate your max. Joker sets add a few heavier single sets if you feel very fresh that day, for example one at 80 percent, one at 85 percent and one at 90 percent after a 5x5 at 75 percent. Back-off sets add volume at a lower percentage. All are useful occasionally, but if you overuse them you will pile up fatigue."
+   }
+  ],
+  "claves_es": [
+   "Fuerza máxima: 85-100 % del 1RM, 1-5 repeticiones.",
+   "Hipertrofia: 65-85 %, 6-12 repeticiones.",
+   "Potencia: 30-60 % a máxima velocidad.",
+   "Ajusta siempre el porcentaje con el RIR del día.",
+   "3x5 al 80 % = 3 series de 5 con el 80 % del máximo.",
+   "Las series extra son puntuales, no diarias."
+  ],
+  "claves_en": [
+   "Maximal strength: 85-100 percent of 1RM, 1-5 reps.",
+   "Hypertrophy: 65-85 percent, 6-12 reps.",
+   "Power: 30-60 percent at maximal speed.",
+   "Always adjust the percentage with that day's RIR.",
+   "3x5 at 80 percent = 3 sets of 5 with 80 percent of your max.",
+   "Extra sets are occasional, not daily."
+  ],
+  "tabla": {
+   "titulo_es": "Relación orientativa entre % del 1RM y repeticiones máximas",
+   "titulo_en": "Approximate relationship between percent 1RM and maximum reps",
+   "cols_es": [
+    "% del 1RM",
+    "Repeticiones máximas",
+    "Objetivo principal"
+   ],
+   "cols_en": [
+    "Percent 1RM",
+    "Max reps",
+    "Main goal"
+   ],
+   "filas": [
+    [
+     "100 %",
+     "1",
+     "Fuerza máxima / Maximal strength"
+    ],
+    [
+     "95 %",
+     "2",
+     "Fuerza máxima / Maximal strength"
+    ],
+    [
+     "92-93 %",
+     "3",
+     "Fuerza máxima / Maximal strength"
+    ],
+    [
+     "90 %",
+     "4",
+     "Fuerza / Strength"
+    ],
+    [
+     "87 %",
+     "5",
+     "Fuerza / Strength"
+    ],
+    [
+     "85 %",
+     "6",
+     "Fuerza e hipertrofia / Strength and hypertrophy"
+    ],
+    [
+     "80-83 %",
+     "8",
+     "Hipertrofia / Hypertrophy"
+    ],
+    [
+     "75 %",
+     "10",
+     "Hipertrofia / Hypertrophy"
+    ],
+    [
+     "70 %",
+     "12",
+     "Hipertrofia / Hypertrophy"
+    ],
+    [
+     "65 %",
+     "15",
+     "Hipertrofia y resistencia / Hypertrophy and endurance"
+    ],
+    [
+     "60 % o menos / or less",
+     "20+",
+     "Resistencia muscular / Muscular endurance"
+    ]
+   ]
+  },
+  "consejo_es": "Calcula tus porcentajes sobre un máximo realista, no sobre tu mejor día del año. Es mejor quedarse algo corto y progresar que empezar demasiado alto y estancarse.",
+  "consejo_en": "Calculate your percentages from a realistic max, not your best day of the year. It is better to start a bit light and progress than to start too heavy and stall.",
+  "modulo": "8. Periodización del Entrenamiento de Fuerza"
+ },
+ {
+  "id": "como-estimar-tu-1rm",
+  "seccion": "entrenamiento",
+  "titulo_es": "Cómo estimar tu 1RM sin arriesgarte",
+  "titulo_en": "How to Estimate Your 1RM Without Taking Risks",
+  "resumen_es": "Conocer tu máximo es útil para programar, pero probarlo directamente tiene riesgos y genera mucha fatiga. Los métodos indirectos, basados en repeticiones y RIR, dan una estimación muy válida.",
+  "resumen_en": "Knowing your max is useful for programming, but testing it directly carries risks and creates a lot of fatigue. Indirect methods based on reps and RIR give a very valid estimate.",
+  "bloques": [
+   {
+    "h_es": "El test directo",
+    "h_en": "The direct test",
+    "p_es": "El test de 1RM consiste en ir subiendo la carga en intentos individuales hasta encontrar el máximo peso que puedes levantar una vez con buena técnica. Se hace tras un calentamiento completo, con varias series de aproximación cada vez más pesadas y descansos largos de 3 a 5 minutos entre intentos. No se recomienda en principiantes, porque su técnica bajo cargas máximas aún no es estable, ni tiene sentido si llevas semanas entrenando con cargas medias. Además, el máximo real cambia bastante de un día a otro.",
+    "p_en": "A 1RM test means raising the load over single attempts until you find the heaviest weight you can lift once with good technique. It is done after a full warm-up, with several increasingly heavy warm-up sets and long rests of 3 to 5 minutes between attempts. It is not recommended for beginners, because their technique under maximal loads is not yet stable, nor does it make sense if you have spent weeks training with moderate loads. Also, your true max varies quite a bit from day to day."
+   },
+   {
+    "h_es": "Estimación con repeticiones máximas",
+    "h_en": "Estimating from max reps",
+    "p_es": "Una alternativa más segura es hacer el máximo de repeticiones posibles con un peso submáximo y aplicar una fórmula. La más conocida es la de Epley: 1RM = peso x (1 + repeticiones / 30). Por ejemplo, si haces 8 repeticiones con 80 kg, tu máximo estimado sería unos 101 kg. Las fórmulas son más precisas cuantas menos repeticiones uses: entre 3 y 8 la estimación es bastante buena, mientras que por encima de 10 o 12 el error aumenta mucho.",
+    "p_en": "A safer alternative is to do as many reps as possible with a submaximal weight and apply a formula. The best known is Epley's: 1RM = weight x (1 + reps / 30). For example, if you do 8 reps with 80 kg, your estimated max would be about 101 kg. Formulas are more accurate the fewer reps you use: between 3 and 8 the estimate is quite good, while above 10 or 12 the error grows a lot."
+   },
+   {
+    "h_es": "Estimación con repeticiones y RIR",
+    "h_en": "Estimating from reps and RIR",
+    "p_es": "El método más práctico es usar tus series normales. Si haces 5 repeticiones a RIR 2, en realidad podrías haber hecho 7, así que esa carga es aproximadamente tu 7RM, en torno al 83 % de tu máximo. Con ese dato puedes estimar el 1RM sin hacer ninguna serie extrema. La ventaja es que se adapta a la variación diaria de tu fuerza y no añade fatiga. Si repites esta estimación cada semana en los ejercicios principales, verás tu progreso de forma continua.",
+    "p_en": "The most practical method is to use your normal sets. If you do 5 reps at RIR 2, you could actually have done 7, so that load is roughly your 7RM, about 83 percent of your max. With that information you can estimate 1RM without doing any extreme set. The advantage is that it adapts to daily strength variation and adds no fatigue. If you repeat this estimate every week on your main lifts, you will see your progress continuously."
+   },
+   {
+    "h_es": "Cuándo hacer un test real",
+    "h_en": "When to do a real test",
+    "p_es": "Si quieres probar tu máximo real, hazlo al final de un bloque de intensidad, cuando ya estés acostumbrado a cargas altas, después de unos días de carga reducida y con un compañero o barras de seguridad. No busques el récord en un día de malas sensaciones. Para la mayoría de clientes de gimnasio, una estimación con repeticiones y RIR es suficiente para programar con precisión y mucho menos arriesgada que un intento máximo real con la barra.",
+    "p_en": "If you want to test your true max, do it at the end of an intensity block, when you are used to heavy loads, after a few days of reduced load and with a spotter or safety bars. Do not chase a record on a day when you feel bad. For most gym clients, an estimate based on reps and RIR is enough to program precisely and far less risky than a true maximal attempt with the barbell."
+   }
+  ],
+  "claves_es": [
+   "No hagas test de 1RM si eres principiante.",
+   "Fórmula de Epley: peso x (1 + repeticiones / 30).",
+   "Usa entre 3 y 8 repeticiones para estimar con precisión.",
+   "Repeticiones + RIR = repeticiones máximas posibles.",
+   "El máximo real varía de un día a otro.",
+   "Si haces un test real, hazlo descansado y con seguridad."
+  ],
+  "claves_en": [
+   "Do not test 1RM if you are a beginner.",
+   "Epley formula: weight x (1 + reps / 30).",
+   "Use 3 to 8 reps for an accurate estimate.",
+   "Reps + RIR = maximum possible reps.",
+   "Your true max changes from day to day.",
+   "If you do a real test, do it rested and with safety measures."
+  ],
+  "tabla": {
+   "titulo_es": "Ejemplo de test de 1RM progresivo (máximo esperado 100 kg)",
+   "titulo_en": "Sample progressive 1RM test (expected max 100 kg)",
+   "cols_es": [
+    "Serie",
+    "Carga",
+    "Repeticiones",
+    "Descanso"
+   ],
+   "cols_en": [
+    "Set",
+    "Load",
+    "Reps",
+    "Rest"
+   ],
+   "filas": [
+    [
+     "1",
+     "Barra / Empty bar",
+     "10",
+     "1 min"
+    ],
+    [
+     "2",
+     "50 kg",
+     "5",
+     "2 min"
+    ],
+    [
+     "3",
+     "70 kg",
+     "3",
+     "2-3 min"
+    ],
+    [
+     "4",
+     "85 kg",
+     "1",
+     "3 min"
+    ],
+    [
+     "5",
+     "92-95 kg",
+     "1",
+     "3-5 min"
+    ],
+    [
+     "6",
+     "100 kg",
+     "1",
+     "3-5 min"
+    ],
+    [
+     "7",
+     "+2,5 a 5 kg si fue fácil / +2.5 to 5 kg if easy",
+     "1",
+     "Fin del test / End of test"
+    ]
+   ]
+  },
+  "consejo_es": "Guarda tu máximo estimado de cada ejercicio principal en una tabla y actualízalo al final de cada mesociclo: es la mejor forma de ver tu progreso.",
+  "consejo_en": "Keep your estimated max for each main lift in a table and update it at the end of every mesocycle: it is the best way to see your progress.",
+  "modulo": "8. Periodización del Entrenamiento de Fuerza"
+ },
+ {
+  "id": "calentamiento-y-series-de-aproximacion",
+  "seccion": "recuperacion",
+  "titulo_es": "Calentamiento y series de aproximación",
+  "titulo_en": "Warm-Up and Ramp-Up Sets",
+  "resumen_es": "Un buen calentamiento prepara tejidos, articulaciones y sistema nervioso para rendir desde la primera serie efectiva. Se organiza en fases y termina con series de aproximación al peso de trabajo.",
+  "resumen_en": "A good warm-up prepares tissues, joints and the nervous system to perform from the first working set. It is organized in phases and ends with ramp-up sets toward the working weight.",
+  "bloques": [
+   {
+    "h_es": "Las fases del calentamiento",
+    "h_en": "The phases of the warm-up",
+    "p_es": "Un calentamiento eficaz para el gimnasio tiene tres pasos. Primero, preparar los tejidos blandos, por ejemplo con unos minutos de rodillo de espuma o cardio suave. Segundo, movilidad específica del patrón principal del día: bisagra de cadera si toca peso muerto, o tobillo y cadera si toca sentadilla. Tercero, activación de los músculos implicados y del core, con ejercicios ligeros. En total, entre 10 y 15 minutos suelen bastar. Después vienen las series de aproximación con el propio ejercicio.",
+    "p_en": "An effective gym warm-up has three steps. First, prepare the soft tissues, for example with a few minutes of foam rolling or easy cardio. Second, specific mobility for the day's main pattern: hip hinge if it is deadlift day, or ankle and hip if it is squat day. Third, activation of the muscles involved and the core, with light exercises. In total, 10 to 15 minutes is usually enough. Then come the ramp-up sets with the exercise itself."
+   },
+   {
+    "h_es": "Series de aproximación",
+    "h_en": "Ramp-up sets",
+    "p_es": "Las series de aproximación acercan poco a poco el cuerpo a la carga de trabajo sin cansarlo. Se empieza con la barra vacía y se va subiendo el peso mientras bajan las repeticiones, de forma que la última aproximación sea pesada pero muy fácil de mover. Por ejemplo, para hacer 2 repeticiones con 100 kg: 10 con la barra, 5 al 50 %, 5 al 60 %, 3 al 70 %, 1 al 80 % y 1 al 90 %. Las personas con más experiencia pueden empezar directamente en torno al 60 %.",
+    "p_en": "Ramp-up sets gradually bring your body closer to the working load without tiring it. You start with the empty bar and increase the weight while reducing reps, so that the last ramp-up set is heavy but very easy to move. For example, to do 2 reps with 100 kg: 10 with the bar, 5 at 50 percent, 5 at 60 percent, 3 at 70 percent, 1 at 80 percent and 1 at 90 percent. More experienced lifters can start directly at around 60 percent."
+   },
+   {
+    "h_es": "Potenciación post-activación",
+    "h_en": "Post-activation potentiation",
+    "p_es": "En momentos concretos puedes añadir una repetición algo más pesada que tu peso de trabajo, de un 5 a un 10 % más, justo antes de las series efectivas. Esto puede hacer que el peso de trabajo se sienta más ligero, un efecto conocido como potenciación post-activación. Es útil al pasar de un bloque de cargas medias a uno de cargas altas, para acostumbrarte de nuevo al peso. Pero si lo usas en todas las sesiones, la fatiga extra acabará pesando más que el beneficio.",
+    "p_en": "At specific times you can add a single rep slightly heavier than your working weight, 5 to 10 percent more, right before the working sets. This can make the working weight feel lighter, an effect known as post-activation potentiation. It is useful when moving from a block of moderate loads to one of heavy loads, to get used to heavy weight again. But if you use it every session, the extra fatigue will eventually outweigh the benefit."
+   },
+   {
+    "h_es": "Errores frecuentes",
+    "h_en": "Common mistakes",
+    "p_es": "Los errores más habituales son saltarse el calentamiento, hacer estiramientos estáticos largos justo antes de levantar cargas altas, o calentar tanto que llegas cansado a las series efectivas. Otro fallo es hacer las aproximaciones con muchas repeticiones: el objetivo es preparar, no acumular fatiga. Para los ejercicios siguientes de la sesión, que trabajan músculos ya calientes, suele bastar con una o dos series de aproximación ligeras antes de empezar.",
+    "p_en": "The most common mistakes are skipping the warm-up, doing long static stretches right before lifting heavy, or warming up so much that you arrive tired at your working sets. Another error is doing ramp-up sets with too many reps: the goal is to prepare, not to pile up fatigue. For later exercises in the session, which work muscles that are already warm, one or two light ramp-up sets are usually enough before starting."
+   }
+  ],
+  "claves_es": [
+   "Tres fases: tejidos, movilidad específica y activación.",
+   "10-15 minutos de calentamiento general suelen bastar.",
+   "Aproximaciones: sube peso y baja repeticiones.",
+   "La última aproximación debe ser pesada pero fácil.",
+   "Una repetición un 5-10 % más pesada puede potenciar, pero úsala poco.",
+   "Evita estiramientos estáticos largos justo antes de cargar pesado."
+  ],
+  "claves_en": [
+   "Three phases: tissues, specific mobility and activation.",
+   "10-15 minutes of general warm-up is usually enough.",
+   "Ramp-up sets: raise the weight and lower the reps.",
+   "The last ramp-up set should be heavy but easy.",
+   "A single rep 5-10 percent heavier can potentiate, but use it sparingly.",
+   "Avoid long static stretches right before lifting heavy."
+  ],
+  "tabla": {
+   "titulo_es": "Ejemplo de aproximaciones para 2 repeticiones con 100 kg",
+   "titulo_en": "Sample ramp-up for 2 reps with 100 kg",
+   "cols_es": [
+    "Serie",
+    "Carga",
+    "Repeticiones"
+   ],
+   "cols_en": [
+    "Set",
+    "Load",
+    "Reps"
+   ],
+   "filas": [
+    [
+     "1",
+     "Barra vacía / Empty bar",
+     "10"
+    ],
+    [
+     "2",
+     "50 %",
+     "5"
+    ],
+    [
+     "3",
+     "60 %",
+     "5"
+    ],
+    [
+     "4",
+     "70 %",
+     "3"
+    ],
+    [
+     "5",
+     "80 %",
+     "1"
+    ],
+    [
+     "6",
+     "90 %",
+     "1"
+    ],
+    [
+     "Efectiva / Working",
+     "100 kg",
+     "2 x 2"
+    ]
+   ]
+  },
+  "consejo_es": "Usa las aproximaciones como chequeo: si el 80 % se mueve lento hoy, ajusta el peso de trabajo antes de empezar en lugar de forzar.",
+  "consejo_en": "Use your ramp-up sets as a check: if 80 percent moves slowly today, adjust the working weight before you start instead of forcing it.",
+  "modulo": "8. Periodización del Entrenamiento de Fuerza"
+ },
+ {
+  "id": "fatiga-recuperacion-y-carga-percibida",
+  "seccion": "recuperacion",
+  "titulo_es": "Fatiga y recuperación: el modelo forma-fatiga y cómo escuchar al cuerpo",
+  "titulo_en": "Fatigue and Recovery: the Fitness-Fatigue Model and Listening to Your Body",
+  "resumen_es": "Cada entrenamiento te pone en forma y te cansa a la vez. Saber gestionar ese equilibrio, y registrar cómo te sientes además de lo que levantas, es lo que separa a quien progresa de quien se estanca.",
+  "resumen_en": "Every workout makes you fitter and more tired at the same time. Managing that balance, and tracking how you feel as well as what you lift, is what separates people who progress from those who stall.",
+  "bloques": [
+   {
+    "h_es": "El modelo forma-fatiga-facilitación",
+    "h_en": "The fitness-fatigue-facilitation model",
+    "p_es": "Cada sesión genera tres efectos. La forma física es el lado positivo duradero: crece de forma moderada y se pierde despacio. La fatiga es el lado negativo: aparece rápido y con fuerza, pero también desaparece rápido. Y la facilitación es un pequeño efecto positivo de corta duración, como la sensación de estar activado tras una sesión ligera antes de una prueba. Tu rendimiento de cada día es el resultado de sumar la forma y restar la fatiga. Por eso, tras unos días suaves, rindes más.",
+    "p_en": "Every session produces three effects. Fitness is the lasting positive side: it builds moderately and fades slowly. Fatigue is the negative side: it appears quickly and strongly, but also disappears quickly. Facilitation is a small, short-lived positive effect, like feeling primed after a light session before a test. Your daily performance is the result of adding fitness and subtracting fatigue. That is why, after a few easy days, you perform better."
+   },
+   {
+    "h_es": "Carga externa y carga interna",
+    "h_en": "External load and internal load",
+    "p_es": "La carga externa es lo que se ve y se controla: series, repeticiones, kilos, minutos. La carga interna es cómo responde tu cuerpo a esa carga, y depende del sueño, la alimentación, el estrés o el trabajo. Dos personas con la misma rutina pueden vivirla de forma totalmente distinta. Por eso conviene registrar también lo subjetivo: lo pesado que se siente el peso, el esfuerzo percibido de la serie, las molestias articulares y el grado de disfrute del entrenamiento.",
+    "p_en": "External load is what you can see and control: sets, reps, weight, minutes. Internal load is how your body responds to that load, and it depends on sleep, nutrition, stress or work. Two people on the same routine can experience it completely differently. That is why it is worth tracking the subjective side too: how heavy the weight feels, the perceived effort of the set, joint aches and how much you enjoy the session."
+   },
+   {
+    "h_es": "Herramientas sencillas de control",
+    "h_en": "Simple monitoring tools",
+    "p_es": "Un registro mínimo puede incluir el RPE de la sesión al terminar, cómo te sientes al día siguiente y una puntuación de fatiga al levantarte por la mañana. Añade una casilla de incidencias para anotar si has dormido mal, has tenido un día duro o notas alguna molestia. Si las sensaciones empeoran pero hay una causa externa clara, como dormir cinco horas, no es que hayas llegado a tu límite de volumen: simplemente ajusta esa semana. Si empeoran sin motivo, es el momento de reducir carga.",
+    "p_en": "A minimal log can include the session RPE when you finish, how you feel the next day and a fatigue score when you wake up in the morning. Add an issues box to note if you slept badly, had a tough day or feel any discomfort. If your scores worsen but there is a clear outside cause, such as sleeping five hours, it does not mean you have hit your volume limit: just adjust that week. If they worsen for no reason, it is time to reduce load."
+   },
+   {
+    "h_es": "Pilares de la recuperación",
+    "h_en": "Pillars of recovery",
+    "p_es": "La recuperación no ocurre en el gimnasio sino entre sesiones. Dormir lo suficiente, comer acorde a tu objetivo con proteína repartida en el día, gestionar el estrés y mantener una actividad diaria moderada son la base. No es lo mismo entrenar con una dieta de volumen que en déficit calórico, ni con nueve horas de sueño que con cinco: en las situaciones más exigentes, el volumen que puedes tolerar baja. Ajusta el plan a tu vida real, no a la de un deportista profesional.",
+    "p_en": "Recovery does not happen in the gym but between sessions. Sleeping enough, eating according to your goal with protein spread through the day, managing stress and keeping a moderate daily activity level are the foundation. Training on a surplus is not the same as training in a calorie deficit, nor is nine hours of sleep the same as five: in the most demanding situations, the volume you can tolerate goes down. Fit the plan to your real life, not to a professional athlete's."
+   }
+  ],
+  "claves_es": [
+   "El rendimiento del día es forma física menos fatiga.",
+   "La fatiga sube rápido y baja rápido; la forma, despacio.",
+   "Registra también cómo te sientes, no solo lo que levantas.",
+   "Anota incidencias: sueño, estrés, molestias.",
+   "En déficit calórico o con poco sueño, baja el volumen.",
+   "La recuperación ocurre fuera del gimnasio."
+  ],
+  "claves_en": [
+   "Daily performance is fitness minus fatigue.",
+   "Fatigue rises and falls fast; fitness changes slowly.",
+   "Track how you feel, not just what you lift.",
+   "Note issues: sleep, stress, aches.",
+   "In a calorie deficit or with little sleep, lower volume.",
+   "Recovery happens outside the gym."
+  ],
+  "tabla": {
+   "titulo_es": "Registro semanal sencillo de recuperación",
+   "titulo_en": "Simple weekly recovery log",
+   "cols_es": [
+    "Dato",
+    "Cuándo",
+    "Escala"
+   ],
+   "cols_en": [
+    "Metric",
+    "When",
+    "Scale"
+   ],
+   "filas": [
+    [
+     "RPE de la sesión / Session RPE",
+     "Al terminar / When finished",
+     "1-10"
+    ],
+    [
+     "Recuperación / Recovery",
+     "Al día siguiente / Next day",
+     "1-10"
+    ],
+    [
+     "Fatiga matinal / Morning fatigue",
+     "Al levantarte / On waking",
+     "1-10"
+    ],
+    [
+     "Horas de sueño / Sleep hours",
+     "Cada día / Daily",
+     "Horas / Hours"
+    ],
+    [
+     "Incidencias / Issues",
+     "Final de semana / End of week",
+     "Texto libre / Free text"
+    ]
+   ]
+  },
+  "consejo_es": "Si dos semanas seguidas tus puntuaciones de recuperación bajan, no esperes a la descarga programada: adelántala.",
+  "consejo_en": "If your recovery scores drop two weeks in a row, do not wait for the scheduled deload: bring it forward.",
+  "modulo": "8. Periodización del Entrenamiento de Fuerza"
+ },
+ {
+  "id": "zonas-de-intensidad-en-cardio",
+  "seccion": "cardio",
+  "titulo_es": "Zonas de intensidad en el cardio: umbrales y cómo entrenarlas",
+  "titulo_en": "Cardio Intensity Zones: Thresholds and How to Train Them",
+  "resumen_es": "Al subir la intensidad del ejercicio, el cuerpo pasa por dos puntos de cambio llamados umbrales. Conocerlos permite dividir el cardio en zonas y elegir la adecuada para cada objetivo.",
+  "resumen_en": "As exercise intensity rises, the body passes through two turning points called thresholds. Knowing them lets you split cardio into zones and pick the right one for each goal.",
+  "bloques": [
+   {
+    "h_es": "Las tres fases del esfuerzo",
+    "h_en": "The three phases of effort",
+    "p_es": "En un esfuerzo que va subiendo de intensidad se distinguen tres fases. En la primera, hasta un 50-60 % del consumo máximo de oxígeno, la energía viene sobre todo de las grasas, trabajan las fibras lentas y respiras con comodidad. En el primer umbral la respiración y el lactato empiezan a subir y entran en juego las fibras rápidas. En la segunda fase, hasta aproximadamente el 85 %, aumenta el uso de glucosa. En el segundo umbral el lactato se acumula más rápido de lo que se elimina, y a partir de ahí el esfuerzo solo se puede mantener poco tiempo.",
+    "p_en": "In an effort of increasing intensity there are three phases. In the first, up to 50-60 percent of maximal oxygen uptake, energy comes mainly from fat, slow-twitch fibers do the work and you breathe comfortably. At the first threshold, breathing and lactate start to rise and fast-twitch fibers join in. In the second phase, up to about 85 percent, glucose use increases. At the second threshold lactate builds up faster than it is cleared, and beyond that point the effort can only be held for a short time."
+   },
+   {
+    "h_es": "Cómo reconocer cada zona sin laboratorio",
+    "h_en": "How to recognize each zone without a lab",
+    "p_es": "Lo ideal es un test de esfuerzo, pero puedes orientarte con la frecuencia cardíaca, la escala de esfuerzo percibido y el test del habla. Por debajo del primer umbral puedes mantener una conversación fluida. Entre los umbrales puedes hablar con frases cortas. Por encima del segundo umbral apenas puedes decir unas palabras. Ten en cuenta que la frecuencia cardíaca máxima baja aproximadamente un latido por año de edad y que algunos medicamentos, como los betabloqueantes, la alteran.",
+    "p_en": "Ideally you would do an exercise test, but you can find your way with heart rate, the perceived exertion scale and the talk test. Below the first threshold you can hold a fluent conversation. Between the thresholds you can speak in short sentences. Above the second threshold you can barely say a few words. Keep in mind that maximal heart rate drops roughly one beat per year of age and that some medications, such as beta-blockers, alter it."
+   },
+   {
+    "h_es": "Qué mejora el rendimiento en resistencia",
+    "h_en": "What improves endurance performance",
+    "p_es": "El rendimiento en carreras y pruebas de resistencia depende de varios factores: la economía de movimiento, es decir, cuánto oxígeno gastas a una velocidad dada; lo alto que estén tus umbrales; el consumo máximo de oxígeno; el tiempo que aguantas a esa intensidad máxima; tu fuerza y rigidez tendinosa, que permiten reaprovechar energía elástica en cada zancada; y tu capacidad de autorregularte. Por eso entrenar fuerza también mejora a los corredores.",
+    "p_en": "Performance in races and endurance tests depends on several factors: movement economy, meaning how much oxygen you use at a given speed; how high your thresholds are; maximal oxygen uptake; how long you can hold that maximal intensity; your strength and tendon stiffness, which let you reuse elastic energy with every stride; and your ability to pace yourself. That is why strength training also improves runners."
+   },
+   {
+    "h_es": "Métodos continuos y fraccionados",
+    "h_en": "Continuous and interval methods",
+    "p_es": "Los métodos continuos se hacen en una sola tanda, a ritmo constante o variable, y pueden ser extensivos, más largos y suaves, o intensivos, más cortos y exigentes. Los métodos fraccionados dividen el trabajo en repeticiones con descansos, lo que permite acumular más tiempo a alta intensidad. Un enfoque muy eficaz es el polarizado: cerca del 80 % del volumen a baja intensidad, por debajo del primer umbral, y un 20 % a alta intensidad, evitando pasar demasiado tiempo en la zona intermedia.",
+    "p_en": "Continuous methods are done in a single bout, at a steady or variable pace, and can be extensive, longer and easier, or intensive, shorter and harder. Interval methods split the work into repetitions with rests, which lets you accumulate more time at high intensity. A very effective approach is the polarized model: about 80 percent of volume at low intensity, below the first threshold, and 20 percent at high intensity, avoiding too much time in the middle zone."
+   }
+  ],
+  "claves_es": [
+   "Hay dos umbrales que dividen el esfuerzo en tres zonas.",
+   "Zona baja: puedes conversar sin problema.",
+   "Zona alta: solo puedes decir unas palabras.",
+   "La FC máxima baja con la edad, unos 1 latido por año.",
+   "Modelo polarizado: 80 % suave, 20 % intenso.",
+   "La fuerza también mejora el rendimiento en resistencia."
+  ],
+  "claves_en": [
+   "Two thresholds split effort into three zones.",
+   "Low zone: you can chat easily.",
+   "High zone: you can only say a few words.",
+   "Max heart rate drops with age, about 1 beat per year.",
+   "Polarized model: 80 percent easy, 20 percent hard.",
+   "Strength also improves endurance performance."
+  ],
+  "tabla": {
+   "titulo_es": "Zonas de intensidad orientativas",
+   "titulo_en": "Approximate intensity zones",
+   "cols_es": [
+    "Zona",
+    "% VO2máx",
+    "% FC máx aprox.",
+    "Test del habla",
+    "Uso"
+   ],
+   "cols_en": [
+    "Zone",
+    "% VO2max",
+    "Approx. % max HR",
+    "Talk test",
+    "Use"
+   ],
+   "filas": [
+    [
+     "1 - Bajo el primer umbral / Below first threshold",
+     "< 60 %",
+     "60-75 %",
+     "Conversación fluida / Fluent conversation",
+     "Base aeróbica, quema de grasa / Aerobic base, fat burning"
+    ],
+    [
+     "2 - Entre umbrales / Between thresholds",
+     "60-85 %",
+     "75-88 %",
+     "Frases cortas / Short sentences",
+     "Ritmo de prueba, tempo / Race pace, tempo"
+    ],
+    [
+     "3 - Sobre el segundo umbral / Above second threshold",
+     "> 85 %",
+     "> 88 %",
+     "Pocas palabras / A few words",
+     "HIIT, VO2máx / HIIT, VO2max"
+    ]
+   ]
+  },
+  "consejo_es": "Si haces casi todo tu cardio a un ritmo medio que te deja cansado pero no agotado, prueba a separar: días realmente suaves y pocos días realmente duros.",
+  "consejo_en": "If you do almost all your cardio at a medium pace that leaves you tired but not exhausted, try separating it: truly easy days and a few truly hard ones.",
+  "modulo": "9. Periodización del Entrenamiento de Resistencia"
+ },
+ {
+  "id": "hiit-vs-liss",
+  "seccion": "cardio",
+  "titulo_es": "HIIT o cardio suave (LISS): diferencias y cuándo usar cada uno",
+  "titulo_en": "HIIT vs LISS: Differences and When to Use Each",
+  "resumen_es": "El HIIT alterna esfuerzos muy intensos con pausas; el LISS es cardio continuo a baja intensidad. Ambos tienen beneficios distintos y combinados funcionan mejor que cualquiera de ellos por separado.",
+  "resumen_en": "HIIT alternates very intense efforts with rest; LISS is continuous low-intensity cardio. Both have different benefits, and combined they work better than either one alone.",
+  "bloques": [
+   {
+    "h_es": "Qué es el HIIT",
+    "h_en": "What HIIT is",
+    "p_es": "El entrenamiento interválico de alta intensidad consiste en periodos breves por encima del 85-90 % del consumo máximo de oxígeno, separados por descansos activos o pasivos. Sus beneficios son amplios: aumenta el número de mitocondrias, mejora el consumo máximo de oxígeno y los dos umbrales, la velocidad aeróbica máxima, la capacidad de amortiguar la acidez muscular y la coordinación entre músculos. Además, activa el sistema nervioso simpático y la liberación de adrenalina, lo que favorece la movilización de grasas.",
+    "p_en": "High-intensity interval training consists of short periods above 85-90 percent of maximal oxygen uptake, separated by active or passive rest. Its benefits are broad: it increases the number of mitochondria, improves maximal oxygen uptake and both thresholds, maximal aerobic speed, the ability to buffer muscle acidity and coordination between muscles. It also activates the sympathetic nervous system and adrenaline release, which helps mobilize fat."
+   },
+   {
+    "h_es": "Tipos de HIIT",
+    "h_en": "Types of HIIT",
+    "p_es": "El HIIT de intervalos largos usa esfuerzos de 2 a 4 minutos y es muy eficaz para mejorar el consumo máximo de oxígeno. El HIIT corto usa esfuerzos de unos 15 a 30 segundos al 100-120 % de la velocidad aeróbica máxima con pausas breves; genera poco lactato y permite acumular bastante tiempo a alta intensidad. Por encima están los sprints supramáximos y las series de sprint repetidos, que trabajan la potencia y la tolerancia a la acidez. Estos últimos son muy exigentes y no son para principiantes.",
+    "p_en": "Long-interval HIIT uses efforts of 2 to 4 minutes and is very effective for improving maximal oxygen uptake. Short HIIT uses efforts of about 15 to 30 seconds at 100-120 percent of maximal aerobic speed with brief rests; it produces little lactate and allows you to accumulate a lot of time at high intensity. Beyond that are supramaximal sprints and repeated-sprint sets, which train power and acid tolerance. These last ones are very demanding and not for beginners."
+   },
+   {
+    "h_es": "Qué es el LISS y para qué sirve",
+    "h_en": "What LISS is and what it is for",
+    "p_es": "El LISS es cardio continuo a baja intensidad: caminar rápido en cinta inclinada, bicicleta suave o remo tranquilo, normalmente de 30 a 60 minutos y por debajo del primer umbral. Es la zona donde más grasa se oxida por minuto, se recupera rápido y no interfiere apenas con el entrenamiento de fuerza. Es ideal para construir base aeróbica, para personas que empiezan o con sobrepeso y para sumar gasto calórico sin acumular fatiga. Su límite es que, por sí solo, mejora menos el rendimiento que el HIIT.",
+    "p_en": "LISS is continuous low-intensity cardio: brisk incline walking, easy cycling or relaxed rowing, usually 30 to 60 minutes and below the first threshold. It is the zone where the most fat is oxidized per minute, you recover quickly and it barely interferes with strength training. It is ideal for building an aerobic base, for beginners or people with overweight and for adding calorie burn without piling up fatigue. Its limit is that, on its own, it improves performance less than HIIT."
+   },
+   {
+    "h_es": "Cómo combinarlos",
+    "h_en": "How to combine them",
+    "p_es": "La propuesta más útil para la mayoría es un reparto polarizado: alrededor del 80 % del cardio semanal en formato suave y un 20 % en formato HIIT, evitando quedarse siempre en la intensidad intermedia, que cansa mucho y aporta menos. Con 3 o 4 días de cardio, eso equivale a dos o tres sesiones suaves y una de HIIT. Coloca el HIIT lejos de tus días de pierna pesada y empieza con pocos intervalos, por ejemplo 6 de 30 segundos, aumentando de forma gradual.",
+    "p_en": "The most useful approach for most people is a polarized split: about 80 percent of weekly cardio in easy format and 20 percent in HIIT format, avoiding always staying at a moderate intensity, which is very tiring and gives less return. With 3 or 4 cardio days, that means two or three easy sessions and one HIIT session. Schedule HIIT away from your heavy leg days and start with few intervals, for example 6 of 30 seconds, increasing gradually."
+   }
+  ],
+  "claves_es": [
+   "HIIT: esfuerzos por encima del 85-90 % con pausas.",
+   "LISS: 30-60 minutos a ritmo de conversación.",
+   "El HIIT mejora más el rendimiento y el consumo de oxígeno.",
+   "El LISS se recupera rápido y apenas interfiere con la fuerza.",
+   "Combínalos: 80 % suave y 20 % intenso.",
+   "Separa el HIIT de tus días de pierna pesada."
+  ],
+  "claves_en": [
+   "HIIT: efforts above 85-90 percent with rest periods.",
+   "LISS: 30-60 minutes at conversational pace.",
+   "HIIT improves performance and oxygen uptake more.",
+   "LISS recovers fast and barely interferes with strength.",
+   "Combine them: 80 percent easy and 20 percent hard.",
+   "Keep HIIT away from your heavy leg days."
+  ],
+  "tabla": {
+   "titulo_es": "HIIT frente a LISS",
+   "titulo_en": "HIIT versus LISS",
+   "cols_es": [
+    "Aspecto",
+    "HIIT",
+    "LISS"
+   ],
+   "cols_en": [
+    "Aspect",
+    "HIIT",
+    "LISS"
+   ],
+   "filas": [
+    [
+     "Intensidad / Intensity",
+     "> 85-90 % VO2máx / VO2max",
+     "< 60 % VO2máx / VO2max"
+    ],
+    [
+     "Duración / Duration",
+     "10-25 min de trabajo / of work",
+     "30-60 min"
+    ],
+    [
+     "Ejemplo / Example",
+     "8 x 30 s fuerte / 90 s suave / 8 x 30 s hard / 90 s easy",
+     "45 min caminando en cuesta / 45 min incline walking"
+    ],
+    [
+     "Recuperación / Recovery",
+     "24-48 h",
+     "Rápida / Fast"
+    ],
+    [
+     "Ideal para / Ideal for",
+     "Rendimiento, falta de tiempo / Performance, short on time",
+     "Principiantes, base, quemar grasa / Beginners, base, fat burning"
+    ]
+   ]
+  },
+  "consejo_es": "Si eres principiante o tienes sobrepeso, empieza con varias semanas de cardio suave antes de introducir HIIT. La base aeróbica hace que el HIIT sea más seguro y eficaz.",
+  "consejo_en": "If you are a beginner or overweight, start with several weeks of easy cardio before adding HIIT. An aerobic base makes HIIT safer and more effective.",
+  "modulo": "9. Periodización del Entrenamiento de Resistencia"
+ },
+ {
+  "id": "cardio-para-perder-grasa",
+  "seccion": "cardio",
+  "titulo_es": "Cardio para perder grasa: la zona fatmax y un plan semanal",
+  "titulo_en": "Cardio for Fat Loss: the Fatmax Zone and a Weekly Plan",
+  "resumen_es": "Existe una intensidad en la que el cuerpo quema más grasa por minuto, cercana al primer umbral. Combinarla con algo de HIIT, entrenamiento de fuerza y una dieta adecuada es la estrategia más eficaz.",
+  "resumen_en": "There is an intensity at which the body burns the most fat per minute, close to the first threshold. Combining it with some HIIT, strength training and a proper diet is the most effective strategy.",
+  "bloques": [
+   {
+    "h_es": "Qué es la zona fatmax",
+    "h_en": "What the fatmax zone is",
+    "p_es": "La zona fatmax es la intensidad en la que se alcanza la máxima oxidación de grasas por minuto. Suele estar cerca del primer umbral, alrededor del 60 % del consumo máximo de oxígeno en personas entrenadas, y más baja, hacia el 40 %, en personas sin entrenar. Por encima de esa intensidad el cuerpo usa cada vez más glucosa. Por eso, para quemar grasa durante el ejercicio, no hace falta ir a tope: un ritmo en el que puedas conversar con cierta dificultad suele ser el adecuado.",
+    "p_en": "The fatmax zone is the intensity at which maximal fat oxidation per minute is reached. It is usually close to the first threshold, around 60 percent of maximal oxygen uptake in trained people, and lower, around 40 percent, in untrained people. Above that intensity the body uses more and more glucose. That is why, to burn fat during exercise, you do not need to go all out: a pace at which you can talk with some effort is usually right."
+   },
+   {
+    "h_es": "Estrategias para aprovecharla",
+    "h_en": "Strategies to make the most of it",
+    "p_es": "Algunas medidas aumentan el aprovechamiento de esta zona: evitar comidas con mucho azúcar o carbohidratos de alta carga glucémica antes de la sesión, colocar el cardio suave al final del entrenamiento, cuando parte del glucógeno ya se ha gastado, entrenar en un ambiente fresco, por debajo de unos 23 grados, y elegir ejercicios que impliquen mucha masa muscular, como el remo o correr, frente a la bicicleta estática. El HIIT, además, potencia la capacidad de oxidar grasas en las sesiones suaves.",
+    "p_en": "Some measures help you make the most of this zone: avoid meals high in sugar or high-glycemic carbohydrates before the session, place easy cardio at the end of the workout, when part of the glycogen has already been used, train in a cool environment, below about 23 degrees Celsius, and choose exercises that involve a lot of muscle mass, such as rowing or running, over the stationary bike. HIIT also boosts your capacity to oxidize fat in easy sessions."
+   },
+   {
+    "h_es": "Expectativas realistas",
+    "h_en": "Realistic expectations",
+    "p_es": "Incluso una persona entrenada oxida como mucho alrededor de 0,6 gramos de grasa por minuto en su mejor zona, unos 36 gramos en una hora. Por eso la pérdida de grasa es un proceso de semanas y meses, no de días. Si pierdes mucho peso muy rápido, gran parte será agua y glucógeno, no grasa. El cardio ayuda, pero el factor decisivo es el balance energético de la dieta, y el entrenamiento de fuerza es imprescindible para conservar el músculo mientras adelgazas.",
+    "p_en": "Even a trained person oxidizes at most about 0.6 grams of fat per minute in their best zone, around 36 grams in an hour. That is why fat loss is a process of weeks and months, not days. If you lose a lot of weight very quickly, much of it will be water and glycogen, not fat. Cardio helps, but the decisive factor is the energy balance of your diet, and strength training is essential to keep your muscle while you slim down."
+   },
+   {
+    "h_es": "Un plan semanal sencillo",
+    "h_en": "A simple weekly plan",
+    "p_es": "Con tres o cuatro días de cardio a la semana, una distribución polarizada funciona muy bien: la mayoría de sesiones en zona fatmax, de 30 a 60 minutos, y una sesión de HIIT, por ejemplo 6 a 10 sprints de 30 segundos con 90 segundos caminando. Colocar el HIIT el último día de la semana antes de dos días de descanso permite aprovechar el aumento del gasto energético posterior al ejercicio. Mantén siempre 2 a 4 sesiones de fuerza semanales como base del plan.",
+    "p_en": "With three or four cardio days a week, a polarized split works very well: most sessions in the fatmax zone, 30 to 60 minutes, and one HIIT session, for example 6 to 10 sprints of 30 seconds with 90 seconds of walking. Placing HIIT on the last day of the week before two rest days lets you take advantage of the increased energy expenditure after exercise. Always keep 2 to 4 strength sessions per week as the foundation of the plan."
+   }
+  ],
+  "claves_es": [
+   "La zona fatmax está cerca del primer umbral, ritmo de conversación.",
+   "Ejercicios con mucha masa muscular queman más.",
+   "Ambiente fresco y cardio suave al final de la sesión.",
+   "Perder grasa es cuestión de meses, no de días.",
+   "La dieta decide; el cardio ayuda; la fuerza protege el músculo.",
+   "80 % zona suave, 20 % HIIT."
+  ],
+  "claves_en": [
+   "The fatmax zone is near the first threshold, at conversational pace.",
+   "Exercises using a lot of muscle burn more.",
+   "Cool environment and easy cardio at the end of the session.",
+   "Fat loss takes months, not days.",
+   "Diet decides; cardio helps; strength protects muscle.",
+   "80 percent easy zone, 20 percent HIIT."
+  ],
+  "tabla": {
+   "titulo_es": "Semana tipo para pérdida de grasa (4 días de cardio)",
+   "titulo_en": "Sample fat-loss week (4 cardio days)",
+   "cols_es": [
+    "Día",
+    "Fuerza",
+    "Cardio"
+   ],
+   "cols_en": [
+    "Day",
+    "Strength",
+    "Cardio"
+   ],
+   "filas": [
+    [
+     "Lunes / Monday",
+     "Torso / Upper body",
+     "30 min zona fatmax / fatmax zone"
+    ],
+    [
+     "Martes / Tuesday",
+     "Pierna / Lower body",
+     "-"
+    ],
+    [
+     "Miércoles / Wednesday",
+     "-",
+     "45 min zona fatmax (remo o cuesta) / fatmax zone (rowing or incline)"
+    ],
+    [
+     "Jueves / Thursday",
+     "Torso / Upper body",
+     "30 min zona fatmax / fatmax zone"
+    ],
+    [
+     "Viernes / Friday",
+     "Pierna / Lower body",
+     "HIIT: 8 x 30 s / 90 s"
+    ],
+    [
+     "Sábado y domingo / Weekend",
+     "-",
+     "Paseos y actividad ligera / Walks and light activity"
+    ]
+   ]
+  },
+  "consejo_es": "No te pesees cada día para juzgar el cardio: compara la media semanal del peso y el perímetro de cintura cada dos semanas.",
+  "consejo_en": "Do not weigh yourself daily to judge your cardio: compare the weekly average weight and your waist measurement every two weeks.",
+  "modulo": "9. Periodización del Entrenamiento de Resistencia"
+ },
+ {
+  "id": "foam-roller-protocolo",
+  "seccion": "recuperacion",
+  "titulo_es": "Foam roller y autoliberación miofascial: cómo usarlo bien",
+  "titulo_en": "Foam Rolling and Self-Myofascial Release: How to Do It Right",
+  "resumen_es": "El rodillo de espuma es una forma de automasaje que puede reducir molestias y mejorar la movilidad a corto plazo. Funciona mejor como parte del calentamiento o de la vuelta a la calma, con una técnica sencilla.",
+  "resumen_en": "The foam roller is a form of self-massage that can reduce discomfort and improve short-term mobility. It works best as part of the warm-up or cool-down, with a simple technique.",
+  "bloques": [
+   {
+    "h_es": "Qué es la fascia y qué busca el rodillo",
+    "h_en": "What fascia is and what rolling aims for",
+    "p_es": "La fascia es una red continua de tejido conectivo que envuelve y conecta músculos, huesos, nervios y órganos. Cuando aparecen restricciones en ese tejido pueden surgir dolor, menos rango de movimiento, menos elasticidad y peor coordinación. La autoliberación miofascial consiste en usar tu propio peso sobre un rodillo, una pelota o un stick para comprimir el tejido mientras te mueves. Sus objetivos son aliviar molestias, mejorar la movilidad y devolver al tejido una tensión adecuada. No sustituye a un fisioterapeuta.",
+    "p_en": "Fascia is a continuous network of connective tissue that wraps and connects muscles, bones, nerves and organs. When restrictions appear in that tissue, pain, reduced range of motion, less elasticity and poorer coordination can follow. Self-myofascial release means using your own body weight on a roller, ball or stick to compress the tissue while you move. Its goals are to ease discomfort, improve mobility and restore appropriate tissue tension. It does not replace a physical therapist."
+   },
+   {
+    "h_es": "Tipos de rodillo",
+    "h_en": "Types of rollers",
+    "p_es": "Los rodillos varían en superficie, material, dureza, tamaño y si vibran o no. Las superficies lisas actúan de forma más superficial y las texturizadas llegan más profundo. Los rodillos blandos son ideales para personas con poca tolerancia al dolor o para los primeros días; los rígidos se suelen preferir para la recuperación muscular. Los tamaños pequeños, como las pelotas, permiten trabajar zonas concretas como el glúteo o la planta del pie. La vibración añade un estímulo extra sobre los receptores del músculo.",
+    "p_en": "Rollers vary in surface, material, hardness, size and whether or not they vibrate. Smooth surfaces work more superficially and textured ones reach deeper. Soft rollers are ideal for people with low pain tolerance or for the first days; firm ones are usually preferred for muscle recovery. Small sizes, such as balls, let you work specific areas like the glutes or the sole of the foot. Vibration adds an extra stimulus to the muscle's receptors."
+   },
+   {
+    "h_es": "Protocolo práctico",
+    "h_en": "Practical protocol",
+    "p_es": "Trabaja cada zona entre 30 y 90 segundos, recorriendo el músculo de un extremo a otro de forma lenta, a un ritmo aproximado de un par de centímetros por segundo. Si encuentras un punto especialmente sensible, quédate encima 20 a 30 segundos respirando con calma, sin que el dolor supere un 7 sobre 10. Puedes añadir movimiento: por ejemplo, flexionar y extender la rodilla mientras el rodillo está bajo el cuádriceps. Evita pasar sobre huesos, articulaciones y la zona lumbar directamente.",
+    "p_en": "Work each area for 30 to 90 seconds, rolling the muscle from one end to the other slowly, at roughly a couple of centimeters per second. If you find a particularly tender spot, stay on it for 20 to 30 seconds breathing calmly, without letting pain exceed 7 out of 10. You can add movement: for example, bending and straightening the knee while the roller is under your quads. Avoid rolling directly over bones, joints and the lower back."
+   },
+   {
+    "h_es": "Cuándo usarlo",
+    "h_en": "When to use it",
+    "p_es": "Antes de entrenar, de 3 a 5 minutos de rodillo en las zonas que más vas a usar pueden mejorar la movilidad sin restar fuerza, siempre seguidos de movilidad activa y activación. Después de entrenar o en días de descanso, sesiones algo más largas ayudan a reducir la sensación de agujetas y a relajarte. Si tienes una lesión, varices, problemas de circulación, osteoporosis avanzada o estás embarazada, consulta antes con tu médico o fisioterapeuta.",
+    "p_en": "Before training, 3 to 5 minutes of rolling on the areas you will use most can improve mobility without reducing strength, always followed by active mobility and activation. After training or on rest days, slightly longer sessions help reduce soreness and help you relax. If you have an injury, varicose veins, circulation problems, advanced osteoporosis or are pregnant, check with your doctor or physical therapist first."
+   }
+  ],
+  "claves_es": [
+   "30-90 segundos por zona, de forma lenta.",
+   "En puntos sensibles, 20-30 segundos sin pasar de 7/10 de dolor.",
+   "Evita huesos, articulaciones y la zona lumbar directa.",
+   "Antes de entrenar: 3-5 minutos y después movilidad activa.",
+   "Rodillo blando para empezar, rígido cuando lo toleres.",
+   "No sustituye a un profesional sanitario."
+  ],
+  "claves_en": [
+   "30-90 seconds per area, slowly.",
+   "On tender spots, 20-30 seconds without exceeding 7/10 pain.",
+   "Avoid bones, joints and the lower back directly.",
+   "Before training: 3-5 minutes followed by active mobility.",
+   "Soft roller to start, firm when you can tolerate it.",
+   "It does not replace a healthcare professional."
+  ],
+  "tabla": {
+   "titulo_es": "Zonas de aplicación y sus límites",
+   "titulo_en": "Application areas and their limits",
+   "cols_es": [
+    "Zona",
+    "Desde",
+    "Hasta"
+   ],
+   "cols_en": [
+    "Area",
+    "From",
+    "To"
+   ],
+   "filas": [
+    [
+     "Isquiotibiales / Hamstrings",
+     "Hueso de sentarse / Sit bone",
+     "Detrás de la rodilla (sin pisarla) / Behind the knee (not on it)"
+    ],
+    [
+     "Gemelos / Calves",
+     "Detrás de la rodilla / Behind the knee",
+     "Tendón de Aquiles / Achilles tendon"
+    ],
+    [
+     "Glúteos / Glutes",
+     "Parte alta trasera de la pelvis / Upper back of pelvis",
+     "Lateral de la cadera / Side of the hip"
+    ],
+    [
+     "Cuádriceps / Quads",
+     "Ingle / Groin crease",
+     "Encima de la rodilla / Above the knee"
+    ],
+    [
+     "Aductores / Adductors",
+     "Ingle / Groin",
+     "Cara interna de la rodilla / Inner knee"
+    ],
+    [
+     "Tensor de la fascia lata / TFL",
+     "Lateral de la cadera / Side of the hip",
+     "Lateral de la rodilla / Outer knee"
+    ],
+    [
+     "Tibial anterior / Shin muscles",
+     "Debajo de la rodilla / Below the knee",
+     "Tobillo / Ankle"
+    ],
+    [
+     "Planta del pie (pelota) / Sole (ball)",
+     "Talón / Heel",
+     "Base de los dedos / Base of the toes"
+    ]
+   ]
+  },
+  "consejo_es": "Respira despacio mientras usas el rodillo. Si aguantas la respiración o tensas todo el cuerpo, estás presionando demasiado.",
+  "consejo_en": "Breathe slowly while rolling. If you hold your breath or tense your whole body, you are pressing too hard.",
+  "modulo": "13. Autoliberación Miofascial y Uso del Foam Roller"
+ },
+ {
+  "id": "core-que-es-y-respiracion",
+  "seccion": "core",
+  "titulo_es": "Qué es el core de verdad: estabilidad, respiración y presión abdominal",
+  "titulo_en": "What the Core Really Is: Stability, Breathing and Intra-Abdominal Pressure",
+  "resumen_es": "El core no es solo la tableta abdominal: es un sistema que estabiliza la columna y transmite fuerza entre piernas y brazos. La respiración y la presión intraabdominal son su base.",
+  "resumen_en": "The core is not just the six-pack: it is a system that stabilizes the spine and transfers force between legs and arms. Breathing and intra-abdominal pressure are its foundation.",
+  "bloques": [
+   {
+    "h_es": "Una caja, no un músculo",
+    "h_en": "A box, not a muscle",
+    "p_es": "Imagina el core como una caja: delante los abdominales, detrás los músculos de la columna y los glúteos, arriba el diafragma como tapa y abajo el suelo pélvico y la musculatura de la cadera como base. Incluye recto abdominal, transverso, oblicuos, multífidos, cuadrado lumbar, erectores, diafragma, glúteos y rotadores de la cadera. Funciona gracias a tres subsistemas: el pasivo, formado por huesos, discos y ligamentos; el activo, formado por músculos y fascias; y el de control, el sistema nervioso que coordina todo.",
+    "p_en": "Picture the core as a box: the abs in front, the spinal muscles and glutes behind, the diaphragm on top as the lid and the pelvic floor and hip muscles at the bottom as the base. It includes the rectus abdominis, transverse abdominis, obliques, multifidus, quadratus lumborum, erectors, diaphragm, glutes and hip rotators. It works thanks to three subsystems: the passive one, made of bones, discs and ligaments; the active one, made of muscles and fascia; and the control one, the nervous system that coordinates everything."
+   },
+   {
+    "h_es": "Qué significa estabilidad del core",
+    "h_en": "What core stability means",
+    "p_es": "La estabilidad del core es la capacidad de mantener o recuperar la posición del tronco frente a fuerzas que intentan moverlo. Su función es permitir que la fuerza viaje desde el suelo hasta las manos sin perderse por el camino. Una idea práctica es que la estabilidad cerca del centro permite la movilidad en los extremos: el pie y la columna lumbar deben ser estables, mientras el tobillo, la cadera, la columna torácica y los hombros deben ser móviles. Si la cadera no se mueve, la zona lumbar acaba compensando.",
+    "p_en": "Core stability is the ability to maintain or regain trunk position against forces trying to move it. Its job is to let force travel from the ground to the hands without being lost along the way. A practical idea is that stability near the center allows mobility at the extremities: the foot and lower back should be stable, while the ankle, hip, upper back and shoulders should be mobile. If the hip does not move, the lower back ends up compensating."
+   },
+   {
+    "h_es": "Respiración diafragmática",
+    "h_en": "Diaphragmatic breathing",
+    "p_es": "Al inspirar, el diafragma se contrae y desciende, llenando los pulmones y empujando las vísceras hacia abajo y hacia los lados. Eso crea la presión intraabdominal, que actúa como un cilindro que estabiliza la columna desde dentro. Una respiración correcta expande de forma coordinada la parte alta y baja de las costillas y el abdomen, no solo el pecho. Si respiras subiendo el pecho y los hombros, el diafragma pierde su función postural y la zona lumbar tiende a arquearse en exceso.",
+    "p_en": "When you inhale, the diaphragm contracts and descends, filling the lungs and pushing the organs down and outward. That creates intra-abdominal pressure, which acts like a cylinder that stabilizes the spine from within. Correct breathing expands the upper and lower ribs and the abdomen in a coordinated way, not just the chest. If you breathe by lifting your chest and shoulders, the diaphragm loses its postural role and your lower back tends to arch excessively."
+   },
+   {
+    "h_es": "Cómo usar la presión en el gimnasio",
+    "h_en": "How to use pressure in the gym",
+    "p_es": "En ejercicios pesados como la sentadilla o el peso muerto, toma aire por la nariz hacia el abdomen y los costados, como si quisieras ensanchar la cintura en todas direcciones, mantén esa presión durante la parte más dura del movimiento y suelta el aire al final. Las costillas deben quedarse bajas, no elevadas. Este bloqueo breve aumenta la fuerza y protege la columna. Las personas con hipertensión, problemas cardíacos o embarazadas deben evitar contener la respiración y exhalar durante el esfuerzo.",
+    "p_en": "On heavy exercises like squats or deadlifts, breathe in through your nose into your belly and sides, as if you wanted to widen your waist in every direction, hold that pressure through the hardest part of the movement and breathe out at the end. Your ribs should stay down, not flared. This brief brace increases strength and protects the spine. People with high blood pressure, heart problems or who are pregnant should avoid holding their breath and exhale during the effort."
+   }
+  ],
+  "claves_es": [
+   "El core es un sistema: abdominales, espalda, glúteos, diafragma y suelo pélvico.",
+   "Su función principal es estabilizar y transmitir fuerza.",
+   "Columna lumbar estable, caderas y torácica móviles.",
+   "Respira hacia el abdomen y los costados, no hacia el pecho.",
+   "En cargas pesadas, inspira, bloquea y exhala al final.",
+   "Con hipertensión o embarazo, no contengas la respiración."
+  ],
+  "claves_en": [
+   "The core is a system: abs, back, glutes, diaphragm and pelvic floor.",
+   "Its main job is to stabilize and transfer force.",
+   "Stable lower back, mobile hips and upper back.",
+   "Breathe into your belly and sides, not your chest.",
+   "With heavy loads, inhale, brace and exhale at the end.",
+   "With high blood pressure or pregnancy, do not hold your breath."
+  ],
+  "tabla": null,
+  "consejo_es": "Practica la respiración tumbado boca arriba con las rodillas flexionadas y una mano en el abdomen y otra en el pecho: solo debería moverse la de abajo y los costados.",
+  "consejo_en": "Practice breathing lying on your back with knees bent, one hand on your belly and one on your chest: only the lower hand and your sides should move.",
+  "modulo": "14. Entrenamiento del CORE"
+ },
+ {
+  "id": "progresion-del-entrenamiento-de-core",
+  "seccion": "core",
+  "titulo_es": "Progresión del entrenamiento de core: ejercicios anti-movimiento",
+  "titulo_en": "Core Training Progression: Anti-Movement Exercises",
+  "resumen_es": "Un core fuerte no se construye solo con encogimientos. La clave está en aprender a resistir el movimiento en todas las direcciones y después integrar esa estabilidad en ejercicios globales.",
+  "resumen_en": "A strong core is not built with crunches alone. The key is learning to resist movement in every direction and then integrating that stability into full-body exercises.",
+  "bloques": [
+   {
+    "h_es": "Los movimientos del tronco",
+    "h_en": "The movements of the trunk",
+    "p_es": "El tronco puede flexionarse, extenderse, inclinarse lateralmente y rotar. Se pueden entrenar estos movimientos de forma dinámica, como en un encogimiento sobre fitball, pero en la vida diaria y en el deporte la función principal del core es la contraria: impedir que la columna se mueva cuando una fuerza intenta desplazarla. Por eso los ejercicios con el prefijo anti, que trabajan manteniendo la columna neutra en posición estática, son la base de un buen programa, sobre todo al principio.",
+    "p_en": "The trunk can flex, extend, bend sideways and rotate. You can train these movements dynamically, as in a crunch on a Swiss ball, but in daily life and sport the core's main job is the opposite: stopping the spine from moving when a force tries to shift it. That is why exercises with the anti prefix, which work by keeping the spine neutral in a static position, are the foundation of a good program, especially at the beginning."
+   },
+   {
+    "h_es": "Las cuatro familias anti",
+    "h_en": "The four anti families",
+    "p_es": "Antiextensión: evitar que la zona lumbar se arquee, como en la plancha frontal, el dead bug o la rueda abdominal. Antiflexión lateral: evitar inclinarte hacia un lado, como en la plancha lateral o el paseo con una sola mancuerna. Antirrotación: evitar que el tronco gire, como en el press Pallof con polea o banda. Antiflexión: evitar que la espalda se redondee, como en el peso muerto o el buenos días bien ejecutados. Entrenar las cuatro garantiza un core completo y equilibrado.",
+    "p_en": "Anti-extension: preventing the lower back from arching, as in the front plank, dead bug or ab wheel. Anti-lateral flexion: preventing leaning to one side, as in the side plank or single-arm carry. Anti-rotation: preventing the trunk from twisting, as in the Pallof press with a cable or band. Anti-flexion: preventing the back from rounding, as in well-executed deadlifts or good mornings. Training all four ensures a complete, balanced core."
+   },
+   {
+    "h_es": "Cómo progresar",
+    "h_en": "How to progress",
+    "p_es": "Empieza por posiciones estables y con poca palanca, como la plancha sobre rodillas o el dead bug con piernas flexionadas, manteniendo la columna neutra y respirando con normalidad. Cuando domines 30 a 45 segundos con buena técnica, aumenta la dificultad alargando la palanca, reduciendo los apoyos, añadiendo carga o inestabilidad, o pasando de lo estático a lo dinámico. El último nivel es la integración: ejercicios globales como el paseo del granjero, la sentadilla o los levantamientos con una mano, donde el core estabiliza mientras el resto del cuerpo se mueve.",
+    "p_en": "Start with stable positions and short levers, such as a kneeling plank or a dead bug with bent legs, keeping the spine neutral and breathing normally. When you can hold 30 to 45 seconds with good technique, raise the difficulty by lengthening the lever, reducing points of contact, adding load or instability, or moving from static to dynamic. The final level is integration: full-body exercises such as farmer's carries, squats or single-arm lifts, where the core stabilizes while the rest of the body moves."
+   },
+   {
+    "h_es": "Errores frecuentes",
+    "h_en": "Common mistakes",
+    "p_es": "Los fallos más habituales son hundir la zona lumbar en las planchas, aguantar la respiración, buscar tiempos larguísimos con mala técnica en lugar de más dificultad con buena técnica, y entrenar solo los abdominales visibles. Recuerda que puedes fortalecer mucho el abdomen tumbado y aun así volver a un mal patrón al ponerte de pie: lo que importa es que el sistema nervioso aprenda a coordinar el core en posiciones reales. Dos o tres ejercicios de core al final de la sesión, dos o tres veces por semana, son suficientes.",
+    "p_en": "The most common mistakes are letting the lower back sag in planks, holding your breath, chasing very long holds with poor form instead of more difficulty with good form, and only training the visible abs. Remember that you can strengthen your abs a lot lying down and still fall back into a poor pattern when you stand up: what matters is that the nervous system learns to coordinate the core in real positions. Two or three core exercises at the end of the session, two or three times a week, are enough."
+   }
+  ],
+  "claves_es": [
+   "La función principal del core es resistir el movimiento.",
+   "Trabaja antiextensión, antiflexión lateral, antirrotación y antiflexión.",
+   "Columna neutra y respiración normal en todos los ejercicios.",
+   "Domina 30-45 segundos antes de progresar.",
+   "Progresa con palanca, apoyos, carga o movimiento.",
+   "Termina integrando el core en ejercicios globales."
+  ],
+  "claves_en": [
+   "The core's main job is to resist movement.",
+   "Train anti-extension, anti-lateral flexion, anti-rotation and anti-flexion.",
+   "Neutral spine and normal breathing in every exercise.",
+   "Master 30-45 seconds before progressing.",
+   "Progress through lever length, contact points, load or movement.",
+   "Finish by integrating the core into full-body exercises."
+  ],
+  "tabla": {
+   "titulo_es": "Progresión de ejercicios de core por niveles",
+   "titulo_en": "Core exercise progression by level",
+   "cols_es": [
+    "Familia",
+    "Nivel 1",
+    "Nivel 2",
+    "Nivel 3"
+   ],
+   "cols_en": [
+    "Family",
+    "Level 1",
+    "Level 2",
+    "Level 3"
+   ],
+   "filas": [
+    [
+     "Antiextensión / Anti-extension",
+     "Plancha en rodillas, dead bug piernas flexionadas / Kneeling plank, bent-leg dead bug",
+     "Plancha frontal, dead bug completo / Front plank, full dead bug",
+     "Rueda abdominal, plancha con brazos extendidos al frente / Ab wheel, long-lever plank"
+    ],
+    [
+     "Antiflexión lateral / Anti-lateral flexion",
+     "Plancha lateral en rodillas / Kneeling side plank",
+     "Plancha lateral completa / Full side plank",
+     "Paseo con una mancuerna pesada / Heavy single-arm carry"
+    ],
+    [
+     "Antirrotación / Anti-rotation",
+     "Pallof press de rodillas / Kneeling Pallof press",
+     "Pallof press de pie / Standing Pallof press",
+     "Pallof press con paso o en zancada / Pallof press with step or in split stance"
+    ],
+    [
+     "Integración / Integration",
+     "Puente de glúteo / Glute bridge",
+     "Paseo del granjero / Farmer's carry",
+     "Sentadilla y peso muerto pesados / Heavy squat and deadlift"
+    ]
+   ]
+  },
+  "consejo_es": "En la plancha, aprieta glúteos y lleva las costillas hacia la pelvis. Si notas la zona lumbar, pasa a una versión más fácil.",
+  "consejo_en": "In the plank, squeeze your glutes and pull your ribs toward your pelvis. If you feel it in your lower back, switch to an easier version.",
+  "modulo": "14. Entrenamiento del CORE"
+ },
+ {
+  "id": "levantamientos-olimpicos-basicos",
+  "seccion": "entrenamiento",
+  "titulo_es": "Levantamientos olímpicos: arrancada, cargada y envión para principiantes",
+  "titulo_en": "Olympic Lifts: Snatch, Clean and Jerk for Beginners",
+  "resumen_es": "La arrancada y el dos tiempos son los movimientos más potentes del gimnasio. Aprenderlos por fases, empezando desde arriba y con poco peso, permite aprovechar su gran transferencia a la potencia y el salto.",
+  "resumen_en": "The snatch and the clean and jerk are the most powerful movements in the gym. Learning them in phases, starting from the top and with light weight, lets you benefit from their great carryover to power and jumping.",
+  "bloques": [
+   {
+    "h_es": "Los movimientos y sus fases",
+    "h_en": "The lifts and their phases",
+    "p_es": "La arrancada lleva la barra desde el suelo hasta encima de la cabeza en un solo movimiento. El dos tiempos tiene dos partes: la cargada, que sube la barra hasta los hombros, y el envión, que la lleva sobre la cabeza. Ambos se dividen en posición inicial, primer tirón desde el suelo hasta las rodillas, segundo tirón con una extensión explosiva de tobillos, rodillas y caderas, entrada o recepción bajo la barra y recuperación hasta quedar de pie. Producen picos de potencia muy altos, por eso se usan en muchos deportes.",
+    "p_en": "The snatch takes the bar from the floor to overhead in a single movement. The clean and jerk has two parts: the clean, which brings the bar to the shoulders, and the jerk, which drives it overhead. Both are divided into a start position, a first pull from the floor to the knees, a second pull with an explosive extension of ankles, knees and hips, the catch under the bar and the recovery to standing. They produce very high power peaks, which is why many sports use them."
+   },
+   {
+    "h_es": "Detalles técnicos clave",
+    "h_en": "Key technical details",
+    "p_es": "El agarre de gancho, con el pulgar atrapado bajo los dedos índice y medio, da mucha más seguridad. En la arrancada el agarre es ancho y en la cargada aproximadamente a la anchura de los hombros. Desde el suelo, piensa en empujar el suelo con todo el pie y no en tirar de la barra con los brazos. Mantén la barra pegada al cuerpo. En el segundo tirón, la extensión de piernas y caderas va antes del encogimiento de hombros y de la subida de codos. En la recepción de la cargada, la barra descansa sobre hombros y clavículas con los codos altos.",
+    "p_en": "The hook grip, with the thumb trapped under the index and middle fingers, gives much more security. In the snatch the grip is wide and in the clean roughly shoulder width. From the floor, think about pushing the floor away with your whole foot rather than pulling the bar with your arms. Keep the bar close to your body. In the second pull, the leg and hip extension comes before the shrug and the elbows rising. In the clean catch, the bar rests on the shoulders and collarbones with elbows high."
+   },
+   {
+    "h_es": "Cómo enseñarlos: de arriba abajo",
+    "h_en": "How to teach them: top-down",
+    "p_es": "El método clásico de enseñanza aprende el movimiento en orden inverso a como se ejecuta. Primero se domina la posición final, por ejemplo la sentadilla frontal o la sentadilla con barra sobre la cabeza. Después la recepción desde una posición alta, luego el tirón desde encima de las rodillas o desde bloques, y por último el despegue desde el suelo. Cada fase se practica hasta que sale bien antes de pasar a la siguiente, sin dejar de repasar las anteriores. Al final se une todo y se trabaja el ritmo.",
+    "p_en": "The classic teaching method learns the movement in the reverse order of how it is performed. First you master the final position, for example the front squat or the overhead squat. Then the catch from a high position, then the pull from above the knees or from blocks, and finally the lift-off from the floor. Each phase is practiced until it is done well before moving to the next, while still reviewing the earlier ones. In the end everything is linked together and rhythm is trained."
+   },
+   {
+    "h_es": "Programación segura",
+    "h_en": "Safe programming",
+    "p_es": "Los levantamientos olímpicos se programan con pocas repeticiones, normalmente de 1 a 3 por serie, porque la técnica se deteriora rápido con la fatiga. Colócalos al principio de la sesión, después de calentar bien, y descansa de 2 a 3 minutos entre series. Si tu objetivo es la potencia para otro deporte, las variantes desde posición colgada o desde bloques ofrecen gran parte del beneficio con menos complejidad técnica. Busca supervisión de un entrenador cualificado antes de usar cargas importantes.",
+    "p_en": "Olympic lifts are programmed with low reps, usually 1 to 3 per set, because technique breaks down quickly with fatigue. Place them at the start of the session, after a good warm-up, and rest 2 to 3 minutes between sets. If your goal is power for another sport, hang or block variations offer much of the benefit with less technical complexity. Seek supervision from a qualified coach before using significant loads."
+   }
+  ],
+  "claves_es": [
+   "Fases: inicio, primer tirón, segundo tirón, recepción y recuperación.",
+   "Empuja el suelo; no tires de la barra con los brazos.",
+   "Barra siempre pegada al cuerpo.",
+   "Aprende de arriba abajo: primero la posición final.",
+   "1-3 repeticiones por serie, al principio de la sesión.",
+   "Las variantes colgadas son una gran opción para deportistas."
+  ],
+  "claves_en": [
+   "Phases: start, first pull, second pull, catch and recovery.",
+   "Push the floor away; do not pull the bar with your arms.",
+   "Keep the bar close to your body at all times.",
+   "Learn top-down: final position first.",
+   "1-3 reps per set, at the start of the session.",
+   "Hang variations are a great option for athletes."
+  ],
+  "tabla": {
+   "titulo_es": "Secuencia de aprendizaje de la cargada (de arriba abajo)",
+   "titulo_en": "Clean learning sequence (top-down)",
+   "cols_es": [
+    "Paso",
+    "Ejercicio",
+    "Objetivo"
+   ],
+   "cols_en": [
+    "Step",
+    "Exercise",
+    "Goal"
+   ],
+   "filas": [
+    [
+     "1",
+     "Sentadilla frontal / Front squat",
+     "Posición de recepción / Catch position"
+    ],
+    [
+     "2",
+     "Cargada desde cadera / Clean from the hip",
+     "Entrada rápida bajo la barra / Fast drop under the bar"
+    ],
+    [
+     "3",
+     "Cargada colgada sobre rodillas / Hang clean above the knee",
+     "Segundo tirón explosivo / Explosive second pull"
+    ],
+    [
+     "4",
+     "Cargada colgada bajo rodillas / Hang clean below the knee",
+     "Transición entre tirones / Transition between pulls"
+    ],
+    [
+     "5",
+     "Cargada desde el suelo / Clean from the floor",
+     "Movimiento completo y ritmo / Full movement and rhythm"
+    ]
+   ]
+  },
+  "consejo_es": "Graba tus series desde un lateral. Si la barra se aleja de tu cuerpo o los brazos tiran antes de extender las piernas, baja el peso y vuelve a la fase anterior.",
+  "consejo_en": "Film your sets from the side. If the bar drifts away from your body or your arms pull before your legs extend, lower the weight and go back to the previous phase.",
+  "modulo": "15. Levantamientos Olímpicos"
+ },
+ {
+  "id": "entrenamiento-personas-mayores",
+  "seccion": "poblaciones",
+  "titulo_es": "Entrenamiento para personas mayores",
+  "titulo_en": "Training for Older Adults",
+  "resumen_es": "Con la edad se pierde capacidad aeróbica, fuerza y masa muscular, pero el ejercicio bien dosificado frena y revierte gran parte de ese deterioro. La fuerza y el cardio moderado son los dos pilares, siempre con valoración médica previa.",
+  "resumen_en": "With age, aerobic capacity, strength and muscle mass decline, but well-dosed exercise slows and reverses much of that loss. Strength work and moderate cardio are the two pillars, always after a medical check-up.",
+  "bloques": [
+   {
+    "h_es": "Qué cambia con la edad",
+    "h_en": "What changes with age",
+    "p_es": "Entre los 26 y los 65 años la capacidad cardiorrespiratoria baja de media alrededor de un 1 % al año, y la frecuencia cardíaca máxima desciende aproximadamente un latido por año. Las fibras rápidas, las responsables de la fuerza y la potencia, pueden reducirse entre un 25 y un 50 % en número y tamaño, sobre todo en espalda y cuádriceps. También disminuye la densidad ósea, lo que aumenta el riesgo de osteoporosis. La buena noticia es que las personas mayores responden muy bien al entrenamiento: ganan fuerza, músculo y capacidad aeróbica en pocas semanas.",
+    "p_en": "Between ages 26 and 65, cardiorespiratory capacity drops on average about 1 percent per year, and maximal heart rate falls roughly one beat per year. Fast-twitch fibers, responsible for strength and power, can shrink by 25 to 50 percent in number and size, especially in the back and quads. Bone density also declines, raising the risk of osteoporosis. The good news is that older adults respond very well to training: they gain strength, muscle and aerobic capacity within a few weeks."
+   },
+   {
+    "h_es": "Cardio seguro y eficaz",
+    "h_en": "Safe and effective cardio",
+    "p_es": "Tras 10 a 15 minutos de calentamiento suave, el trabajo aeróbico debe situarse entre 11 y 13 en la escala de Borg de 6 a 20, sin superar nunca 15, lo que equivale aproximadamente al 55-70 % de la frecuencia cardíaca máxima. En personas frágiles conviene empezar entre 9 y 11. Una buena opción es el trabajo interválico suave: de 1 a 6 minutos a ritmo algo elevado y la misma duración o más de recuperación activa. Se puede empezar con 3 sesiones semanales de 30 a 45 minutos y progresar primero en duración y después en intensidad.",
+    "p_en": "After 10 to 15 minutes of easy warm-up, aerobic work should sit between 11 and 13 on the 6 to 20 Borg scale, never above 15, which is roughly 55-70 percent of maximal heart rate. Frail individuals should start between 9 and 11. A good option is gentle interval work: 1 to 6 minutes at a somewhat higher pace with the same or longer active recovery. You can start with 3 weekly sessions of 30 to 45 minutes and progress duration first, then intensity."
+   },
+   {
+    "h_es": "Fuerza, potencia y equilibrio",
+    "h_en": "Strength, power and balance",
+    "p_es": "El entrenamiento de fuerza es clave para combatir la pérdida de músculo y hueso. Se recomiendan de 1 a 3 series por ejercicio de 8 a 12 repeticiones, con cargas del 60 al 80 % del máximo y ejecución lenta y controlada al principio. Las máquinas son más seguras que el peso libre, especialmente si hay osteoporosis, y la prensa de piernas es una gran opción para el fémur. Cuando la técnica es buena, se añaden ejercicios con menos carga a mayor velocidad para mejorar la potencia, que es la que evita caídas. Las personas mayores necesitan más recuperación entre sesiones.",
+    "p_en": "Strength training is key to fighting the loss of muscle and bone. The recommendation is 1 to 3 sets per exercise of 8 to 12 reps, with loads of 60 to 80 percent of max and slow, controlled execution at first. Machines are safer than free weights, especially with osteoporosis, and the leg press is a great option for the thigh bone. Once technique is good, add lighter exercises done faster to improve power, which is what prevents falls. Older adults need more recovery between sessions."
+   },
+   {
+    "h_es": "Organización de la semana",
+    "h_en": "Organizing the week",
+    "p_es": "Un esquema eficaz son ciclos de 12 semanas con tres sesiones de fuerza en días alternos y dos semanas de descanso activo al terminar. La intensidad puede variar entre sesiones: un día de 8 a 10 repeticiones máximas, otro de 6 a 8 y otro de 12 a 15. Los circuitos de 10 a 15 repeticiones con cargas ligeras y combinar fuerza y cardio en la misma sesión ayudan a la adherencia. Termina con 5 a 10 minutos de vuelta a la calma y estiramientos suaves mantenidos de 10 a 60 segundos, sin rebotes.",
+    "p_en": "An effective scheme is 12-week cycles with three strength sessions on alternate days and two weeks of active rest at the end. Intensity can vary between sessions: one day of 8 to 10 rep maxes, another of 6 to 8 and another of 12 to 15. Circuits of 10 to 15 reps with light loads and combining strength and cardio in the same session help adherence. Finish with 5 to 10 minutes of cool-down and gentle stretches held 10 to 60 seconds, without bouncing."
+   }
+  ],
+  "claves_es": [
+   "Valoración médica antes de empezar.",
+   "Cardio en Borg 11-13 (máximo 15), unos 55-70 % de FC máxima.",
+   "Fuerza: 1-3 series de 8-12 repeticiones al 60-80 %.",
+   "Máquinas antes que peso libre, sobre todo con osteoporosis.",
+   "Añade potencia y equilibrio para prevenir caídas.",
+   "Más días de recuperación entre sesiones de fuerza.",
+   "Consulta siempre con tu médico antes de empezar o cambiar un programa de ejercicio."
+  ],
+  "claves_en": [
+   "Medical assessment before starting.",
+   "Cardio at Borg 11-13 (max 15), about 55-70 percent of max HR.",
+   "Strength: 1-3 sets of 8-12 reps at 60-80 percent.",
+   "Machines before free weights, especially with osteoporosis.",
+   "Add power and balance work to prevent falls.",
+   "More recovery days between strength sessions.",
+   "Always consult your doctor before starting or changing an exercise program."
+  ],
+  "tabla": {
+   "titulo_es": "Pautas orientativas para personas mayores",
+   "titulo_en": "Guidelines for older adults",
+   "cols_es": [
+    "Componente",
+    "Frecuencia",
+    "Intensidad",
+    "Volumen"
+   ],
+   "cols_en": [
+    "Component",
+    "Frequency",
+    "Intensity",
+    "Volume"
+   ],
+   "filas": [
+    [
+     "Calentamiento / Warm-up",
+     "Cada sesión / Every session",
+     "Borg 7-10, FC 100-110 / HR 100-110",
+     "10-15 min"
+    ],
+    [
+     "Cardio",
+     "3+ días / days",
+     "Borg 11-13 (máx. 15) / (max 15)",
+     "30-45 min"
+    ],
+    [
+     "Fuerza / Strength",
+     "2-3 días alternos / alternate days",
+     "60-80 % 1RM",
+     "1-3 series x 8-12 / sets x 8-12"
+    ],
+    [
+     "Potencia / Power",
+     "1-2 días / days",
+     "Carga ligera, rápido / Light load, fast",
+     "6-10 repeticiones / reps"
+    ],
+    [
+     "Vuelta a la calma / Cool-down",
+     "Cada sesión / Every session",
+     "Suave / Easy",
+     "5-10 min"
+    ]
+   ]
+  },
+  "consejo_es": "La constancia es el mayor reto: sesiones agradables y sociales, con progresos que el cliente note en su día a día, valen más que la rutina perfecta.",
+  "consejo_en": "Consistency is the biggest challenge: enjoyable, social sessions with progress the client notices in daily life are worth more than the perfect routine.",
+  "modulo": "17. Entrenamiento con Poblaciones Especiales"
+ },
+ {
+  "id": "ejercicio-durante-el-embarazo",
+  "seccion": "poblaciones",
+  "titulo_es": "Ejercicio durante el embarazo",
+  "titulo_en": "Exercise During Pregnancy",
+  "resumen_es": "El ejercicio moderado durante el embarazo es beneficioso para la madre y el bebé siempre que no haya contraindicaciones médicas. La clave está en controlar la intensidad, evitar riesgos de caída y adaptar el ejercicio a cada trimestre.",
+  "resumen_en": "Moderate exercise during pregnancy benefits both mother and baby as long as there are no medical contraindications. The key is controlling intensity, avoiding fall risks and adapting exercise to each trimester.",
+  "bloques": [
+   {
+    "h_es": "Cambios del cuerpo que hay que respetar",
+    "h_en": "Body changes to respect",
+    "p_es": "Durante el embarazo aumenta el volumen de sangre, la frecuencia cardíaca en reposo y el consumo de oxígeno, el diafragma sube unos 4 centímetros y el metabolismo basal crece entre un 15 y un 30 %. Las hormonas, como la relaxina, hacen las articulaciones más laxas. Con el ejercicio intenso o muy largo, la sangre se desvía hacia los músculos y llega menos al útero, y aumenta el uso de glucosa, con riesgo de hipoglucemia. Por eso se busca un esfuerzo moderado y se evita que la temperatura corporal suba demasiado.",
+    "p_en": "During pregnancy, blood volume, resting heart rate and oxygen consumption increase, the diaphragm rises about 4 centimeters and basal metabolism grows by 15 to 30 percent. Hormones such as relaxin make joints looser. With intense or very long exercise, blood is diverted to the muscles and less reaches the uterus, and glucose use rises, with a risk of low blood sugar. That is why moderate effort is the goal and body temperature should not rise too much."
+   },
+   {
+    "h_es": "Cuánto y cómo entrenar",
+    "h_en": "How much and how to train",
+    "p_es": "En mujeres sedentarias se recomiendan 3 sesiones semanales en días alternos, pudiendo llegar a 4 si se toleran bien, sin encadenar dos días seguidos de cierta intensidad. Las sesiones duran de 15 a 30 minutos, con 5 a 15 minutos de calentamiento y otros tantos de vuelta a la calma. La intensidad ideal es 12 a 14 en la escala de Borg, aproximadamente un 60-70 % del consumo máximo de oxígeno, y el test del habla es muy útil: si no puede conversar, va demasiado fuerte. En principiantes funciona bien alternar 10 minutos de ejercicio con 2 o 3 de pausa.",
+    "p_en": "For sedentary women, 3 weekly sessions on alternate days are recommended, up to 4 if well tolerated, without two consecutive days of moderate intensity. Sessions last 15 to 30 minutes, with 5 to 15 minutes of warm-up and the same for cool-down. The ideal intensity is 12 to 14 on the Borg scale, roughly 60-70 percent of maximal oxygen uptake, and the talk test is very useful: if she cannot hold a conversation, she is going too hard. For beginners, alternating 10 minutes of exercise with 2 or 3 minutes of rest works well."
+   },
+   {
+    "h_es": "Qué evitar",
+    "h_en": "What to avoid",
+    "p_es": "Se evitan los saltos, los movimientos balísticos, los cambios bruscos de dirección, los deportes de contacto, los ejercicios con riesgo de caída o mucho equilibrio, las repeticiones máximas, contener la respiración y la flexión intensa de columna. A partir del cuarto mes se evitan los ejercicios tumbada boca arriba. La fuerza se trabaja con cargas bajas y muchas repeticiones. Se evita entrenar con calor y humedad elevados. Las actividades acuáticas y de bajo impacto son excelentes, sobre todo al avanzar la gestación.",
+    "p_en": "Avoid jumps, ballistic movements, sudden changes of direction, contact sports, exercises with fall risk or high balance demands, maximal reps, holding the breath and intense spinal flexion. From the fourth month, avoid exercises lying on the back. Strength work uses low loads and high reps. Avoid training in high heat and humidity. Aquatic and low-impact activities are excellent, especially as the pregnancy advances."
+   },
+   {
+    "h_es": "Contraindicaciones y señales de alarma",
+    "h_en": "Contraindications and warning signs",
+    "p_es": "Hay situaciones en las que el ejercicio está contraindicado, como ciertas enfermedades cardíacas o pulmonares, riesgo de parto prematuro, sangrados, placenta previa o hipertensión del embarazo. Por eso es imprescindible la autorización del médico o la matrona antes de empezar y revisarla durante la gestación. Ante mareo, dolor de cabeza intenso, dolor en el pecho, contracciones, sangrado, pérdida de líquido o falta de aire desproporcionada, se detiene el ejercicio de inmediato y se consulta con el profesional sanitario.",
+    "p_en": "There are situations where exercise is contraindicated, such as certain heart or lung diseases, risk of preterm labor, bleeding, placenta previa or pregnancy-induced hypertension. That is why clearance from a doctor or midwife is essential before starting and should be reviewed during pregnancy. In case of dizziness, severe headache, chest pain, contractions, bleeding, fluid leakage or disproportionate shortness of breath, stop exercising immediately and contact a healthcare professional."
+   }
+  ],
+  "claves_es": [
+   "Autorización médica obligatoria antes de empezar.",
+   "3 sesiones semanales de 15-30 minutos para empezar.",
+   "Intensidad Borg 12-14; debe poder conversar.",
+   "Nada de saltos, contacto, caídas ni apneas.",
+   "Evita tumbarte boca arriba desde el cuarto mes.",
+   "Fuerza con cargas bajas y muchas repeticiones.",
+   "Ante cualquier síntoma de alarma, para y consulta."
+  ],
+  "claves_en": [
+   "Medical clearance is mandatory before starting.",
+   "3 weekly sessions of 15-30 minutes to begin with.",
+   "Intensity Borg 12-14; she should be able to talk.",
+   "No jumps, contact, fall risks or breath holding.",
+   "Avoid lying on your back from the fourth month.",
+   "Strength work with low loads and high reps.",
+   "At any warning sign, stop and consult."
+  ],
+  "tabla": {
+   "titulo_es": "Pautas generales de ejercicio en el embarazo",
+   "titulo_en": "General exercise guidelines in pregnancy",
+   "cols_es": [
+    "Variable",
+    "Recomendación"
+   ],
+   "cols_en": [
+    "Variable",
+    "Recommendation"
+   ],
+   "filas": [
+    [
+     "Frecuencia / Frequency",
+     "3-4 días no consecutivos / non-consecutive days"
+    ],
+    [
+     "Duración / Duration",
+     "15-30 min + 5-15 min de calentamiento y vuelta a la calma / of warm-up and cool-down"
+    ],
+    [
+     "Intensidad / Intensity",
+     "Borg 12-14, 60-70 % VO2máx, test del habla / VO2max, talk test"
+    ],
+    [
+     "Tipo / Type",
+     "Cardio de bajo impacto, agua, fuerza ligera / Low-impact cardio, water, light strength"
+    ],
+    [
+     "Evitar / Avoid",
+     "Saltos, contacto, apnea, boca arriba tras el 4.º mes, calor / Jumps, contact, breath holding, lying supine after month 4, heat"
+    ]
+   ]
+  },
+  "consejo_es": "Hidrátate bien, entrena en un ambiente fresco y prioriza sentirte bien al terminar: el objetivo no es mejorar marcas, sino mantener la salud.",
+  "consejo_en": "Hydrate well, train in a cool environment and aim to feel good when you finish: the goal is not to set records but to stay healthy.",
+  "modulo": "17. Entrenamiento con Poblaciones Especiales"
+ },
+ {
+  "id": "ejercicio-e-hipertension",
+  "seccion": "poblaciones",
+  "titulo_es": "Ejercicio con hipertensión arterial",
+  "titulo_en": "Exercise with High Blood Pressure",
+  "resumen_es": "El ejercicio regular de intensidad moderada es una de las mejores herramientas para bajar la tensión arterial. Con unas precauciones sencillas, el cardio y la fuerza en circuito son seguros y eficaces.",
+  "resumen_en": "Regular moderate-intensity exercise is one of the best tools for lowering blood pressure. With a few simple precautions, cardio and circuit-style strength work are safe and effective.",
+  "bloques": [
+   {
+    "h_es": "Qué es y por qué ayuda el ejercicio",
+    "h_en": "What it is and why exercise helps",
+    "p_es": "Se habla de hipertensión cuando la tensión sistólica es igual o superior a 140 mmHg o la diastólica a 90 mmHg. Es más frecuente a partir de los 55 años y se asocia a diabetes, obesidad y otros problemas cardiovasculares; las personas sedentarias tienen un riesgo mucho mayor de desarrollarla. El ejercicio aeróbico regular reduce la actividad del sistema nervioso simpático y mejora la elasticidad de las arterias, con bajadas notables de la tensión en pocos meses, incluso en casos graves.",
+    "p_en": "High blood pressure is diagnosed when systolic pressure is 140 mmHg or higher or diastolic pressure is 90 mmHg or higher. It is more common after age 55 and is linked to diabetes, obesity and other cardiovascular problems; sedentary people have a much higher risk of developing it. Regular aerobic exercise reduces sympathetic nervous system activity and improves arterial elasticity, with significant drops in blood pressure within a few months, even in severe cases."
+   },
+   {
+    "h_es": "Cardio: la base del programa",
+    "h_en": "Cardio: the foundation of the program",
+    "p_es": "Lo ideal son de 3 a 5 sesiones semanales, aunque se puede hacer actividad todos los días si la carga es adecuada. La intensidad debe ser moderada, sin pasar del 70 % del consumo máximo de oxígeno, lo que equivale a 12-13 en la escala de Borg o al 65-80 % de la frecuencia cardíaca máxima. Las mayores bajadas de tensión se consiguen precisamente en ese rango, y además una intensidad moderada favorece que la persona no abandone. Cada sesión debe durar entre 30 y 60 minutos.",
+    "p_en": "The ideal is 3 to 5 sessions per week, although activity can be done every day if the load is appropriate. Intensity should be moderate, not exceeding 70 percent of maximal oxygen uptake, which equals 12-13 on the Borg scale or 65-80 percent of maximal heart rate. The biggest blood pressure drops occur precisely in that range, and moderate intensity also makes people less likely to quit. Each session should last 30 to 60 minutes."
+   },
+   {
+    "h_es": "Fuerza en circuito",
+    "h_en": "Circuit strength training",
+    "p_es": "La fuerza se realiza en circuito de 8 a 10 ejercicios alternando tren superior, inferior y tronco, de 2 a 3 vueltas con 10 a 15 repeticiones en series de 30 a 60 segundos. La carga no debe superar el 60 % del máximo, lo que se puede estimar con un test indirecto de 10 repeticiones, y el esfuerzo debe estar entre 11 y 14 en la escala de Borg. El descanso empieza en unos 45 segundos y puede reducirse hasta 20 o 30. Se hacen de 2 a 3 sesiones semanales en días no consecutivos, empezando por los músculos grandes.",
+    "p_en": "Strength work is done as a circuit of 8 to 10 exercises alternating upper body, lower body and trunk, for 2 to 3 rounds of 10 to 15 reps in 30 to 60 second sets. The load should not exceed 60 percent of max, which can be estimated with an indirect 10-rep test, and effort should be between 11 and 14 on the Borg scale. Rest starts at about 45 seconds and can be reduced to 20 or 30. Do 2 to 3 sessions per week on non-consecutive days, starting with the large muscles."
+   },
+   {
+    "h_es": "Precauciones imprescindibles",
+    "h_en": "Essential precautions",
+    "p_es": "Nunca contengas la respiración durante el esfuerzo: exhala al empujar o levantar. Evita apretar con fuerza los agarres y los ejercicios isométricos intensos, porque elevan mucho la tensión. Calienta siempre 10 minutos con actividad aeróbica suave. No se entrena ese día si la tensión en reposo supera 200 mmHg de sistólica o 110 mmHg de diastólica. Las personas con valores por encima de 160/100 mmHg deben empezar un tratamiento médico antes de iniciar el ejercicio. Algunos medicamentos alteran la frecuencia cardíaca, así que usa también la escala de esfuerzo.",
+    "p_en": "Never hold your breath during the effort: exhale as you push or lift. Avoid gripping handles very hard and intense isometric exercises, because they raise blood pressure a lot. Always warm up for 10 minutes with easy aerobic activity. Do not train that day if resting pressure exceeds 200 mmHg systolic or 110 mmHg diastolic. People with values above 160/100 mmHg must start medical treatment before beginning exercise. Some medications alter heart rate, so also use the perceived exertion scale."
+   }
+  ],
+  "claves_es": [
+   "Hipertensión: 140/90 mmHg o más.",
+   "Cardio 3-5 días, 30-60 minutos, Borg 12-13.",
+   "Fuerza en circuito, cargas de hasta el 60 % del máximo.",
+   "Exhala en el esfuerzo; nada de apneas.",
+   "Evita isometrías intensas y agarres muy fuertes.",
+   "No entrenes si en reposo superas 200/110 mmHg.",
+   "Consulta siempre con tu médico antes de empezar o cambiar un programa de ejercicio."
+  ],
+  "claves_en": [
+   "High blood pressure: 140/90 mmHg or above.",
+   "Cardio 3-5 days, 30-60 minutes, Borg 12-13.",
+   "Circuit strength work, loads up to 60 percent of max.",
+   "Exhale during the effort; never hold your breath.",
+   "Avoid intense isometrics and very hard gripping.",
+   "Do not train if resting pressure exceeds 200/110 mmHg.",
+   "Always consult your doctor before starting or changing an exercise program."
+  ],
+  "tabla": {
+   "titulo_es": "Pautas de ejercicio con hipertensión",
+   "titulo_en": "Exercise guidelines with high blood pressure",
+   "cols_es": [
+    "Tipo",
+    "Frecuencia",
+    "Intensidad",
+    "Duración / volumen"
+   ],
+   "cols_en": [
+    "Type",
+    "Frequency",
+    "Intensity",
+    "Duration / volume"
+   ],
+   "filas": [
+    [
+     "Cardio",
+     "3-5 días / days",
+     "≤ 70 % VO2máx, Borg 12-13, 65-80 % FCM / VO2max, Borg 12-13, 65-80 % max HR",
+     "30-60 min"
+    ],
+    [
+     "Fuerza en circuito / Circuit strength",
+     "2-3 días no consecutivos / non-consecutive days",
+     "≤ 60 % 1RM, Borg 11-14",
+     "8-10 ejercicios, 2-3 vueltas, 10-15 reps / 8-10 exercises, 2-3 rounds, 10-15 reps"
+    ],
+    [
+     "No entrenar si / Do not train if",
+     "-",
+     "Reposo > 200/110 mmHg / Resting > 200/110 mmHg",
+     "-"
+    ]
+   ]
+  },
+  "consejo_es": "Mide la tensión antes de entrenar durante las primeras semanas y apúntala junto a la sesión: verás con datos cómo mejora.",
+  "consejo_en": "Measure blood pressure before training during the first weeks and log it next to the session: you will see the improvement in the data.",
+  "modulo": "17. Entrenamiento con Poblaciones Especiales"
+ },
+ {
+  "id": "ejercicio-y-diabetes",
+  "seccion": "poblaciones",
+  "titulo_es": "Ejercicio con diabetes tipo 1 y tipo 2",
+  "titulo_en": "Exercise with Type 1 and Type 2 Diabetes",
+  "resumen_es": "El ejercicio mejora el control de la glucosa y la salud cardiovascular de las personas con diabetes. Requiere vigilar la glucemia, coordinarse con la medicación y elegir bien el momento y la intensidad.",
+  "resumen_en": "Exercise improves blood sugar control and cardiovascular health in people with diabetes. It requires monitoring blood glucose, coordinating with medication and choosing the timing and intensity carefully.",
+  "bloques": [
+   {
+    "h_es": "Tipos de diabetes y respuesta al ejercicio",
+    "h_en": "Types of diabetes and exercise response",
+    "p_es": "En la diabetes tipo 1 el páncreas no produce insulina y la persona depende de la insulina externa. Si se entrena con mucha insulina en sangre puede aparecer una hipoglucemia, y si se entrena con muy poca la glucosa puede subir. En la diabetes tipo 2, la más frecuente y muy ligada a la grasa abdominal y la obesidad, el ejercicio acerca la glucosa y la insulina a valores normales, con menos riesgo de hipoglucemia durante la sesión; el momento delicado suele ser después, sobre todo si se toma medicación.",
+    "p_en": "In type 1 diabetes the pancreas does not produce insulin and the person depends on external insulin. Training with a lot of insulin in the blood can cause low blood sugar, and training with too little can make glucose rise. In type 2 diabetes, the most common type and strongly linked to abdominal fat and obesity, exercise brings glucose and insulin closer to normal values, with less risk of low blood sugar during the session; the tricky moment is usually afterward, especially when medication is involved."
+   },
+   {
+    "h_es": "Cómo empezar y progresar",
+    "h_en": "How to start and progress",
+    "p_es": "Lo primero es contar con el permiso médico y las pruebas necesarias. Muchas personas con diabetes abandonan en las primeras semanas, así que conviene empezar con sesiones suaves y agradables: 3 a la semana sin superar el 50 % del consumo máximo de oxígeno. A partir de la tercera semana se puede llegar hasta 5 sesiones de intensidad media, alrededor del 60-70 %. Esa intensidad moderada es la que mejor equilibra los beneficios cardiovasculares, el control de la glucosa y el gasto calórico. La regularidad importa más que la intensidad.",
+    "p_en": "The first step is medical clearance and the necessary tests. Many people with diabetes quit in the first weeks, so it is best to start with easy, enjoyable sessions: 3 per week without exceeding 50 percent of maximal oxygen uptake. From the third week you can work up to 5 sessions of moderate intensity, around 60-70 percent. That moderate intensity is what best balances cardiovascular benefits, glucose control and calorie burn. Regularity matters more than intensity."
+   },
+   {
+    "h_es": "Glucosa, insulina y horario",
+    "h_en": "Glucose, insulin and timing",
+    "p_es": "Durante las primeras semanas mide la glucosa antes, durante y después del ejercicio para conocer tu respuesta. No inicies la sesión si la glucosa supera 250 mg/dl, por riesgo de cetosis. Si usas insulina, evita entrenar en su pico de acción, inyéctala en zonas que no vayas a ejercitar y, con tu médico, valora reducir la dosis en las 12 a 24 horas posteriores al cardio. Evita entrenar a última hora de la tarde o por la noche, porque aumenta el riesgo de hipoglucemia nocturna. Lleva siempre azúcar de absorción rápida a mano.",
+    "p_en": "During the first weeks, measure glucose before, during and after exercise to learn your response. Do not start the session if glucose exceeds 250 mg/dl, due to the risk of ketosis. If you use insulin, avoid training at its peak action, inject it in areas you will not exercise and, with your doctor, consider lowering the dose in the 12 to 24 hours after cardio. Avoid training late in the evening or at night, because it raises the risk of nighttime low blood sugar. Always carry fast-acting sugar."
+   },
+   {
+    "h_es": "Tipo de ejercicio y complicaciones",
+    "h_en": "Type of exercise and complications",
+    "p_es": "Se evitan los ejercicios con mucho componente excéntrico o que produzcan gran daño muscular, porque pueden empeorar temporalmente la acción de la insulina. Si hay complicaciones en los pies o los nervios, se sustituye la carrera por bicicleta, natación u otras actividades sin impacto, y se revisan los pies con frecuencia. Si además hay hipertensión, se evitan el ejercicio muy intenso, las isometrías y las cargas pesadas. Algunas personas tienen la frecuencia cardíaca máxima reducida, así que usa también la escala de esfuerzo percibido.",
+    "p_en": "Avoid exercises with a large eccentric component or that cause heavy muscle damage, because they can temporarily worsen insulin action. If there are foot or nerve complications, replace running with cycling, swimming or other low-impact activities, and check the feet often. If there is also high blood pressure, avoid very intense exercise, isometrics and heavy loads. Some people have a reduced maximal heart rate, so also use the perceived exertion scale."
+   }
+  ],
+  "claves_es": [
+   "Permiso médico y pruebas antes de empezar.",
+   "Empieza con 3 sesiones suaves y sube hasta 5 moderadas.",
+   "Mide la glucosa antes, durante y después al principio.",
+   "No entrenes con glucosa por encima de 250 mg/dl.",
+   "Evita entrenar en el pico de la insulina y por la noche.",
+   "Lleva siempre azúcar rápido contigo.",
+   "Consulta siempre con tu médico antes de empezar o cambiar un programa de ejercicio."
+  ],
+  "claves_en": [
+   "Medical clearance and tests before starting.",
+   "Start with 3 easy sessions and build up to 5 moderate ones.",
+   "Measure glucose before, during and after at first.",
+   "Do not train with glucose above 250 mg/dl.",
+   "Avoid training at insulin peak and at night.",
+   "Always carry fast-acting sugar.",
+   "Always consult your doctor before starting or changing an exercise program."
+  ],
+  "tabla": {
+   "titulo_es": "Progresión inicial orientativa con diabetes",
+   "titulo_en": "Sample initial progression with diabetes",
+   "cols_es": [
+    "Fase",
+    "Sesiones/semana",
+    "Intensidad",
+    "Nota"
+   ],
+   "cols_en": [
+    "Phase",
+    "Sessions/week",
+    "Intensity",
+    "Note"
+   ],
+   "filas": [
+    [
+     "Semanas 1-2 / Weeks 1-2",
+     "3",
+     "≤ 50 % VO2máx / VO2max",
+     "Sesiones suaves y agradables / Easy, enjoyable sessions"
+    ],
+    [
+     "Semana 3+ / Week 3+",
+     "4-5",
+     "60-70 % VO2máx / VO2max",
+     "Si la condición física lo permite / If fitness allows"
+    ],
+    [
+     "Siempre / Always",
+     "-",
+     "Glucosa < 250 mg/dl para empezar / Glucose < 250 mg/dl to start",
+     "Medir antes, durante y después / Measure before, during and after"
+    ]
+   ]
+  },
+  "consejo_es": "Entrenar a la misma hora y con comidas parecidas facilita mucho predecir la glucosa y ajustar la medicación con tu médico.",
+  "consejo_en": "Training at the same time with similar meals makes it much easier to predict glucose and adjust medication with your doctor.",
+  "modulo": "17. Entrenamiento con Poblaciones Especiales"
+ },
+ {
+  "id": "entrenamiento-con-sobrepeso",
+  "seccion": "poblaciones",
+  "titulo_es": "Entrenamiento con sobrepeso u obesidad",
+  "titulo_en": "Training with Overweight or Obesity",
+  "resumen_es": "Con sobrepeso, el objetivo es empezar a moverse de forma segura, proteger las articulaciones y crear un hábito duradero. La combinación de fuerza, cardio de bajo impacto y una dieta adecuada da los mejores resultados.",
+  "resumen_en": "With overweight, the goal is to start moving safely, protect the joints and build a lasting habit. Combining strength training, low-impact cardio and an appropriate diet gives the best results.",
+  "bloques": [
+   {
+    "h_es": "Antes de empezar",
+    "h_en": "Before starting",
+    "p_es": "El sobrepeso y la obesidad suelen ir acompañados de hipertensión, diabetes tipo 2, colesterol alto o molestias articulares, por eso es recomendable una revisión médica antes de empezar, especialmente si hace tiempo que no haces ejercicio. La valoración inicial debe incluir el peso, el perímetro de cintura, la tensión arterial y las limitaciones de movilidad. Fija objetivos realistas y medibles, como caminar 30 minutos seguidos o subir escaleras sin ahogarte, además del peso, para mantener la motivación.",
+    "p_en": "Overweight and obesity often come with high blood pressure, type 2 diabetes, high cholesterol or joint pain, so a medical check-up before starting is advisable, especially if you have not exercised in a long time. The initial assessment should include weight, waist circumference, blood pressure and mobility limitations. Set realistic, measurable goals, such as walking 30 minutes non-stop or climbing stairs without getting breathless, in addition to weight, to stay motivated."
+   },
+   {
+    "h_es": "Cardio sin castigar las articulaciones",
+    "h_en": "Cardio without punishing the joints",
+    "p_es": "Empieza con actividades de bajo impacto: caminar, bicicleta estática, elíptica, remo o ejercicio en el agua. La intensidad adecuada es la de la zona de máxima quema de grasa, cerca del primer umbral, en la que puedes hablar con frases completas; en personas poco entrenadas esa zona está alrededor del 40 % del consumo máximo de oxígeno. Empieza con 15 a 20 minutos y súmalos poco a poco hasta 45 o 60. El HIIT puede introducirse más adelante, cuando haya base aeróbica y las articulaciones estén adaptadas.",
+    "p_en": "Start with low-impact activities: walking, stationary bike, elliptical, rowing or water exercise. The right intensity is the maximal fat-burning zone, near the first threshold, where you can speak in full sentences; in untrained people that zone is around 40 percent of maximal oxygen uptake. Start with 15 to 20 minutes and gradually build up to 45 or 60. HIIT can be introduced later, once there is an aerobic base and the joints have adapted."
+   },
+   {
+    "h_es": "La fuerza es imprescindible",
+    "h_en": "Strength training is essential",
+    "p_es": "El entrenamiento de fuerza mantiene y aumenta la masa muscular mientras pierdes grasa, mejora la sensibilidad a la insulina y protege las articulaciones. Empieza con 2 o 3 sesiones semanales de cuerpo completo, con máquinas y ejercicios estables, 2 o 3 series de 10 a 15 repeticiones y dejando 2 o 3 repeticiones en reserva. Evita al principio los saltos y los ejercicios en el suelo que cuesten mucho levantarse. Recuerda que la pérdida de grasa depende sobre todo del déficit calórico de la dieta.",
+    "p_en": "Strength training maintains and increases muscle mass while you lose fat, improves insulin sensitivity and protects the joints. Start with 2 or 3 full-body sessions per week, using machines and stable exercises, 2 or 3 sets of 10 to 15 reps and leaving 2 or 3 reps in reserve. At first, avoid jumps and floor exercises that are hard to get up from. Remember that fat loss depends mainly on the calorie deficit in your diet."
+   },
+   {
+    "h_es": "Constancia por encima de todo",
+    "h_en": "Consistency above all",
+    "p_es": "Perder mucho peso muy rápido suele significar perder agua y glucógeno, y aumenta el riesgo de abandono. Busca cambios sostenidos durante meses. Aumentar la actividad diaria, como caminar más pasos, subir escaleras o moverse en las pausas del trabajo, suma tanto como el propio entrenamiento. Mide el progreso con el perímetro de cintura, fotos, la ropa y las mejoras de fuerza y resistencia, no solo con la báscula, que fluctúa a diario.",
+    "p_en": "Losing a lot of weight very quickly usually means losing water and glycogen, and raises the risk of quitting. Aim for changes sustained over months. Increasing daily activity, such as walking more steps, taking the stairs or moving during work breaks, adds up as much as the training itself. Measure progress with waist circumference, photos, clothing fit and improvements in strength and endurance, not just the scale, which fluctuates daily."
+   }
+  ],
+  "claves_es": [
+   "Revisión médica antes de empezar.",
+   "Cardio de bajo impacto: caminar, bici, elíptica, agua.",
+   "Empieza con 15-20 minutos y sube poco a poco.",
+   "Fuerza 2-3 días: músculo protegido mientras pierdes grasa.",
+   "La dieta decide la pérdida de grasa.",
+   "Mide cintura, fotos y fuerza, no solo el peso.",
+   "Consulta siempre con tu médico antes de empezar o cambiar un programa de ejercicio."
+  ],
+  "claves_en": [
+   "Medical check-up before starting.",
+   "Low-impact cardio: walking, bike, elliptical, water.",
+   "Start with 15-20 minutes and build up gradually.",
+   "Strength 2-3 days: protect muscle while losing fat.",
+   "Diet determines fat loss.",
+   "Track waist, photos and strength, not just weight.",
+   "Always consult your doctor before starting or changing an exercise program."
+  ],
+  "tabla": {
+   "titulo_es": "Plan de inicio de 8 semanas",
+   "titulo_en": "8-week starter plan",
+   "cols_es": [
+    "Semanas",
+    "Cardio de bajo impacto",
+    "Fuerza"
+   ],
+   "cols_en": [
+    "Weeks",
+    "Low-impact cardio",
+    "Strength"
+   ],
+   "filas": [
+    [
+     "1-2",
+     "3 x 15-20 min, ritmo de conversación / conversational pace",
+     "2 x cuerpo completo, 2 series x 12-15 / 2 x full body, 2 sets x 12-15"
+    ],
+    [
+     "3-4",
+     "3-4 x 25-30 min",
+     "2-3 x cuerpo completo, 2-3 series / 2-3 x full body, 2-3 sets"
+    ],
+    [
+     "5-6",
+     "4 x 30-40 min",
+     "3 x cuerpo completo, 3 series x 10-12 / 3 x full body, 3 sets x 10-12"
+    ],
+    [
+     "7-8",
+     "4 x 40-45 min + intervalos suaves / + easy intervals",
+     "3 x cuerpo completo, más carga / 3 x full body, more load"
+    ]
+   ]
+  },
+  "consejo_es": "Elige una actividad que disfrutes. La mejor rutina es la que sigues haciendo dentro de seis meses.",
+  "consejo_en": "Choose an activity you enjoy. The best routine is the one you are still doing six months from now.",
+  "modulo": "17. Entrenamiento con Poblaciones Especiales"
+ },
+ {
+  "id": "entrenamiento-de-fuerza-en-adolescentes",
+  "seccion": "poblaciones",
+  "titulo_es": "Entrenamiento de fuerza en adolescentes",
+  "titulo_en": "Strength Training for Teenagers",
+  "resumen_es": "El entrenamiento de fuerza bien supervisado es seguro y beneficioso para los adolescentes. La prioridad es aprender técnica, progresar despacio y disfrutar, no levantar el máximo peso posible.",
+  "resumen_en": "Well-supervised strength training is safe and beneficial for teenagers. The priority is learning technique, progressing slowly and having fun, not lifting the heaviest weight possible.",
+  "bloques": [
+   {
+    "h_es": "Mitos y beneficios",
+    "h_en": "Myths and benefits",
+    "p_es": "Existe la creencia de que las pesas frenan el crecimiento, pero con una buena supervisión y cargas adecuadas no hay evidencia de ello. Al contrario, el entrenamiento de fuerza en adolescentes mejora la fuerza, la coordinación, la densidad ósea, la composición corporal, el rendimiento deportivo y la confianza, y reduce el riesgo de lesiones en otros deportes. Las lesiones aparecen sobre todo por mala técnica, cargas excesivas, falta de supervisión o uso inadecuado del material.",
+    "p_en": "There is a belief that weights stunt growth, but with good supervision and appropriate loads there is no evidence of this. On the contrary, strength training in teenagers improves strength, coordination, bone density, body composition, sports performance and confidence, and reduces the risk of injury in other sports. Injuries happen mainly because of poor technique, excessive loads, lack of supervision or misuse of equipment."
+   },
+   {
+    "h_es": "Cómo programarlo",
+    "h_en": "How to program it",
+    "p_es": "Lo recomendable son 2 o 3 sesiones semanales en días no consecutivos, de 1 a 3 series de 8 a 15 repeticiones, con cargas que permitan terminar cada serie con 2 o 3 repeticiones en reserva y técnica perfecta. Primero se aprenden los patrones básicos con el propio peso, palos o barras ligeras: sentadilla, bisagra de cadera, empujes, tirones, zancadas y ejercicios de core. Cuando la técnica es estable se añade carga poco a poco, de un 5 a un 10 %. Los intentos de máximo y el trabajo al fallo no son necesarios en esta etapa.",
+    "p_en": "The recommendation is 2 or 3 sessions per week on non-consecutive days, 1 to 3 sets of 8 to 15 reps, with loads that allow finishing each set with 2 or 3 reps in reserve and perfect technique. First, the basic patterns are learned with body weight, dowels or light bars: squat, hip hinge, pushes, pulls, lunges and core exercises. Once technique is stable, load is added gradually, 5 to 10 percent at a time. Max attempts and training to failure are not needed at this stage."
+   },
+   {
+    "h_es": "Variedad, juego y supervisión",
+    "h_en": "Variety, play and supervision",
+    "p_es": "En esta etapa conviene un enfoque global que combine fuerza, saltos sencillos, velocidad, equilibrio y movilidad, a ser posible en forma de juego o circuito para mantener la motivación. Cada adolescente madura a un ritmo distinto, así que la edad biológica importa más que la del carné. Un adulto cualificado debe supervisar siempre las sesiones, enseñar a usar el material y vigilar el descanso, el sueño y la alimentación. Ante cualquier dolor articular persistente, se para y se consulta con el pediatra.",
+    "p_en": "At this stage, a broad approach combining strength, simple jumps, speed, balance and mobility is best, ideally as games or circuits to keep motivation high. Each teenager matures at a different pace, so biological age matters more than calendar age. A qualified adult should always supervise sessions, teach proper use of equipment and keep an eye on rest, sleep and nutrition. If there is any persistent joint pain, stop and consult the pediatrician."
+   }
+  ],
+  "claves_es": [
+   "Bien supervisada, la fuerza es segura en adolescentes.",
+   "2-3 sesiones semanales en días no consecutivos.",
+   "1-3 series de 8-15 repeticiones con RIR 2-3.",
+   "Primero técnica con peso corporal y barras ligeras.",
+   "Sube la carga un 5-10 % cuando la técnica sea estable.",
+   "Sin máximos ni series al fallo en esta etapa.",
+   "Consulta con el pediatra ante dolores persistentes."
+  ],
+  "claves_en": [
+   "When well supervised, strength training is safe for teens.",
+   "2-3 sessions per week on non-consecutive days.",
+   "1-3 sets of 8-15 reps at RIR 2-3.",
+   "Technique first with body weight and light bars.",
+   "Increase load by 5-10 percent once technique is stable.",
+   "No max attempts or sets to failure at this stage.",
+   "See the pediatrician if pain persists."
+  ],
+  "tabla": {
+   "titulo_es": "Progresión orientativa para adolescentes",
+   "titulo_en": "Sample progression for teenagers",
+   "cols_es": [
+    "Fase",
+    "Contenido",
+    "Series y repeticiones"
+   ],
+   "cols_en": [
+    "Phase",
+    "Content",
+    "Sets and reps"
+   ],
+   "filas": [
+    [
+     "1. Técnica / Technique",
+     "Peso corporal y palo / Body weight and dowel",
+     "1-2 x 10-15"
+    ],
+    [
+     "2. Carga ligera / Light load",
+     "Mancuernas, barra ligera, máquinas / Dumbbells, light bar, machines",
+     "2-3 x 10-12, RIR 3"
+    ],
+    [
+     "3. Carga moderada / Moderate load",
+     "Ejercicios básicos con barra / Basic barbell lifts",
+     "2-3 x 8-10, RIR 2-3"
+    ]
+   ]
+  },
+  "consejo_es": "Felicita la buena técnica, no el peso levantado. Así el adolescente aprende que el progreso de verdad empieza por moverse bien.",
+  "consejo_en": "Praise good technique, not the weight lifted. That way teenagers learn that real progress starts with moving well.",
+  "modulo": "17. Entrenamiento con Poblaciones Especiales"
+ }
+]

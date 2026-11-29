@@ -1,0 +1,2188 @@
+[
+ {
+  "id": "proteina-whey-concentrado-y-aislado",
+  "seccion": "suplementacion",
+  "titulo_es": "Proteína whey: concentrado, aislado e hidrolizado",
+  "titulo_en": "Whey Protein: Concentrate, Isolate and Hydrolyzate",
+  "resumen_es": "La whey es la proteína de suero de la leche, de digestión rápida y rica en leucina, ideal para después de entrenar o para completar la dieta. Te explicamos en qué se diferencian el concentrado, el aislado y el hidrolizado para que elijas bien.",
+  "resumen_en": "Whey is the fast-digesting, leucine-rich protein found in milk serum, great after training or to round out your diet. Here is how concentrate, isolate and hydrolyzate differ so you can choose wisely.",
+  "bloques": [
+   {
+    "h_es": "Qué es la whey",
+    "h_en": "What whey is",
+    "p_es": "Cuando a la leche se le retiran la grasa y la caseína, queda el suero. De ahí sale la whey, que supone alrededor de una quinta parte de la proteína láctea. Tiene todos los aminoácidos esenciales, mucha leucina y se digiere en poco tiempo, por lo que eleva rápido los aminoácidos en sangre. Esto la convierte en una herramienta muy cómoda para estimular la síntesis de proteína muscular tras el entrenamiento o cuando una comida se queda corta de proteína.",
+    "p_en": "When fat and casein are removed from milk, what remains is the serum, or whey. It makes up roughly one fifth of milk protein. It contains every essential amino acid, plenty of leucine and digests quickly, so blood amino acids rise fast. That makes it a very convenient tool to trigger muscle protein synthesis after training or whenever a meal falls short on protein."
+   },
+   {
+    "h_es": "Concentrado",
+    "h_en": "Concentrate",
+    "p_es": "El concentrado es la forma menos procesada. Suele tener entre un 70 y un 80 por ciento de proteína y conserva algo de lactosa y grasa, lo que mejora el sabor y abarata el precio. Para la mayoría de personas que entrenan es la opción con mejor relación calidad precio. Si notas hinchazón o gases al tomarla, puede que seas sensible a la lactosa y te convenga pasar al aislado. Revisa siempre cuántos gramos de proteína real aporta cada cacito, porque varía bastante entre marcas.",
+    "p_en": "Concentrate is the least processed form. It usually provides 70 to 80 percent protein and keeps some lactose and fat, which improves taste and lowers the price. For most gym-goers it offers the best value. If it leaves you bloated or gassy, you may be sensitive to lactose and an isolate could suit you better. Always check how many grams of real protein each scoop provides, because it varies quite a lot from brand to brand."
+   },
+   {
+    "h_es": "Aislado",
+    "h_en": "Isolate",
+    "p_es": "El aislado pasa por un filtrado extra que eleva la proteína por encima del 85 o 90 por ciento y deja la lactosa y la grasa casi en cero. Es útil en fases de definición, cuando cada caloría cuenta, y en personas con intolerancia leve a la lactosa. A nivel de músculo no hace milagros frente al concentrado: si las dos aportan la misma proteína, el resultado será muy parecido. Pagas sobre todo por pureza y digestibilidad.",
+    "p_en": "Isolate goes through extra filtration that pushes protein above 85 to 90 percent and drops lactose and fat close to zero. It is handy during cutting phases, when every calorie counts, and for people with mild lactose intolerance. For muscle growth it is not magic compared with concentrate: if both provide the same protein, results will be very similar. You mainly pay for purity and easy digestion."
+   },
+   {
+    "h_es": "Hidrolizado",
+    "h_en": "Hydrolyzate",
+    "p_es": "En el hidrolizado la proteína llega ya partida en fragmentos pequeños, de dos o tres aminoácidos, por lo que se absorbe todavía más rápido. Suele ser más caro y algo más amargo. Tiene sentido en deportistas con varias sesiones al día o con digestiones delicadas, pero para un cliente de gimnasio normal la diferencia práctica frente a un buen concentrado o aislado es pequeña.",
+    "p_en": "In hydrolyzate the protein is already broken into small fragments of two or three amino acids, so it is absorbed even faster. It is usually pricier and a bit more bitter. It makes sense for athletes training several times a day or with sensitive digestion, but for a regular gym client the practical difference versus a good concentrate or isolate is small."
+   }
+  ],
+  "claves_es": [
+   "La whey es proteína de leche de absorción rápida y rica en leucina.",
+   "El concentrado es la opción con mejor relación calidad precio.",
+   "El aislado tiene casi nada de lactosa y grasa: útil en definición o con intolerancia leve.",
+   "El hidrolizado se absorbe más rápido, pero la ventaja práctica es pequeña.",
+   "Una toma habitual son 20 a 40 g de proteína.",
+   "Es un alimento en polvo: no sustituye a comer bien.",
+   "Consulta a tu médico antes de tomarlo si tienes una condición médica, estás embarazada o tomas medicación."
+  ],
+  "claves_en": [
+   "Whey is fast-absorbing milk protein rich in leucine.",
+   "Concentrate offers the best value for money.",
+   "Isolate has almost no lactose or fat: useful when cutting or with mild intolerance.",
+   "Hydrolyzate absorbs faster, but the real-world edge is small.",
+   "A typical serving is 20 to 40 g of protein.",
+   "It is food in powder form: it does not replace a good diet.",
+   "Check with your doctor before using it if you have a medical condition, are pregnant or take medication."
+  ],
+  "tabla": {
+   "titulo_es": "Comparativa de tipos de whey",
+   "titulo_en": "Whey types compared",
+   "cols_es": [
+    "Tipo",
+    "Proteína",
+    "Lactosa",
+    "Absorción",
+    "Para quién",
+    "Evidencia"
+   ],
+   "cols_en": [
+    "Type",
+    "Protein",
+    "Lactose",
+    "Absorption",
+    "Best for",
+    "Evidence"
+   ],
+   "filas": [
+    [
+     "Concentrado / Concentrate",
+     "70-80 %",
+     "Baja / Low",
+     "Rápida / Fast",
+     "Mayoría / Most people",
+     "A"
+    ],
+    [
+     "Aislado / Isolate",
+     "85-90 %+",
+     "Mínima / Minimal",
+     "Rápida / Fast",
+     "Definición, intolerancia leve / Cutting, mild intolerance",
+     "A"
+    ],
+    [
+     "Hidrolizado / Hydrolyzate",
+     "80-90 %",
+     "Mínima / Minimal",
+     "Muy rápida / Very fast",
+     "Dobles sesiones / Two-a-days",
+     "A"
+    ]
+   ]
+  },
+  "consejo_es": "Elige la whey por el gramaje real de proteína por toma y por cómo te sienta, no por la palabra más llamativa del bote.",
+  "consejo_en": "Pick your whey by the real grams of protein per scoop and how your stomach handles it, not by the flashiest word on the tub.",
+  "modulo": "Suplementación Deportiva - 3. Las Proteínas"
+ },
+ {
+  "id": "caseina-proteina-de-liberacion-lenta",
+  "seccion": "suplementacion",
+  "titulo_es": "Caseína: la proteína de liberación lenta",
+  "titulo_en": "Casein: The Slow-Release Protein",
+  "resumen_es": "La caseína es la proteína mayoritaria de la leche y se digiere despacio, soltando aminoácidos durante varias horas. Es una buena opción antes de dormir o cuando vas a pasar mucho tiempo sin comer.",
+  "resumen_en": "Casein is the main protein in milk and digests slowly, releasing amino acids over several hours. It is a good choice before bed or when you will go a long time without eating.",
+  "bloques": [
+   {
+    "h_es": "Cómo funciona",
+    "h_en": "How it works",
+    "p_es": "La caseína representa cerca del 80 por ciento de la proteína de la leche. En el estómago forma una especie de gel que se vacía lentamente, de modo que los aminoácidos van llegando a la sangre de forma sostenida durante unas seis o siete horas. No provoca un pico tan alto como la whey, pero mantiene un aporte constante que ayuda a frenar la degradación de proteína muscular. Por eso se la considera una proteína más anticatabólica que anabólica.",
+    "p_en": "Casein accounts for about 80 percent of milk protein. In the stomach it forms a sort of gel that empties slowly, so amino acids reach the blood steadily for around six to seven hours. It does not create as high a spike as whey, but it keeps a steady supply that helps slow down muscle protein breakdown. That is why it is considered more of an anti-catabolic protein than an anabolic one, and it pairs nicely with whey."
+   },
+   {
+    "h_es": "Cuándo tomarla",
+    "h_en": "When to take it",
+    "p_es": "El momento estrella es antes de dormir, porque la noche es el ayuno más largo del día. Una toma de 30 a 40 gramos de caseína en la última comida puede mejorar la recuperación nocturna en personas que entrenan fuerza. También sirve como merienda saciante en etapas de pérdida de grasa, o en días en los que sabes que vas a estar muchas horas sin poder comer.",
+    "p_en": "The star moment is before bed, because the night is the longest fast of the day. A 30 to 40 gram serving of casein in your last meal can support overnight recovery in people who lift. It also works as a filling snack during fat-loss phases, or on days when you know you will spend many hours without a proper meal."
+   },
+   {
+    "h_es": "Alternativas con comida",
+    "h_en": "Food alternatives",
+    "p_es": "No necesitas un bote para aprovechar la caseína. El queso fresco batido, el requesón, el yogur griego o tipo skyr y la leche son fuentes naturales ricas en ella. Un bol de queso batido con frutos rojos y unas nueces antes de dormir cumple la misma función y además aporta calcio. El suplemento es simplemente una forma cómoda y medible de hacerlo. Además, suele resultar más barato y más saciante.",
+    "p_en": "You do not need a tub to benefit from casein. Cottage cheese, quark, Greek or skyr-style yogurt and milk are natural sources rich in it. A bowl of cottage cheese with berries and a few walnuts before bed does the same job and adds calcium. The supplement is simply a convenient, measurable way to get it. On top of that, real food is often cheaper and keeps you full longer than a powdered shake."
+   }
+  ],
+  "claves_es": [
+   "La caseína se digiere lento y libera aminoácidos durante horas.",
+   "Muy útil antes de dormir: 30 a 40 g de proteína.",
+   "Sacia más que la whey: interesante en definición.",
+   "Queso batido, skyr o yogur griego son caseína en forma de comida.",
+   "Si tienes alergia a la proteína de leche, evítala.",
+   "Lo que más importa sigue siendo la proteína total del día.",
+   "Consulta a tu médico antes de tomarlo si tienes una condición médica, estás embarazada o tomas medicación."
+  ],
+  "claves_en": [
+   "Casein digests slowly and releases amino acids for hours.",
+   "Very useful before bed: 30 to 40 g of protein.",
+   "More filling than whey: handy while cutting.",
+   "Cottage cheese, skyr or Greek yogurt are casein in food form.",
+   "Avoid it if you are allergic to milk protein.",
+   "Total daily protein is still what matters most.",
+   "Check with your doctor before using it if you have a medical condition, are pregnant or take medication."
+  ],
+  "tabla": null,
+  "consejo_es": "Si te cuesta llegar a tu proteína diaria, añade una ración de caseína o de queso batido antes de dormir: es la forma más fácil de sumar 30 g sin cambiar nada más.",
+  "consejo_en": "If you struggle to hit your daily protein, add a serving of casein or cottage cheese before bed: it is the easiest way to add 30 g without changing anything else.",
+  "modulo": "Suplementación Deportiva - 3. Las Proteínas"
+ },
+ {
+  "id": "proteina-vegetal",
+  "seccion": "suplementacion",
+  "titulo_es": "Proteína vegetal: guisante, arroz, soja y mezclas",
+  "titulo_en": "Plant Protein: Pea, Rice, Soy and Blends",
+  "resumen_es": "Las proteínas vegetales funcionan muy bien para ganar músculo si se eligen bien y se toma la cantidad suficiente. La clave está en combinar fuentes para completar los aminoácidos y en asegurar una buena dosis de leucina.",
+  "resumen_en": "Plant proteins work very well for building muscle if you choose wisely and eat enough. The key is to combine sources to complete the amino acid profile and secure a good dose of leucine.",
+  "bloques": [
+   {
+    "h_es": "El aminoácido limitante",
+    "h_en": "The limiting amino acid",
+    "p_es": "Las proteínas de legumbres, cereales y semillas suelen ir cortas de algún aminoácido esencial. Por ejemplo, los cereales tienen poca lisina y las legumbres poca metionina. Por eso, de forma aislada, su valor biológico es algo menor que el de las proteínas animales. La solución es sencilla: combinar fuentes a lo largo del día, o elegir un suplemento que mezcle varias, como guisante con arroz.",
+    "p_en": "Proteins from legumes, grains and seeds are usually short on one essential amino acid. Grains are low in lysine and legumes are low in methionine, for instance. That is why, on their own, their biological value is a bit lower than animal proteins. The fix is simple: combine sources throughout the day, or choose a supplement that blends several, such as pea with rice."
+   },
+   {
+    "h_es": "Tipos más habituales",
+    "h_en": "Most common types",
+    "p_es": "La soja es la más completa del mundo vegetal y tiene buena evidencia para la masa muscular. El guisante aporta bastante leucina y sienta bien a casi todo el mundo. El arroz complementa al guisante porque cubre su déficit de metionina. El cáñamo aporta fibra y grasas saludables, aunque menos proteína por toma. Las mezclas bien formuladas consiguen un perfil muy parecido al de la whey. Elige productos con el perfil de aminoácidos en la etiqueta.",
+    "p_en": "Soy is the most complete in the plant world and has good evidence for muscle mass. Pea provides plenty of leucine and agrees with almost everyone. Rice complements pea because it covers its methionine gap. Hemp adds fiber and healthy fats, though less protein per serving. Well-formulated blends reach a profile very close to whey. Choose products that show their full amino acid profile on the label so you know exactly what you are getting."
+   },
+   {
+    "h_es": "Cómo sacarle partido",
+    "h_en": "How to get the most out of it",
+    "p_es": "Como la digestión es algo más lenta y la leucina algo menor, conviene subir un poco la toma: entre 30 y 40 gramos de proteína vegetal por ración suelen igualar el efecto de unos 25 gramos de whey. Las personas veganas deberían vigilar además la vitamina B12, el hierro, el omega-3 y la creatina, que en la dieta vegetal aparecen en menor cantidad. Con una planificación sencilla, una dieta vegetal permite progresar igual de bien en el gimnasio.",
+    "p_en": "Because digestion is a little slower and leucine a little lower, it pays to slightly increase the serving: 30 to 40 grams of plant protein per serving usually matches the effect of about 25 grams of whey. Vegans should also watch vitamin B12, iron, omega-3 and creatine, which are scarcer in plant-based diets. With simple planning, a plant-based diet lets you progress just as well in the gym as any other approach."
+   }
+  ],
+  "claves_es": [
+   "Combina fuentes vegetales para completar los aminoácidos.",
+   "Guisante más arroz es la mezcla clásica.",
+   "La soja es la proteína vegetal más completa.",
+   "Toma algo más por ración: 30 a 40 g.",
+   "Busca unos 2,5 a 3 g de leucina por toma.",
+   "Si eres vegano, revisa B12, hierro, omega-3 y creatina.",
+   "Consulta a tu médico antes de tomarlo si tienes una condición médica, estás embarazada o tomas medicación."
+  ],
+  "claves_en": [
+   "Combine plant sources to complete the amino acids.",
+   "Pea plus rice is the classic blend.",
+   "Soy is the most complete plant protein.",
+   "Use a slightly larger serving: 30 to 40 g.",
+   "Aim for about 2.5 to 3 g of leucine per serving.",
+   "If you are vegan, check B12, iron, omega-3 and creatine.",
+   "Check with your doctor before using it if you have a medical condition, are pregnant or take medication."
+  ],
+  "tabla": {
+   "titulo_es": "Fuentes de proteína vegetal",
+   "titulo_en": "Plant protein sources",
+   "cols_es": [
+    "Fuente",
+    "Punto fuerte",
+    "Punto débil",
+    "Mejor combinación"
+   ],
+   "cols_en": [
+    "Source",
+    "Strength",
+    "Weakness",
+    "Best pairing"
+   ],
+   "filas": [
+    [
+     "Soja / Soy",
+     "Completa / Complete",
+     "Sabor, alergia / Taste, allergy",
+     "Sola o con arroz / Alone or with rice"
+    ],
+    [
+     "Guisante / Pea",
+     "Leucina, digestiva / Leucine, easy to digest",
+     "Poca metionina / Low methionine",
+     "Arroz / Rice"
+    ],
+    [
+     "Arroz / Rice",
+     "Metionina / Methionine",
+     "Poca lisina / Low lysine",
+     "Guisante / Pea"
+    ],
+    [
+     "Cáñamo / Hemp",
+     "Fibra y omega-3 / Fiber and omega-3",
+     "Menos proteína / Less protein",
+     "Guisante / Pea"
+    ]
+   ]
+  },
+  "consejo_es": "Si eliges proteína vegetal, compra una mezcla de guisante y arroz y toma una cucharada y media en lugar de una: así igualas el estímulo de una whey.",
+  "consejo_en": "If you go plant-based, buy a pea and rice blend and use one and a half scoops instead of one: that matches the stimulus of a whey shake.",
+  "modulo": "Suplementación Deportiva - 3. Las Proteínas"
+ },
+ {
+  "id": "cuanta-proteina-y-cuando-tomarla",
+  "seccion": "suplementacion",
+  "titulo_es": "Cuánta proteína necesitas y cuándo tomarla",
+  "titulo_en": "How Much Protein You Need and When to Take It",
+  "resumen_es": "Para ganar o mantener músculo, la proteína diaria total y su reparto en varias tomas importan mucho más que el batido exacto que uses. Aquí tienes las cantidades de referencia y cómo organizarlas.",
+  "resumen_en": "To build or keep muscle, your total daily protein and how you spread it across meals matter far more than which shake you use. Here are the reference amounts and how to organize them.",
+  "bloques": [
+   {
+    "h_es": "Cantidad diaria",
+    "h_en": "Daily amount",
+    "p_es": "Una persona sedentaria necesita alrededor de 0,8 gramos por kilo de peso. Quien entrena fuerza suele beneficiarse de 1,6 a 2,2 gramos por kilo al día, y en fases de definición, para proteger el músculo, puede subir hasta 2,3 a 2,7 gramos por kilo de masa magra. En personas sanas, cantidades de hasta 2,2 gramos por kilo no han mostrado riesgos para hígado o riñón.",
+    "p_en": "A sedentary person needs about 0.8 grams per kilo of body weight. People who lift usually benefit from 1.6 to 2.2 grams per kilo per day, and during cutting phases, to protect muscle, intake can rise to 2.3 to 2.7 grams per kilo of lean mass. In healthy people, amounts up to 2.2 grams per kilo have shown no risk to the liver or kidneys."
+   },
+   {
+    "h_es": "Reparto a lo largo del día",
+    "h_en": "Spreading it through the day",
+    "p_es": "El músculo responde mejor a varias tomas moderadas que a una enorme. Lo que mejor resultado ha dado es tomar entre 0,25 y 0,5 gramos por kilo, es decir, unos 20 a 40 gramos, cada tres o cuatro horas. En la práctica, eso son cuatro o cinco comidas con una buena fuente de proteína: huevos, carne, pescado, lácteos, legumbres o un batido cuando no llegas.",
+    "p_en": "Muscle responds better to several moderate servings than to one huge one. The best results have come from eating 0.25 to 0.5 grams per kilo, about 20 to 40 grams, every three to four hours. In practice that means four or five meals with a good protein source: eggs, meat, fish, dairy, legumes or a shake when you fall short."
+   },
+   {
+    "h_es": "La ventana anabólica",
+    "h_en": "The anabolic window",
+    "p_es": "Durante años se dijo que había que tomar el batido en los 30 minutos siguientes al entreno. Hoy sabemos que esa ventana es mucho más amplia: si has comido proteína en las horas previas, tienes margen de sobra. Lo recomendable es que haya una toma de proteína en las dos horas antes o después de entrenar, sin agobios. Si entrenas en ayunas, sí conviene no retrasar mucho la comida posterior.",
+    "p_en": "For years people said you had to drink your shake within 30 minutes after training. We now know that window is much wider: if you ate protein in the hours before, you have plenty of leeway. The sensible approach is to have a protein serving within two hours before or after training, without stress. If you train fasted, though, do not delay your post-workout meal too long."
+   },
+   {
+    "h_es": "Proteína y deportes de resistencia",
+    "h_en": "Protein and endurance sports",
+    "p_es": "Los corredores y ciclistas también necesitan proteína, aunque algo menos que los culturistas: entre 1,2 y 1,6 gramos por kilo al día suele bastar. Añadir proteína a los carbohidratos después de una sesión larga ayuda a reparar el músculo y mejora la recuperación para el día siguiente, sobre todo cuando hay entrenamientos seguidos. Un batido de leche con cacao, por ejemplo, combina ambos nutrientes de forma práctica y barata.",
+    "p_en": "Runners and cyclists also need protein, although a bit less than bodybuilders: 1.2 to 1.6 grams per kilo per day is usually enough. Adding protein to carbohydrates after a long session helps repair muscle and improves recovery for the next day, especially when training sessions are back to back. A glass of chocolate milk, for example, combines both nutrients in a practical and inexpensive way that works surprisingly well."
+   }
+  ],
+  "claves_es": [
+   "Entrenando fuerza: 1,6 a 2,2 g por kilo al día.",
+   "Reparte en 4 o 5 tomas de 20 a 40 g.",
+   "Cada toma cada 3 o 4 horas, aproximadamente.",
+   "La ventana post entreno es de horas, no de minutos.",
+   "Una toma antes de dormir suma y ayuda a recuperar.",
+   "Prioriza comida real y usa el batido para completar.",
+   "Consulta a tu médico antes de tomarlo si tienes una condición médica, estás embarazada o tomas medicación."
+  ],
+  "claves_en": [
+   "Lifting: 1.6 to 2.2 g per kilo per day.",
+   "Split it into 4 or 5 servings of 20 to 40 g.",
+   "Roughly one serving every 3 to 4 hours.",
+   "The post-workout window lasts hours, not minutes.",
+   "A pre-bed serving adds up and supports recovery.",
+   "Prioritize real food and use shakes to fill gaps.",
+   "Check with your doctor before using it if you have a medical condition, are pregnant or take medication."
+  ],
+  "tabla": {
+   "titulo_es": "Proteína diaria según objetivo",
+   "titulo_en": "Daily protein by goal",
+   "cols_es": [
+    "Perfil",
+    "g por kilo al día",
+    "Por toma",
+    "Evidencia"
+   ],
+   "cols_en": [
+    "Profile",
+    "g per kilo per day",
+    "Per serving",
+    "Evidence"
+   ],
+   "filas": [
+    [
+     "Sedentario / Sedentary",
+     "0,8 / 0.8",
+     "20-25 g",
+     "A"
+    ],
+    [
+     "Resistencia / Endurance",
+     "1,2-1,6 / 1.2-1.6",
+     "20-30 g",
+     "A"
+    ],
+    [
+     "Fuerza, ganar músculo / Strength, muscle gain",
+     "1,6-2,2 / 1.6-2.2",
+     "0,25-0,5 g/kg / 0.25-0.5 g/kg",
+     "A"
+    ],
+    [
+     "Definición / Cutting",
+     "2,0-2,7 (masa magra) / 2.0-2.7 (lean mass)",
+     "30-40 g",
+     "B"
+    ]
+   ]
+  },
+  "consejo_es": "Multiplica tu peso por 2 y ese es tu objetivo de gramos de proteína al día; divídelo entre cuatro comidas y sabrás exactamente cuánto poner en cada plato.",
+  "consejo_en": "Multiply your body weight in kilos by 2 and that is your daily protein target in grams; divide it by four meals and you will know exactly how much to put on each plate.",
+  "modulo": "Suplementación Deportiva - 3. Las Proteínas"
+ },
+ {
+  "id": "carbohidratos-antes-y-despues-de-entrenar",
+  "seccion": "suplementacion",
+  "titulo_es": "Carbohidratos antes y después de entrenar",
+  "titulo_en": "Carbs Before and After Training",
+  "resumen_es": "Los hidratos de carbono son el combustible principal en los entrenamientos intensos. Saber cuántos tomar antes y después marca la diferencia en energía, rendimiento y recuperación.",
+  "resumen_en": "Carbohydrates are the main fuel for hard training. Knowing how much to eat before and after makes a big difference in energy, performance and recovery.",
+  "bloques": [
+   {
+    "h_es": "Por qué importan",
+    "h_en": "Why they matter",
+    "p_es": "El cuerpo guarda los hidratos en forma de glucógeno, en el músculo y en el hígado. Cuanto más intenso es el esfuerzo, más depende de esa reserva. Con el glucógeno bajo aparecen antes la fatiga, la pérdida de fuerza y la falta de concentración. Por eso, en series duras, entrenamientos largos o competiciones, llegar con los depósitos llenos es una de las ayudas más eficaces y baratas que existen. Los hidratos no engordan por sí solos: lo que cuenta es el total de calorías del día.",
+    "p_en": "The body stores carbohydrates as glycogen in muscle and liver. The harder the effort, the more it relies on that store. With low glycogen, fatigue, loss of strength and poor focus show up sooner. That is why, for hard sets, long sessions or competitions, starting with full tanks is one of the most effective and cheapest aids there is. Carbs do not make you fat on their own: what counts is your total daily calorie intake."
+   },
+   {
+    "h_es": "Antes del esfuerzo",
+    "h_en": "Before the effort",
+    "p_es": "Entre una y cuatro horas antes de un entrenamiento exigente conviene tomar entre 1 y 4 gramos de hidratos por kilo de peso, más cantidad cuanto más margen de tiempo haya. Elige alimentos fáciles de digerir, bajos en grasa y fibra: arroz, pasta, pan, avena, plátano o patata. Si solo tienes una hora, mejor algo ligero, como un plátano con un yogur o una tostada con miel.",
+    "p_en": "Between one and four hours before a demanding session, eat 1 to 4 grams of carbs per kilo of body weight, more when you have more time. Choose easy-to-digest foods that are low in fat and fiber: rice, pasta, bread, oats, banana or potato. If you only have an hour, go light, like a banana with yogurt or toast with honey."
+   },
+   {
+    "h_es": "Después del esfuerzo",
+    "h_en": "After the effort",
+    "p_es": "Tras sesiones muy intensas o largas, reponer el glucógeno acelera la recuperación. Si vuelves a entrenar en menos de 24 horas, toma alrededor de 1 a 1,2 gramos por kilo por hora en las primeras horas, o unos 4 gramos por kilo repartidos en las cuatro a seis horas posteriores. Añadir proteína, unos 0,3 gramos por kilo, mejora todavía más la recuperación muscular. Elige alimentos de absorción rápida en esas primeras horas.",
+    "p_en": "After very hard or long sessions, refilling glycogen speeds recovery. If you train again within 24 hours, aim for about 1 to 1.2 grams per kilo per hour in the first hours, or around 4 grams per kilo spread over the next four to six hours. Adding protein, about 0.3 grams per kilo, improves muscle recovery even more. Pick fast-absorbing foods during those first hours, such as rice, bread, fruit or a carb drink."
+   },
+   {
+    "h_es": "Y si entreno solo una vez al día",
+    "h_en": "What if I train once a day",
+    "p_es": "Para la mayoría de clientes de gimnasio que entrenan una hora al día, no hace falta complicarse. Basta con que las comidas normales incluyan una buena ración de hidratos de calidad, ajustada al objetivo. La reposición rápida tiene sentido sobre todo en dobles sesiones, en deportes de resistencia o cuando hay competición al día siguiente. Ajusta la cantidad según tu objetivo: más en volumen, algo menos en definición, sin eliminarlos nunca del todo.",
+    "p_en": "For most gym clients who train an hour a day, there is no need to overthink it. It is enough for normal meals to include a good serving of quality carbs, adjusted to your goal. Fast refueling mainly makes sense for two-a-days, endurance sports or when you compete the next day. Adjust the amount to your goal: more when bulking, a bit less when cutting, but never cut them out completely."
+   }
+  ],
+  "claves_es": [
+   "El glucógeno es la gasolina del entrenamiento intenso.",
+   "Antes: 1 a 4 g por kilo, de 1 a 4 horas antes.",
+   "Elige hidratos bajos en grasa y fibra antes de entrenar.",
+   "Después de sesiones duras: unos 4 g por kilo en 4 a 6 horas.",
+   "Hidratos más proteína recuperan mejor que solo hidratos.",
+   "Si entrenas una vez al día, basta con comidas normales bien planteadas.",
+   "Consulta a tu médico antes de tomarlo si tienes una condición médica, estás embarazada o tomas medicación."
+  ],
+  "claves_en": [
+   "Glycogen is the fuel for intense training.",
+   "Before: 1 to 4 g per kilo, 1 to 4 hours ahead.",
+   "Choose low-fat, low-fiber carbs before training.",
+   "After hard sessions: about 4 g per kilo over 4 to 6 hours.",
+   "Carbs plus protein recover better than carbs alone.",
+   "If you train once a day, well-planned regular meals are enough.",
+   "Check with your doctor before using it if you have a medical condition, are pregnant or take medication."
+  ],
+  "tabla": {
+   "titulo_es": "Pautas de hidratos alrededor del entreno",
+   "titulo_en": "Carb guidelines around training",
+   "cols_es": [
+    "Momento",
+    "Cantidad",
+    "Ejemplo",
+    "Evidencia"
+   ],
+   "cols_en": [
+    "Timing",
+    "Amount",
+    "Example",
+    "Evidence"
+   ],
+   "filas": [
+    [
+     "1-4 h antes / 1-4 h before",
+     "1-4 g/kg",
+     "Arroz, pasta, avena / Rice, pasta, oats",
+     "A"
+    ],
+    [
+     "Durante, más de 1 h / During, over 1 h",
+     "30-60 g/h",
+     "Bebida 6-8 % / 6-8 % drink",
+     "A"
+    ],
+    [
+     "Después, recuperación rápida / After, fast recovery",
+     "1-1,2 g/kg/h / 1-1.2 g/kg/h",
+     "Batido de hidratos y proteína / Carb and protein shake",
+     "A"
+    ],
+    [
+     "Después, 4-6 h / After, 4-6 h",
+     "4 g/kg",
+     "Comidas completas / Full meals",
+     "A"
+    ]
+   ]
+  },
+  "consejo_es": "Coloca la mayor parte de tus hidratos del día en la comida previa y en la posterior al entreno: tendrás más energía justo cuando la necesitas.",
+  "consejo_en": "Place most of your daily carbs in the meals before and after training: you will have more energy exactly when you need it.",
+  "modulo": "Suplementación Deportiva - 2. Los Hidratos de Carbono"
+ },
+ {
+  "id": "bebidas-intraentreno-con-carbohidratos",
+  "seccion": "suplementacion",
+  "titulo_es": "Bebidas intraentreno y suplementos de carbohidratos",
+  "titulo_en": "Intra-Workout Drinks and Carb Supplements",
+  "resumen_es": "En esfuerzos de más de una hora, tomar hidratos durante el ejercicio retrasa la fatiga y mantiene el rendimiento. Te contamos qué concentración usar, cuántos gramos por hora y qué tipos de carbohidrato en polvo existen.",
+  "resumen_en": "In efforts lasting over an hour, taking carbs during exercise delays fatigue and maintains performance. Here is what concentration to use, how many grams per hour and which powdered carbs exist.",
+  "bloques": [
+   {
+    "h_es": "Cuándo tiene sentido",
+    "h_en": "When it makes sense",
+    "p_es": "Si tu entrenamiento dura menos de 60 minutos y has comido bien antes, normalmente basta con agua. A partir de la hora de esfuerzo continuo o intenso, como rutinas largas de pierna, fútbol, ciclismo o carreras, aportar entre 30 y 60 gramos de hidratos por hora mejora el rendimiento. En pruebas de más de dos horas y media se puede subir hasta 90 gramos por hora si el estómago está entrenado.",
+    "p_en": "If your session lasts under 60 minutes and you ate well beforehand, water is usually enough. Beyond an hour of continuous or hard work, such as long leg days, soccer, cycling or running races, getting 30 to 60 grams of carbs per hour improves performance. In events over two and a half hours you can go up to 90 grams per hour if your gut is trained for it."
+   },
+   {
+    "h_es": "La concentración ideal",
+    "h_en": "The ideal concentration",
+    "p_es": "Las bebidas deportivas funcionan mejor con un 6 a 8 por ciento de hidratos, es decir, entre 60 y 80 gramos por litro. Así se vacían rápido del estómago y aportan energía sin causar molestias. Además deben llevar sodio, entre 0,5 y 1,2 gramos por litro aproximadamente, para reponer lo que se pierde en el sudor y favorecer que retengas el líquido. Las bebidas más concentradas, como refrescos o zumos, se absorben más despacio.",
+    "p_en": "Sports drinks work best at 6 to 8 percent carbohydrate, that is 60 to 80 grams per liter. That way they leave the stomach quickly and deliver energy without discomfort. They should also contain sodium, roughly 0.5 to 1.2 grams per liter, to replace what you lose in sweat and help you hold on to the fluid. More concentrated drinks, such as sodas or juices, are absorbed more slowly and may upset your stomach during exercise."
+   },
+   {
+    "h_es": "Tipos de carbohidrato en polvo",
+    "h_en": "Types of powdered carbs",
+    "p_es": "La maltodextrina es barata y neutra de sabor. La amilopectina y la ciclodextrina se vacían algo más rápido del estómago. La dextrosa es glucosa pura de acción inmediata. Mezclar glucosa con fructosa, en proporción de dos a uno aproximadamente, usa dos vías de absorción distintas y permite asimilar más gramos por hora con menos problemas digestivos que usar un único azúcar. Elige la que mejor toleres y te resulte más cómoda.",
+    "p_en": "Maltodextrin is cheap and neutral in taste. Amylopectin and cyclodextrin leave the stomach a little faster. Dextrose is pure glucose with immediate action. Mixing glucose with fructose, at roughly a two to one ratio, uses two different absorption routes and lets you absorb more grams per hour with fewer gut problems than a single sugar. Choose the one you tolerate best and find most convenient for your sport."
+   },
+   {
+    "h_es": "Entrena tu estómago",
+    "h_en": "Train your gut",
+    "p_es": "El intestino se adapta. Si quieres tomar muchos hidratos en competición, practica en los entrenamientos con la bebida, los geles o las barritas que vayas a usar ese día. Empieza con cantidades bajas y ve subiendo semana a semana. Nunca estrenes un producto el día de la prueba: es la causa más común de molestias y abandonos. Apunta qué tomaste y cómo te sentó.",
+    "p_en": "Your gut adapts. If you want to take lots of carbs in competition, practice in training with the same drink, gels or bars you will use on the day. Start with small amounts and build up week by week. Never try a new product on race day: it is the most common cause of stomach trouble and DNFs. Write down what you took and how it felt so you can repeat what works."
+   }
+  ],
+  "claves_es": [
+   "Menos de 1 hora: agua suele bastar.",
+   "Más de 1 hora: 30 a 60 g de hidratos por hora.",
+   "Más de 2,5 horas: hasta 90 g por hora con glucosa y fructosa.",
+   "Concentración ideal: 6 a 8 %, unos 60 a 80 g por litro.",
+   "Añade sodio a la bebida para hidratarte mejor.",
+   "Prueba siempre los productos en entrenamientos, no en competición.",
+   "Consulta a tu médico antes de tomarlo si tienes una condición médica, estás embarazada o tomas medicación."
+  ],
+  "claves_en": [
+   "Under 1 hour: water is usually enough.",
+   "Over 1 hour: 30 to 60 g of carbs per hour.",
+   "Over 2.5 hours: up to 90 g per hour using glucose and fructose.",
+   "Ideal concentration: 6 to 8 %, about 60 to 80 g per liter.",
+   "Add sodium to your drink to hydrate better.",
+   "Always test products in training, never on race day.",
+   "Check with your doctor before using it if you have a medical condition, are pregnant or take medication."
+  ],
+  "tabla": {
+   "titulo_es": "Hidratos durante el ejercicio",
+   "titulo_en": "Carbs during exercise",
+   "cols_es": [
+    "Duración",
+    "Hidratos por hora",
+    "Tipo recomendado",
+    "Evidencia"
+   ],
+   "cols_en": [
+    "Duration",
+    "Carbs per hour",
+    "Recommended type",
+    "Evidence"
+   ],
+   "filas": [
+    [
+     "Menos de 45 min / Under 45 min",
+     "No necesario / Not needed",
+     "Agua / Water",
+     "A"
+    ],
+    [
+     "45-75 min",
+     "Enjuague bucal o pequeñas tomas / Mouth rinse or small sips",
+     "Bebida 6-8 % / 6-8 % drink",
+     "B"
+    ],
+    [
+     "1-2,5 h / 1-2.5 h",
+     "30-60 g",
+     "Glucosa, maltodextrina / Glucose, maltodextrin",
+     "A"
+    ],
+    [
+     "Más de 2,5 h / Over 2.5 h",
+     "Hasta 90 g / Up to 90 g",
+     "Glucosa más fructosa 2:1 / Glucose plus fructose 2:1",
+     "A"
+    ]
+   ]
+  },
+  "consejo_es": "Para preparar tu propia bebida: un litro de agua, 60 gramos de maltodextrina o azúcar, una pizca generosa de sal y zumo de limón. Funciona igual que muchas comerciales.",
+  "consejo_en": "To make your own drink: one liter of water, 60 grams of maltodextrin or sugar, a generous pinch of salt and some lemon juice. It works as well as many store-bought ones.",
+  "modulo": "Suplementación Deportiva - 2. Los Hidratos de Carbono"
+ },
+ {
+  "id": "creatina-que-es-y-formas",
+  "seccion": "suplementacion",
+  "titulo_es": "Creatina: qué es, cómo funciona y qué forma elegir",
+  "titulo_en": "Creatine: What It Is, How It Works and Which Form to Choose",
+  "resumen_es": "La creatina es el suplemento con más respaldo científico para ganar fuerza y masa muscular. El monohidrato es la forma más estudiada, eficaz y barata, y el resto de formas no han demostrado ser mejores.",
+  "resumen_en": "Creatine is the supplement with the strongest scientific backing for gaining strength and muscle. Monohydrate is the most researched, effective and affordable form, and other forms have not proven to be better.",
+  "bloques": [
+   {
+    "h_es": "Qué es",
+    "h_en": "What it is",
+    "p_es": "La creatina es una sustancia que el cuerpo fabrica a partir de tres aminoácidos y que también obtenemos de la carne y el pescado. Se guarda sobre todo en el músculo en forma de fosfocreatina, una reserva de energía inmediata que se usa en esfuerzos cortos y explosivos, como una serie pesada o un sprint. Suplementar llena esos depósitos más allá de lo que se consigue con la dieta. Es uno de los suplementos más estudiados de la historia.",
+    "p_en": "Creatine is a compound the body makes from three amino acids, and we also get it from meat and fish. It is stored mainly in muscle as phosphocreatine, an immediate energy reserve used in short, explosive efforts such as a heavy set or a sprint. Supplementing fills those stores beyond what diet alone can achieve. It is one of the most studied supplements in history, with hundreds of trials behind it and a strong safety record."
+   },
+   {
+    "h_es": "Qué beneficios tiene",
+    "h_en": "What it does for you",
+    "p_es": "Con los depósitos llenos puedes hacer alguna repetición más por serie y recuperar mejor entre series. Con el tiempo, eso se traduce en más volumen de trabajo, más fuerza y más masa muscular. También mejora el rendimiento en esfuerzos repetidos de alta intensidad, como el fútbol o el crossfit. Además, se estudian beneficios para el cerebro y para las personas mayores. Tiene evidencia de nivel A.",
+    "p_en": "With full stores you can squeeze out an extra rep or two per set and recover better between sets. Over time this means more training volume, more strength and more muscle. It also improves performance in repeated high-intensity efforts, as in soccer or CrossFit. Benefits for the brain and for older adults are also being studied. It carries level A evidence."
+   },
+   {
+    "h_es": "Las formas del mercado",
+    "h_en": "Forms on the market",
+    "p_es": "Existen el monohidrato, el micronizado, que es monohidrato en partículas más finas que se disuelve mejor, el clorhidrato, el citrato, el malato, la creatina tamponada y el éster etílico, entre otros. Ninguna de estas alternativas ha demostrado de forma consistente funcionar mejor que el monohidrato, y algunas, como el éster etílico, incluso rinden peor. Suelen ser más caras y con menos estudios. El monohidrato sigue siendo la referencia de calidad y precio.",
+    "p_en": "Options include monohydrate, micronized, which is simply monohydrate ground finer so it mixes better, hydrochloride, citrate, malate, buffered creatine and ethyl ester, among others. None of these alternatives has consistently proven to work better than monohydrate, and some, such as ethyl ester, perform even worse. They tend to cost more and have fewer studies behind them. Monohydrate remains the benchmark for both quality and price, and it is the form used in almost all of the research."
+   },
+   {
+    "h_es": "Quién responde mejor",
+    "h_en": "Who responds best",
+    "p_es": "Las personas con niveles iniciales bajos, como vegetarianos o quienes comen poca carne y pescado, suelen notar más efecto. Algunas personas apenas responden porque ya tienen los depósitos casi llenos. El músculo tiene un límite de almacenamiento, así que tomar más cantidad de la recomendada no aporta más beneficio, solo se elimina por la orina. Aun así, merece la pena probarla durante al menos un mes antes de sacar conclusiones.",
+    "p_en": "People with low starting levels, such as vegetarians or those who eat little meat and fish, usually notice more effect. Some people barely respond because their stores are already nearly full. Muscle has a storage ceiling, so taking more than recommended brings no extra benefit; the surplus is simply excreted in urine. Even so, it is worth trying for at least a month before drawing conclusions about how well you respond to it."
+   }
+  ],
+  "claves_es": [
+   "La creatina es el suplemento con más evidencia para fuerza y músculo.",
+   "Elige monohidrato; el micronizado también vale y se disuelve mejor.",
+   "Las formas caras no han demostrado ser superiores.",
+   "Ayuda en esfuerzos cortos, intensos y repetidos.",
+   "Los vegetarianos suelen notar más efecto.",
+   "Más dosis no es más resultado: el músculo tiene un tope.",
+   "Consulta a tu médico antes de tomarlo si tienes una condición médica, estás embarazada o tomas medicación."
+  ],
+  "claves_en": [
+   "Creatine is the most evidence-backed supplement for strength and muscle.",
+   "Choose monohydrate; micronized is fine too and mixes better.",
+   "Expensive forms have not proven to be superior.",
+   "It helps in short, intense and repeated efforts.",
+   "Vegetarians usually notice a bigger effect.",
+   "More is not better: muscle has a storage ceiling.",
+   "Check with your doctor before using it if you have a medical condition, are pregnant or take medication."
+  ],
+  "tabla": {
+   "titulo_es": "Formas de creatina",
+   "titulo_en": "Creatine forms",
+   "cols_es": [
+    "Forma",
+    "Estudios",
+    "Precio",
+    "Evidencia"
+   ],
+   "cols_en": [
+    "Form",
+    "Research",
+    "Price",
+    "Evidence"
+   ],
+   "filas": [
+    [
+     "Monohidrato / Monohydrate",
+     "Cientos / Hundreds",
+     "Bajo / Low",
+     "A"
+    ],
+    [
+     "Micronizada / Micronized",
+     "Igual que monohidrato / Same as monohydrate",
+     "Bajo / Low",
+     "A"
+    ],
+    [
+     "Clorhidrato (HCl) / Hydrochloride (HCl)",
+     "Pocos / Few",
+     "Alto / High",
+     "C"
+    ],
+    [
+     "Tamponada / Buffered",
+     "Pocos, sin ventaja / Few, no advantage",
+     "Alto / High",
+     "C"
+    ],
+    [
+     "Éster etílico / Ethyl ester",
+     "Rinde peor / Performs worse",
+     "Alto / High",
+     "C"
+    ]
+   ]
+  },
+  "consejo_es": "Busca en la etiqueta monohidrato de creatina, idealmente con sello de calidad como Creapure, y no pagues más por nombres raros.",
+  "consejo_en": "Look for creatine monohydrate on the label, ideally with a quality seal such as Creapure, and do not pay extra for fancy names.",
+  "modulo": "Suplementación Deportiva - 7. Creatina"
+ },
+ {
+  "id": "creatina-carga-mantenimiento-y-mitos",
+  "seccion": "suplementacion",
+  "titulo_es": "Creatina: carga o mantenimiento, cuándo tomarla y mitos",
+  "titulo_en": "Creatine: Loading or Maintenance, Timing and Myths",
+  "resumen_es": "Hay dos formas válidas de tomar creatina: con fase de carga rápida o directamente con la dosis de mantenimiento. Aquí verás cuál elegir, en qué momento tomarla y la verdad sobre los mitos más repetidos.",
+  "resumen_en": "There are two valid ways to take creatine: with a fast loading phase or going straight to the maintenance dose. Here is which to pick, when to take it and the truth about the most common myths.",
+  "bloques": [
+   {
+    "h_es": "Carga rápida",
+    "h_en": "Fast loading",
+    "p_es": "Consiste en tomar unos 20 gramos al día, o 0,3 gramos por kilo, repartidos en cuatro tomas de 5 gramos, durante cinco a siete días. Así los depósitos se llenan en una semana. Después se pasa a la fase de mantenimiento, con 3 a 5 gramos al día en una sola toma. Es útil si quieres notar el efecto cuanto antes, por ejemplo antes de una competición.",
+    "p_en": "It means taking about 20 grams a day, or 0.3 grams per kilo, split into four 5 gram doses, for five to seven days. That fills your stores within a week. You then switch to maintenance, with 3 to 5 grams a day in a single dose. It is useful if you want to feel the effect quickly, for example before a competition."
+   },
+   {
+    "h_es": "Carga lenta",
+    "h_en": "Slow loading",
+    "p_es": "Consiste en tomar desde el primer día la dosis de mantenimiento, 3 a 5 gramos diarios. Tarda unas tres o cuatro semanas en llenar los depósitos, pero el resultado final es el mismo y tiene menos riesgo de molestias de estómago o de notar retención de líquido al principio. Para la mayoría de clientes es la opción más sencilla: una cucharadita al día y listo. Es la opción que recomendamos a la mayoría.",
+    "p_en": "It means taking the maintenance dose, 3 to 5 grams daily, from day one. It takes about three or four weeks to fill your stores, but the end result is the same and there is less risk of an upset stomach or early water retention. For most clients it is the simplest option: one teaspoon a day and done. It is the option we recommend to most people."
+   },
+   {
+    "h_es": "Cuándo tomarla",
+    "h_en": "When to take it",
+    "p_es": "Lo más importante es tomarla todos los días, incluidos los de descanso. El momento exacto importa poco. Algunos estudios muestran una ligera ventaja al tomarla cerca del entrenamiento, antes o después, junto a una comida con hidratos y proteína, porque la insulina favorece que entre en el músculo. Si eso te complica, tómala cuando te acuerdes, por ejemplo con el desayuno.",
+    "p_en": "The most important thing is to take it every day, rest days included. The exact time matters little. Some studies show a slight edge when taken close to training, before or after, with a meal containing carbs and protein, because insulin helps it enter the muscle. If that is a hassle, take it whenever you remember, for example with breakfast."
+   },
+   {
+    "h_es": "Mitos frecuentes",
+    "h_en": "Common myths",
+    "p_es": "No daña el riñón en personas sanas a las dosis recomendadas. No es un esteroide ni una sustancia prohibida. No hace falta descansar de ella cada pocas semanas. El aumento de peso inicial, de uno o dos kilos, es agua dentro del músculo, no grasa ni hinchazón bajo la piel. La cafeína no anula su efecto si las tomas en momentos distintos. Y no es solo para hombres: funciona igual en mujeres.",
+    "p_en": "It does not harm the kidneys in healthy people at recommended doses. It is not a steroid or a banned substance. You do not need to cycle off it every few weeks. The initial weight gain of one or two kilos is water inside the muscle, not fat or puffiness under the skin. Caffeine does not cancel it out if you take them at different times. And it is not just for men: it works equally well in women."
+   }
+  ],
+  "claves_es": [
+   "Carga rápida: 20 g al día en 4 tomas durante 5 a 7 días.",
+   "Mantenimiento: 3 a 5 g al día, todos los días.",
+   "La carga lenta llega al mismo resultado en 3 a 4 semanas.",
+   "Constancia antes que horario: tómala también los días de descanso.",
+   "Con hidratos y proteína se absorbe algo mejor.",
+   "No daña el riñón sano ni hace falta hacer descansos.",
+   "El peso inicial es agua dentro del músculo.",
+   "Consulta a tu médico antes de tomarlo si tienes una condición médica, estás embarazada o tomas medicación."
+  ],
+  "claves_en": [
+   "Fast loading: 20 g a day in 4 doses for 5 to 7 days.",
+   "Maintenance: 3 to 5 g a day, every day.",
+   "Slow loading reaches the same result in 3 to 4 weeks.",
+   "Consistency beats timing: take it on rest days too.",
+   "It absorbs slightly better with carbs and protein.",
+   "It does not harm healthy kidneys and needs no cycling.",
+   "Early weight gain is water inside the muscle.",
+   "Check with your doctor before using it if you have a medical condition, are pregnant or take medication."
+  ],
+  "tabla": {
+   "titulo_es": "Protocolos de creatina",
+   "titulo_en": "Creatine protocols",
+   "cols_es": [
+    "Fase",
+    "Dosis",
+    "Duración",
+    "Momento",
+    "Evidencia"
+   ],
+   "cols_en": [
+    "Phase",
+    "Dose",
+    "Duration",
+    "Timing",
+    "Evidence"
+   ],
+   "filas": [
+    [
+     "Carga rápida / Fast loading",
+     "20 g/día (0,3 g/kg) en 4 tomas / 20 g/day (0.3 g/kg) in 4 doses",
+     "5-7 días / 5-7 days",
+     "Repartida en el día / Spread through the day",
+     "A"
+    ],
+    [
+     "Mantenimiento / Maintenance",
+     "3-5 g/día / 3-5 g/day",
+     "Continuo / Ongoing",
+     "Cerca del entreno o con una comida / Near training or with a meal",
+     "A"
+    ],
+    [
+     "Carga lenta / Slow loading",
+     "3-5 g/día / 3-5 g/day",
+     "3-4 semanas para saturar / 3-4 weeks to saturate",
+     "Una toma diaria / One daily dose",
+     "A"
+    ]
+   ]
+  },
+  "consejo_es": "Deja el bote de creatina junto al café o el cepillo de dientes: asociarla a algo que ya haces cada día es la mejor garantía de no saltarte ninguna toma.",
+  "consejo_en": "Keep your creatine next to the coffee maker or your toothbrush: linking it to something you already do daily is the best way to never miss a dose.",
+  "modulo": "Suplementación Deportiva - 7. Creatina"
+ },
+ {
+  "id": "cafeina",
+  "seccion": "suplementacion",
+  "titulo_es": "Cafeína: el estimulante con más evidencia",
+  "titulo_en": "Caffeine: The Most Evidence-Backed Stimulant",
+  "resumen_es": "La cafeína mejora la fuerza, la resistencia y la concentración, y reduce la sensación de esfuerzo. Funciona con dosis moderadas y no hace falta tomar cantidades enormes para notarla.",
+  "resumen_en": "Caffeine improves strength, endurance and focus, and lowers perceived effort. It works at moderate doses and you do not need huge amounts to feel it.",
+  "bloques": [
+   {
+    "h_es": "Cómo actúa",
+    "h_en": "How it works",
+    "p_es": "La cafeína bloquea los receptores de adenosina, una molécula que se acumula en el cerebro y produce sensación de cansancio. Al bloquearla, te sientes más despierto, más concentrado y el esfuerzo parece menor. Alcanza su máximo en sangre a los 30 a 60 minutos y sus efectos pueden durar entre dos horas y media y diez horas, según la persona. Está presente en el café, el té, el guaraná y el cacao.",
+    "p_en": "Caffeine blocks adenosine receptors; adenosine is a molecule that builds up in the brain and makes you feel tired. By blocking it, you feel more alert and focused, and effort feels easier. It peaks in the blood 30 to 60 minutes after intake and its effects can last between two and a half and ten hours, depending on the person. It is found in coffee, tea, guarana and cocoa."
+   },
+   {
+    "h_es": "Dosis eficaz",
+    "h_en": "Effective dose",
+    "p_es": "La dosis con mejor evidencia está entre 3 y 6 miligramos por kilo de peso, tomada unos 60 minutos antes del entrenamiento. En una persona de 70 kilos, eso son entre 210 y 420 miligramos. Dosis más bajas, de 100 a 300 miligramos, también ayudan, sobre todo durante pruebas largas. Por encima de 9 miligramos por kilo no hay más beneficio y aumentan mucho los efectos negativos. Empieza siempre por la parte baja del rango.",
+    "p_en": "The best-supported dose is 3 to 6 milligrams per kilo of body weight, taken about 60 minutes before training. For a 70 kilo person that is 210 to 420 milligrams. Lower doses of 100 to 300 milligrams also help, especially during long events. Above 9 milligrams per kilo there is no extra benefit and side effects rise sharply. Always start at the low end of the range and see how your body reacts before increasing it."
+   },
+   {
+    "h_es": "Efectos secundarios",
+    "h_en": "Side effects",
+    "p_es": "Los más habituales son nerviosismo, taquicardia, molestias de estómago, ansiedad e insomnio. La respuesta varía mucho por genética: hay personas que metabolizan la cafeína muy rápido y otras muy lento. Si entrenas por la tarde, tomarla tarde puede estropear tu sueño, y dormir mal resta mucho más rendimiento del que la cafeína aporta. El límite general para adultos sanos ronda los 400 miligramos al día.",
+    "p_en": "The most common are jitters, a racing heart, stomach upset, anxiety and insomnia. Response varies a lot by genetics: some people clear caffeine very fast and others very slowly. If you train in the evening, late caffeine can wreck your sleep, and poor sleep costs far more performance than caffeine gives. The general limit for healthy adults is around 400 milligrams a day."
+   },
+   {
+    "h_es": "Tolerancia y estrategia",
+    "h_en": "Tolerance and strategy",
+    "p_es": "Si tomas mucha cafeína a diario, el efecto en el entrenamiento se reduce. Una estrategia útil es reservar la dosis alta para los entrenamientos o competiciones más importantes y moderar el consumo el resto de días. El café normal funciona igual de bien que las pastillas, solo que es más difícil saber la dosis exacta, ya que una taza puede tener entre 60 y 150 miligramos.",
+    "p_en": "If you consume a lot of caffeine daily, its training effect shrinks. A useful strategy is to save the higher dose for your most important sessions or competitions and keep intake moderate on other days. Regular coffee works just as well as pills; it is simply harder to know the exact dose, since one cup may contain 60 to 150 milligrams."
+   }
+  ],
+  "claves_es": [
+   "Dosis eficaz: 3 a 6 mg por kilo, unos 60 minutos antes.",
+   "Dosis bajas, 100 a 300 mg, también funcionan.",
+   "Más de 9 mg por kilo no mejora nada y da efectos secundarios.",
+   "Evítala 6 a 8 horas antes de dormir.",
+   "Máximo orientativo: 400 mg al día en adultos sanos.",
+   "Reserva las dosis altas para los días clave.",
+   "Consulta a tu médico antes de tomarlo si tienes una condición médica, estás embarazada o tomas medicación."
+  ],
+  "claves_en": [
+   "Effective dose: 3 to 6 mg per kilo, about 60 minutes before.",
+   "Low doses, 100 to 300 mg, also work.",
+   "Over 9 mg per kilo adds nothing but side effects.",
+   "Avoid it 6 to 8 hours before bed.",
+   "Rough daily ceiling: 400 mg for healthy adults.",
+   "Save higher doses for key days.",
+   "Check with your doctor before using it if you have a medical condition, are pregnant or take medication."
+  ],
+  "tabla": {
+   "titulo_es": "Pautas de cafeína",
+   "titulo_en": "Caffeine guidelines",
+   "cols_es": [
+    "Uso",
+    "Dosis",
+    "Momento",
+    "Evidencia"
+   ],
+   "cols_en": [
+    "Use",
+    "Dose",
+    "Timing",
+    "Evidence"
+   ],
+   "filas": [
+    [
+     "Fuerza y potencia / Strength and power",
+     "3-6 mg/kg",
+     "60 min antes / 60 min before",
+     "A"
+    ],
+    [
+     "Resistencia / Endurance",
+     "3-6 mg/kg o 100-300 mg durante / 3-6 mg/kg or 100-300 mg during",
+     "Antes o a los 15-80 min / Before or at 15-80 min",
+     "A"
+    ],
+    [
+     "Concentración / Focus",
+     "1-3 mg/kg",
+     "30-60 min antes / 30-60 min before",
+     "A"
+    ],
+    [
+     "Límite / Limit",
+     "No más de 9 mg/kg ni 400 mg/día habitual / No more than 9 mg/kg or 400 mg/day routinely",
+     "-",
+     "-"
+    ]
+   ]
+  },
+  "consejo_es": "Empieza por la dosis más baja que te funcione, por ejemplo 3 mg por kilo, y súbela solo si no notas nada: casi siempre menos es suficiente.",
+  "consejo_en": "Start with the lowest dose that works, such as 3 mg per kilo, and only go higher if you feel nothing: less is almost always enough.",
+  "modulo": "Suplementación Deportiva - 8. Otros Suplementos"
+ },
+ {
+  "id": "beta-alanina",
+  "seccion": "suplementacion",
+  "titulo_es": "Beta-alanina: más aguante en esfuerzos de 1 a 4 minutos",
+  "titulo_en": "Beta-Alanine: More Stamina in 1 to 4 Minute Efforts",
+  "resumen_es": "La beta-alanina aumenta la carnosina del músculo, que amortigua la acidez que aparece en los esfuerzos intensos. Funciona por acumulación, así que hay que tomarla a diario durante semanas.",
+  "resumen_en": "Beta-alanine raises muscle carnosine, which buffers the acidity that builds up during intense efforts. It works by accumulation, so you need to take it daily for weeks.",
+  "bloques": [
+   {
+    "h_es": "Cómo funciona",
+    "h_en": "How it works",
+    "p_es": "Cuando entrenas muy intenso, el músculo se vuelve más ácido y eso provoca la sensación de quemazón y obliga a parar. La carnosina es una molécula que neutraliza parte de esa acidez. La beta-alanina es la pieza que limita su producción, por eso al suplementarla la carnosina muscular puede subir entre un 40 y un 60 por ciento tras varias semanas. Por eso sus efectos no son inmediatos.",
+    "p_en": "When you train very hard, muscle becomes more acidic, which causes the burning feeling and forces you to stop. Carnosine is a molecule that neutralizes part of that acidity. Beta-alanine is the limiting building block for making it, so supplementing can raise muscle carnosine by 40 to 60 percent after several weeks. That is why its effects are not immediate and you will not notice anything from a single dose."
+   },
+   {
+    "h_es": "Para quién es útil",
+    "h_en": "Who benefits",
+    "p_es": "El mayor beneficio aparece en esfuerzos intensos de entre uno y cuatro minutos: series largas de alta repetición, circuitos, remo, natación de media distancia, deportes de combate o sprints repetidos. En series cortas y pesadas de pocas repeticiones el efecto es pequeño. Combinada con creatina, su efecto puede sumarse. Tiene evidencia de nivel A. En entrenamientos de fuerza clásicos de pocas repeticiones, su utilidad es limitada.",
+    "p_en": "The biggest benefit shows up in intense efforts lasting one to four minutes: long high-rep sets, circuits, rowing, middle-distance swimming, combat sports or repeated sprints. In short, heavy sets of few reps the effect is small. Combined with creatine, the effects can add up. It has level A evidence. In classic low-rep strength training its usefulness is limited, so think about your sport before buying it and spending money."
+   },
+   {
+    "h_es": "Dosis y hormigueo",
+    "h_en": "Dosing and tingling",
+    "p_es": "La pauta habitual es de 4 a 6 gramos al día, unos 65 miligramos por kilo, durante al menos 2 a 4 semanas y mejor de 8 a 12. El único efecto secundario conocido es un hormigueo o picor en la piel, llamado parestesia, que es inofensivo. Se evita repartiendo la dosis en tomas pequeñas de 0,8 a 1,6 gramos cada tres o cuatro horas, o usando fórmulas de liberación lenta.",
+    "p_en": "The usual protocol is 4 to 6 grams a day, about 65 milligrams per kilo, for at least 2 to 4 weeks and ideally 8 to 12. The only known side effect is a harmless tingling or itchy skin, called paresthesia. You can avoid it by splitting the dose into small servings of 0.8 to 1.6 grams every three or four hours, or by using slow-release formulas."
+   }
+  ],
+  "claves_es": [
+   "Funciona por acumulación: el momento del día no importa.",
+   "Dosis: 4 a 6 g al día durante al menos 4 semanas.",
+   "Reparte en tomas de 0,8 a 1,6 g para evitar el hormigueo.",
+   "Ideal para esfuerzos intensos de 1 a 4 minutos.",
+   "El hormigueo es inofensivo.",
+   "Se puede combinar con creatina.",
+   "Consulta a tu médico antes de tomarlo si tienes una condición médica, estás embarazada o tomas medicación."
+  ],
+  "claves_en": [
+   "It works by accumulation: time of day does not matter.",
+   "Dose: 4 to 6 g a day for at least 4 weeks.",
+   "Split into 0.8 to 1.6 g servings to avoid tingling.",
+   "Ideal for intense efforts of 1 to 4 minutes.",
+   "The tingling is harmless.",
+   "It can be stacked with creatine.",
+   "Check with your doctor before using it if you have a medical condition, are pregnant or take medication."
+  ],
+  "tabla": {
+   "titulo_es": "Protocolo de beta-alanina",
+   "titulo_en": "Beta-alanine protocol",
+   "cols_es": [
+    "Parámetro",
+    "Recomendación"
+   ],
+   "cols_en": [
+    "Parameter",
+    "Recommendation"
+   ],
+   "filas": [
+    [
+     "Dosis diaria / Daily dose",
+     "4-6 g (unos 65 mg/kg) / 4-6 g (about 65 mg/kg)"
+    ],
+    [
+     "Reparto / Split",
+     "0,8-1,6 g cada 3-4 h / 0.8-1.6 g every 3-4 h"
+    ],
+    [
+     "Duración mínima / Minimum duration",
+     "2-4 semanas; ideal 8-12 / 2-4 weeks; ideally 8-12"
+    ],
+    [
+     "Mejor para / Best for",
+     "Esfuerzos de 1-4 min / 1-4 min efforts"
+    ],
+    [
+     "Evidencia / Evidence",
+     "A"
+    ]
+   ]
+  },
+  "consejo_es": "Tómala con las comidas, repartida en dos o tres tomas: absorbes algo más y te olvidas del hormigueo.",
+  "consejo_en": "Take it with meals, split into two or three servings: you absorb a bit more and forget about the tingling.",
+  "modulo": "Suplementación Deportiva - 8. Otros Suplementos"
+ },
+ {
+  "id": "bicarbonato-sodico",
+  "seccion": "suplementacion",
+  "titulo_es": "Bicarbonato sódico: el tampón para esfuerzos muy intensos",
+  "titulo_en": "Sodium Bicarbonate: The Buffer for Very Hard Efforts",
+  "resumen_es": "El bicarbonato sódico ayuda a neutralizar la acidez en la sangre durante esfuerzos máximos de corta duración. Es eficaz, pero puede dar molestias digestivas si no se toma con cuidado.",
+  "resumen_en": "Sodium bicarbonate helps neutralize blood acidity during short maximal efforts. It works, but it can upset your stomach if you are not careful with it.",
+  "bloques": [
+   {
+    "h_es": "Para qué sirve",
+    "h_en": "What it does",
+    "p_es": "A diferencia de la beta-alanina, que actúa dentro del músculo, el bicarbonato actúa en la sangre. Al aumentar su capacidad de amortiguar el ácido, el músculo puede expulsar acidez más rápido y retrasar la fatiga. Funciona sobre todo en esfuerzos de entre uno y siete minutos a máxima intensidad, y en sprints repetidos. Tanto el bicarbonato como el citrato sódico tienen evidencia de nivel A. Es una ayuda pensada sobre todo para competición.",
+    "p_en": "Unlike beta-alanine, which acts inside the muscle, bicarbonate acts in the blood. By boosting its acid-buffering capacity, muscle can push acidity out faster and delay fatigue. It mainly works in maximal efforts lasting one to seven minutes and in repeated sprints. Both sodium bicarbonate and sodium citrate carry level A evidence. It is an aid designed mainly for competition rather than for everyday gym sessions, where the benefit rarely justifies the discomfort."
+   },
+   {
+    "h_es": "Cómo tomarlo",
+    "h_en": "How to take it",
+    "p_es": "La dosis habitual es de 0,2 a 0,3 gramos por kilo, como máximo 0,4, tomada entre 60 y 150 minutos antes del esfuerzo. Para una persona de 70 kilos son unos 20 gramos, que es bastante cantidad. Por eso se recomiendan estrategias alternativas: repartirlo en varias tomas pequeñas a lo largo de 30 a 180 minutos, o hacer una carga de tres o cuatro dosis al día durante dos a cuatro días antes del evento.",
+    "p_en": "The usual dose is 0.2 to 0.3 grams per kilo, up to 0.4 at most, taken 60 to 150 minutes before the effort. For a 70 kilo person that is about 20 grams, which is quite a lot. That is why alternative strategies are recommended: splitting it into several small doses over 30 to 180 minutes, or loading with three or four doses a day for two to four days before the event."
+   },
+   {
+    "h_es": "Cuidado con el estómago",
+    "h_en": "Watch your stomach",
+    "p_es": "Las náuseas, la diarrea y la hinchazón son frecuentes. Para reducirlas, tómalo con una comida rica en hidratos, con mucha agua, en cápsulas con cubierta especial o en dosis repartidas. Aporta mucho sodio, así que no es adecuado para personas con hipertensión. Pruébalo siempre en entrenamientos antes de usarlo en una competición, porque una mala reacción puede arruinar el día.",
+    "p_en": "Nausea, diarrhea and bloating are common. To reduce them, take it with a carb-rich meal, plenty of water, in specially coated capsules or in split doses. It supplies a lot of sodium, so it is not suitable for people with high blood pressure. Always test it in training before using it in competition, because a bad reaction can ruin the day."
+   }
+  ],
+  "claves_es": [
+   "Útil en esfuerzos máximos de 1 a 7 minutos.",
+   "Dosis: 0,2 a 0,3 g por kilo, 60 a 150 minutos antes.",
+   "Reparte la dosis para evitar problemas digestivos.",
+   "Tómalo con comida rica en hidratos y mucha agua.",
+   "Aporta mucho sodio: evítalo si tienes la tensión alta.",
+   "Pruébalo siempre antes en entrenamiento.",
+   "Consulta a tu médico antes de tomarlo si tienes una condición médica, estás embarazada o tomas medicación."
+  ],
+  "claves_en": [
+   "Useful in maximal efforts lasting 1 to 7 minutes.",
+   "Dose: 0.2 to 0.3 g per kilo, 60 to 150 minutes before.",
+   "Split the dose to avoid gut problems.",
+   "Take it with a carb-rich meal and plenty of water.",
+   "It is high in sodium: avoid it if you have high blood pressure.",
+   "Always test it in training first.",
+   "Check with your doctor before using it if you have a medical condition, are pregnant or take medication."
+  ],
+  "tabla": {
+   "titulo_es": "Estrategias con bicarbonato",
+   "titulo_en": "Bicarbonate strategies",
+   "cols_es": [
+    "Estrategia",
+    "Dosis",
+    "Momento",
+    "Evidencia"
+   ],
+   "cols_en": [
+    "Strategy",
+    "Dose",
+    "Timing",
+    "Evidence"
+   ],
+   "filas": [
+    [
+     "Dosis única / Single dose",
+     "0,2-0,3 g/kg / 0.2-0.3 g/kg",
+     "60-150 min antes / 60-150 min before",
+     "A"
+    ],
+    [
+     "Dosis repartida / Split dose",
+     "Misma total en varias tomas / Same total in several doses",
+     "Durante 30-180 min / Over 30-180 min",
+     "A"
+    ],
+    [
+     "Carga en serie / Serial loading",
+     "3-4 tomas pequeñas al día / 3-4 small doses a day",
+     "2-4 días antes / 2-4 days before",
+     "B"
+    ]
+   ]
+  },
+  "consejo_es": "Para un cliente de gimnasio normal, el bicarbonato rara vez compensa las molestias; resérvalo para competiciones o pruebas muy intensas y cortas.",
+  "consejo_en": "For a regular gym client, bicarbonate rarely makes up for the discomfort; save it for competitions or very short, intense events.",
+  "modulo": "Suplementación Deportiva - 8. Otros Suplementos"
+ },
+ {
+  "id": "citrulina-y-nitratos",
+  "seccion": "suplementacion",
+  "titulo_es": "Citrulina y nitratos: más flujo sanguíneo y eficiencia",
+  "titulo_en": "Citrulline and Nitrates: Better Blood Flow and Efficiency",
+  "resumen_es": "Los nitratos de la remolacha y la citrulina ayudan a producir óxido nítrico, que dilata los vasos sanguíneos. Los nitratos tienen evidencia fuerte en resistencia y la citrulina resultados prometedores en fuerza.",
+  "resumen_en": "Nitrates from beetroot and citrulline help produce nitric oxide, which widens blood vessels. Nitrates have strong evidence in endurance and citrulline shows promising results in strength.",
+  "bloques": [
+   {
+    "h_es": "Nitratos y remolacha",
+    "h_en": "Nitrates and beetroot",
+    "p_es": "Los nitratos de alimentos como la remolacha, la rúcula o las espinacas se transforman en óxido nítrico. Esto mejora el riego sanguíneo y hace que el músculo gaste menos oxígeno para el mismo trabajo. Se nota sobre todo en esfuerzos de resistencia de entre 4 y 30 minutos y en sprints repetidos. Tienen evidencia de nivel A, aunque en deportistas muy entrenados el efecto suele ser menor.",
+    "p_en": "Nitrates from foods such as beetroot, arugula and spinach are converted into nitric oxide. This improves blood flow and makes muscle use less oxygen for the same work. The effect is clearest in endurance efforts of 4 to 30 minutes and in repeated sprints. They have level A evidence, although in highly trained athletes the effect tends to be smaller."
+   },
+   {
+    "h_es": "Cómo tomar los nitratos",
+    "h_en": "How to take nitrates",
+    "p_es": "La dosis eficaz está entre 5 y 13 milimoles de nitrato, lo que equivale aproximadamente a 300 a 500 mililitros de zumo de remolacha o a 70 a 140 mililitros de concentrado, tomados dos o tres horas antes del ejercicio. Tomarlo varios días seguidos antes de una prueba puede potenciar el efecto. Evita el enjuague bucal antiséptico, porque mata las bacterias de la boca que ayudan a convertir el nitrato.",
+    "p_en": "The effective dose is 5 to 13 millimoles of nitrate, roughly 300 to 500 milliliters of beetroot juice or 70 to 140 milliliters of concentrate, taken two to three hours before exercise. Taking it for several days in a row before an event can boost the effect. Avoid antiseptic mouthwash, because it kills the mouth bacteria that help convert nitrate."
+   },
+   {
+    "h_es": "Citrulina",
+    "h_en": "Citrulline",
+    "p_es": "La citrulina es un aminoácido que el cuerpo convierte en arginina y, después, en óxido nítrico. Sorprendentemente, elevar la arginina es más eficaz tomando citrulina que tomando arginina directamente. La forma más usada es el malato de citrulina, de 6 a 8 gramos unos 60 minutos antes de entrenar. Algunos estudios muestran más repeticiones y menos agujetas, aunque la evidencia es de nivel B porque los resultados no son siempre iguales.",
+    "p_en": "Citrulline is an amino acid the body converts into arginine and then into nitric oxide. Surprisingly, taking citrulline raises arginine more effectively than taking arginine itself. The most common form is citrulline malate, 6 to 8 grams about 60 minutes before training. Some studies show more reps and less soreness, although the evidence is level B because results are not always consistent."
+   },
+   {
+    "h_es": "Efectos secundarios",
+    "h_en": "Side effects",
+    "p_es": "La remolacha puede teñir de rojo la orina y las heces, algo totalmente inofensivo. En personas sensibles puede dar alguna molestia intestinal. La citrulina suele tolerarse muy bien. Si tomas medicación para la tensión o para problemas de erección, consulta antes con tu médico, porque estos suplementos también actúan sobre los vasos sanguíneos. Empieza con dosis bajas para comprobar tu tolerancia.",
+    "p_en": "Beetroot can turn urine and stools red, which is completely harmless. In sensitive people it may cause some gut discomfort. Citrulline is usually very well tolerated. If you take medication for blood pressure or erectile problems, check with your doctor first, because these supplements also act on blood vessels. Start with low doses to check your tolerance before using the full amount on an important training day or competition."
+   }
+  ],
+  "claves_es": [
+   "Nitratos: 5 a 13 mmol, 2 a 3 horas antes.",
+   "Equivale a 300-500 ml de zumo de remolacha o 70-140 ml de concentrado.",
+   "Evita el enjuague bucal antiséptico si tomas nitratos.",
+   "Malato de citrulina: 6 a 8 g, 60 minutos antes.",
+   "La citrulina eleva la arginina mejor que la propia arginina.",
+   "La orina roja tras la remolacha es inofensiva.",
+   "Consulta a tu médico antes de tomarlo si tienes una condición médica, estás embarazada o tomas medicación."
+  ],
+  "claves_en": [
+   "Nitrates: 5 to 13 mmol, 2 to 3 hours before.",
+   "That equals 300-500 ml of beetroot juice or 70-140 ml of concentrate.",
+   "Skip antiseptic mouthwash while using nitrates.",
+   "Citrulline malate: 6 to 8 g, 60 minutes before.",
+   "Citrulline raises arginine better than arginine itself.",
+   "Red urine after beetroot is harmless.",
+   "Check with your doctor before using it if you have a medical condition, are pregnant or take medication."
+  ],
+  "tabla": {
+   "titulo_es": "Nitratos y citrulina",
+   "titulo_en": "Nitrates and citrulline",
+   "cols_es": [
+    "Suplemento",
+    "Dosis",
+    "Momento",
+    "Mejor para",
+    "Evidencia"
+   ],
+   "cols_en": [
+    "Supplement",
+    "Dose",
+    "Timing",
+    "Best for",
+    "Evidence"
+   ],
+   "filas": [
+    [
+     "Nitratos (remolacha) / Nitrates (beetroot)",
+     "5-13 mmol",
+     "2-3 h antes / 2-3 h before",
+     "Resistencia, sprints / Endurance, sprints",
+     "A"
+    ],
+    [
+     "Malato de citrulina / Citrulline malate",
+     "6-8 g",
+     "60 min antes / 60 min before",
+     "Series de fuerza / Strength sets",
+     "B"
+    ],
+    [
+     "L-citrulina pura / Pure L-citrulline",
+     "3-6 g",
+     "60 min antes / 60 min before",
+     "Flujo sanguíneo / Blood flow",
+     "B"
+    ],
+    [
+     "Arginina / Arginine",
+     "-",
+     "-",
+     "Poco eficaz por vía oral / Poorly effective orally",
+     "C"
+    ]
+   ]
+  },
+  "consejo_es": "Un chupito de concentrado de remolacha dos horas antes de una carrera o un partido importante es una de las ayudas más naturales y eficaces que puedes probar.",
+  "consejo_en": "A shot of beetroot concentrate two hours before a race or big game is one of the most natural and effective aids you can try.",
+  "modulo": "Suplementación Deportiva - 8. Otros Suplementos"
+ },
+ {
+  "id": "hmb",
+  "seccion": "suplementacion",
+  "titulo_es": "HMB: ¿protege el músculo de verdad?",
+  "titulo_en": "HMB: Does It Really Protect Muscle?",
+  "resumen_es": "El HMB es un derivado de la leucina que puede reducir la degradación muscular. Su beneficio es más claro en principiantes, personas mayores o fases de mucho estrés, y pequeño en quien ya entrena y come bien.",
+  "resumen_en": "HMB is a leucine by-product that may reduce muscle breakdown. Its benefit is clearest in beginners, older adults or very stressful phases, and small for people who already train and eat well.",
+  "bloques": [
+   {
+    "h_es": "Qué es",
+    "h_en": "What it is",
+    "p_es": "El beta-hidroxi-beta-metilbutirato, conocido como HMB, se produce en el cuerpo a partir de la leucina, aunque solo un pequeño porcentaje de esta se convierte en HMB. Se le atribuye un efecto anticatabólico: ayudaría a frenar la destrucción de proteína muscular y a estabilizar la membrana de las células del músculo tras entrenamientos muy exigentes. Para obtener 3 gramos de HMB de la dieta tendrías que comer cantidades enormes de proteína, por eso se toma como suplemento.",
+    "p_en": "Beta-hydroxy-beta-methylbutyrate, known as HMB, is made in the body from leucine, although only a small fraction of leucine becomes HMB. It is credited with an anti-catabolic effect: it may help slow the breakdown of muscle protein and stabilize muscle cell membranes after very demanding workouts. To get 3 grams of HMB from food you would need to eat huge amounts of protein, which is why it is taken as a supplement."
+   },
+   {
+    "h_es": "Qué dice la evidencia",
+    "h_en": "What the evidence says",
+    "p_es": "Los estudios muestran mejores resultados en personas que empiezan a entrenar, en mayores con pérdida de masa muscular, en reposo forzado por lesión o en fases de déficit calórico fuerte. En deportistas entrenados con buena ingesta de proteína, el beneficio suele ser pequeño o nulo. Por eso la evidencia general se considera de nivel B a C según el objetivo. Antes de comprarlo, valora tu situación.",
+    "p_en": "Studies show better results in people starting to train, in older adults losing muscle, during forced rest due to injury or in aggressive calorie deficits. In trained athletes with good protein intake the benefit is usually small or nil. That is why the overall evidence is rated level B to C depending on the goal. Before buying it, think honestly about your situation."
+   },
+   {
+    "h_es": "Dosis",
+    "h_en": "Dosing",
+    "p_es": "La dosis más estudiada es de 3 gramos al día, repartidos en dos o tres tomas, porque su vida media en sangre es de unas dos horas y media. Las dosis de 3 a 6 gramos durante ocho semanas no han mostrado efectos secundarios. La forma de ácido libre se absorbe algo más rápido que la sal de calcio, aunque las dos funcionan. Se recomienda tomarlo al menos dos semanas antes de una fase exigente.",
+    "p_en": "The most researched dose is 3 grams a day, split into two or three servings, because its half-life in blood is about two and a half hours. Doses of 3 to 6 grams for eight weeks have shown no side effects. The free acid form is absorbed slightly faster than the calcium salt, although both work. It is best started at least two weeks before a demanding phase."
+   }
+  ],
+  "claves_es": [
+   "Dosis estándar: 3 g al día en 2 o 3 tomas.",
+   "Más útil en principiantes, mayores y reposo por lesión.",
+   "Poco beneficio si ya comes suficiente proteína.",
+   "Empieza unas 2 semanas antes de una fase dura.",
+   "Seguro a 3-6 g al día en estudios de 8 semanas.",
+   "No sustituye a la proteína total ni a entrenar bien.",
+   "Consulta a tu médico antes de tomarlo si tienes una condición médica, estás embarazada o tomas medicación."
+  ],
+  "claves_en": [
+   "Standard dose: 3 g a day in 2 or 3 servings.",
+   "Most useful for beginners, older adults and injury rest.",
+   "Little benefit if you already eat enough protein.",
+   "Start about 2 weeks before a hard phase.",
+   "Safe at 3-6 g a day in 8 week studies.",
+   "It does not replace total protein or good training.",
+   "Check with your doctor before using it if you have a medical condition, are pregnant or take medication."
+  ],
+  "tabla": {
+   "titulo_es": "HMB según perfil",
+   "titulo_en": "HMB by profile",
+   "cols_es": [
+    "Perfil",
+    "Dosis",
+    "Beneficio esperado",
+    "Evidencia"
+   ],
+   "cols_en": [
+    "Profile",
+    "Dose",
+    "Expected benefit",
+    "Evidence"
+   ],
+   "filas": [
+    [
+     "Principiante / Beginner",
+     "3 g/día / 3 g/day",
+     "Moderado / Moderate",
+     "B"
+    ],
+    [
+     "Mayores, sarcopenia / Older adults, sarcopenia",
+     "3 g/día / 3 g/day",
+     "Moderado / Moderate",
+     "B"
+    ],
+    [
+     "Lesión o inmovilización / Injury or immobilization",
+     "3 g/día / 3 g/day",
+     "Moderado / Moderate",
+     "B"
+    ],
+    [
+     "Entrenado con buena dieta / Trained with good diet",
+     "3 g/día / 3 g/day",
+     "Bajo / Low",
+     "C"
+    ]
+   ]
+  },
+  "consejo_es": "Antes de gastar en HMB, asegúrate de llegar a tu proteína diaria: en la mayoría de casos eso ya cubre lo que el HMB promete.",
+  "consejo_en": "Before spending on HMB, make sure you hit your daily protein: in most cases that already covers what HMB promises.",
+  "modulo": "Suplementación Deportiva - 8. Otros Suplementos"
+ },
+ {
+  "id": "bcaa-y-eaa",
+  "seccion": "suplementacion",
+  "titulo_es": "BCAA y EAA: aminoácidos ramificados y esenciales",
+  "titulo_en": "BCAA and EAA: Branched-Chain and Essential Amino Acids",
+  "resumen_es": "Los BCAA son tres de los nueve aminoácidos esenciales, y los EAA son los nueve juntos. Si comes suficiente proteína, su aporte extra es pequeño; los EAA tienen más sentido que los BCAA solos.",
+  "resumen_en": "BCAAs are three of the nine essential amino acids, and EAAs are all nine together. If you eat enough protein their extra value is small; EAAs make more sense than BCAAs alone.",
+  "bloques": [
+   {
+    "h_es": "Qué son",
+    "h_en": "What they are",
+    "p_es": "Los aminoácidos de cadena ramificada son leucina, isoleucina y valina. La leucina es la que activa la señal de construir músculo. Los EAA incluyen esos tres más otros seis esenciales que el cuerpo no puede fabricar. Para construir músculo hacen falta todos: con solo tres, la señal se activa pero faltan ladrillos para completar la obra. Por eso los EAA tienen más lógica que los BCAA aislados.",
+    "p_en": "The branched-chain amino acids are leucine, isoleucine and valine. Leucine is the one that switches on the muscle-building signal. EAAs include those three plus six more essentials the body cannot make. Building muscle requires all of them: with only three, the signal fires but there are not enough bricks to finish the job. That is why EAAs make more sense than isolated BCAAs."
+   },
+   {
+    "h_es": "Qué dice la evidencia",
+    "h_en": "What the evidence says",
+    "p_es": "En el temario, los BCAA aparecen con evidencia de nivel B para reducir el daño muscular, la fatiga central y las agujetas en ciertos contextos. Sin embargo, si tu dieta ya aporta 1,6 gramos de proteína por kilo o más, añadir BCAA apenas cambia el resultado, porque una toma de whey o de comida ya contiene todos esos aminoácidos y más. Los EAA son una alternativa más completa.",
+    "p_en": "In the course material, BCAAs appear with level B evidence for reducing muscle damage, central fatigue and soreness in certain settings. However, if your diet already provides 1.6 grams of protein per kilo or more, adding BCAAs barely changes results, because a whey serving or a meal already contains all those amino acids and more. EAAs are a more complete alternative."
+   },
+   {
+    "h_es": "Cuándo pueden tener sentido",
+    "h_en": "When they may make sense",
+    "p_es": "Pueden ayudar si entrenas en ayunas y no quieres romper el ayuno con una comida completa, en sesiones muy largas o en dietas veganas con poca proteína. Las dosis estudiadas en BCAA rondan los 5 a 20 gramos al día, por ejemplo 10 gramos antes y 10 después del entrenamiento. En EAA, entre 10 y 15 gramos por toma. La dosis máxima segura de BCAA se sitúa en unos 35 gramos al día.",
+    "p_en": "They may help if you train fasted and do not want to break your fast with a full meal, during very long sessions or in low-protein vegan diets. Studied BCAA doses range from 5 to 20 grams a day, for example 10 grams before and 10 after training. For EAAs, 10 to 15 grams per serving. The maximum safe BCAA dose is around 35 grams a day."
+   }
+  ],
+  "claves_es": [
+   "BCAA = leucina, isoleucina y valina.",
+   "EAA = los 9 esenciales: más completos que los BCAA.",
+   "Si comes suficiente proteína, el beneficio extra es mínimo.",
+   "Útiles en entrenos en ayunas o sesiones muy largas.",
+   "BCAA: 5 a 20 g al día; EAA: 10 a 15 g por toma.",
+   "Un batido de whey es más completo y suele salir más barato.",
+   "Consulta a tu médico antes de tomarlo si tienes una condición médica, estás embarazada o tomas medicación."
+  ],
+  "claves_en": [
+   "BCAA = leucine, isoleucine and valine.",
+   "EAA = all 9 essentials: more complete than BCAAs.",
+   "If you eat enough protein, the extra benefit is minimal.",
+   "Useful for fasted training or very long sessions.",
+   "BCAA: 5 to 20 g a day; EAA: 10 to 15 g per serving.",
+   "A whey shake is more complete and usually cheaper.",
+   "Check with your doctor before using it if you have a medical condition, are pregnant or take medication."
+  ],
+  "tabla": {
+   "titulo_es": "BCAA frente a EAA frente a whey",
+   "titulo_en": "BCAA vs EAA vs whey",
+   "cols_es": [
+    "Producto",
+    "Aminoácidos",
+    "Dosis",
+    "Construye músculo solo",
+    "Evidencia"
+   ],
+   "cols_en": [
+    "Product",
+    "Amino acids",
+    "Dose",
+    "Builds muscle alone",
+    "Evidence"
+   ],
+   "filas": [
+    [
+     "BCAA",
+     "3",
+     "5-20 g/día / 5-20 g/day",
+     "No",
+     "B-C"
+    ],
+    [
+     "EAA",
+     "9",
+     "10-15 g/toma / 10-15 g/serving",
+     "Sí / Yes",
+     "B"
+    ],
+    [
+     "Whey",
+     "Todos / All",
+     "20-40 g",
+     "Sí / Yes",
+     "A"
+    ]
+   ]
+  },
+  "consejo_es": "Si ya tomas un batido de proteína, no necesitas BCAA: estás pagando dos veces por lo mismo.",
+  "consejo_en": "If you already drink a protein shake, you do not need BCAAs: you are paying twice for the same thing.",
+  "modulo": "Suplementación Deportiva - 8. Otros Suplementos"
+ },
+ {
+  "id": "omega-3",
+  "seccion": "suplementacion",
+  "titulo_es": "Omega-3: EPA y DHA para salud y recuperación",
+  "titulo_en": "Omega-3: EPA and DHA for Health and Recovery",
+  "resumen_es": "Los omega-3 EPA y DHA tienen efecto antiinflamatorio y benefician al corazón, al cerebro y a las articulaciones. Si no comes pescado azul dos o tres veces por semana, un suplemento puede ser buena idea.",
+  "resumen_en": "The omega-3s EPA and DHA have anti-inflammatory effects and support heart, brain and joints. If you do not eat oily fish two or three times a week, a supplement may be a good idea.",
+  "bloques": [
+   {
+    "h_es": "Qué son",
+    "h_en": "What they are",
+    "p_es": "Los omega-3 son grasas esenciales: el cuerpo no las fabrica y hay que obtenerlas de la dieta. El ALA está en las nueces, el lino y la chía, pero se convierte muy poco en EPA y DHA, que son las formas activas. Estas se encuentran en el pescado azul, como el salmón, la sardina, la caballa o el boquerón, y en el aceite de algas, apto para veganos. La mayoría de la población come menos pescado azul del recomendado.",
+    "p_en": "Omega-3s are essential fats: the body cannot make them, so they must come from food. ALA is found in walnuts, flax and chia, but very little of it converts into EPA and DHA, the active forms. Those are found in oily fish such as salmon, sardines, mackerel and anchovies, and in algae oil, which suits vegans. Most people eat less oily fish than recommended."
+   },
+   {
+    "h_es": "Beneficios para quien entrena",
+    "h_en": "Benefits for people who train",
+    "p_es": "El omega-3 ayuda a equilibrar la inflamación, puede reducir las agujetas y el dolor articular, y apoya la salud cardiovascular. Hay estudios que apuntan a una mejor respuesta a la proteína en personas mayores y a beneficios en el estado de ánimo y la concentración. Su efecto sobre el rendimiento directo es modesto, por eso se considera más un suplemento de salud que de rendimiento. Su efecto es acumulativo y tarda semanas en notarse.",
+    "p_en": "Omega-3 helps balance inflammation, may reduce soreness and joint pain, and supports heart health. Some studies point to a better response to protein in older adults and to benefits for mood and focus. Its direct effect on performance is modest, so it is considered more of a health supplement than a performance one. Its effect is cumulative and takes several weeks to show up."
+   },
+   {
+    "h_es": "El equilibrio con el omega-6",
+    "h_en": "Balance with omega-6",
+    "p_es": "La dieta occidental lleva mucho omega-6, presente en aceites de semillas y productos procesados, y poco omega-3. Un exceso de omega-6 frente al omega-3 favorece un entorno más inflamatorio. La solución no es eliminar el omega-6, que también es esencial, sino comer más pescado azul, usar aceite de oliva como grasa principal y reducir ultraprocesados. Así mejoras la proporción entre ambos sin complicarte.",
+    "p_en": "Western diets contain a lot of omega-6, found in seed oils and processed foods, and little omega-3. Too much omega-6 relative to omega-3 favors a more inflammatory environment. The answer is not to eliminate omega-6, which is also essential, but to eat more oily fish, use olive oil as your main fat and cut back on ultra-processed foods. That way you improve the ratio between the two without complicating your life or your shopping list."
+   },
+   {
+    "h_es": "Dosis y calidad",
+    "h_en": "Dose and quality",
+    "p_es": "Una dosis útil es de 1 a 3 gramos al día de EPA más DHA combinados, no de aceite total. Fíjate en la etiqueta: una cápsula de 1 gramo de aceite puede tener solo 300 miligramos de EPA y DHA. Elige productos con certificado de pureza frente a metales pesados y guárdalos lejos del calor. Si tomas anticoagulantes, consulta a tu médico antes de tomarlo.",
+    "p_en": "A useful dose is 1 to 3 grams a day of combined EPA plus DHA, not total oil. Check the label: a 1 gram oil capsule may contain only 300 milligrams of EPA and DHA. Choose products certified pure from heavy metals and store them away from heat. If you take blood thinners, talk to your doctor before using it."
+   }
+  ],
+  "claves_es": [
+   "EPA y DHA son las formas activas del omega-3.",
+   "Fuentes: pescado azul 2 o 3 veces por semana o aceite de algas.",
+   "Dosis útil: 1 a 3 g al día de EPA más DHA.",
+   "Cuenta los miligramos de EPA y DHA, no el aceite total.",
+   "Es más un suplemento de salud que de rendimiento.",
+   "Elige productos con certificado de pureza.",
+   "Consulta a tu médico antes de tomarlo si tienes una condición médica, estás embarazada o tomas medicación."
+  ],
+  "claves_en": [
+   "EPA and DHA are the active forms of omega-3.",
+   "Sources: oily fish 2 or 3 times a week or algae oil.",
+   "Useful dose: 1 to 3 g a day of EPA plus DHA.",
+   "Count milligrams of EPA and DHA, not total oil.",
+   "It is more a health supplement than a performance one.",
+   "Choose products with a purity certificate.",
+   "Check with your doctor before using it if you have a medical condition, are pregnant or take medication."
+  ],
+  "tabla": {
+   "titulo_es": "Fuentes de omega-3",
+   "titulo_en": "Omega-3 sources",
+   "cols_es": [
+    "Fuente",
+    "EPA+DHA aproximado",
+    "Notas",
+    "Evidencia"
+   ],
+   "cols_en": [
+    "Source",
+    "Approx. EPA+DHA",
+    "Notes",
+    "Evidence"
+   ],
+   "filas": [
+    [
+     "Salmón, 100 g / Salmon, 100 g",
+     "1,5-2 g / 1.5-2 g",
+     "Ideal 2 veces por semana / Ideal twice a week",
+     "A"
+    ],
+    [
+     "Sardina, 100 g / Sardines, 100 g",
+     "1-1,5 g / 1-1.5 g",
+     "Económica / Budget-friendly",
+     "A"
+    ],
+    [
+     "Cápsula aceite de pescado 1 g / Fish oil capsule 1 g",
+     "0,3-0,6 g / 0.3-0.6 g",
+     "Revisa la etiqueta / Check the label",
+     "B"
+    ],
+    [
+     "Aceite de algas / Algae oil",
+     "0,3-0,5 g por cápsula / 0.3-0.5 g per capsule",
+     "Apto vegano / Vegan friendly",
+     "B"
+    ],
+    [
+     "Nueces, lino, chía / Walnuts, flax, chia",
+     "ALA, conversión baja / ALA, low conversion",
+     "Sanos, no sustituyen / Healthy, not a substitute",
+     "C"
+    ]
+   ]
+  },
+  "consejo_es": "Antes de comprar cápsulas, intenta comer sardinas o salmón dos veces por semana: obtienes omega-3, proteína y vitamina D a la vez.",
+  "consejo_en": "Before buying capsules, try eating sardines or salmon twice a week: you get omega-3, protein and vitamin D all at once.",
+  "modulo": "Suplementación Deportiva - 6. Ácidos Grasos"
+ },
+ {
+  "id": "vitamina-d",
+  "seccion": "suplementacion",
+  "titulo_es": "Vitamina D: la vitamina del sol",
+  "titulo_en": "Vitamin D: The Sunshine Vitamin",
+  "resumen_es": "La vitamina D es clave para los huesos, el músculo y las defensas, y es muy común tenerla baja, sobre todo en invierno o si pasas mucho tiempo en interiores. Lo ideal es medirla con un análisis antes de suplementar.",
+  "resumen_en": "Vitamin D is key for bones, muscle and immunity, and low levels are very common, especially in winter or if you spend lots of time indoors. Ideally, test it with a blood test before supplementing.",
+  "bloques": [
+   {
+    "h_es": "Por qué importa",
+    "h_en": "Why it matters",
+    "p_es": "La vitamina D es liposoluble y actúa casi como una hormona. Ayuda a absorber el calcio y el fósforo, mantiene los huesos fuertes, participa en la función muscular y regula el sistema inmune. En deportistas, los niveles bajos se relacionan con más riesgo de fracturas por estrés, más infecciones respiratorias, peor recuperación y menos fuerza. También influye en el estado de ánimo y la energía, sobre todo en los meses de invierno.",
+    "p_en": "Vitamin D is fat-soluble and acts almost like a hormone. It helps absorb calcium and phosphorus, keeps bones strong, supports muscle function and regulates the immune system. In athletes, low levels are linked to a higher risk of stress fractures, more respiratory infections, poorer recovery and less strength. It also influences mood and energy levels, especially during the darker winter months when sunlight is scarce."
+   },
+   {
+    "h_es": "Quién suele tenerla baja",
+    "h_en": "Who tends to run low",
+    "p_es": "El cuerpo la fabrica cuando la piel recibe sol directo, por eso tienen más riesgo quienes entrenan en interiores, trabajan en oficinas, viven en zonas con poco sol, tienen la piel oscura, usan siempre protector o tienen exceso de grasa corporal. En invierno, en buena parte de España y de Estados Unidos, el sol no es suficiente para producirla. Si te identificas con varios de estos casos, conviene revisarla.",
+    "p_en": "The body makes it when skin gets direct sunlight, so those at higher risk include people who train indoors, work in offices, live in low-sunlight areas, have darker skin, always wear sunscreen or carry excess body fat. In winter, across much of Spain and the United States, the sun is not strong enough to make it. If several of these apply to you, it is worth getting checked."
+   },
+   {
+    "h_es": "Cómo suplementar",
+    "h_en": "How to supplement",
+    "p_es": "Lo ideal es hacer un análisis de 25-hidroxivitamina D. Para mantenimiento, muchas personas usan entre 1.000 y 2.000 UI al día. En caso de déficit, el médico puede pautar dosis más altas durante unas semanas, por ejemplo 50.000 UI a la semana durante 8 a 16 semanas o 10.000 UI al día durante un tiempo, y luego bajar. Tómala con una comida que tenga grasa para absorberla mejor.",
+    "p_en": "The ideal first step is a 25-hydroxyvitamin D blood test. For maintenance, many people use 1,000 to 2,000 IU a day. If you are deficient, a doctor may prescribe higher doses for a few weeks, such as 50,000 IU per week for 8 to 16 weeks or 10,000 IU daily for a while, and then lower it. Take it with a meal containing fat to absorb it better."
+   },
+   {
+    "h_es": "Cuidado con el exceso",
+    "h_en": "Beware of excess",
+    "p_es": "Al ser liposoluble, se acumula en el cuerpo y un exceso mantenido puede elevar demasiado el calcio en sangre. Por eso no conviene tomar dosis altas durante meses sin control. Unos 15 minutos de sol en brazos y piernas en las horas centrales, en primavera y verano, son una fuente natural y gratuita. Los pescados azules y la yema de huevo aportan algo, pero poco.",
+    "p_en": "Because it is fat-soluble, it builds up in the body, and sustained excess can push blood calcium too high. That is why you should not take high doses for months without monitoring. About 15 minutes of sun on arms and legs around midday in spring and summer is a natural, free source. Oily fish and egg yolks provide some, but not much."
+   }
+  ],
+  "claves_es": [
+   "Es clave para hueso, músculo y defensas.",
+   "Es muy frecuente tenerla baja en invierno o si entrenas en interiores.",
+   "Mide tus niveles con un análisis antes de suplementar.",
+   "Mantenimiento habitual: 1.000 a 2.000 UI al día.",
+   "Las dosis altas, solo con pauta médica y por tiempo limitado.",
+   "Tómala con una comida que tenga algo de grasa.",
+   "Consulta a tu médico antes de tomarlo si tienes una condición médica, estás embarazada o tomas medicación."
+  ],
+  "claves_en": [
+   "It is key for bone, muscle and immunity.",
+   "Low levels are very common in winter or if you train indoors.",
+   "Test your levels before supplementing.",
+   "Typical maintenance: 1,000 to 2,000 IU a day.",
+   "High doses only with a doctor's plan and for a limited time.",
+   "Take it with a meal that contains some fat.",
+   "Check with your doctor before using it if you have a medical condition, are pregnant or take medication."
+  ],
+  "tabla": {
+   "titulo_es": "Vitamina D: referencias",
+   "titulo_en": "Vitamin D: reference points",
+   "cols_es": [
+    "Situación",
+    "Dosis orientativa",
+    "Notas",
+    "Evidencia"
+   ],
+   "cols_en": [
+    "Situation",
+    "Typical dose",
+    "Notes",
+    "Evidence"
+   ],
+   "filas": [
+    [
+     "Mantenimiento / Maintenance",
+     "1.000-2.000 UI/día / 1,000-2,000 IU/day",
+     "Sobre todo en invierno / Especially in winter",
+     "B"
+    ],
+    [
+     "Déficit, con médico / Deficiency, with doctor",
+     "50.000 UI/semana 8-16 semanas / 50,000 IU/week for 8-16 weeks",
+     "Requiere control analítico / Requires blood monitoring",
+     "A"
+    ],
+    [
+     "Sol / Sunlight",
+     "10-20 min en brazos y piernas / 10-20 min on arms and legs",
+     "Primavera y verano / Spring and summer",
+     "A"
+    ]
+   ]
+  },
+  "consejo_es": "Pide a tu médico que incluya la vitamina D en tu próxima analítica: es un dato barato que puede explicar cansancio, lesiones o resfriados frecuentes.",
+  "consejo_en": "Ask your doctor to include vitamin D in your next blood test: it is a cheap data point that can explain fatigue, injuries or frequent colds.",
+  "modulo": "Suplementación Deportiva - 5. Vitaminas"
+ },
+ {
+  "id": "magnesio-y-zinc",
+  "seccion": "suplementacion",
+  "titulo_es": "Magnesio y zinc: minerales que se pierden con el sudor",
+  "titulo_en": "Magnesium and Zinc: Minerals Lost in Sweat",
+  "resumen_es": "El magnesio y el zinc participan en la contracción muscular, la energía, el sueño y las hormonas. Quien entrena mucho y suda bastante puede necesitar algo más, pero solo conviene suplementar si la dieta no llega.",
+  "resumen_en": "Magnesium and zinc are involved in muscle contraction, energy, sleep and hormones. People who train hard and sweat a lot may need a bit more, but supplementing only makes sense if your diet falls short.",
+  "bloques": [
+   {
+    "h_es": "Magnesio",
+    "h_en": "Magnesium",
+    "p_es": "El magnesio interviene en más de 300 reacciones del cuerpo, entre ellas la producción de energía, la contracción y relajación muscular y la función nerviosa. Se pierde con el sudor, y una ingesta baja se asocia con calambres, cansancio y peor calidad de sueño. Se encuentra en frutos secos, semillas, legumbres, cereales integrales, cacao puro y verduras de hoja verde. La recomendación diaria ronda los 300 a 420 miligramos.",
+    "p_en": "Magnesium takes part in more than 300 reactions in the body, including energy production, muscle contraction and relaxation, and nerve function. It is lost in sweat, and low intake is linked to cramps, fatigue and poorer sleep. It is found in nuts, seeds, legumes, whole grains, dark chocolate and leafy greens. The daily recommendation is around 300 to 420 milligrams."
+   },
+   {
+    "h_es": "Cómo suplementar magnesio",
+    "h_en": "How to supplement magnesium",
+    "p_es": "Si decides suplementar, las formas mejor absorbidas son el bisglicinato, el citrato y el malato. El óxido de magnesio es barato pero se absorbe poco y tiene efecto laxante. Una dosis de 200 a 400 miligramos de magnesio elemental, preferiblemente por la noche, es habitual. Más de 350 miligramos en suplemento puede causar diarrea en algunas personas. Si tienes problemas de riñón, no lo tomes sin consultar.",
+    "p_en": "If you choose to supplement, the best-absorbed forms are bisglycinate, citrate and malate. Magnesium oxide is cheap but poorly absorbed and has a laxative effect. A dose of 200 to 400 milligrams of elemental magnesium, preferably in the evening, is typical. More than 350 milligrams from supplements may cause diarrhea in some people. If you have kidney problems, do not take it without medical advice."
+   },
+   {
+    "h_es": "Zinc",
+    "h_en": "Zinc",
+    "p_es": "El zinc es necesario para el sistema inmune, la reparación de tejidos, la producción de hormonas como la testosterona y el sentido del gusto. Las necesidades rondan los 8 miligramos al día en mujeres y 11 en hombres. Se encuentra en carne roja, marisco, huevos, legumbres y semillas de calabaza. Los vegetarianos y quienes sudan mucho tienen más riesgo de quedarse cortos. Las legumbres en remojo absorben mejor el zinc.",
+    "p_en": "Zinc is needed for the immune system, tissue repair, production of hormones such as testosterone, and the sense of taste. Needs are around 8 milligrams a day for women and 11 for men. It is found in red meat, shellfish, eggs, legumes and pumpkin seeds. Vegetarians and heavy sweaters are at higher risk of falling short. Soaking legumes before cooking helps your body absorb more of their zinc."
+   },
+   {
+    "h_es": "Cuidado con el exceso de zinc",
+    "h_en": "Beware of too much zinc",
+    "p_es": "Tomar zinc solo eleva la testosterona si había un déficit previo; en personas con niveles normales no tiene efecto. Las dosis altas mantenidas, por encima de 40 miligramos al día, pueden provocar déficit de cobre, náuseas y bajar las defensas. Las fórmulas tipo ZMA, que combinan zinc, magnesio y vitamina B6, pueden ser útiles si la dieta es pobre, pero no son un potenciador hormonal.",
+    "p_en": "Zinc only raises testosterone if you were deficient to begin with; in people with normal levels it has no effect. Sustained high doses above 40 milligrams a day can cause copper deficiency, nausea and weaker immunity. ZMA-type formulas, which combine zinc, magnesium and vitamin B6, can be useful if your diet is poor, but they are not a hormone booster."
+   }
+  ],
+  "claves_es": [
+   "Magnesio: 300 a 420 mg al día entre dieta y suplemento.",
+   "Mejores formas: bisglicinato, citrato o malato.",
+   "Tomar magnesio por la noche puede ayudar a relajarte.",
+   "Zinc: 8 mg al día en mujeres y 11 mg en hombres.",
+   "No pases de 40 mg de zinc al día de forma habitual.",
+   "Primero revisa la dieta: frutos secos, legumbres, carne y marisco.",
+   "Consulta a tu médico antes de tomarlo si tienes una condición médica, estás embarazada o tomas medicación."
+  ],
+  "claves_en": [
+   "Magnesium: 300 to 420 mg a day from food plus supplements.",
+   "Best forms: bisglycinate, citrate or malate.",
+   "Taking magnesium at night may help you relax.",
+   "Zinc: 8 mg a day for women and 11 mg for men.",
+   "Do not routinely exceed 40 mg of zinc a day.",
+   "Check your diet first: nuts, legumes, meat and shellfish.",
+   "Check with your doctor before using it if you have a medical condition, are pregnant or take medication."
+  ],
+  "tabla": {
+   "titulo_es": "Magnesio y zinc",
+   "titulo_en": "Magnesium and zinc",
+   "cols_es": [
+    "Mineral",
+    "Necesidad diaria",
+    "Dosis suplemento",
+    "Límite",
+    "Evidencia"
+   ],
+   "cols_en": [
+    "Mineral",
+    "Daily need",
+    "Supplement dose",
+    "Upper limit",
+    "Evidence"
+   ],
+   "filas": [
+    [
+     "Magnesio / Magnesium",
+     "300-420 mg",
+     "200-400 mg por la noche / 200-400 mg at night",
+     "350 mg en suplemento / 350 mg from supplements",
+     "B"
+    ],
+    [
+     "Zinc",
+     "8-11 mg",
+     "10-25 mg si hay déficit / 10-25 mg if deficient",
+     "40 mg/día / 40 mg/day",
+     "B"
+    ]
+   ]
+  },
+  "consejo_es": "Un puñado de almendras y semillas de calabaza al día cubre buena parte del magnesio y el zinc que necesitas, antes de pensar en pastillas.",
+  "consejo_en": "A handful of almonds and pumpkin seeds each day covers much of the magnesium and zinc you need, before you even think about pills.",
+  "modulo": "Suplementación Deportiva - 4. Minerales"
+ },
+ {
+  "id": "hierro",
+  "seccion": "suplementacion",
+  "titulo_es": "Hierro: energía y oxígeno para el músculo",
+  "titulo_en": "Iron: Energy and Oxygen for Your Muscles",
+  "resumen_es": "El hierro transporta el oxígeno en la sangre y es esencial para rendir. Su déficit es frecuente en mujeres y deportistas de resistencia, pero solo se debe suplementar si un análisis confirma que falta.",
+  "resumen_en": "Iron carries oxygen in the blood and is essential for performance. Deficiency is common in women and endurance athletes, but you should only supplement if a blood test confirms it is low.",
+  "bloques": [
+   {
+    "h_es": "Para qué sirve",
+    "h_en": "What it does",
+    "p_es": "El hierro forma parte de la hemoglobina, que lleva el oxígeno de los pulmones a los músculos, y de la mioglobina, que lo almacena dentro del músculo. Cuando falta, aparecen cansancio, falta de aire, palidez, peor recuperación y caída del rendimiento, sobre todo en esfuerzos aeróbicos. Incluso sin llegar a anemia, unas reservas bajas pueden hacerte rendir menos. Por eso es uno de los minerales más importantes para el deportista.",
+    "p_en": "Iron is part of hemoglobin, which carries oxygen from the lungs to the muscles, and of myoglobin, which stores it inside the muscle. When it runs low, fatigue, shortness of breath, pale skin, poorer recovery and a drop in performance appear, especially in aerobic work. Even without full anemia, low stores can hold you back. That is why it is one of the most important minerals for athletes."
+   },
+   {
+    "h_es": "Quién tiene más riesgo",
+    "h_en": "Who is at higher risk",
+    "p_es": "Las mujeres con menstruaciones abundantes, los corredores, por el impacto repetido del pie y el sudor, los deportistas vegetarianos, las personas que donan sangre a menudo y quienes hacen dietas muy restrictivas. Las necesidades diarias son de unos 18 miligramos en mujeres y 8 en hombres, y pueden ser mayores en deportistas de resistencia. Si estás en alguno de estos grupos, revisa tus niveles una o dos veces al año. Detectar a tiempo un déficit evita meses de cansancio.",
+    "p_en": "Women with heavy periods, runners, due to repeated foot impact and sweat, vegetarian athletes, frequent blood donors and people on very restrictive diets. Daily needs are around 18 milligrams for women and 8 for men, and may be higher in endurance athletes. If you belong to one of these groups, check your levels once or twice a year. Catching a deficiency early saves you months of fatigue."
+   },
+   {
+    "h_es": "Cómo mejorar la absorción",
+    "h_en": "How to improve absorption",
+    "p_es": "El hierro de la carne y el pescado, llamado hemo, se absorbe mucho mejor que el de las legumbres y verduras. Para aprovechar el vegetal, acompáñalo de vitamina C, como pimiento, cítricos o kiwi. El café, el té y el calcio tomados a la vez lo bloquean, así que sepáralos al menos una hora. Tras un entrenamiento muy intenso, la absorción baja durante unas horas, por lo que es mejor tomarlo por la mañana o lejos del ejercicio.",
+    "p_en": "Iron from meat and fish, called heme iron, is absorbed far better than iron from legumes and vegetables. To make the most of plant iron, pair it with vitamin C, such as peppers, citrus or kiwi. Coffee, tea and calcium taken at the same time block it, so space them at least an hour apart. After very hard training, absorption drops for a few hours, so it is better taken in the morning or away from exercise."
+   },
+   {
+    "h_es": "Nunca sin análisis",
+    "h_en": "Never without a blood test",
+    "p_es": "El exceso de hierro es tóxico: se acumula en el hígado y otros órganos y puede causar problemas graves. Por eso no se debe tomar un suplemento de hierro sin confirmar un déficit con un análisis que incluya ferritina. Si falta, el médico pautará la dosis y la duración, y repetirá el análisis para controlar la evolución. La prevención empieza en el plato.",
+    "p_en": "Excess iron is toxic: it builds up in the liver and other organs and can cause serious problems. That is why you should never take an iron supplement without confirming a deficiency through a blood test that includes ferritin. If you are low, your doctor will set the dose and duration and repeat the test to track progress. Prevention starts on your plate, with regular servings of iron-rich foods."
+   }
+  ],
+  "claves_es": [
+   "El hierro transporta oxígeno: sin él, cae el rendimiento.",
+   "Más riesgo en mujeres, corredores y vegetarianos.",
+   "Necesidad diaria: 18 mg en mujeres, 8 mg en hombres.",
+   "Combina hierro vegetal con vitamina C.",
+   "Separa café, té y lácteos de las comidas ricas en hierro.",
+   "Nunca suplementes sin análisis de ferritina.",
+   "Consulta a tu médico antes de tomarlo si tienes una condición médica, estás embarazada o tomas medicación."
+  ],
+  "claves_en": [
+   "Iron carries oxygen: without it, performance drops.",
+   "Higher risk in women, runners and vegetarians.",
+   "Daily need: 18 mg for women, 8 mg for men.",
+   "Pair plant iron with vitamin C.",
+   "Keep coffee, tea and dairy away from iron-rich meals.",
+   "Never supplement without a ferritin test.",
+   "Check with your doctor before using it if you have a medical condition, are pregnant or take medication."
+  ],
+  "tabla": {
+   "titulo_es": "Hierro: claves prácticas",
+   "titulo_en": "Iron: practical keys",
+   "cols_es": [
+    "Aspecto",
+    "Recomendación"
+   ],
+   "cols_en": [
+    "Aspect",
+    "Recommendation"
+   ],
+   "filas": [
+    [
+     "Necesidad mujer / Women's need",
+     "18 mg/día / 18 mg/day"
+    ],
+    [
+     "Necesidad hombre / Men's need",
+     "8 mg/día / 8 mg/day"
+    ],
+    [
+     "Mejor fuente / Best source",
+     "Carne roja, mejillones, sardinas / Red meat, mussels, sardines"
+    ],
+    [
+     "Potenciador / Enhancer",
+     "Vitamina C en la misma comida / Vitamin C in the same meal"
+    ],
+    [
+     "Inhibidores / Inhibitors",
+     "Café, té, calcio / Coffee, tea, calcium"
+    ],
+    [
+     "Suplemento / Supplement",
+     "Solo con déficit confirmado y pauta médica (A) / Only with confirmed deficiency and medical guidance (A)"
+    ]
+   ]
+  },
+  "consejo_es": "Si te notas sin fuerzas durante semanas sin razón aparente, pide una analítica con ferritina antes de cambiar tu entrenamiento.",
+  "consejo_en": "If you feel drained for weeks for no clear reason, ask for a blood test with ferritin before changing your training.",
+  "modulo": "Suplementación Deportiva - 4. Minerales"
+ },
+ {
+  "id": "multivitaminicos",
+  "seccion": "suplementacion",
+  "titulo_es": "Multivitamínicos: ¿los necesitas?",
+  "titulo_en": "Multivitamins: Do You Need Them?",
+  "resumen_es": "Un multivitamínico puede servir de seguro en dietas restrictivas o poco variadas, pero no mejora el rendimiento si ya comes bien. Las megadosis de antioxidantes incluso pueden frenar algunas adaptaciones al entrenamiento.",
+  "resumen_en": "A multivitamin can act as insurance on restrictive or unvaried diets, but it will not boost performance if you already eat well. Mega-doses of antioxidants may even blunt some training adaptations.",
+  "bloques": [
+   {
+    "h_es": "Vitaminas hidrosolubles y liposolubles",
+    "h_en": "Water-soluble and fat-soluble vitamins",
+    "p_es": "Las vitaminas del grupo B y la vitamina C son hidrosolubles: el exceso se elimina por la orina y hay que tomarlas a menudo. Las vitaminas A, D, E y K son liposolubles: se guardan en el cuerpo y un exceso mantenido puede acumularse y resultar tóxico. Las del grupo B participan en la obtención de energía, por eso quien entrena necesita algo más, aunque suele cubrirlo con la comida extra que ya ingiere.",
+    "p_en": "B vitamins and vitamin C are water-soluble: excess leaves in urine and they need regular intake. Vitamins A, D, E and K are fat-soluble: they are stored in the body and sustained excess can build up to toxic levels. B vitamins are involved in energy production, so people who train need a bit more, though the extra food they eat usually covers it."
+   },
+   {
+    "h_es": "Cuándo puede tener sentido",
+    "h_en": "When it may make sense",
+    "p_es": "Un multivitamínico de dosis normales, cercanas al cien por cien de las recomendaciones, puede ser útil en dietas muy bajas en calorías, veganos que no cubren la B12, personas mayores con poco apetito, viajes largos o temporadas en las que comes poco variado. No es necesario si tu dieta incluye frutas, verduras, legumbres, cereales integrales y proteína de calidad cada día. Míralo como un apoyo puntual, no como algo para siempre.",
+    "p_en": "A normal-dose multivitamin, close to 100 percent of the recommended values, can be useful on very low-calorie diets, for vegans not covering B12, older adults with poor appetite, long trips or periods when you eat with little variety. It is not needed if your diet includes fruit, vegetables, legumes, whole grains and quality protein every day. See it as short-term support for specific situations, not as something you need to take forever."
+   },
+   {
+    "h_es": "El problema de las megadosis",
+    "h_en": "The trouble with mega-doses",
+    "p_es": "Más no es mejor. Tomar a diario grandes cantidades de vitamina C o E alrededor del entrenamiento puede reducir parte de las señales de estrés que el cuerpo usa para adaptarse y mejorar. Además, algunas vitaminas en exceso, como la A o la B6, pueden dar problemas. Si buscas antioxidantes, las frutas, verduras y alimentos de colores intensos son la mejor fuente. Prioriza siempre la comida variada.",
+    "p_en": "More is not better. Taking large daily amounts of vitamin C or E around training may reduce some of the stress signals the body uses to adapt and improve. Plus, some vitamins in excess, such as A or B6, can cause problems. If you want antioxidants, fruits, vegetables and brightly colored foods are the best source. Always prioritize a varied diet over pills."
+   }
+  ],
+  "claves_es": [
+   "Un multivitamínico es un seguro, no un potenciador.",
+   "Útil en dietas restrictivas, veganas o poco variadas.",
+   "Elige dosis cercanas al 100 % de las recomendaciones.",
+   "Las megadosis de vitamina C y E pueden frenar adaptaciones.",
+   "Las vitaminas A, D, E y K se acumulan: no te pases.",
+   "Los veganos deben suplementar B12 siempre.",
+   "Consulta a tu médico antes de tomarlo si tienes una condición médica, estás embarazada o tomas medicación."
+  ],
+  "claves_en": [
+   "A multivitamin is insurance, not a booster.",
+   "Useful on restrictive, vegan or unvaried diets.",
+   "Pick doses close to 100 % of the recommended values.",
+   "Mega-doses of vitamins C and E may blunt adaptations.",
+   "Vitamins A, D, E and K build up: do not overdo them.",
+   "Vegans should always supplement B12.",
+   "Check with your doctor before using it if you have a medical condition, are pregnant or take medication."
+  ],
+  "tabla": null,
+  "consejo_es": "Antes de comprar un multivitamínico, apunta lo que comes durante tres días: si hay fruta, verdura y proteína en cada comida, probablemente no lo necesitas.",
+  "consejo_en": "Before buying a multivitamin, log what you eat for three days: if every meal has fruit, vegetables and protein, you probably do not need one.",
+  "modulo": "Suplementación Deportiva - 5. Vitaminas"
+ },
+ {
+  "id": "electrolitos-e-hidratacion",
+  "seccion": "suplementacion",
+  "titulo_es": "Electrolitos e hidratación",
+  "titulo_en": "Electrolytes and Hydration",
+  "resumen_es": "Perder solo un 2 por ciento del peso en sudor ya reduce el rendimiento. Beber bien antes, durante y después, y reponer sodio en sesiones largas o calurosas, es una de las mejoras más fáciles que puedes hacer.",
+  "resumen_en": "Losing just 2 percent of your body weight in sweat already reduces performance. Drinking well before, during and after, and replacing sodium in long or hot sessions, is one of the easiest improvements you can make.",
+  "bloques": [
+   {
+    "h_es": "Qué son los electrolitos",
+    "h_en": "What electrolytes are",
+    "p_es": "Son minerales con carga eléctrica, como el sodio, el potasio, el cloro y el magnesio. Regulan el equilibrio de líquidos, la transmisión nerviosa y la contracción muscular. Con el sudor se pierde sobre todo sodio, entre 0,5 y 2 gramos por litro según la persona. Si solo bebes agua en sesiones muy largas, puedes diluir demasiado el sodio en sangre, algo poco frecuente pero peligroso. Por eso las bebidas deportivas llevan sal.",
+    "p_en": "They are electrically charged minerals such as sodium, potassium, chloride and magnesium. They regulate fluid balance, nerve signaling and muscle contraction. Sweat mostly costs you sodium, between 0.5 and 2 grams per liter depending on the person. If you drink only water during very long sessions, you can dilute blood sodium too much, which is rare but dangerous. That is why sports drinks contain salt."
+   },
+   {
+    "h_es": "Antes y durante",
+    "h_en": "Before and during",
+    "p_es": "Llega hidratado: toma unos 5 a 7 mililitros por kilo de peso dos a cuatro horas antes de entrenar. Durante el ejercicio, la idea es beber según la sed y el calor, normalmente entre 400 y 800 mililitros por hora, o unos 200 a 300 mililitros cada 15 minutos cuando hace calor. Si la sesión pasa de una hora o sudas mucho, añade sodio a la bebida.",
+    "p_en": "Show up hydrated: drink about 5 to 7 milliliters per kilo of body weight two to four hours before training. During exercise, drink according to thirst and heat, usually 400 to 800 milliliters per hour, or about 200 to 300 milliliters every 15 minutes in hot weather. If the session lasts over an hour or you sweat heavily, add sodium to your drink."
+   },
+   {
+    "h_es": "Después del ejercicio",
+    "h_en": "After exercise",
+    "p_es": "Para saber cuánto has perdido, pésate antes y después de entrenar. Cada kilo perdido equivale a un litro de sudor, y conviene reponer entre un 125 y un 150 por ciento de lo perdido en las horas siguientes, porque parte se elimina por la orina. Una comida salada o una bebida con electrolitos ayuda a retener ese líquido mejor que el agua sola.",
+    "p_en": "To know how much you lost, weigh yourself before and after training. Each kilo lost equals about a liter of sweat, and you should replace 125 to 150 percent of it over the following hours, because part of it leaves as urine. A salty meal or an electrolyte drink helps you hold on to that fluid better than plain water."
+   },
+   {
+    "h_es": "Señales prácticas",
+    "h_en": "Practical signs",
+    "p_es": "Una orina de color amarillo claro suele indicar buena hidratación; muy oscura indica que te falta líquido. Los calambres, el dolor de cabeza, el mareo o una frecuencia cardíaca más alta de lo normal para el mismo esfuerzo pueden ser señales de deshidratación. Si sudas mucho y ves marcas blancas de sal en la ropa, probablemente necesites más sodio que la media. Aprende a leer estas señales y ajusta lo que bebes según el día y la temperatura.",
+    "p_en": "Pale yellow urine usually signals good hydration; very dark urine means you need fluids. Cramps, headaches, dizziness or a higher-than-usual heart rate for the same effort can be signs of dehydration. If you sweat heavily and see white salt marks on your clothes, you probably need more sodium than average. Learn to read these signals and adjust what you drink according to the day and the temperature."
+   }
+  ],
+  "claves_es": [
+   "Perder un 2 % del peso en sudor ya reduce el rendimiento.",
+   "Antes: 5 a 7 ml por kilo, 2 a 4 horas antes.",
+   "Durante: 400 a 800 ml por hora según calor y sudor.",
+   "Añade sodio si entrenas más de 1 hora o con calor.",
+   "Después: repón 1,25 a 1,5 litros por cada kilo perdido.",
+   "Orina amarillo claro = buena hidratación.",
+   "Consulta a tu médico antes de tomarlo si tienes una condición médica, estás embarazada o tomas medicación."
+  ],
+  "claves_en": [
+   "Losing 2 % of body weight in sweat already hurts performance.",
+   "Before: 5 to 7 ml per kilo, 2 to 4 hours ahead.",
+   "During: 400 to 800 ml per hour depending on heat and sweat.",
+   "Add sodium if you train over 1 hour or in the heat.",
+   "After: replace 1.25 to 1.5 liters per kilo lost.",
+   "Pale yellow urine = good hydration.",
+   "Check with your doctor before using it if you have a medical condition, are pregnant or take medication."
+  ],
+  "tabla": {
+   "titulo_es": "Plan de hidratación",
+   "titulo_en": "Hydration plan",
+   "cols_es": [
+    "Momento",
+    "Cantidad",
+    "Electrolitos",
+    "Evidencia"
+   ],
+   "cols_en": [
+    "Timing",
+    "Amount",
+    "Electrolytes",
+    "Evidence"
+   ],
+   "filas": [
+    [
+     "2-4 h antes / 2-4 h before",
+     "5-7 ml/kg",
+     "Comida normal / Normal meal",
+     "A"
+    ],
+    [
+     "Durante / During",
+     "400-800 ml/h",
+     "Sodio 0,5-1,2 g/L si más de 1 h / Sodium 0.5-1.2 g/L if over 1 h",
+     "A"
+    ],
+    [
+     "Después / After",
+     "125-150 % del peso perdido / 125-150 % of weight lost",
+     "Comida salada o bebida isotónica / Salty meal or sports drink",
+     "A"
+    ]
+   ]
+  },
+  "consejo_es": "Pésate antes y después de tu próximo entrenamiento largo: en una sola sesión sabrás cuánto sudas y cuánto debes beber.",
+  "consejo_en": "Weigh yourself before and after your next long workout: in a single session you will know how much you sweat and how much you should drink.",
+  "modulo": "Suplementación Deportiva - 2. Los Hidratos de Carbono"
+ },
+ {
+  "id": "melatonina-y-ayudas-para-dormir",
+  "seccion": "suplementacion",
+  "titulo_es": "Melatonina y ayudas para dormir mejor",
+  "titulo_en": "Melatonin and Sleep Aids",
+  "resumen_es": "Dormir bien es el mejor suplemento de recuperación que existe. La melatonina puede ayudar con el desfase horario o los horarios irregulares, pero los hábitos de sueño son lo primero.",
+  "resumen_en": "Good sleep is the best recovery supplement there is. Melatonin can help with jet lag or irregular schedules, but sleep habits come first.",
+  "bloques": [
+   {
+    "h_es": "Por qué el sueño es clave",
+    "h_en": "Why sleep is key",
+    "p_es": "Mientras duermes se libera hormona del crecimiento, se repara el músculo, se repone el glucógeno y el cerebro consolida lo aprendido. Dormir menos de siete horas de forma habitual se asocia con menos fuerza, más riesgo de lesión, más hambre y peor control del peso. Ningún suplemento compensa noches cortas de manera repetida. Por eso el sueño debe formar parte de tu plan igual que el entrenamiento y la dieta.",
+    "p_en": "While you sleep, growth hormone is released, muscle is repaired, glycogen is restored and the brain consolidates what you learned. Regularly sleeping less than seven hours is linked to less strength, higher injury risk, more hunger and poorer weight control. No supplement makes up for repeated short nights. That is why sleep should be part of your plan just like training and diet, with its own fixed schedule and priority."
+   },
+   {
+    "h_es": "Melatonina",
+    "h_en": "Melatonin",
+    "p_es": "La melatonina es una hormona que fabrica el cerebro cuando oscurece y que indica al cuerpo que es hora de dormir. La luz, sobre todo la de las pantallas, frena su producción. Como suplemento es útil en viajes con cambio de zona horaria, trabajos por turnos o competiciones nocturnas. Las dosis bajas, de 0,5 a 3 miligramos unos 30 a 60 minutos antes de acostarse, suelen bastar. En algunos países requiere receta.",
+    "p_en": "Melatonin is a hormone the brain makes when it gets dark, telling the body it is time to sleep. Light, especially from screens, curbs its production. As a supplement it is useful when traveling across time zones, for shift work or after night competitions. Low doses of 0.5 to 3 milligrams, 30 to 60 minutes before bed, are usually enough. In some countries it requires a prescription."
+   },
+   {
+    "h_es": "Otras ayudas",
+    "h_en": "Other aids",
+    "p_es": "El magnesio por la noche puede favorecer la relajación. Algunas infusiones, como la valeriana o la tila, ayudan a ciertas personas, aunque la evidencia es limitada. La glicina, unos 3 gramos antes de dormir, ha mostrado mejorar la sensación de descanso en algunos estudios. Todos estos son complementos: si el problema de sueño es persistente, consulta con un profesional sanitario. Prueba cada una por separado para saber cuál te funciona.",
+    "p_en": "Magnesium at night may help you relax. Some herbal teas, such as valerian or linden, help certain people, although the evidence is limited. Glycine, about 3 grams before bed, has improved feelings of restfulness in some studies. All of these are add-ons: if your sleep problem persists, see a healthcare professional. Test each one separately so you know which one actually works for you."
+   },
+   {
+    "h_es": "Hábitos que funcionan",
+    "h_en": "Habits that work",
+    "p_es": "Acuéstate y levántate a horas parecidas, también el fin de semana. Mantén la habitación oscura, fresca y silenciosa. Evita pantallas y luz intensa la última hora del día. No tomes cafeína en las seis a ocho horas previas a dormir. Cena algo ligero con hidratos y proteína, y evita el alcohol, que acorta el sueño profundo. Si entrenas tarde, deja al menos una hora para relajarte.",
+    "p_en": "Go to bed and get up at similar times, weekends included. Keep your bedroom dark, cool and quiet. Avoid screens and bright light in the last hour of the day. Skip caffeine in the six to eight hours before sleep. Have a light dinner with carbs and protein, and avoid alcohol, which cuts deep sleep. If you train late, leave at least an hour to wind down."
+   }
+  ],
+  "claves_es": [
+   "Dormir 7 a 9 horas es la mejor ayuda para recuperarte.",
+   "Melatonina: 0,5 a 3 mg, 30 a 60 minutos antes de dormir.",
+   "Muy útil en viajes con cambio de hora y turnos.",
+   "Nada de cafeína 6 a 8 horas antes de acostarte.",
+   "Habitación oscura, fresca y sin pantallas.",
+   "Si el insomnio persiste, consulta a un profesional.",
+   "Consulta a tu médico antes de tomarlo si tienes una condición médica, estás embarazada o tomas medicación."
+  ],
+  "claves_en": [
+   "Sleeping 7 to 9 hours is the best recovery aid.",
+   "Melatonin: 0.5 to 3 mg, 30 to 60 minutes before bed.",
+   "Very helpful for jet lag and shift work.",
+   "No caffeine 6 to 8 hours before bed.",
+   "Dark, cool bedroom with no screens.",
+   "If insomnia persists, see a professional.",
+   "Check with your doctor before using it if you have a medical condition, are pregnant or take medication."
+  ],
+  "tabla": {
+   "titulo_es": "Ayudas para el sueño",
+   "titulo_en": "Sleep aids",
+   "cols_es": [
+    "Ayuda",
+    "Dosis",
+    "Momento",
+    "Evidencia"
+   ],
+   "cols_en": [
+    "Aid",
+    "Dose",
+    "Timing",
+    "Evidence"
+   ],
+   "filas": [
+    [
+     "Hábitos de sueño / Sleep habits",
+     "7-9 h cada noche / 7-9 h every night",
+     "Horario fijo / Fixed schedule",
+     "A"
+    ],
+    [
+     "Melatonina / Melatonin",
+     "0,5-3 mg / 0.5-3 mg",
+     "30-60 min antes / 30-60 min before",
+     "B"
+    ],
+    [
+     "Magnesio / Magnesium",
+     "200-400 mg",
+     "Por la noche / Evening",
+     "C"
+    ],
+    [
+     "Glicina / Glycine",
+     "3 g",
+     "Antes de dormir / Before bed",
+     "C"
+    ]
+   ]
+  },
+  "consejo_es": "Pon una alarma una hora antes de dormir que te recuerde apagar pantallas: es gratis y funciona mejor que muchas pastillas.",
+  "consejo_en": "Set an alarm one hour before bed to remind you to switch off screens: it is free and works better than many pills.",
+  "modulo": "Suplementación Deportiva - 8. Otros Suplementos"
+ },
+ {
+  "id": "quemagrasas-evidencia-real",
+  "seccion": "suplementacion",
+  "titulo_es": "Quemagrasas: lo que dice realmente la evidencia",
+  "titulo_en": "Fat Burners: What the Evidence Really Says",
+  "resumen_es": "Ningún quemagrasas sustituye al déficit calórico. Algunos ingredientes, como la cafeína o el té verde, tienen un efecto pequeño, y muchos productos contienen estimulantes en exceso o incluso sustancias prohibidas.",
+  "resumen_en": "No fat burner replaces a calorie deficit. Some ingredients, such as caffeine or green tea, have a small effect, and many products contain too many stimulants or even banned substances.",
+  "bloques": [
+   {
+    "h_es": "La verdad del déficit",
+    "h_en": "The truth about the deficit",
+    "p_es": "Para perder grasa necesitas gastar más energía de la que comes de forma sostenida. Ese es el noventa y tantos por ciento del resultado. Un quemagrasas, en el mejor de los casos, puede aumentar el gasto en unas pocas decenas de calorías al día o ayudarte a controlar el apetito. Si la dieta, el entrenamiento y el descanso no están en orden, el efecto no se notará. El orden importa.",
+    "p_en": "To lose fat you need to burn more energy than you eat, consistently. That is the overwhelming majority of the result. A fat burner, at best, might increase expenditure by a few dozen calories a day or help control appetite. If diet, training and sleep are not in order, you will not notice the effect. Order matters: get the basics right first."
+   },
+   {
+    "h_es": "Ingredientes con algo de evidencia",
+    "h_en": "Ingredients with some evidence",
+    "p_es": "La cafeína aumenta ligeramente el gasto energético y la movilización de grasa y mejora el rendimiento en el entrenamiento. El extracto de té verde, por sus catequinas, puede tener un efecto pequeño, aunque en dosis altas se han descrito problemas de hígado. La L-carnitina, de 750 a 2.000 miligramos al día, solo muestra algo de beneficio en personas con más grasa corporal y su evidencia es de nivel B a C. Son ayudas pequeñas, nunca la base.",
+    "p_en": "Caffeine slightly increases energy expenditure and fat mobilization and improves training performance. Green tea extract, thanks to its catechins, may have a small effect, though liver problems have been reported at high doses. L-carnitine, 750 to 2,000 milligrams a day, only shows some benefit in people with higher body fat and its evidence is level B to C. These are small helpers, never the foundation of a fat-loss plan."
+   },
+   {
+    "h_es": "Lo que no funciona o es peligroso",
+    "h_en": "What does not work or is dangerous",
+    "p_es": "La garcinia, la frambuesa cetona, el CLA o el cromo tienen evidencia muy débil. Productos con sinefrina en dosis altas, yohimbina o combinaciones de muchos estimulantes pueden elevar la tensión y el pulso. Además, algunos quemagrasas vendidos por internet han aparecido contaminados con sustancias prohibidas o fármacos retirados, como la sibutramina o la DMAA. Evítalos siempre. Si dudas de un producto, no lo tomes.",
+    "p_en": "Garcinia, raspberry ketones, CLA and chromium have very weak evidence. Products with high-dose synephrine, yohimbine or many stacked stimulants can raise blood pressure and heart rate. In addition, some fat burners sold online have turned out to be contaminated with banned substances or withdrawn drugs, such as sibutramine or DMAA. Always avoid them. If you have doubts about a product, simply do not take it and stick with proven basics."
+   },
+   {
+    "h_es": "Qué hacer en su lugar",
+    "h_en": "What to do instead",
+    "p_es": "Calcula un déficit moderado del 15 al 25 por ciento, sube la proteína para proteger el músculo y mantén el entrenamiento de fuerza. Aumenta los pasos diarios, que queman más que cualquier pastilla. Duerme bien para controlar el hambre. Si quieres un apoyo, un café antes de entrenar te da casi todo lo que un quemagrasas legal puede ofrecer, a un precio mucho menor. Es más barato y más seguro.",
+    "p_en": "Set a moderate deficit of 15 to 25 percent, raise protein to protect muscle and keep lifting. Increase your daily steps, which burn more than any pill. Sleep well to control hunger. If you want some help, a coffee before training gives you almost everything a legal fat burner can offer, at a fraction of the cost. It is cheaper and much safer."
+   }
+  ],
+  "claves_es": [
+   "El déficit calórico es lo que de verdad hace perder grasa.",
+   "Un quemagrasas aporta, como mucho, un efecto pequeño.",
+   "La cafeína es el ingrediente con más evidencia.",
+   "Garcinia, frambuesa cetona y CLA apenas funcionan.",
+   "Evita productos con muchos estimulantes o de origen dudoso.",
+   "Caminar más quema más que cualquier pastilla.",
+   "Consulta a tu médico antes de tomarlo si tienes una condición médica, estás embarazada o tomas medicación."
+  ],
+  "claves_en": [
+   "A calorie deficit is what truly burns fat.",
+   "A fat burner adds, at most, a small effect.",
+   "Caffeine is the ingredient with the most evidence.",
+   "Garcinia, raspberry ketones and CLA barely work.",
+   "Avoid stimulant-heavy or shady products.",
+   "Walking more burns more than any pill.",
+   "Check with your doctor before using it if you have a medical condition, are pregnant or take medication."
+  ],
+  "tabla": {
+   "titulo_es": "Ingredientes de quemagrasas",
+   "titulo_en": "Fat burner ingredients",
+   "cols_es": [
+    "Ingrediente",
+    "Efecto real",
+    "Riesgo",
+    "Evidencia"
+   ],
+   "cols_en": [
+    "Ingredient",
+    "Real effect",
+    "Risk",
+    "Evidence"
+   ],
+   "filas": [
+    [
+     "Cafeína / Caffeine",
+     "Pequeño / Small",
+     "Insomnio, nervios / Insomnia, jitters",
+     "A"
+    ],
+    [
+     "Té verde (EGCG) / Green tea (EGCG)",
+     "Muy pequeño / Very small",
+     "Hígado en dosis altas / Liver at high doses",
+     "B"
+    ],
+    [
+     "L-carnitina / L-carnitine",
+     "Pequeño en sobrepeso / Small if overweight",
+     "Bajo / Low",
+     "B-C"
+    ],
+    [
+     "Garcinia, CLA, frambuesa cetona / Garcinia, CLA, raspberry ketones",
+     "Nulo o mínimo / None or minimal",
+     "Bajo / Low",
+     "C"
+    ],
+    [
+     "Yohimbina, sinefrina alta / Yohimbine, high synephrine",
+     "Dudoso / Doubtful",
+     "Tensión y pulso / Blood pressure and heart rate",
+     "C"
+    ]
+   ]
+  },
+  "consejo_es": "Cuando un producto promete perder grasa sin dieta, desconfía: la única fórmula que funciona es déficit, proteína, fuerza, pasos y sueño.",
+  "consejo_en": "When a product promises fat loss without dieting, be wary: the only formula that works is deficit, protein, lifting, steps and sleep.",
+  "modulo": "Suplementación Deportiva - 8. Otros Suplementos"
+ },
+ {
+  "id": "leer-etiqueta-y-riesgo-de-dopaje",
+  "seccion": "suplementacion",
+  "titulo_es": "Cómo leer la etiqueta de un suplemento y evitar el dopaje",
+  "titulo_en": "How to Read a Supplement Label and Avoid Doping Risks",
+  "resumen_es": "Saber leer una etiqueta te ayuda a comprar mejor y a evitar sustancias prohibidas. Busca dosis claras, ingredientes concretos y sellos de control de calidad independientes.",
+  "resumen_en": "Knowing how to read a label helps you shop smarter and avoid banned substances. Look for clear doses, specific ingredients and independent quality-control seals.",
+  "bloques": [
+   {
+    "h_es": "Qué mirar en la etiqueta",
+    "h_en": "What to check on the label",
+    "p_es": "Revisa la cantidad real de cada ingrediente por dosis, no solo por bote. Desconfía de las mezclas patentadas que dan un total en gramos sin desglosar cada componente: puede que lo importante venga en cantidades mínimas. Comprueba que la dosis coincide con la que tiene evidencia, por ejemplo 3 a 5 gramos de creatina o 20 a 40 gramos de proteína. Mira también los aditivos, los alérgenos y el número de raciones.",
+    "p_en": "Check the actual amount of each ingredient per serving, not just per tub. Be wary of proprietary blends that list a total in grams without breaking down each component: the important parts may be present in tiny amounts. Make sure the dose matches the evidence-based one, such as 3 to 5 grams of creatine or 20 to 40 grams of protein. Also check additives, allergens and the number of servings."
+   },
+   {
+    "h_es": "Información legal y fabricante",
+    "h_en": "Legal information and manufacturer",
+    "p_es": "En Europa, los complementos alimenticios deben indicar la denominación, la dosis diaria recomendada, la advertencia de no superarla, que no sustituyen a una dieta variada y que deben mantenerse fuera del alcance de los niños. Compra en sitios fiables y elige marcas con domicilio y datos de contacto claros. Si el producto promete curar enfermedades o resultados milagrosos, es una señal de alarma.",
+    "p_en": "In Europe, food supplements must state the product name, the recommended daily dose, a warning not to exceed it, that they do not replace a varied diet and that they must be kept out of reach of children. Buy from reliable sellers and choose brands with a clear address and contact details. If a product promises to cure diseases or deliver miracle results, that is a red flag."
+   },
+   {
+    "h_es": "Riesgo de contaminación",
+    "h_en": "Contamination risk",
+    "p_es": "Varios estudios han encontrado que una parte de los suplementos analizados contenía sustancias prohibidas no declaradas, como estimulantes o prohormonas. Suele ocurrir por contaminación en fábricas que también producen otros productos, o por adulteración intencionada. Los productos con más riesgo son los quemagrasas, los precompuestos con muchos estimulantes y los que prometen subir la testosterona. Por eso conviene elegir marcas que analizan cada lote y publican los resultados.",
+    "p_en": "Several studies have found that a share of tested supplements contained undeclared banned substances, such as stimulants or prohormones. This usually happens through cross-contamination in factories that make other products, or through deliberate adulteration. The riskiest products are fat burners, stimulant-heavy pre-workouts and testosterone boosters. That is why it pays to choose brands that test every batch and publish the results openly for anyone to check."
+   },
+   {
+    "h_es": "Sellos de calidad y antidopaje",
+    "h_en": "Quality and anti-doping seals",
+    "p_es": "Si compites o pasas controles, elige productos con certificaciones independientes como Informed Sport, Informed Choice, NSF Certified for Sport o el sello del Grupo de Control de Calidad. Estos programas analizan los lotes en busca de sustancias prohibidas. En el deporte federado, el deportista es responsable de lo que aparece en su análisis, aunque venga de un suplemento contaminado. Nunca uses sustancias de la lista de la Agencia Mundial Antidopaje.",
+    "p_en": "If you compete or are drug-tested, choose products with independent certifications such as Informed Sport, Informed Choice, NSF Certified for Sport or similar national seals. These programs test batches for banned substances. In organized sport, the athlete is responsible for whatever shows up in their test, even if it came from a contaminated supplement. Never use substances on the World Anti-Doping Agency list."
+   }
+  ],
+  "claves_es": [
+   "Mira la dosis por ración de cada ingrediente.",
+   "Desconfía de las mezclas patentadas sin desglose.",
+   "Compra en tiendas fiables y marcas con datos claros.",
+   "Las promesas milagrosas son una señal de alarma.",
+   "Si compites, usa productos con sello Informed Sport o NSF.",
+   "Quemagrasas y potenciadores hormonales son los de más riesgo.",
+   "Consulta a tu médico antes de tomarlo si tienes una condición médica, estás embarazada o tomas medicación."
+  ],
+  "claves_en": [
+   "Check the per-serving dose of each ingredient.",
+   "Be wary of proprietary blends with no breakdown.",
+   "Buy from reliable stores and brands with clear details.",
+   "Miracle claims are a red flag.",
+   "If you compete, use Informed Sport or NSF certified products.",
+   "Fat burners and hormone boosters carry the most risk.",
+   "Check with your doctor before using it if you have a medical condition, are pregnant or take medication."
+  ],
+  "tabla": {
+   "titulo_es": "Lista de control de un suplemento",
+   "titulo_en": "Supplement checklist",
+   "cols_es": [
+    "Pregunta",
+    "Respuesta correcta"
+   ],
+   "cols_en": [
+    "Question",
+    "Right answer"
+   ],
+   "filas": [
+    [
+     "¿Cada ingrediente tiene su dosis? / Does every ingredient show its dose?",
+     "Sí / Yes"
+    ],
+    [
+     "¿La dosis coincide con la evidencia? / Does the dose match the evidence?",
+     "Sí / Yes"
+    ],
+    [
+     "¿Tiene sello de control independiente? / Does it have an independent testing seal?",
+     "Ideal / Ideally"
+    ],
+    [
+     "¿Promete resultados milagrosos? / Does it promise miracle results?",
+     "No"
+    ],
+    [
+     "¿El fabricante tiene datos claros? / Does the maker list clear contact details?",
+     "Sí / Yes"
+    ]
+   ]
+  },
+  "consejo_es": "Antes de comprar, haz cuatro preguntas: ¿lo necesito?, ¿funciona?, ¿es seguro?, ¿es legal? Si alguna respuesta es no, déjalo en la estantería.",
+  "consejo_en": "Before buying, ask four questions: do I need it, does it work, is it safe, is it legal? If any answer is no, leave it on the shelf.",
+  "modulo": "Suplementación Deportiva - 1. Introducción"
+ },
+ {
+  "id": "stack-de-suplementos-por-objetivo",
+  "seccion": "suplementacion",
+  "titulo_es": "Stack de suplementos según tu objetivo",
+  "titulo_en": "Supplement Stack by Goal",
+  "resumen_es": "No necesitas diez botes. Con pocos suplementos bien elegidos según tu objetivo, sobre una base de dieta, entrenamiento y descanso, tendrás casi todo el beneficio posible.",
+  "resumen_en": "You do not need ten tubs. A few well-chosen supplements for your goal, built on solid diet, training and rest, give you nearly all the possible benefit.",
+  "bloques": [
+   {
+    "h_es": "La pirámide de prioridades",
+    "h_en": "The priority pyramid",
+    "p_es": "En la base están las calorías y la proteína adecuadas, el entrenamiento bien planificado y el sueño. Encima, la distribución de las comidas y la hidratación. Solo en la punta aparecen los suplementos, que aportan quizá un pequeño porcentaje extra. Antes de usar cualquier producto, conviene seguir una secuencia lógica: comprobar si es necesario, si tiene evidencia, si es seguro y si está permitido. Si la respuesta a alguna es no, no lo uses.",
+    "p_en": "At the base sit adequate calories and protein, well-planned training and sleep. Above that come meal distribution and hydration. Only at the tip do supplements appear, adding maybe a small extra percentage. Before using any product, follow a logical sequence: check whether you need it, whether there is evidence, whether it is safe and whether it is allowed. If the answer to any of them is no, skip it."
+   },
+   {
+    "h_es": "Ganar músculo",
+    "h_en": "Building muscle",
+    "p_es": "El stack básico es proteína en polvo si no llegas a tu cifra diaria con comida y creatina monohidrato de 3 a 5 gramos al día. Puedes añadir cafeína antes de entrenar si te ayuda a rendir. La vitamina D solo si tus niveles son bajos. Todo lo demás aporta poco cuando la dieta y el entrenamiento están bien hechos. Con eso cubres lo esencial.",
+    "p_en": "The basic stack is protein powder if food does not get you to your daily target, plus creatine monohydrate at 3 to 5 grams a day. You can add pre-workout caffeine if it helps you perform. Vitamin D only if your levels are low. Everything else adds little when diet and training are done right. With that, you cover the essentials."
+   },
+   {
+    "h_es": "Perder grasa",
+    "h_en": "Losing fat",
+    "p_es": "En definición, la proteína ayuda a mantener el músculo y a controlar el hambre, la creatina protege la fuerza y la cafeína te ayuda a entrenar con energía pese al déficit. Un multivitamínico de dosis normales puede servir de seguro si comes poco. Olvida los quemagrasas milagrosos: el déficit, la fuerza y los pasos diarios son los que hacen el trabajo. La paciencia es el mejor aliado en esta fase.",
+    "p_en": "When cutting, protein helps preserve muscle and control hunger, creatine protects strength and caffeine helps you train with energy despite the deficit. A normal-dose multivitamin can act as insurance if you eat little. Forget miracle fat burners: the deficit, lifting and daily steps do the work. Patience is your best ally during this phase, because steady fat loss protects muscle and is easier to maintain over time."
+   },
+   {
+    "h_es": "Resistencia y deportes de equipo",
+    "h_en": "Endurance and team sports",
+    "p_es": "Aquí brillan los hidratos durante el ejercicio, las bebidas con electrolitos, la cafeína y los nitratos de remolacha. La beta-alanina y el bicarbonato son útiles en esfuerzos intensos de uno a siete minutos. Para la salud general y la recuperación, el omega-3 y la vitamina D pueden completar el cuadro. Vigila el hierro si eres mujer o corredor. Ajusta el stack a la duración e intensidad de tu deporte.",
+    "p_en": "This is where carbs during exercise, electrolyte drinks, caffeine and beetroot nitrates shine. Beta-alanine and bicarbonate are useful in intense efforts of one to seven minutes. For overall health and recovery, omega-3 and vitamin D can round things out. Keep an eye on iron if you are a woman or a runner. Adjust the stack to the length and intensity of your sport and test everything during training first."
+   }
+  ],
+  "claves_es": [
+   "Primero dieta, entrenamiento y sueño; después suplementos.",
+   "Músculo: proteína más creatina, y cafeína si te ayuda.",
+   "Definición: proteína, creatina y cafeína; nada de milagros.",
+   "Resistencia: hidratos, electrolitos, cafeína y nitratos.",
+   "Vitamina D e hierro, solo si un análisis lo indica.",
+   "Menos botes, mejor elegidos y tomados con constancia.",
+   "Consulta a tu médico antes de tomarlo si tienes una condición médica, estás embarazada o tomas medicación."
+  ],
+  "claves_en": [
+   "Diet, training and sleep first; supplements second.",
+   "Muscle: protein plus creatine, and caffeine if it helps.",
+   "Cutting: protein, creatine and caffeine; no miracles.",
+   "Endurance: carbs, electrolytes, caffeine and nitrates.",
+   "Vitamin D and iron only if a blood test says so.",
+   "Fewer tubs, better chosen and taken consistently.",
+   "Check with your doctor before using it if you have a medical condition, are pregnant or take medication."
+  ],
+  "tabla": {
+   "titulo_es": "Stack por objetivo",
+   "titulo_en": "Stack by goal",
+   "cols_es": [
+    "Objetivo",
+    "Básico (evidencia A)",
+    "Opcional (B)",
+    "Evitar"
+   ],
+   "cols_en": [
+    "Goal",
+    "Core (evidence A)",
+    "Optional (B)",
+    "Avoid"
+   ],
+   "filas": [
+    [
+     "Ganar músculo / Build muscle",
+     "Proteína 1,6-2,2 g/kg, creatina 3-5 g / Protein 1.6-2.2 g/kg, creatine 3-5 g",
+     "Cafeína 3-6 mg/kg, vitamina D si déficit / Caffeine 3-6 mg/kg, vitamin D if low",
+     "Prohormonas, potenciadores de testosterona / Prohormones, testosterone boosters"
+    ],
+    [
+     "Perder grasa / Lose fat",
+     "Proteína 2-2,4 g/kg, creatina 3-5 g / Protein 2-2.4 g/kg, creatine 3-5 g",
+     "Cafeína, multivitamínico / Caffeine, multivitamin",
+     "Quemagrasas con estimulantes / Stimulant fat burners"
+    ],
+    [
+     "Resistencia / Endurance",
+     "Hidratos 30-90 g/h, electrolitos, cafeína / Carbs 30-90 g/h, electrolytes, caffeine",
+     "Nitratos, beta-alanina, omega-3 / Nitrates, beta-alanine, omega-3",
+     "Megadosis de antioxidantes / Antioxidant mega-doses"
+    ],
+    [
+     "Salud general / General health",
+     "Dieta variada, sol, sueño / Varied diet, sunlight, sleep",
+     "Omega-3, vitamina D, magnesio / Omega-3, vitamin D, magnesium",
+     "Productos sin sello ni dosis clara / Products with no seal or clear dose"
+    ]
+   ]
+  },
+  "consejo_es": "Introduce los suplementos de uno en uno y durante al menos cuatro semanas: así sabrás qué te funciona de verdad y qué no.",
+  "consejo_en": "Add supplements one at a time and for at least four weeks each: that way you will know what really works for you and what does not.",
+  "modulo": "Máster en Nutrición Deportiva - 6. Ayudas Ergogénicas"
+ }
+]

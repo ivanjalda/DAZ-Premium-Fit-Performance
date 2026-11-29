@@ -1,0 +1,2202 @@
+[
+ {
+  "id": "estructura-y-contraccion-muscular",
+  "seccion": "anatomia",
+  "titulo_es": "Cómo está hecho un músculo y cómo se contrae",
+  "titulo_en": "How a Muscle Is Built and How It Contracts",
+  "resumen_es": "El músculo esquelético supone cerca del 40% del peso corporal y está organizado como un cable formado por cables cada vez más finos. Entender esa estructura y el mecanismo de contracción te ayuda a comprender por qué la tensión es la clave de tu progreso.",
+  "resumen_en": "Skeletal muscle makes up roughly 40% of your body weight and is organized like a rope made of ever thinner strands. Understanding that structure and how contraction works helps you see why tension is the key to your progress.",
+  "bloques": [
+   {
+    "h_es": "De músculo a sarcómero",
+    "h_en": "From muscle to sarcomere",
+    "p_es": "Cada músculo está envuelto por una capa de tejido conectivo llamada epimisio. Dentro hay haces o fascículos rodeados por el perimisio, y cada haz agrupa muchas fibras musculares envueltas por el endomisio. Cada fibra es una célula larga con varios núcleos que contiene miles de miofibrillas, y estas se dividen en pequeñas unidades repetidas llamadas sarcómeros, delimitados por los discos Z. El sarcómero es la verdadera unidad que se acorta. Todas estas capas de tejido conectivo se continúan con el tendón, que es el que transmite la fuerza al hueso.",
+    "p_en": "Every muscle is wrapped in a connective tissue layer called the epimysium. Inside are bundles, or fascicles, surrounded by the perimysium, and each bundle holds many muscle fibers wrapped in the endomysium. Each fiber is a long cell with several nuclei that contains thousands of myofibrils, and these are divided into small repeating units called sarcomeres, bordered by Z discs. The sarcomere is the actual unit that shortens. All of these connective layers blend into the tendon, which is what transmits force to the bone."
+   },
+   {
+    "h_es": "Actina, miosina y titina",
+    "h_en": "Actin, myosin and titin",
+    "p_es": "Dentro del sarcómero hay filamentos gruesos de miosina y filamentos finos de actina. La miosina representa alrededor de dos tercios de las proteínas del músculo y tiene cabezas que actúan como pequeños motores capaces de usar energía. En reposo, una proteína llamada tropomiosina tapa los puntos de unión de la actina. La titina, una proteína gigante que va del disco Z a la línea M, funciona como un muelle que mantiene todo en su sitio y además actúa como sensor de estiramiento, algo relevante para el crecimiento muscular.",
+    "p_en": "Inside the sarcomere there are thick myosin filaments and thin actin filaments. Myosin accounts for about two thirds of muscle protein and has heads that act like tiny motors able to use energy. At rest, a protein called tropomyosin covers the binding sites on actin. Titin, a giant protein running from the Z disc to the M line, works like a spring that keeps everything aligned and also acts as a stretch sensor, which matters for muscle growth."
+   },
+   {
+    "h_es": "La contracción paso a paso",
+    "h_en": "Contraction step by step",
+    "p_es": "La orden nace en una motoneurona de la médula espinal, que libera acetilcolina en la unión con la fibra. La señal eléctrica recorre la membrana y entra por los túbulos T hasta el retículo sarcoplásmico, que libera calcio. El calcio se une a la troponina, la tropomiosina se desplaza y deja libres los puntos de la actina. Las cabezas de miosina se enganchan, tiran de la actina (golpe de fuerza) y se sueltan gracias a una nueva molécula de ATP. Cuando cesa la señal, el calcio se bombea de vuelta y el músculo se relaja.",
+    "p_en": "The command starts in a motor neuron in the spinal cord, which releases acetylcholine where it meets the fiber. The electrical signal travels along the membrane and through the T tubules to the sarcoplasmic reticulum, which releases calcium. Calcium binds to troponin, tropomyosin shifts, and the binding sites on actin are exposed. Myosin heads latch on, pull the actin (the power stroke) and let go thanks to a new ATP molecule. When the signal stops, calcium is pumped back and the muscle relaxes."
+   },
+   {
+    "h_es": "Por qué te importa en el gimnasio",
+    "h_en": "Why it matters in the gym",
+    "p_es": "Cada repetición es literalmente millones de puentes entre actina y miosina formándose y soltándose. Cuantos más puentes activos, más tensión genera el músculo. Por eso las series cercanas al fallo con buena técnica son tan eficaces: obligan al sistema nervioso a activar más fibras. También explica la importancia del ATP y del calcio en la fatiga: cuando el músculo no recupera bien el calcio o la energía, la fuerza cae. Y recuerda que el músculo no trabaja solo: el tejido conectivo y los tendones también se adaptan, aunque más despacio.",
+    "p_en": "Every rep is literally millions of bridges between actin and myosin forming and releasing. The more active bridges, the more tension the muscle produces. That is why sets taken close to failure with good form work so well: they force your nervous system to recruit more fibers. It also explains why ATP and calcium matter for fatigue: when the muscle cannot handle calcium or energy well, force drops. And remember the muscle never works alone: connective tissue and tendons adapt too, just more slowly."
+   }
+  ],
+  "claves_es": [
+   "El músculo esquelético es aproximadamente el 40% del cuerpo.",
+   "El sarcómero es la unidad que se acorta al contraerse.",
+   "La miosina tira de la actina usando ATP.",
+   "El calcio es el interruptor que activa la contracción.",
+   "Más puentes activos equivalen a más tensión.",
+   "Tendones y tejido conectivo se adaptan más despacio que el músculo."
+  ],
+  "claves_en": [
+   "Skeletal muscle is roughly 40% of the body.",
+   "The sarcomere is the unit that shortens during contraction.",
+   "Myosin pulls on actin using ATP.",
+   "Calcium is the switch that turns contraction on.",
+   "More active bridges mean more tension.",
+   "Tendons and connective tissue adapt more slowly than muscle."
+  ],
+  "tabla": {
+   "titulo_es": "Capas del músculo de fuera hacia dentro",
+   "titulo_en": "Muscle layers from outside in",
+   "cols_es": [
+    "Estructura",
+    "Qué es"
+   ],
+   "cols_en": [
+    "Structure",
+    "What it is"
+   ],
+   "filas": [
+    [
+     "Epimisio / Epimysium",
+     "Envuelve el músculo entero / Wraps the whole muscle"
+    ],
+    [
+     "Fascículo / Fascicle",
+     "Haz de fibras rodeado por el perimisio / Bundle of fibers wrapped by the perimysium"
+    ],
+    [
+     "Fibra / Fiber",
+     "Célula muscular con varios núcleos, rodeada por el endomisio / Multinucleated muscle cell wrapped by the endomysium"
+    ],
+    [
+     "Miofibrilla / Myofibril",
+     "Cadena de sarcómeros dentro de la fibra / Chain of sarcomeres inside the fiber"
+    ],
+    [
+     "Sarcómero / Sarcomere",
+     "Unidad contráctil entre dos discos Z / Contractile unit between two Z discs"
+    ]
+   ]
+  },
+  "consejo_es": "Piensa en cada repetición como una orden de tu cerebro al músculo: concéntrate en sentir la tensión en el músculo objetivo y no solo en mover el peso.",
+  "consejo_en": "Think of every rep as a command from your brain to the muscle: focus on feeling tension in the target muscle, not just on moving the weight.",
+  "modulo": "1. ANATOMIA HUMANA / 3. Fisiología del Ejercicio"
+ },
+ {
+  "id": "fibras-musculares-y-unidades-motoras",
+  "seccion": "anatomia",
+  "titulo_es": "Tipos de fibras y unidades motoras",
+  "titulo_en": "Muscle Fiber Types and Motor Units",
+  "resumen_es": "Tus músculos combinan fibras lentas y resistentes con fibras rápidas y potentes. El sistema nervioso las recluta siguiendo un orden de tamaño, y el tipo de entrenamiento puede desplazar sus características.",
+  "resumen_en": "Your muscles mix slow, fatigue resistant fibers with fast, powerful ones. The nervous system recruits them in order of size, and the way you train can shift their characteristics.",
+  "bloques": [
+   {
+    "h_es": "Qué es una unidad motora",
+    "h_en": "What a motor unit is",
+    "p_es": "Una unidad motora es una motoneurona más todas las fibras musculares que controla. Puede haber unidades pequeñas que manejan unas pocas fibras y otras enormes que gobiernan cientos. Un músculo típico tiene cientos de unidades motoras. El sistema nervioso regula la fuerza de dos maneras: activando más unidades (reclutamiento) y haciendo que las ya activas disparen más rápido (frecuencia de descarga). Las subidas graduales de fuerza dependen sobre todo del reclutamiento, mientras que los esfuerzos explosivos exigen frecuencias de disparo muy altas.",
+    "p_en": "A motor unit is one motor neuron plus all the muscle fibers it controls. Some units are small and handle only a few fibers, while others are huge and command hundreds. A typical muscle contains hundreds of motor units. Your nervous system controls force in two ways: by activating more units (recruitment) and by making active units fire faster (firing rate). Gradual increases in force rely mostly on recruitment, while explosive efforts require very high firing rates."
+   },
+   {
+    "h_es": "Fibras tipo I, IIa y IIx",
+    "h_en": "Type I, IIa and IIx fibers",
+    "p_es": "Las fibras tipo I son lentas, pequeñas, muy irrigadas y ricas en mitocondrias y mioglobina; por eso se llaman rojas y aguantan esfuerzos suaves y largos. Las tipo II son rápidas: sus unidades motoras son de 3 a 5 veces mayores, tienen más glucógeno y funcionan sobre todo con energía glucolítica. Dentro de ellas, las IIa son intermedias y resisten esfuerzos de algunos minutos, mientras que las IIx (o IIb) producen mucha fuerza en muy poco tiempo pero se fatigan enseguida. Un halterófilo puede tener cerca del 60% de fibras rápidas y un maratoniano solo alrededor del 18%.",
+    "p_en": "Type I fibers are slow, small, well supplied with blood and rich in mitochondria and myoglobin, which is why they are called red fibers and can sustain easy, long efforts. Type II fibers are fast: their motor units are 3 to 5 times larger, they store more glycogen and rely mainly on glycolytic energy. Among them, IIa fibers are intermediate and can last a few minutes, while IIx (or IIb) fibers produce a lot of force very quickly but tire fast. A weightlifter may have about 60% fast fibers, while a marathoner may have only around 18%."
+   },
+   {
+    "h_es": "El principio de tamaño",
+    "h_en": "The size principle",
+    "p_es": "Las unidades motoras se reclutan siempre de menor a mayor: primero las lentas y débiles, después las rápidas y fuertes. Según el músculo, la última unidad se incorpora entre el 60% y el 85% de la fuerza máxima; por encima de ese punto, la fuerza solo sube aumentando la frecuencia de disparo. En movimientos rápidos el umbral de reclutamiento baja, de modo que intentar mover la carga con intención explosiva ayuda a activar fibras rápidas antes. Para estimular las fibras más grandes necesitas cargas altas o series llevadas cerca del fallo.",
+    "p_en": "Motor units are always recruited from smallest to largest: slow, weak units first, then fast, strong ones. Depending on the muscle, the last unit joins at 60% to 85% of maximal force; beyond that point, force only rises by increasing firing rate. In fast movements the recruitment threshold drops, so trying to move the load with explosive intent helps bring fast fibers in sooner. To stimulate your largest fibers you need heavy loads or sets taken close to failure."
+   },
+   {
+    "h_es": "¿Se pueden cambiar las fibras?",
+    "h_en": "Can fibers change?",
+    "p_es": "La genética marca la base, pero el entrenamiento modifica el perfil. El trabajo de muchas repeticiones con un esfuerzo alto, típico del culturismo, tiende a convertir fibras IIx en IIa, más resistentes. En cambio, el trabajo a alta velocidad con cargas bajas o medias, poco esfuerzo por serie y descansos completos, como la pliometría breve, favorece el perfil más rápido. En la práctica, si buscas potencia conviene no llevar siempre todo al agotamiento, y si buscas músculo y resistencia muscular, el trabajo duro con más repeticiones encaja bien.",
+    "p_en": "Genetics sets the baseline, but training shapes the profile. High rep work with high effort, typical of bodybuilding, tends to turn IIx fibers into the more fatigue resistant IIa type. On the other hand, high velocity work with light to moderate loads, low effort per set and full rest, such as short plyometric sets, favors the faster profile. In practice, if you want power, avoid always training to exhaustion; if you want muscle and muscular endurance, hard work with more reps fits well."
+   }
+  ],
+  "claves_es": [
+   "Una unidad motora es una motoneurona y sus fibras.",
+   "La fuerza sube reclutando más unidades y disparando más rápido.",
+   "Las fibras se reclutan de pequeñas a grandes.",
+   "Las fibras rápidas aparecen con cargas altas o cerca del fallo.",
+   "Mover el peso con intención explosiva ayuda a activar fibras rápidas.",
+   "El entrenamiento de alto volumen desplaza fibras IIx hacia IIa."
+  ],
+  "claves_en": [
+   "A motor unit is a motor neuron and its fibers.",
+   "Force rises by recruiting more units and firing them faster.",
+   "Fibers are recruited from small to large.",
+   "Fast fibers kick in with heavy loads or near failure.",
+   "Moving the weight with explosive intent helps recruit fast fibers.",
+   "High volume training shifts IIx fibers toward IIa."
+  ],
+  "tabla": {
+   "titulo_es": "Comparativa de tipos de fibra",
+   "titulo_en": "Fiber type comparison",
+   "cols_es": [
+    "Tipo",
+    "Velocidad",
+    "Resistencia a la fatiga",
+    "Energía principal"
+   ],
+   "cols_en": [
+    "Type",
+    "Speed",
+    "Fatigue resistance",
+    "Main energy"
+   ],
+   "filas": [
+    [
+     "I",
+     "Lenta / Slow",
+     "Muy alta / Very high",
+     "Oxidativa / Oxidative"
+    ],
+    [
+     "IIa",
+     "Rápida / Fast",
+     "Media / Moderate",
+     "Mixta / Mixed"
+    ],
+    [
+     "IIx (IIb)",
+     "Muy rápida / Very fast",
+     "Baja / Low",
+     "Glucolítica / Glycolytic"
+    ]
+   ]
+  },
+  "consejo_es": "Aunque la carga sea moderada, intenta subirla siempre lo más rápido que puedas con control: tu sistema nervioso activará antes las fibras más potentes.",
+  "consejo_en": "Even with a moderate load, always try to lift it as fast as you can with control: your nervous system will recruit the most powerful fibers sooner.",
+  "modulo": "3. Fisiología del Ejercicio"
+ },
+ {
+  "id": "tension-longitud-velocidad-y-contracciones",
+  "seccion": "anatomia",
+  "titulo_es": "Longitud, velocidad y tipos de contracción",
+  "titulo_en": "Length, Speed and Types of Muscle Action",
+  "resumen_es": "La fuerza que puede producir un músculo depende de lo estirado que esté y de lo rápido que se mueva. Conocer estas relaciones y los tipos de contracción te permite elegir mejor ejercicios, rangos y tempos.",
+  "resumen_en": "The force a muscle can produce depends on how stretched it is and how fast it moves. Knowing these relationships and the types of muscle action helps you choose exercises, ranges of motion and tempos more wisely.",
+  "bloques": [
+   {
+    "h_es": "Relación longitud-tensión",
+    "h_en": "Length-tension relationship",
+    "p_es": "La tensión activa depende del número de puentes entre actina y miosina, y es máxima cuando ambos filamentos se solapan de forma óptima, normalmente en longitudes intermedias. Si el músculo está muy acortado o muy estirado, se forman menos puentes. A eso se suma la tensión pasiva: al estirarse, tendones y tejido conectivo almacenan energía elástica como una goma. La tensión total es la suma de ambas. Por eso un mismo músculo se siente más fuerte o más débil según el ángulo de la articulación.",
+    "p_en": "Active tension depends on how many bridges form between actin and myosin, and it peaks when the filaments overlap optimally, usually at mid lengths. When the muscle is very shortened or very stretched, fewer bridges form. On top of that there is passive tension: as the muscle stretches, tendons and connective tissue store elastic energy like a rubber band. Total tension is the sum of both. That is why the same muscle feels stronger or weaker depending on the joint angle."
+   },
+   {
+    "h_es": "Relación fuerza-velocidad",
+    "h_en": "Force-velocity relationship",
+    "p_es": "Según el trabajo clásico de Hill, cuanto mayor es la carga, más lenta es la contracción concéntrica, y la velocidad es máxima cuando no hay carga. Es una regla útil, pero se estudió en fibras de rana estimuladas eléctricamente, así que en movimientos humanos con varias articulaciones la curva no es tan perfecta. Además, en la fase excéntrica la relación se invierte: el músculo puede frenar más carga de la que es capaz de levantar. La consecuencia práctica es que con pesos muy altos la barra se mueve despacio aunque empujes al máximo.",
+    "p_en": "According to Hill's classic work, the heavier the load, the slower the concentric contraction, and speed is highest with no load. It is a useful rule, but it was studied in electrically stimulated frog fibers, so in multi-joint human movements the curve is not that neat. Also, in the eccentric phase the relationship reverses: a muscle can lower more load than it can lift. The practical takeaway is that with very heavy weights the bar moves slowly even when you push as hard as you can."
+   },
+   {
+    "h_es": "Concéntrica, excéntrica e isométrica",
+    "h_en": "Concentric, eccentric and isometric",
+    "p_es": "En la contracción concéntrica el músculo se acorta mientras vence la carga, como al subir en una sentadilla. En la excéntrica se alarga mientras la frena, como al bajar. En la isométrica genera tensión sin cambiar de longitud, como al sostener una plancha. Las ganancias de fuerza son bastante específicas del tipo de contracción y del ángulo entrenados. La fase excéntrica produce más daño muscular con la misma carga, por eso suele recomendarse bajar controlando y no dejar caer el peso.",
+    "p_en": "In a concentric action the muscle shortens while overcoming the load, like standing up from a squat. In an eccentric action it lengthens while braking the load, like lowering into the squat. In an isometric action it produces tension without changing length, like holding a plank. Strength gains are fairly specific to the type of action and the joint angle you train. The eccentric phase causes more muscle damage with the same load, which is why lowering under control instead of dropping the weight is usually recommended."
+   },
+   {
+    "h_es": "Aplicación práctica",
+    "h_en": "Putting it into practice",
+    "p_es": "Varía ejercicios para cargar el músculo en distintas longitudes: por ejemplo, combina un ejercicio que lo tense estirado con otro que lo tense acortado. Usa recorridos completos siempre que tu movilidad lo permita, porque la fuerza es específica del ángulo. Controla la bajada en uno o dos segundos y sube con intención rápida. Si un ejercicio te resulta muy difícil en un punto concreto, suele deberse a una combinación de mala longitud muscular y desventaja de palanca en ese ángulo, no a que lo estés haciendo mal.",
+    "p_en": "Vary your exercises to load the muscle at different lengths: for example, pair one movement that loads it in a stretched position with another that loads it shortened. Use full ranges of motion whenever your mobility allows, because strength is angle specific. Control the lowering phase for one or two seconds and lift with fast intent. If an exercise feels very hard at one specific point, that is usually a mix of unfavorable muscle length and poor leverage at that angle, not a sign you are doing it wrong."
+   }
+  ],
+  "claves_es": [
+   "El músculo es más fuerte en longitudes intermedias.",
+   "La tensión total suma la parte activa y la elástica.",
+   "A más carga, menor velocidad de subida.",
+   "En excéntrico puedes frenar más peso del que levantas.",
+   "La fuerza es específica del ángulo y del tipo de contracción.",
+   "Baja controlando y sube con intención rápida."
+  ],
+  "claves_en": [
+   "Muscles are strongest at mid lengths.",
+   "Total tension adds the active and the elastic parts.",
+   "The heavier the load, the slower the lift.",
+   "Eccentrically you can control more weight than you can lift.",
+   "Strength is specific to the angle and type of muscle action.",
+   "Lower under control and lift with fast intent."
+  ],
+  "tabla": {
+   "titulo_es": "Tipos de contracción",
+   "titulo_en": "Types of muscle action",
+   "cols_es": [
+    "Tipo",
+    "Qué pasa con el músculo",
+    "Ejemplo"
+   ],
+   "cols_en": [
+    "Type",
+    "What the muscle does",
+    "Example"
+   ],
+   "filas": [
+    [
+     "Concéntrica / Concentric",
+     "Se acorta / Shortens",
+     "Subir en sentadilla / Standing up in a squat"
+    ],
+    [
+     "Excéntrica / Eccentric",
+     "Se alarga frenando / Lengthens while braking",
+     "Bajar en press banca / Lowering in a bench press"
+    ],
+    [
+     "Isométrica / Isometric",
+     "No cambia de longitud / Stays the same length",
+     "Plancha abdominal / Plank hold"
+    ]
+   ]
+  },
+  "consejo_es": "Usa un tempo sencillo: bajada controlada de unos 2 segundos, sin rebotes, y subida tan rápida como permita la técnica.",
+  "consejo_en": "Use a simple tempo: a controlled lowering of about 2 seconds, no bouncing, and a lift as fast as good form allows.",
+  "modulo": "3. Fisiología del Ejercicio"
+ },
+ {
+  "id": "sistemas-energeticos",
+  "seccion": "entrenamiento",
+  "titulo_es": "Los sistemas energéticos: de dónde sale tu energía",
+  "titulo_en": "Energy Systems: Where Your Energy Comes From",
+  "resumen_es": "El músculo usa ATP como moneda energética y lo recarga con tres vías que trabajan a la vez, aunque domina una u otra según la intensidad y la duración. Saber cuál predomina te ayuda a ajustar descansos y tipo de sesión.",
+  "resumen_en": "Muscle runs on ATP and refills it through three pathways that work at the same time, although one dominates depending on intensity and duration. Knowing which one leads helps you set rest periods and choose the right kind of session.",
+  "bloques": [
+   {
+    "h_es": "El ATP y el sistema de fosfágenos",
+    "h_en": "ATP and the phosphagen system",
+    "p_es": "El ATP es la moneda que paga cada contracción, pero el músculo guarda muy poco. La vía más rápida para reponerlo es la fosfocreatina (PCr), que cede su fosfato al ADP en una sola reacción. Es la fuente principal en esfuerzos máximos de unos 0 a 10-15 segundos, como un sprint o una serie muy pesada de pocas repeticiones. Su gran ventaja es la potencia, su límite es la capacidad: los depósitos se vacían enseguida y necesitan minutos para recargarse, por eso las series de fuerza máxima piden descansos largos.",
+    "p_en": "ATP is the currency that pays for every contraction, but muscle stores very little of it. The fastest way to refill it is phosphocreatine (PCr), which donates its phosphate to ADP in a single reaction. It is the main source in all-out efforts lasting about 0 to 10-15 seconds, such as a sprint or a very heavy low rep set. Its strength is power, its limit is capacity: stores run out quickly and need minutes to refill, which is why maximal strength sets call for long rest periods."
+   },
+   {
+    "h_es": "La glucólisis y el lactato",
+    "h_en": "Glycolysis and lactate",
+    "p_es": "Cuando el esfuerzo intenso se alarga, gana protagonismo la glucólisis, que descompone glucosa o glucógeno sin necesitar oxígeno directamente. Es rápida y domina entre unos 30 segundos y 2 minutos, como un asalto de boxeo o una serie larga de pierna. Genera lactato, que no es un desecho: viaja al hígado para volver a formar glucosa, sirve de combustible al corazón y al cerebro y actúa como señal. Las fibras rápidas, ricas en glucógeno, dependen mucho de esta vía. Su capacidad está ligada a lo llenos que tengas los depósitos de glucógeno.",
+    "p_en": "When intense effort lasts longer, glycolysis takes over, breaking down glucose or glycogen without directly needing oxygen. It is fast and dominates from about 30 seconds to 2 minutes, like a boxing round or a long set of leg work. It produces lactate, which is not waste: it travels to the liver to become glucose again, fuels the heart and brain, and acts as a signal. Fast fibers, rich in glycogen, depend heavily on this pathway. Its capacity is tied to how full your glycogen stores are."
+   },
+   {
+    "h_es": "El sistema oxidativo",
+    "h_en": "The oxidative system",
+    "p_es": "Por encima de unos 3 minutos manda el sistema oxidativo, que en las mitocondrias quema carbohidratos y grasas con oxígeno. De una glucosa se obtienen unos 30-34 ATP, mucho más que con la glucólisis. Las grasas dan aún más energía pero se degradan despacio, por eso su uso cae cuando la intensidad supera aproximadamente el 60% del VO2máx. Las proteínas aportan solo entre el 3% y el 18% de la energía durante el ejercicio, algo más si el glucógeno está bajo o la sesión supera los 60 minutos.",
+    "p_en": "Beyond about 3 minutes the oxidative system takes the lead, burning carbohydrates and fats with oxygen inside the mitochondria. One glucose molecule yields about 30-34 ATP, far more than glycolysis. Fats provide even more energy but break down slowly, so their use drops once intensity rises above roughly 60% of VO2max. Protein supplies only 3% to 18% of energy during exercise, a bit more if glycogen is low or the session goes past 60 minutes."
+   },
+   {
+    "h_es": "Potencia frente a capacidad",
+    "h_en": "Power versus capacity",
+    "p_es": "Las tres vías forman un continuo y nunca trabajan solas. La potencia energética, es decir, cuánta energía dan por segundo, va de mayor a menor así: fosfágenos, glucólisis y oxidación de grasas. La capacidad, cuánto tiempo pueden sostenerla, va justo al revés. En la práctica: series cortas y pesadas tiran de fosfágenos; series de 8 a 15 repeticiones y circuitos intensos tiran de glucólisis; el cardio suave y largo tira del sistema oxidativo y de las grasas.",
+    "p_en": "The three pathways form a continuum and never work alone. Energy power, meaning how much energy they deliver per second, ranks from highest to lowest as phosphagens, glycolysis and fat oxidation. Capacity, how long they can keep it up, runs the other way. In practice: short, heavy sets draw on phosphagens; sets of 8 to 15 reps and intense circuits draw on glycolysis; easy, long cardio draws on the oxidative system and fat."
+   }
+  ],
+  "claves_es": [
+   "El ATP es la moneda energética del músculo.",
+   "La fosfocreatina domina los primeros 10-15 segundos de esfuerzo máximo.",
+   "La glucólisis manda entre 30 segundos y 2 minutos.",
+   "El lactato es un combustible y una señal, no un desecho.",
+   "Por encima de 3 minutos predomina el sistema oxidativo.",
+   "El uso de grasas baja por encima del 60% del VO2máx."
+  ],
+  "claves_en": [
+   "ATP is the muscle's energy currency.",
+   "Phosphocreatine leads the first 10-15 seconds of all-out effort.",
+   "Glycolysis leads from 30 seconds to 2 minutes.",
+   "Lactate is a fuel and a signal, not waste.",
+   "Beyond 3 minutes the oxidative system dominates.",
+   "Fat use drops above 60% of VO2max."
+  ],
+  "tabla": {
+   "titulo_es": "Continuo energético según duración",
+   "titulo_en": "Energy continuum by duration",
+   "cols_es": [
+    "Vía predominante",
+    "Duración",
+    "Intensidad",
+    "Ejemplo"
+   ],
+   "cols_en": [
+    "Dominant pathway",
+    "Duration",
+    "Intensity",
+    "Example"
+   ],
+   "filas": [
+    [
+     "ATP-PCr",
+     "0-10 s",
+     "Máxima / Maximal",
+     "100 m lisos / 100 m sprint"
+    ],
+    [
+     "PCr + glucólisis rápida / PCr + fast glycolysis",
+     "10-30 s",
+     "Muy alta / Very high",
+     "200 m lisos / 200 m sprint"
+    ],
+    [
+     "Glucólisis / Glycolysis",
+     "30 s - 2 min",
+     "Alta / High",
+     "Asalto de boxeo / Boxing round"
+    ],
+    [
+     "Glucólisis + oxidativo / Glycolysis + oxidative",
+     "2-3 min",
+     "Moderada / Moderate",
+     "1.500 m / 1,500 m run"
+    ],
+    [
+     "Oxidativo / Oxidative",
+     "> 3 min",
+     "Ligera / Light",
+     "Senderismo / Hiking"
+    ]
+   ]
+  },
+  "consejo_es": "Ajusta el descanso a la vía que usas: en series muy pesadas de pocas repeticiones descansa más para recargar la fosfocreatina; en trabajo metabólico puedes acortar pausas.",
+  "consejo_en": "Match your rest to the pathway you use: after very heavy low rep sets, rest longer to refill phosphocreatine; for metabolic work you can shorten the breaks.",
+  "modulo": "3. Fisiología del Ejercicio"
+ },
+ {
+  "id": "umbrales-zonas-y-adaptaciones-aerobicas",
+  "seccion": "entrenamiento",
+  "titulo_es": "Umbrales, zonas de intensidad y adaptaciones al cardio",
+  "titulo_en": "Thresholds, Intensity Zones and Cardio Adaptations",
+  "resumen_es": "Al subir la intensidad, el cuerpo pasa por tres fases separadas por dos umbrales. Entrenar en cada zona produce adaptaciones distintas en corazón, músculo y metabolismo.",
+  "resumen_en": "As intensity rises, your body moves through three phases separated by two thresholds. Training in each zone produces different adaptations in your heart, muscles and metabolism.",
+  "bloques": [
+   {
+    "h_es": "El modelo de tres fases",
+    "h_en": "The three phase model",
+    "p_es": "Según el modelo de Skinner y McLellan, en la fase 1 (hasta un 50-60% del VO2máx) trabajan sobre todo las fibras lentas, la energía llega del sistema oxidativo y puedes hablar con comodidad. Al cruzar el primer umbral entras en la fase 2 (aproximadamente 60-85% del VO2máx): se reclutan fibras rápidas, sube el lactato y la respiración se acelera. Tras el segundo umbral, la fase 3 (85-100%) implica lactato por encima de unos 4 mmol, gran activación del sistema simpático y una fatiga que llega rápido. Estos porcentajes son medios y varían con la edad, el sexo y el nivel.",
+    "p_en": "According to the Skinner and McLellan model, in phase 1 (up to 50-60% of VO2max) mostly slow fibers work, energy comes from the oxidative system and you can talk comfortably. After the first threshold you enter phase 2 (about 60-85% of VO2max): fast fibers are recruited, lactate rises and breathing speeds up. Past the second threshold, phase 3 (85-100%) means lactate above about 4 mmol, strong sympathetic activation and fatigue that sets in quickly. These percentages are averages and vary with age, sex and fitness level."
+   },
+   {
+    "h_es": "Qué es realmente el umbral anaeróbico",
+    "h_en": "What the anaerobic threshold really is",
+    "p_es": "El nombre es engañoso: el músculo nunca se queda sin oxígeno. Se trata del punto a partir del cual el lactato y la ventilación aumentan de forma exponencial porque se reclutan fibras rápidas y la mitocondria no da abasto. Se puede detectar en laboratorio con lactato en sangre o con análisis de gases (método V-slope), y en el campo con métodos como el test de Conconi, que busca el punto donde la frecuencia cardiaca deja de subir de forma lineal. Conocer tus umbrales permite entrenar con precisión en lugar de a ciegas.",
+    "p_en": "The name is misleading: the muscle never runs out of oxygen. It is the point from which lactate and breathing rise exponentially because fast fibers are recruited and the mitochondria cannot keep up. It can be detected in the lab with blood lactate or gas analysis (the V-slope method), and in the field with methods like the Conconi test, which looks for the point where heart rate stops rising in a straight line. Knowing your thresholds lets you train precisely instead of guessing."
+   },
+   {
+    "h_es": "Adaptaciones del entrenamiento aeróbico",
+    "h_en": "Aerobic training adaptations",
+    "p_es": "El trabajo de resistencia aumenta las mitocondrias y las enzimas que queman grasa, la mioglobina del músculo puede subir hasta un 75% y la red de capilares crece entre un 5% y un 15%. El corazón bombea más sangre por latido, así que la frecuencia en reposo y a cargas submáximas baja. Todo ello puede mejorar el VO2máx entre un 5% y un 25%, más cuanto peor sea tu punto de partida. Sin entrenamiento, el VO2máx tiende a caer alrededor de un 10% por década a partir de los 20 años, aunque la actividad física frena esa pérdida.",
+    "p_en": "Endurance work increases mitochondria and fat burning enzymes, muscle myoglobin can rise by up to 75% and the capillary network grows by 5% to 15%. The heart pumps more blood per beat, so resting and submaximal heart rate drop. Altogether this can improve VO2max by 5% to 25%, more the lower your starting point. Without training, VO2max tends to fall about 10% per decade after age 20, although staying active slows that decline."
+   },
+   {
+    "h_es": "Adaptaciones del trabajo de alta intensidad",
+    "h_en": "High intensity training adaptations",
+    "p_es": "El entrenamiento anaeróbico sostenido durante una temporada puede aumentar las reservas musculares de ATP hasta un 25% y las de fosfocreatina alrededor de un 40%. También mejora la capacidad glucolítica y la tolerancia a la acidez, de modo que aguantas más tiempo a alta potencia, sobre todo en las fibras rápidas. Lo ideal para la salud y la composición corporal es combinar mucho trabajo suave en fase 1 con dosis pequeñas y bien recuperadas de alta intensidad, en lugar de hacer siempre cardio a ritmo medio.",
+    "p_en": "Anaerobic training sustained over a season can raise muscle ATP stores by up to 25% and phosphocreatine stores by about 40%. It also improves glycolytic capacity and tolerance to acidity, so you can hold high power for longer, especially in fast fibers. For health and body composition, the best approach is plenty of easy phase 1 work combined with small, well recovered doses of high intensity, rather than always doing cardio at a medium pace."
+   }
+  ],
+  "claves_es": [
+   "Hay dos umbrales que separan tres zonas de intensidad.",
+   "Fase 1: hasta un 50-60% del VO2máx, ritmo conversacional.",
+   "Fase 3: por encima del 85% del VO2máx y lactato superior a 4 mmol.",
+   "El umbral anaeróbico no significa falta de oxígeno.",
+   "El cardio puede subir el VO2máx entre un 5% y un 25%.",
+   "Combina mucho volumen suave con poca alta intensidad."
+  ],
+  "claves_en": [
+   "Two thresholds separate three intensity zones.",
+   "Phase 1: up to 50-60% of VO2max, conversational pace.",
+   "Phase 3: above 85% of VO2max with lactate over 4 mmol.",
+   "The anaerobic threshold does not mean lack of oxygen.",
+   "Cardio can raise VO2max by 5% to 25%.",
+   "Mix plenty of easy volume with a little high intensity."
+  ],
+  "tabla": {
+   "titulo_es": "Fases de intensidad (modelo trifásico)",
+   "titulo_en": "Intensity phases (three phase model)",
+   "cols_es": [
+    "Fase",
+    "% VO2máx",
+    "Fibras dominantes",
+    "Sensación"
+   ],
+   "cols_en": [
+    "Phase",
+    "% VO2max",
+    "Dominant fibers",
+    "How it feels"
+   ],
+   "filas": [
+    [
+     "1",
+     "0-50/60%",
+     "Tipo I / Type I",
+     "Puedes conversar / You can chat"
+    ],
+    [
+     "2",
+     "60-85%",
+     "Tipo I + II / Type I + II",
+     "Frases cortas / Short sentences"
+    ],
+    [
+     "3",
+     "85-100%",
+     "Tipo IIx / Type IIx",
+     "Casi sin hablar / Barely able to talk"
+    ]
+   ]
+  },
+  "consejo_es": "Si no tienes pruebas de laboratorio, usa la prueba del habla: si puedes mantener una conversación estás en zona 1; si solo dices frases cortas, en zona 2; si apenas puedes hablar, en zona 3.",
+  "consejo_en": "If you have no lab testing, use the talk test: if you can hold a conversation you are in zone 1; if you can only say short sentences, zone 2; if you can barely speak, zone 3.",
+  "modulo": "3. Fisiología del Ejercicio"
+ },
+ {
+  "id": "como-crece-el-musculo-hipertrofia",
+  "seccion": "entrenamiento",
+  "titulo_es": "Cómo crece el músculo: la hipertrofia explicada",
+  "titulo_en": "How Muscle Grows: Hypertrophy Explained",
+  "resumen_es": "El músculo crece cuando la síntesis de proteínas supera a su degradación durante semanas. La tensión mecánica es el estímulo principal, y la nutrición y el descanso deciden si ese estímulo se convierte en músculo nuevo.",
+  "resumen_en": "Muscle grows when protein synthesis outpaces protein breakdown over weeks. Mechanical tension is the main trigger, and nutrition and rest decide whether that trigger turns into new muscle.",
+  "bloques": [
+   {
+    "h_es": "El balance entre construir y destruir",
+    "h_en": "The balance between building and breaking down",
+    "p_es": "Las proteínas del músculo se fabrican y se degradan constantemente. Si la síntesis supera a la degradación, ganas masa; si se igualan, la mantienes; si gana la degradación, la pierdes. Un ejemplo claro es la inmovilización por una lesión: se puede perder alrededor de un 1% de proteína contráctil al día, lo que explica lo delgado que queda un brazo tras semanas con escayola. Entrenar con cargas y comer suficiente proteína inclina la balanza hacia la síntesis después de cada sesión.",
+    "p_en": "Muscle proteins are constantly being built and broken down. If synthesis beats breakdown, you gain mass; if they match, you maintain it; if breakdown wins, you lose it. A clear example is immobilization after an injury: you can lose about 1% of contractile protein per day, which explains how thin an arm looks after weeks in a cast. Lifting weights and eating enough protein tip the balance toward synthesis after each session."
+   },
+   {
+    "h_es": "Mecanotransducción: la tensión como señal",
+    "h_en": "Mechanotransduction: tension as a signal",
+    "p_es": "La fibra muscular tiene sensores, como las costámeras, la titina o el complejo filamina C, que detectan la tensión y la convierten en señales químicas. La más importante es la activación de mTORC1, el gran interruptor de la síntesis proteica. Otros factores como la leucina, la insulina, el IGF-1 o la testosterona también lo estimulan. La evidencia actual indica que la tensión mecánica es la variable principal para ganar músculo, mientras que el daño muscular y el estrés metabólico serían más bien consecuencias de esa tensión que causas independientes.",
+    "p_en": "Muscle fibers contain sensors, such as costameres, titin and the filamin C complex, that detect tension and convert it into chemical signals. The most important is the activation of mTORC1, the master switch for protein synthesis. Other factors like leucine, insulin, IGF-1 and testosterone also stimulate it. Current evidence suggests mechanical tension is the main driver of muscle growth, while muscle damage and metabolic stress are more likely consequences of that tension than independent causes."
+   },
+   {
+    "h_es": "Rangos de trabajo que funcionan",
+    "h_en": "Training ranges that work",
+    "p_es": "La mayoría de autores clásicos sitúan el trabajo de hipertrofia entre el 60% y el 80% del 1RM, con unas 3 o más series de 6 a 12 repeticiones por grupo muscular y una fase excéntrica controlada. En un estudio, 4-5 series de 6-12 repeticiones dos veces por semana produjeron un crecimiento claro. Una serie de 6 repeticiones máximas equivale aproximadamente al 78-83% del 1RM y una de 12 al 68-73%. El típico esquema de hipertrofia de 10 repeticiones máximas con 1 minuto de pausa genera una gran respuesta hormonal, frente al de 5 repeticiones con 3 minutos, más orientado a la fuerza.",
+    "p_en": "Most classic authors place hypertrophy work between 60% and 80% of 1RM, with about 3 or more sets of 6 to 12 reps per muscle group and a controlled eccentric phase. In one study, 4-5 sets of 6-12 reps twice a week produced clear growth. A 6 rep max set equals roughly 78-83% of 1RM, and a 12 rep max set about 68-73%. The classic hypertrophy scheme of 10 rep max sets with 1 minute rest produces a big hormonal response, compared with 5 rep sets and 3 minutes rest, which leans more toward strength."
+   },
+   {
+    "h_es": "Más no siempre es mejor",
+    "h_en": "More is not always better",
+    "p_es": "La relación entre volumen e hipertrofia tiene forma de U invertida: al principio, más trabajo da más resultados, pero pasado cierto punto la respuesta se estanca o incluso empeora porque la fatiga supera a la capacidad de recuperarte. Además, la fase excéntrica produce más microrroturas, y en personas sin experiencia el daño es mucho mayor que en entrenados, y puede persistir 48 horas. Por eso conviene dejar al menos dos días antes de volver a castigar fuerte el mismo músculo y progresar el volumen poco a poco.",
+    "p_en": "The relationship between volume and hypertrophy is an inverted U: at first, more work brings more results, but past a certain point the response plateaus or even drops because fatigue outweighs your ability to recover. The eccentric phase also causes more micro tears, and in beginners the damage is much greater than in trained lifters and can persist for 48 hours. That is why it makes sense to wait at least two days before hitting the same muscle hard again and to increase volume gradually."
+   }
+  ],
+  "claves_es": [
+   "Ganas músculo cuando la síntesis supera a la degradación.",
+   "La tensión mecánica es el estímulo principal.",
+   "mTORC1 es el interruptor de la síntesis proteica.",
+   "Rango clásico: 60-80% del 1RM y 6-12 repeticiones.",
+   "Unas 3-5 series por grupo y sesión son un buen punto de partida.",
+   "El volumen funciona hasta cierto punto; después sobra.",
+   "Deja unas 48 horas antes de volver a cargar fuerte el mismo músculo."
+  ],
+  "claves_en": [
+   "You build muscle when synthesis beats breakdown.",
+   "Mechanical tension is the main trigger.",
+   "mTORC1 is the switch for protein synthesis.",
+   "Classic range: 60-80% of 1RM and 6-12 reps.",
+   "About 3-5 sets per muscle per session is a good starting point.",
+   "Volume works up to a point; beyond that it is too much.",
+   "Allow about 48 hours before loading the same muscle hard again."
+  ],
+  "tabla": {
+   "titulo_es": "Guía práctica para hipertrofia",
+   "titulo_en": "Practical hypertrophy guide",
+   "cols_es": [
+    "Variable",
+    "Recomendación"
+   ],
+   "cols_en": [
+    "Variable",
+    "Recommendation"
+   ],
+   "filas": [
+    [
+     "Intensidad / Intensity",
+     "60-80% 1RM"
+    ],
+    [
+     "Repeticiones / Reps",
+     "6-12"
+    ],
+    [
+     "Series por grupo / Sets per muscle",
+     "3-5"
+    ],
+    [
+     "Descanso / Rest",
+     "1-2 min (3 min en básicos pesados / 3 min on heavy compound lifts)"
+    ],
+    [
+     "Frecuencia / Frequency",
+     "2 veces por semana por grupo / Twice a week per muscle"
+    ],
+    [
+     "Excéntrica / Eccentric",
+     "Controlada, unos 2 s / Controlled, about 2 s"
+    ]
+   ]
+  },
+  "consejo_es": "Prioriza que cada serie sea realmente exigente y con buena técnica antes que acumular muchas series flojas: la tensión de calidad es lo que hace crecer el músculo.",
+  "consejo_en": "Make each set truly challenging with good form rather than piling up many easy sets: quality tension is what makes muscle grow.",
+  "modulo": "3. Fisiología del Ejercicio"
+ },
+ {
+  "id": "adaptaciones-neurales-y-fuerza",
+  "seccion": "entrenamiento",
+  "titulo_es": "Por qué ganas fuerza antes que músculo",
+  "titulo_en": "Why You Get Stronger Before You Get Bigger",
+  "resumen_es": "En los primeros meses de entrenamiento, la mayor parte de la fuerza que ganas viene del sistema nervioso, que aprende a activar mejor tus músculos. Más tarde, el aumento de tamaño toma el relevo.",
+  "resumen_en": "In your first months of training, most of the strength you gain comes from your nervous system learning to activate your muscles better. Later on, gains in muscle size take over.",
+  "bloques": [
+   {
+    "h_es": "El cerebro aprende a usar el músculo",
+    "h_en": "Your brain learns to use the muscle",
+    "p_es": "Las adaptaciones neurales son cambios en el sistema nervioso provocados por el entrenamiento de fuerza y son especialmente importantes al principio. Las dos principales son reclutar más unidades motoras a la vez, lo que se llama coordinación intramuscular, y aumentar la frecuencia con la que disparan las motoneuronas, que normalmente oscila entre 10 y 60 impulsos por segundo. Además, mejora la coordinación entre músculos: los que ayudan colaboran mejor y los que se oponen frenan menos. Por eso un principiante puede subir mucho de peso en pocas semanas sin que su músculo haya crecido apenas.",
+    "p_en": "Neural adaptations are changes in the nervous system caused by strength training, and they matter most at the beginning. The two main ones are recruiting more motor units at once, called intramuscular coordination, and increasing how often motor neurons fire, normally between 10 and 60 impulses per second. Coordination between muscles also improves: helpers cooperate better and opposing muscles brake less. That is why a beginner can add a lot of weight in a few weeks while the muscle has barely grown."
+   },
+   {
+    "h_es": "Velocidad de desarrollo de la fuerza",
+    "h_en": "Rate of force development",
+    "p_es": "No solo importa cuánta fuerza produces, sino lo rápido que la alcanzas. Esa capacidad, llamada velocidad de desarrollo de la fuerza, se mide en los primeros milisegundos de un esfuerzo. En un estudio, entrenar solo con saltos mejoró la fuerza máxima isométrica un 11%, pero permitió alcanzarla un 24% antes. Entrenar con pesas mejoró la fuerza máxima un 27%, aunque no la hizo aparecer antes. La lección es que pesas y trabajo explosivo se complementan: uno sube el techo y el otro te deja llegar a él más rápido.",
+    "p_en": "It is not just how much force you produce but how quickly you reach it. That ability, called rate of force development, is measured in the first milliseconds of an effort. In one study, training only with jumps improved maximal isometric strength by 11% but let athletes reach it 24% sooner. Training with weights improved maximal strength by 27% but did not make it appear any faster. The lesson is that weights and explosive work complement each other: one raises the ceiling, the other lets you reach it faster."
+   },
+   {
+    "h_es": "La fuerza es muy específica",
+    "h_en": "Strength is very specific",
+    "p_es": "Las ganancias de fuerza se producen sobre todo en el patrón de movimiento, el ángulo y el tipo de contracción que entrenas. Si mejoras tu 1RM en press banca, serás más fuerte en el press banca, pero eso no garantiza que mejores un lanzamiento o un gesto deportivo a otra velocidad. En las fases iniciales esto es aún más marcado, porque la mejora es sobre todo de coordinación. Si tu objetivo es un levantamiento concreto, practícalo con frecuencia y con buena técnica; si es la salud general, varía patrones.",
+    "p_en": "Strength gains happen mostly in the movement pattern, the angle and the type of contraction you train. If you improve your bench press 1RM you will be stronger at bench pressing, but that does not guarantee a better throw or a sport movement performed at a different speed. Early on this is even more pronounced, because the improvement is mostly coordination. If your goal is a specific lift, practice it often with good technique; if your goal is general health, vary your movement patterns."
+   },
+   {
+    "h_es": "Qué significa para ti",
+    "h_en": "What it means for you",
+    "p_es": "Si eres principiante, celebra las subidas rápidas de peso pero no te obsesiones con el espejo durante los primeros dos o tres meses: tu sistema nervioso está aprendiendo. Trata cada repetición como práctica técnica. A medida que avances, los progresos serán más lentos y dependerán más del crecimiento muscular, del volumen bien dosificado y de cargas más altas. Incluir algo de trabajo explosivo, como saltos sencillos o lanzamientos de balón medicinal, ayuda a mantener la potencia, algo especialmente valioso con la edad.",
+    "p_en": "If you are a beginner, enjoy the fast strength jumps but do not obsess over the mirror during the first two or three months: your nervous system is learning. Treat each rep as technique practice. As you progress, gains will come more slowly and will depend more on muscle growth, well dosed volume and heavier loads. Adding some explosive work, like simple jumps or medicine ball throws, helps preserve power, which becomes especially valuable as you age."
+   }
+  ],
+  "claves_es": [
+   "Al principio la fuerza viene sobre todo del sistema nervioso.",
+   "Se reclutan más fibras y disparan más rápido.",
+   "Las motoneuronas disparan entre 10 y 60 veces por segundo.",
+   "Las pesas suben la fuerza máxima; los saltos la hacen más rápida.",
+   "La fuerza es específica del gesto, el ángulo y la velocidad.",
+   "Cada repetición también es práctica técnica."
+  ],
+  "claves_en": [
+   "Early strength comes mostly from the nervous system.",
+   "More fibers are recruited and they fire faster.",
+   "Motor neurons fire 10 to 60 times per second.",
+   "Weights raise maximal strength; jumps make it faster.",
+   "Strength is specific to movement, angle and speed.",
+   "Every rep is also technique practice."
+  ],
+  "tabla": {
+   "titulo_es": "Pesas frente a saltos (estudio citado)",
+   "titulo_en": "Weights versus jumps (cited study)",
+   "cols_es": [
+    "Tipo de entrenamiento",
+    "Mejora de fuerza máxima",
+    "Rapidez para alcanzarla"
+   ],
+   "cols_en": [
+    "Training type",
+    "Maximal strength gain",
+    "How fast it is reached"
+   ],
+   "filas": [
+    [
+     "Solo saltos / Jumps only",
+     "+11%",
+     "24% antes / 24% sooner"
+    ],
+    [
+     "Pesas / Weights",
+     "+27%",
+     "Sin cambios / No change"
+    ]
+   ]
+  },
+  "consejo_es": "Durante tus primeros meses, repite pocos ejercicios básicos con frecuencia y mucha atención a la técnica: es la forma más rápida de que tu sistema nervioso aprenda.",
+  "consejo_en": "During your first months, repeat a few basic lifts frequently with close attention to technique: it is the fastest way for your nervous system to learn.",
+  "modulo": "3. Fisiología del Ejercicio"
+ },
+ {
+  "id": "supercompensacion-y-modelos-de-adaptacion",
+  "seccion": "recuperacion",
+  "titulo_es": "Supercompensación y modelos de adaptación",
+  "titulo_en": "Supercompensation and Adaptation Models",
+  "resumen_es": "Entrenar es aplicar estrés y darle tiempo al cuerpo para responder. Los modelos de Selye, de supercompensación y de forma-fatiga explican por qué el momento de la siguiente sesión importa tanto como la sesión misma.",
+  "resumen_en": "Training means applying stress and giving your body time to respond. The Selye, supercompensation and fitness-fatigue models explain why the timing of your next session matters as much as the session itself.",
+  "bloques": [
+   {
+    "h_es": "El síndrome general de adaptación",
+    "h_en": "The general adaptation syndrome",
+    "p_es": "En 1946 Hans Selye describió cómo responde el organismo ante cualquier estrés, incluido el ejercicio. Primero hay una fase de alarma, en la que la resistencia baja momentáneamente y luego empieza a subir. Después llega la fase de resistencia, en la que el cuerpo se adapta y aguanta mejor ese estrés. Si el estrés continúa sin pausa y supera la capacidad de adaptación, aparece la fase de agotamiento, con caída del rendimiento e incluso enfermedad. El buen entrenamiento vive en la fase de resistencia y evita la de agotamiento.",
+    "p_en": "In 1946 Hans Selye described how the body responds to any stress, including exercise. First there is an alarm phase, in which resistance drops briefly and then starts to rise. Next comes the resistance phase, in which the body adapts and copes better with that stress. If the stress keeps going without a break and exceeds your capacity to adapt, the exhaustion phase appears, with falling performance and even illness. Good training lives in the resistance phase and avoids exhaustion."
+   },
+   {
+    "h_es": "La supercompensación y sus cuatro escenarios",
+    "h_en": "Supercompensation and its four scenarios",
+    "p_es": "El modelo clásico dice que tras una carga el rendimiento baja por la fatiga, se recupera con el descanso y sube por encima del nivel inicial. Si aplicas una carga aislada, el efecto se pierde y vuelves al punto de partida. Si encadenas cargas con poco descanso, no llegas a recuperarte y el rendimiento cae. Si dejas demasiado tiempo entre sesiones, te estancas. Solo cuando la carga y el descanso están bien ajustados el rendimiento sube de forma escalonada. Ojo: a nivel molecular, este patrón solo se ha demostrado con claridad en el glucógeno.",
+    "p_en": "The classic model says that after a workload performance drops due to fatigue, recovers with rest and then rises above the starting level. If you apply a single isolated load, the effect fades and you return to baseline. If you stack loads with too little rest, you never recover and performance falls. If you leave too long between sessions, you stall. Only when load and rest are well matched does performance climb step by step. Note that at the molecular level this pattern has only been clearly shown for glycogen."
+   },
+   {
+    "h_es": "El modelo forma-fatiga de Banister",
+    "h_en": "Banister's fitness-fatigue model",
+    "p_es": "Este modelo propone que cada sesión produce dos efectos independientes: uno positivo, la mejora de la forma física, y uno negativo, la fatiga. Tu rendimiento real en un día concreto es la suma de ambos. Tras una sesión dura la fatiga tapa la mejora, y cuando la fatiga se disipa aparece el progreso. Cuanto mayor es la carga, más fatiga, pero cuanto más entrenado estás, menos fatiga te provoca la misma carga absoluta. Además, factores como la alimentación, el descanso y el estrés personal modifican el resultado.",
+    "p_en": "This model proposes that each session produces two independent effects: a positive one, improved fitness, and a negative one, fatigue. Your actual performance on a given day is the sum of both. After a hard session fatigue masks the improvement, and once fatigue fades the progress shows up. The bigger the load, the more fatigue, but the fitter you are, the less fatigue the same absolute load causes. Factors like nutrition, sleep and personal stress also shape the result."
+   },
+   {
+    "h_es": "Cómo aplicarlo",
+    "h_en": "How to apply it",
+    "p_es": "No juzgues tu progreso por cómo te sientes el día después de una sesión durísima: es normal rendir algo menos. Planifica semanas con cargas que suban gradualmente y, cada cierto tiempo, una semana más suave para que la fatiga baje y aflore la forma. Si notas que llevas varias sesiones rindiendo peor, probablemente estás en el escenario de poco descanso. Si llevas semanas sin progresar entrenando poco, probablemente necesitas más frecuencia o más estímulo.",
+    "p_en": "Do not judge your progress by how you feel the day after a brutal session: performing a bit worse is normal. Plan weeks with gradually increasing loads and, every so often, a lighter week so fatigue drops and fitness can show. If you notice several sessions in a row of worse performance, you are probably in the too little rest scenario. If you have gone weeks without progress while training little, you probably need more frequency or a bigger stimulus."
+   }
+  ],
+  "claves_es": [
+   "El cuerpo responde al estrés con alarma, resistencia y, si te pasas, agotamiento.",
+   "Carga y descanso deben ir de la mano.",
+   "Poco descanso entre cargas hace caer el rendimiento.",
+   "Demasiado descanso lleva al estancamiento.",
+   "Cada sesión suma forma física y fatiga a la vez.",
+   "Una semana suave periódica deja ver tu progreso real."
+  ],
+  "claves_en": [
+   "The body answers stress with alarm, resistance and, if overdone, exhaustion.",
+   "Load and rest must go hand in hand.",
+   "Too little rest between loads drags performance down.",
+   "Too much rest leads to stagnation.",
+   "Each session adds fitness and fatigue at the same time.",
+   "A regular light week reveals your true progress."
+  ],
+  "tabla": {
+   "titulo_es": "Escenarios de carga y recuperación",
+   "titulo_en": "Load and recovery scenarios",
+   "cols_es": [
+    "Escenario",
+    "Resultado"
+   ],
+   "cols_en": [
+    "Scenario",
+    "Outcome"
+   ],
+   "filas": [
+    [
+     "Carga aislada / Single isolated load",
+     "Vuelves al nivel inicial / Back to baseline"
+    ],
+    [
+     "Cargas con poco descanso / Loads with too little rest",
+     "El rendimiento baja / Performance drops"
+    ],
+    [
+     "Cargas muy espaciadas / Loads too far apart",
+     "Estancamiento / Plateau"
+    ],
+    [
+     "Carga y descanso ajustados / Well matched load and rest",
+     "Mejora progresiva / Steady improvement"
+    ]
+   ]
+  },
+  "consejo_es": "Programa una semana de descarga, con menos series o menos peso, cada 4 a 8 semanas de trabajo duro, y fíjate en cómo rindes la semana siguiente.",
+  "consejo_en": "Schedule a deload week, with fewer sets or lighter weights, every 4 to 8 weeks of hard training, and see how you perform the following week.",
+  "modulo": "4. Mecanismos de Adaptación"
+ },
+ {
+  "id": "umbral-de-carga-y-sobrecarga-progresiva",
+  "seccion": "entrenamiento",
+  "titulo_es": "Umbral de carga y sobrecarga progresiva",
+  "titulo_en": "Training Threshold and Progressive Overload",
+  "resumen_es": "Para que el cuerpo mejore, el estímulo tiene que superar un umbral mínimo sin pasar del máximo que puedes tolerar. La sobrecarga progresiva consiste en ir moviendo ese listón a medida que te adaptas.",
+  "resumen_en": "For your body to improve, the stimulus has to exceed a minimum threshold without going past the maximum you can tolerate. Progressive overload means moving that bar up as you adapt.",
+  "bloques": [
+   {
+    "h_es": "La ley del umbral",
+    "h_en": "The threshold principle",
+    "p_es": "Cada persona tiene un umbral propio para cada cualidad física. Las cargas por debajo de él no producen cambios. Las cercanas al umbral mantienen tu nivel pero no lo mejoran. Las que superan el umbral mínimo sin pasar del máximo tolerable son las cargas óptimas y producen mejoras. Las que sobrepasan ese máximo son excesivas y, si se repiten en el tiempo, reducen el rendimiento. Lo importante es entender que el umbral sube cuando mejoras: lo que hoy es óptimo dentro de unos meses será solo de mantenimiento.",
+    "p_en": "Each person has their own threshold for each physical quality. Loads below it produce no change. Loads near the threshold maintain your level but do not improve it. Loads that exceed the minimum threshold without going past the maximum you can tolerate are optimal and drive improvement. Loads beyond that maximum are excessive and, if repeated over time, reduce performance. The key is that the threshold rises as you improve: what is optimal today will only maintain you a few months from now."
+   },
+   {
+    "h_es": "Las leyes de la adaptación de Harre",
+    "h_en": "Harre's laws of adaptation",
+    "p_es": "Harre resumió varias reglas útiles. La adaptación solo ocurre con una intensidad y un volumen mínimos. Es el resultado de combinar bien carga y recuperación. Si repites siempre la misma carga, el efecto disminuye cada vez más. Para subir de nivel hacen falta cargas nuevas o inusuales. Las adaptaciones se pierden si reduces demasiado el estímulo. El cuerpo se adapta en la dirección del tipo de carga que aplicas. Y sin controles periódicos no puedes saber si la carga es la adecuada.",
+    "p_en": "Harre summarized several useful rules. Adaptation only happens with a minimum intensity and volume. It results from combining load and recovery well. If you always repeat the same load, its effect keeps shrinking. To reach a new level you need new or unusual loads. Adaptations fade if you cut the stimulus too much. The body adapts in the direction of the type of load you apply. And without regular testing you cannot know whether the load is right."
+   },
+   {
+    "h_es": "Ejemplo: principiante frente a avanzado",
+    "h_en": "Example: beginner versus advanced",
+    "p_es": "Un principiante joven puede mejorar su fuerza máxima trabajando en rangos de 10 a 12 repeticiones máximas. En cambio, un levantador experimentado apenas notará efecto con esos rangos y necesitará trabajar entre 1 y 5 repeticiones máximas para mejorar sus marcas. Es la idea de las reservas de adaptación: cuanto más cerca estás de tu potencial genético, más lento es el progreso y más específicas e intensas deben ser las cargas. Por eso las rutinas de principiante dejan de funcionar con el tiempo.",
+    "p_en": "A young beginner can improve maximal strength training in the 10 to 12 rep max range. An experienced lifter, however, will barely notice any effect in that range and will need to work between 1 and 5 rep max to improve their lifts. This is the idea of adaptation reserves: the closer you get to your genetic potential, the slower your progress and the more specific and intense your loads need to be. That is why beginner programs stop working over time."
+   },
+   {
+    "h_es": "Cuatro formas de progresar",
+    "h_en": "Four ways to progress",
+    "p_es": "La sobrecarga progresiva puede aplicarse de varias maneras: subiendo la intensidad, es decir, más peso; aumentando el volumen con más repeticiones, series o ejercicios; aumentando la frecuencia, entrenando más días; o aumentando el tiempo bajo tensión, alargando cada repetición. También puedes mejorar la densidad, haciendo el mismo trabajo en menos tiempo. Lo ideal es cambiar una variable cada vez y en pasos pequeños, para que puedas ver qué te funciona y no superar tu capacidad de recuperación.",
+    "p_en": "Progressive overload can be applied in several ways: raising intensity, meaning more weight; increasing volume with more reps, sets or exercises; increasing frequency by training more days; or increasing time under tension by making each rep longer. You can also improve density by doing the same work in less time. Ideally, change one variable at a time in small steps, so you can see what works for you and avoid exceeding your recovery capacity."
+   }
+  ],
+  "claves_es": [
+   "Por debajo del umbral, el entrenamiento no produce cambios.",
+   "La carga óptima está entre el mínimo y el máximo tolerable.",
+   "Repetir siempre lo mismo reduce el efecto.",
+   "Principiantes progresan con 10-12 RM; avanzados necesitan 1-5 RM para su fuerza máxima.",
+   "Progresa con peso, volumen, frecuencia o tiempo bajo tensión.",
+   "Cambia una sola variable cada vez."
+  ],
+  "claves_en": [
+   "Below the threshold, training produces no change.",
+   "The optimal load lies between the minimum and the tolerable maximum.",
+   "Repeating the same thing reduces its effect.",
+   "Beginners progress with 10-12 RM; advanced lifters need 1-5 RM for maximal strength.",
+   "Progress through weight, volume, frequency or time under tension.",
+   "Change only one variable at a time."
+  ],
+  "tabla": {
+   "titulo_es": "Tipos de carga según el umbral",
+   "titulo_en": "Load types relative to the threshold",
+   "cols_es": [
+    "Tipo de carga",
+    "Efecto"
+   ],
+   "cols_en": [
+    "Load type",
+    "Effect"
+   ],
+   "filas": [
+    [
+     "Sin efecto / No effect",
+     "Bajo el umbral, no cambia nada / Below threshold, nothing changes"
+    ],
+    [
+     "Mantenimiento / Maintenance",
+     "Conserva tu nivel / Keeps your level"
+    ],
+    [
+     "Óptima / Optimal",
+     "Mejora el rendimiento / Improves performance"
+    ],
+    [
+     "Excesiva / Excessive",
+     "Si se repite, empeora el rendimiento / If repeated, performance declines"
+    ]
+   ]
+  },
+  "consejo_es": "Apunta pesos y repeticiones en cada sesión: si en tres o cuatro semanas no has mejorado nada, el estímulo ya no supera tu umbral y toca cambiar una variable.",
+  "consejo_en": "Log weights and reps every session: if you have not improved at all in three or four weeks, the stimulus no longer beats your threshold and it is time to change one variable.",
+  "modulo": "4. Mecanismos de Adaptación"
+ },
+ {
+  "id": "principios-del-entrenamiento",
+  "seccion": "entrenamiento",
+  "titulo_es": "Los principios del entrenamiento que debes conocer",
+  "titulo_en": "Training Principles You Should Know",
+  "resumen_es": "Individualización, especificidad, variedad, progresión y reversibilidad son reglas básicas que separan un plan eficaz de uno improvisado. Aplicadas con sentido común, aceleran tus resultados y reducen el riesgo de lesión.",
+  "resumen_en": "Individualization, specificity, variety, progression and reversibility are core rules that separate an effective plan from a random one. Applied with common sense, they speed up your results and lower your injury risk.",
+  "bloques": [
+   {
+    "h_es": "Individualización y participación activa",
+    "h_en": "Individualization and active participation",
+    "p_es": "Cada persona responde de forma distinta al mismo estímulo. Un buen plan parte de una valoración de tus patrones de movimiento, tus limitaciones y tu nivel en fuerza y resistencia, y tiene en cuenta tu edad, tu sexo y aspectos como el ciclo menstrual. También es clave que entiendas qué haces y por qué: fijar objetivos junto a tu entrenador, conocer los resultados de tus evaluaciones y aprender a valorar tu propio rendimiento aumenta la adherencia. El progreso debe ir de lo general a lo específico, de lo sencillo a lo complejo y de lo conocido a lo nuevo.",
+    "p_en": "Everyone responds differently to the same stimulus. A good plan starts with an assessment of your movement patterns, limitations and strength and endurance levels, and takes your age, sex and factors like the menstrual cycle into account. It is also key that you understand what you are doing and why: setting goals with your coach, knowing your test results and learning to judge your own performance all improve adherence. Progress should move from general to specific, from simple to complex and from familiar to new."
+   },
+   {
+    "h_es": "Especificidad y transferencia",
+    "h_en": "Specificity and transfer",
+    "p_es": "Las adaptaciones son específicas del patrón de movimiento, la intensidad, el ángulo y el tipo de contracción que entrenas. La transferencia describe cómo influye un entrenamiento en otro objetivo: puede ser positiva si lo mejora, neutra si no lo cambia o negativa si lo empeora. Por ejemplo, el cardio muy largo y frecuente puede interferir con la potencia. Si quieres mejorar en algo concreto, ya sea un levantamiento, un deporte o subir escaleras sin fatiga, una parte de tu entrenamiento debe parecerse a ello.",
+    "p_en": "Adaptations are specific to the movement pattern, intensity, angle and type of contraction you train. Transfer describes how one type of training affects another goal: it can be positive if it improves it, neutral if it does not change it or negative if it hurts it. For example, very long and frequent cardio can interfere with power. If you want to get better at something specific, whether a lift, a sport or climbing stairs without fatigue, part of your training should resemble it."
+   },
+   {
+    "h_es": "Variedad y progresión",
+    "h_en": "Variety and progression",
+    "p_es": "Si el estímulo nunca cambia aparece la resistencia adaptativa: el cuerpo responde cada vez menos, y además baja la motivación. Conviene variar ejercicios, cargas, métodos y entorno, pero de forma planificada, no al azar. La progresión puede ser lineal, bajando volumen y subiendo intensidad, típica de los deportes de fuerza; lineal inversa, bajando intensidad y subiendo volumen; u ondulante, variando la carga cada día o cada semana. Con los años el progreso se ralentiza y se necesitan periodos de descarga para evitar el efecto meseta.",
+    "p_en": "If the stimulus never changes, adaptive resistance appears: the body responds less and less, and motivation drops too. It pays to vary exercises, loads, methods and environment, but in a planned way, not at random. Progression can be linear, cutting volume while raising intensity, typical of strength sports; reverse linear, lowering intensity while raising volume; or undulating, changing the load daily or weekly. Over the years progress slows down and deload periods are needed to avoid plateaus."
+   },
+   {
+    "h_es": "Reversibilidad y efectos residuales",
+    "h_en": "Reversibility and residual effects",
+    "p_es": "Lo que no se entrena se pierde, pero no todo a la misma velocidad. El efecto residual es el tiempo que conservas una adaptación tras dejar de entrenarla. Según los datos clásicos de Issurin, la resistencia aeróbica y la fuerza máxima se mantienen alrededor de un mes, mientras que la resistencia de alta intensidad, la fuerza-resistencia y sobre todo la velocidad máxima se pierden antes. Esto te permite organizar bloques: no hace falta entrenarlo todo a la vez, pero sí volver a cada cualidad antes de perderla.",
+    "p_en": "What you do not train you lose, but not all at the same speed. The residual effect is how long you keep an adaptation after you stop training it. According to Issurin's classic data, aerobic endurance and maximal strength last about a month, while high intensity endurance, strength endurance and especially maximal speed fade sooner. This lets you organize training in blocks: you do not need to train everything at once, but you should return to each quality before you lose it."
+   }
+  ],
+  "claves_es": [
+   "Tu plan debe partir de una valoración personal.",
+   "Entender el porqué de cada ejercicio mejora la adherencia.",
+   "Entrena de forma parecida a lo que quieres mejorar.",
+   "Varía de forma planificada, no al azar.",
+   "Usa progresión lineal, inversa u ondulante según tu objetivo.",
+   "Las cualidades se pierden a ritmos distintos cuando dejas de entrenarlas.",
+   "La evaluación periódica permite ajustar las cargas."
+  ],
+  "claves_en": [
+   "Your plan should start with a personal assessment.",
+   "Understanding the why behind each exercise boosts adherence.",
+   "Train in a way that resembles what you want to improve.",
+   "Vary your training on purpose, not at random.",
+   "Use linear, reverse or undulating progression depending on your goal.",
+   "Qualities fade at different rates when you stop training them.",
+   "Regular testing lets you adjust your loads."
+  ],
+  "tabla": {
+   "titulo_es": "Efectos residuales aproximados (Issurin)",
+   "titulo_en": "Approximate residual effects (Issurin)",
+   "cols_es": [
+    "Cualidad",
+    "Días que se mantiene"
+   ],
+   "cols_en": [
+    "Quality",
+    "Days it lasts"
+   ],
+   "filas": [
+    [
+     "Resistencia aeróbica / Aerobic endurance",
+     "30 ± 5"
+    ],
+    [
+     "Fuerza máxima / Maximal strength",
+     "30 ± 5"
+    ],
+    [
+     "Resistencia anaeróbica / Anaerobic endurance",
+     "18 ± 4"
+    ],
+    [
+     "Fuerza-resistencia / Strength endurance",
+     "15 ± 5"
+    ],
+    [
+     "Velocidad máxima / Maximal speed",
+     "5 ± 3"
+    ]
+   ]
+  },
+  "consejo_es": "Si vas a estar unas semanas sin poder entrenar normal, haz al menos una o dos sesiones cortas y pesadas por semana: mantener cuesta mucho menos que recuperar.",
+  "consejo_en": "If you will be unable to train normally for a few weeks, do at least one or two short, heavy sessions per week: maintaining takes far less than rebuilding.",
+  "modulo": "4. Mecanismos de Adaptación"
+ },
+ {
+  "id": "fatiga-central-y-periferica",
+  "seccion": "recuperacion",
+  "titulo_es": "La fatiga: central y periférica",
+  "titulo_en": "Fatigue: Central and Peripheral",
+  "resumen_es": "La fatiga es cualquier pérdida de fuerza o potencia provocada por el ejercicio. Puede originarse en el cerebro y los nervios o en el propio músculo, y reconocerla te ayuda a dosificar mejor tus sesiones.",
+  "resumen_en": "Fatigue is any exercise-induced drop in force or power. It can start in the brain and nerves or in the muscle itself, and recognizing it helps you dose your sessions better.",
+  "bloques": [
+   {
+    "h_es": "Qué es la fatiga",
+    "h_en": "What fatigue is",
+    "p_es": "Producir fuerza exige una cadena de pasos: el cerebro envía la orden, la médula la transmite, la motoneurona activa la fibra y esta se contrae. Un fallo en cualquier eslabón reduce la fuerza. Sus síntomas habituales incluyen cansancio progresivo, rigidez, calambres, peor coordinación y precisión, respiración y pulso más altos, menos apetito, peor sueño y menos concentración. La fatiga no es mala en sí misma: es parte del estímulo. El problema aparece cuando se acumula sin recuperación.",
+    "p_en": "Producing force takes a chain of steps: the brain sends the command, the spinal cord relays it, the motor neuron activates the fiber and the fiber contracts. A failure at any link reduces force. Common symptoms include growing tiredness, stiffness, cramps, poorer coordination and precision, higher breathing and pulse, less appetite, worse sleep and lower concentration. Fatigue is not bad in itself: it is part of the stimulus. The problem starts when it piles up without recovery."
+   },
+   {
+    "h_es": "Fatiga central",
+    "h_en": "Central fatigue",
+    "p_es": "La fatiga central nace en el sistema nervioso: el cerebro y la médula pierden capacidad para activar el músculo al máximo. Con el esfuerzo repetido, las motoneuronas se vuelven menos excitables y los nervios sensitivos del músculo envían señales que frenan la orden motora. Sustancias como el amonio, que en ejercicio intenso puede aumentar alrededor de un 200%, o la serotonina participan en este freno. Por eso, tras sesiones muy pesadas o muy largas, puedes sentirte torpe y sin chispa aunque el músculo no esté dañado.",
+    "p_en": "Central fatigue starts in the nervous system: the brain and spinal cord lose some ability to fully activate the muscle. With repeated effort, motor neurons become less excitable, and sensory nerves in the muscle send signals that dampen the motor command. Substances like ammonia, which can rise by about 200% during intense exercise, and serotonin play a part in this braking effect. That is why after very heavy or very long sessions you can feel clumsy and flat even when the muscle itself is not damaged."
+   },
+   {
+    "h_es": "Fatiga periférica",
+    "h_en": "Peripheral fatigue",
+    "p_es": "La fatiga periférica ocurre dentro del músculo. Influyen los cambios de acidez y temperatura, el flujo de sangre, la acumulación de productos de la degradación del ATP, como el fosfato, y la pérdida del control del calcio que dispara la contracción. Es la que notas como quemazón y pérdida de repeticiones dentro de una serie. Suele recuperarse en minutos u horas, mientras que el daño muscular de una sesión intensa, reflejado en marcadores como la creatina quinasa (CK), puede tardar varios días.",
+    "p_en": "Peripheral fatigue happens inside the muscle. Changes in acidity and temperature, blood flow, the buildup of products from ATP breakdown such as phosphate, and the loss of control over the calcium that triggers contraction all play a role. It is what you feel as burning and losing reps within a set. It usually clears in minutes to hours, while the muscle damage from a hard session, reflected in markers like creatine kinase (CK), can take several days."
+   },
+   {
+    "h_es": "Cómo medirla",
+    "h_en": "How to measure it",
+    "p_es": "En el día a día, las herramientas más útiles son sencillas: tu rendimiento con cargas conocidas, la velocidad a la que mueves la barra, la sensación de esfuerzo y la variabilidad de la frecuencia cardiaca por la mañana. En entornos médicos o de alto rendimiento se usan también análisis de sangre como la CK, la urea o las transaminasas, y el consumo de oxígeno tras el ejercicio. Estos análisis deben interpretarlos profesionales sanitarios; si tienes dolor muscular extremo u orina muy oscura tras entrenar, acude al médico.",
+    "p_en": "Day to day, the most useful tools are simple: your performance with familiar loads, how fast you move the bar, your rating of effort and your morning heart rate variability. In medical or elite settings, blood tests like CK, urea or liver enzymes and post exercise oxygen consumption are also used. Those tests should be interpreted by healthcare professionals; if you have extreme muscle pain or very dark urine after training, see a doctor."
+   }
+  ],
+  "claves_es": [
+   "La fatiga es una caída de fuerza o potencia por el ejercicio.",
+   "La central viene del sistema nervioso; la periférica, del músculo.",
+   "La periférica se recupera en minutos u horas.",
+   "El daño muscular puede tardar varios días en resolverse.",
+   "Tu rendimiento con cargas conocidas es un gran indicador.",
+   "Dolor extremo u orina oscura tras entrenar requieren atención médica."
+  ],
+  "claves_en": [
+   "Fatigue is an exercise-induced drop in force or power.",
+   "Central fatigue comes from the nervous system; peripheral, from the muscle.",
+   "Peripheral fatigue clears in minutes to hours.",
+   "Muscle damage can take several days to resolve.",
+   "Your performance with familiar loads is a great indicator.",
+   "Extreme pain or dark urine after training needs medical attention."
+  ],
+  "tabla": {
+   "titulo_es": "Central frente a periférica",
+   "titulo_en": "Central versus peripheral",
+   "cols_es": [
+    "Aspecto",
+    "Central",
+    "Periférica"
+   ],
+   "cols_en": [
+    "Aspect",
+    "Central",
+    "Peripheral"
+   ],
+   "filas": [
+    [
+     "Origen / Origin",
+     "Cerebro y médula / Brain and spinal cord",
+     "Músculo / Muscle"
+    ],
+    [
+     "Cómo se nota / How it feels",
+     "Torpeza, sin chispa / Clumsy, flat",
+     "Quemazón, menos repeticiones / Burning, fewer reps"
+    ],
+    [
+     "Típica tras / Typical after",
+     "Sesiones muy pesadas o largas / Very heavy or long sessions",
+     "Series largas e intensas / Long, intense sets"
+    ]
+   ]
+  },
+  "consejo_es": "Si las cargas habituales se mueven claramente más lentas o pesadas en el calentamiento, reduce el volumen de ese día en lugar de forzar.",
+  "consejo_en": "If your usual loads feel clearly slower or heavier during the warm-up, cut that day's volume instead of forcing it.",
+  "modulo": "3. Fisiología del Ejercicio"
+ },
+ {
+  "id": "sobreentrenamiento-como-evitarlo",
+  "seccion": "recuperacion",
+  "titulo_es": "Sobreentrenamiento: señales y cómo evitarlo",
+  "titulo_en": "Overtraining: Warning Signs and Prevention",
+  "resumen_es": "Cuando la carga supera de forma continuada tu capacidad de recuperación, el rendimiento se estanca o cae durante semanas. Detectar las señales a tiempo y aplicar unas pocas reglas lo previene en la gran mayoría de casos.",
+  "resumen_en": "When training load keeps exceeding your recovery capacity, performance stalls or drops for weeks. Catching the signs early and following a few rules prevents it in the vast majority of cases.",
+  "bloques": [
+   {
+    "h_es": "Overreaching y sobreentrenamiento",
+    "h_en": "Overreaching and overtraining",
+    "p_es": "Un bloque duro que deja algo de fatiga y después, con descanso, produce mejora es normal y útil. El problema llega cuando no hay equilibrio entre entrenamiento y recuperación: primero aparece el overreaching no funcional, con un bajón que dura semanas, y en casos extremos el síndrome de sobreentrenamiento, que puede durar meses. Además, no todo viene del gimnasio: dormir poco, comer mal, el estrés laboral o los problemas personales suman. Por eso se describe como un bajo rendimiento sin explicación que persiste pese al descanso.",
+    "p_en": "A hard block that leaves some fatigue and then, after rest, produces improvement is normal and useful. Trouble starts when training and recovery are out of balance: first comes non-functional overreaching, a slump lasting weeks, and in extreme cases overtraining syndrome, which can last months. Not everything comes from the gym either: poor sleep, poor eating, work stress or personal problems all add up. That is why it is described as unexplained underperformance that persists despite rest."
+   },
+   {
+    "h_es": "Señales de alarma",
+    "h_en": "Warning signs",
+    "p_es": "La señal definitiva es que el rendimiento se deteriora o se estanca, pero suele venir acompañada de otras: menos tolerancia al entrenamiento y más necesidad de descanso, peor coordinación y más fallos técnicos, frecuencia cardiaca en reposo o tensión alterada, pulso más alto de lo habitual en esfuerzos suaves, trastornos del sueño y del apetito, irritabilidad o falta de motivación. Tener una o dos señales aisladas no significa que estés sobreentrenado, pero varias juntas durante días son motivo para frenar.",
+    "p_en": "The definitive sign is performance that deteriorates or stalls, but it usually comes with others: lower training tolerance and greater need for rest, worse coordination and more technical errors, altered resting heart rate or blood pressure, higher than usual pulse during easy efforts, sleep and appetite problems, irritability or lack of motivation. One or two isolated signs do not mean you are overtrained, but several together for days are a reason to ease off."
+   },
+   {
+    "h_es": "Reglas prácticas de prevención",
+    "h_en": "Practical prevention rules",
+    "p_es": "Siguiendo las pautas de Mujika: lleva un registro fiable de tu rendimiento; ajusta volumen e intensidad o toma un día libre cuando rindas menos o notes fatiga excesiva; evita la monotonía; individualiza la intensidad; cuida alimentación, hidratación y sueño; y ten en cuenta otros estresores como viajes, trabajo o problemas familiares. Si ya estás pasado de vueltas, el tratamiento es descanso; en casos leves basta con reducir el entrenamiento. La vuelta debe ser gradual y guiada por cómo te encuentras.",
+    "p_en": "Following Mujika's guidelines: keep an accurate log of your performance; adjust volume and intensity or take a day off when you perform worse or feel excessive fatigue; avoid monotony; individualize intensity; take care of nutrition, hydration and sleep; and account for other stressors such as travel, work or family issues. If you are already overcooked, the treatment is rest; in mild cases reducing training is enough. The return should be gradual and guided by how you feel."
+   },
+   {
+    "h_es": "Herramientas de control",
+    "h_en": "Monitoring tools",
+    "p_es": "Un diario de entrenamiento con pesos, repeticiones, horas de sueño y estado de ánimo es la herramienta más barata y eficaz. Puedes añadir cuestionarios sencillos de bienestar, la medición matinal de la variabilidad de la frecuencia cardiaca o la velocidad de la barra con cargas fijas. Si los síntomas persisten más de un par de semanas pese a descansar, consulta con un médico para descartar otras causas como anemia, infecciones o problemas hormonales.",
+    "p_en": "A training diary with weights, reps, hours of sleep and mood is the cheapest and most effective tool. You can add simple wellness questionnaires, morning heart rate variability readings or bar speed with fixed loads. If symptoms persist for more than a couple of weeks despite rest, see a doctor to rule out other causes such as anemia, infections or hormonal issues."
+   }
+  ],
+  "claves_es": [
+   "El rendimiento estancado o en caída es la señal clave.",
+   "El estrés de la vida suma al del entrenamiento.",
+   "Ajusta o descansa cuando rindas menos de lo normal.",
+   "Evita la monotonía y personaliza la intensidad.",
+   "Sueño, comida e hidratación son parte del plan.",
+   "Si los síntomas duran semanas, consulta a un médico."
+  ],
+  "claves_en": [
+   "Stalled or falling performance is the key sign.",
+   "Life stress adds to training stress.",
+   "Adjust or rest when you perform below normal.",
+   "Avoid monotony and personalize intensity.",
+   "Sleep, food and hydration are part of the plan.",
+   "If symptoms last weeks, see a doctor."
+  ],
+  "tabla": {
+   "titulo_es": "Señales frecuentes de sobreentrenamiento",
+   "titulo_en": "Common overtraining signs",
+   "cols_es": [
+    "Área",
+    "Señales"
+   ],
+   "cols_en": [
+    "Area",
+    "Signs"
+   ],
+   "filas": [
+    [
+     "Rendimiento / Performance",
+     "Menos fuerza, potencia o resistencia; más fallos técnicos / Less strength, power or endurance; more technical errors"
+    ],
+    [
+     "Fisiología / Physiology",
+     "Pulso en reposo alterado; pulso alto en esfuerzos suaves / Altered resting pulse; high pulse on easy efforts"
+    ],
+    [
+     "Descanso / Rest",
+     "Sueño y apetito alterados / Disturbed sleep and appetite"
+    ],
+    [
+     "Ánimo / Mood",
+     "Irritabilidad, desmotivación / Irritability, low motivation"
+    ]
+   ]
+  },
+  "consejo_es": "Anota cada mañana del 1 al 5 cómo has dormido, tu energía y tus agujetas: si la suma baja varios días seguidos, toca una sesión suave o descanso.",
+  "consejo_en": "Each morning, rate your sleep, energy and soreness from 1 to 5: if the total drops several days in a row, it is time for an easy session or rest.",
+  "modulo": "3. Fisiología del Ejercicio"
+ },
+ {
+  "id": "recuperacion-activa-y-deuda-de-oxigeno",
+  "seccion": "recuperacion",
+  "titulo_es": "Recuperación activa, deuda de oxígeno y equilibrio anabólico",
+  "titulo_en": "Active Recovery, Oxygen Debt and Anabolic Balance",
+  "resumen_es": "Tras el ejercicio el cuerpo sigue trabajando para reponer energía y reparar tejidos. Moverte suave, comer bien alrededor del entrenamiento y respetar los descansos acelera ese proceso.",
+  "resumen_en": "After exercise your body keeps working to restore energy and repair tissue. Moving gently, eating well around training and respecting rest days speeds up that process.",
+  "bloques": [
+   {
+    "h_es": "La deuda de oxígeno",
+    "h_en": "Oxygen debt",
+    "p_es": "Al terminar un esfuerzo, el consumo de oxígeno no vuelve al reposo de golpe. Durante los primeros minutos cae bruscamente: es el componente rápido, que repone la fosfocreatina y las reservas de oxígeno. Después permanece algo elevado y desciende poco a poco durante aproximadamente una hora: es el componente lento, que se usa para reciclar el lactato en glucosa y glucógeno o quemarlo como combustible. Cuanto más intensa y larga la sesión, mayor es esta deuda.",
+    "p_en": "When an effort ends, oxygen consumption does not drop back to rest instantly. During the first minutes it falls sharply: this is the fast component, which refills phosphocreatine and oxygen stores. Then it stays somewhat elevated and declines slowly for about an hour: this is the slow component, used to recycle lactate into glucose and glycogen or burn it as fuel. The more intense and longer the session, the bigger this debt."
+   },
+   {
+    "h_es": "Recuperación pasiva y activa",
+    "h_en": "Passive and active recovery",
+    "p_es": "La recuperación es un concepto amplio que incluye sueño, nutrición, entorno y gestión del estrés. En la práctica hay dos formas: la pasiva, sin actividad, como el masaje, y la activa, con ejercicio ligero en torno al 50% del VO2máx, por ejemplo pedalear o caminar suave. La activa acelera la recarga de fosfocreatina, la eliminación del lactato y la reposición del glucógeno, y en general hace que te recuperes antes. Es una buena opción para el día siguiente a una sesión muy dura o al final del entrenamiento.",
+    "p_en": "Recovery is a broad concept that includes sleep, nutrition, environment and stress management. In practice there are two forms: passive, with no activity, such as massage, and active, with light exercise around 50% of VO2max, like easy cycling or walking. Active recovery speeds up phosphocreatine refill, lactate clearance and glycogen restoration, and generally helps you bounce back sooner. It is a great choice for the day after a very hard session or at the end of a workout."
+   },
+   {
+    "h_es": "Construir y gastar: mTOR y AMPK",
+    "h_en": "Building and spending: mTOR and AMPK",
+    "p_es": "Dentro de la célula hay dos interruptores que se oponen. AMPK se activa cuando falta energía, por ejemplo con ejercicio aeróbico o ayuno, y favorece las mitocondrias, la sensibilidad a la insulina y el uso de grasas. mTOR se activa con la tensión mecánica, los aminoácidos y la insulina, y construye músculo. Ambos son necesarios; el exceso de cualquiera tiene inconvenientes. Para ganar músculo, conviene entrenar fuerza sin un gran déficit calórico y comer cerca de la sesión; para la salud metabólica, el cardio suave también aporta mucho.",
+    "p_en": "Inside the cell there are two opposing switches. AMPK turns on when energy is low, for example with aerobic exercise or fasting, and supports mitochondria, insulin sensitivity and fat use. mTOR turns on with mechanical tension, amino acids and insulin, and builds muscle. You need both; too much of either has downsides. To build muscle, lift without a large calorie deficit and eat close to your session; for metabolic health, easy cardio also helps a lot."
+   },
+   {
+    "h_es": "Rutina de recuperación sencilla",
+    "h_en": "A simple recovery routine",
+    "p_es": "Termina las sesiones duras con 5 a 10 minutos de actividad muy suave. Toma una comida con proteína y carbohidratos en las horas siguientes al entrenamiento. Prioriza dormir lo suficiente y con horarios regulares. En los días de descanso, camina o haz movilidad ligera en lugar de quedarte inmóvil todo el día. Y deja al menos 48 horas antes de volver a cargar con fuerza el mismo grupo muscular, sobre todo si notas agujetas intensas.",
+    "p_en": "Finish hard sessions with 5 to 10 minutes of very easy activity. Have a meal with protein and carbohydrates in the hours after training. Prioritize getting enough sleep on a regular schedule. On rest days, walk or do light mobility instead of staying still all day. And allow at least 48 hours before loading the same muscle group hard again, especially if you feel intense soreness."
+   }
+  ],
+  "claves_es": [
+   "Tras el ejercicio el consumo de oxígeno sigue alto hasta una hora.",
+   "El componente rápido recarga la fosfocreatina.",
+   "La recuperación activa se hace en torno al 50% del VO2máx.",
+   "Moverse suave ayuda a eliminar lactato y reponer glucógeno.",
+   "La tensión y la proteína activan mTOR, el interruptor anabólico.",
+   "Duerme bien y deja 48 horas entre sesiones duras del mismo músculo."
+  ],
+  "claves_en": [
+   "After exercise, oxygen use stays elevated for up to an hour.",
+   "The fast component refills phosphocreatine.",
+   "Active recovery is done at about 50% of VO2max.",
+   "Easy movement helps clear lactate and restore glycogen.",
+   "Tension and protein activate mTOR, the anabolic switch.",
+   "Sleep well and allow 48 hours between hard sessions for the same muscle."
+  ],
+  "tabla": {
+   "titulo_es": "Recuperación pasiva frente a activa",
+   "titulo_en": "Passive versus active recovery",
+   "cols_es": [
+    "Tipo",
+    "Ejemplos",
+    "Beneficio principal"
+   ],
+   "cols_en": [
+    "Type",
+    "Examples",
+    "Main benefit"
+   ],
+   "filas": [
+    [
+     "Pasiva / Passive",
+     "Masaje, descanso / Massage, rest",
+     "Relajación / Relaxation"
+    ],
+    [
+     "Activa / Active",
+     "Caminar, bici suave (50% VO2máx) / Walking, easy cycling (50% VO2max)",
+     "Recarga de PCr, lactato y glucógeno / PCr, lactate and glycogen recovery"
+    ]
+   ]
+  },
+  "consejo_es": "El día después de entrenar pierna fuerte, haz 20 minutos de bici o paseo suave: notarás menos rigidez que si te quedas sentado todo el día.",
+  "consejo_en": "The day after a heavy leg session, do 20 minutes of easy cycling or walking: you will feel less stiff than if you sit all day.",
+  "modulo": "3. Fisiología del Ejercicio / 4. Mecanismos de Adaptación"
+ },
+ {
+  "id": "palancas-planos-y-brazo-de-momento",
+  "seccion": "anatomia",
+  "titulo_es": "Palancas, planos y brazo de momento",
+  "titulo_en": "Levers, Planes and Moment Arms",
+  "resumen_es": "Tus articulaciones funcionan como palancas y tus movimientos ocurren en tres planos. Entender el brazo de momento explica por qué un ejercicio es más duro en un punto concreto y cómo hacerlo más fácil o más difícil.",
+  "resumen_en": "Your joints work as levers and your movements happen in three planes. Understanding the moment arm explains why an exercise is hardest at a certain point and how to make it easier or harder.",
+  "bloques": [
+   {
+    "h_es": "Planos y ejes del cuerpo",
+    "h_en": "Body planes and axes",
+    "p_es": "Se describen desde la posición anatómica: de pie, mirando al frente y con las palmas hacia delante. El plano sagital divide el cuerpo en izquierda y derecha y en él ocurren flexiones y extensiones, como en la sentadilla o el curl. El plano frontal lo divide en delante y detrás y permite abducciones y aducciones, como en las elevaciones laterales. El plano transversal lo divide en arriba y abajo y es el de las rotaciones. Cada plano gira alrededor de un eje perpendicular a él.",
+    "p_en": "They are described from the anatomical position: standing, facing forward with palms forward. The sagittal plane splits the body into left and right, and flexion and extension happen in it, as in a squat or curl. The frontal plane splits it into front and back and allows abduction and adduction, as in lateral raises. The transverse plane splits it into top and bottom and is the plane of rotation. Each plane turns around an axis perpendicular to it."
+   },
+   {
+    "h_es": "Los tres tipos de palanca",
+    "h_en": "The three lever classes",
+    "p_es": "En las palancas de primer género el apoyo está entre la fuerza y la resistencia, como al extender el cuello. En las de segundo género la resistencia está entre el apoyo y la fuerza, como al ponerte de puntillas: dan mucha ventaja mecánica. En las de tercer género la fuerza está entre el apoyo y la resistencia, como el bíceps al flexionar el codo. Estas últimas son las más comunes en el cuerpo: sacrifican fuerza a cambio de velocidad y amplitud. Se cumple la ley de la palanca: fuerza por su brazo igual a resistencia por el suyo.",
+    "p_en": "In first class levers the pivot sits between the force and the resistance, as when you extend your neck. In second class levers the resistance sits between the pivot and the force, as when you rise onto your toes: they offer a big mechanical advantage. In third class levers the force sits between the pivot and the resistance, like the biceps flexing the elbow. These are the most common in the body: they trade force for speed and range. The law of the lever applies: force times its arm equals resistance times its arm."
+   },
+   {
+    "h_es": "Torque y brazo de momento",
+    "h_en": "Torque and moment arm",
+    "p_es": "El torque es la fuerza que hace girar una articulación y se calcula como fuerza por brazo de momento (T = F x r). El brazo de momento es la distancia perpendicular entre la línea de la fuerza, normalmente la gravedad, y la articulación. En una elevación lateral, con el brazo colgando el brazo de momento es casi cero y el ejercicio es fácil; con el brazo horizontal es máximo y el ejercicio es más duro. En general, con pesos libres el punto más duro aparece cuando el segmento que mueves queda paralelo al suelo.",
+    "p_en": "Torque is the force that rotates a joint and equals force times moment arm (T = F x r). The moment arm is the perpendicular distance between the line of force, usually gravity, and the joint. In a lateral raise, with the arm hanging the moment arm is almost zero and the exercise is easy; with the arm horizontal it is at its maximum and the exercise is hardest. In general, with free weights the toughest point comes when the segment you are moving is parallel to the floor."
+   },
+   {
+    "h_es": "Cómo usarlo para progresar",
+    "h_en": "Using it to progress",
+    "p_es": "Puedes regular la dificultad sin cambiar el peso modificando el brazo de resistencia. Acercar la carga a la articulación hace el ejercicio más fácil y seguro, como hacer flexiones con las rodillas apoyadas o elevaciones laterales con el codo flexionado. Alejarla lo hace más exigente, como pasar a la flexión completa o estirar el brazo. Esto también protege: en la sentadilla o el peso muerto, mantener la barra cerca del cuerpo reduce el torque en la zona lumbar.",
+    "p_en": "You can adjust difficulty without changing the weight by modifying the resistance arm. Bringing the load closer to the joint makes the exercise easier and safer, like doing push-ups on your knees or lateral raises with bent elbows. Moving it farther away makes it harder, like progressing to full push-ups or straightening the arm. This also protects you: in squats and deadlifts, keeping the bar close to your body reduces torque on your lower back."
+   }
+  ],
+  "claves_es": [
+   "Hay tres planos: sagital, frontal y transversal.",
+   "La mayoría de palancas del cuerpo son de tercer género.",
+   "Torque = fuerza x brazo de momento.",
+   "El punto más duro suele darse con el segmento paralelo al suelo.",
+   "Acercar la carga a la articulación facilita el ejercicio.",
+   "En sentadilla y peso muerto, barra cerca del cuerpo."
+  ],
+  "claves_en": [
+   "There are three planes: sagittal, frontal and transverse.",
+   "Most levers in the body are third class.",
+   "Torque = force x moment arm.",
+   "The hardest point usually comes with the segment parallel to the floor.",
+   "Bringing the load closer to the joint makes it easier.",
+   "In squats and deadlifts, keep the bar close to your body."
+  ],
+  "tabla": {
+   "titulo_es": "Tipos de palanca en el cuerpo",
+   "titulo_en": "Lever classes in the body",
+   "cols_es": [
+    "Género",
+    "Disposición",
+    "Ejemplo"
+   ],
+   "cols_en": [
+    "Class",
+    "Arrangement",
+    "Example"
+   ],
+   "filas": [
+    [
+     "1º / 1st",
+     "Apoyo en el centro / Pivot in the middle",
+     "Extensión de cuello / Neck extension"
+    ],
+    [
+     "2º / 2nd",
+     "Resistencia en el centro / Resistance in the middle",
+     "Ponerse de puntillas / Rising onto toes"
+    ],
+    [
+     "3º / 3rd",
+     "Fuerza en el centro / Force in the middle",
+     "Curl de bíceps / Biceps curl"
+    ]
+   ]
+  },
+  "consejo_es": "Si un ejercicio te cuesta demasiado, antes de bajar el peso prueba a acercar la carga a la articulación; cuando lo domines, aléjala poco a poco.",
+  "consejo_en": "If an exercise is too hard, before lowering the weight try bringing the load closer to the joint; once you master it, move it farther out gradually.",
+  "modulo": "10. Biomecánica"
+ },
+ {
+  "id": "punto-critico-y-variables-biomecanicas",
+  "seccion": "entrenamiento",
+  "titulo_es": "El punto crítico y las variables que puedes modificar",
+  "titulo_en": "The Sticking Point and the Variables You Can Change",
+  "resumen_es": "El punto crítico es el tramo del recorrido donde la barra casi se para. Aparece con cargas altas y se puede gestionar cambiando planos, palancas o herramientas, además de respetando las leyes básicas de la física.",
+  "resumen_en": "The sticking point is the part of the range where the bar nearly stalls. It shows up with heavy loads and can be managed by changing planes, leverage or tools, while respecting basic physics.",
+  "bloques": [
+   {
+    "h_es": "Qué es el sticking point",
+    "h_en": "What the sticking point is",
+    "p_es": "Es el momento del recorrido en el que el músculo encuentra su mayor resistencia y pierde capacidad para acelerar la carga. Con pesos ligeros no se nota porque la inercia te ayuda a pasarlo, pero en press banca se hace evidente a partir de aproximadamente el 70% del 1RM y muy claro por encima del 80%. Se debe sobre todo a la desventaja mecánica, es decir, un brazo de resistencia mayor que el de potencia, combinada con el paso de tensión elástica a tensión activa del músculo.",
+    "p_en": "It is the point in the range where the muscle meets its greatest resistance and loses the ability to accelerate the load. With light weights you do not notice it because momentum carries you through, but in the bench press it becomes evident from about 70% of 1RM and very clear above 80%. It is mainly caused by mechanical disadvantage, meaning a resistance arm longer than the force arm, combined with the shift from elastic tension to active muscle tension."
+   },
+   {
+    "h_es": "Las leyes de Newton en el gimnasio",
+    "h_en": "Newton's laws in the gym",
+    "p_es": "La fuerza es masa por aceleración (F = m x a). Esto significa que con la misma carga, acelerar más genera picos de fuerza mayores. No es malo: el entrenamiento con intención de velocidad es eficaz y activa fibras rápidas. Pero esos picos exigen tejido conectivo preparado y control técnico, sobre todo en la fase de frenado. La potencia es fuerza por velocidad (P = F x v), por eso se maximiza con cargas intermedias movidas rápido. Acelera con control y nunca dejes caer la barra para rebotar.",
+    "p_en": "Force equals mass times acceleration (F = m x a). With the same load, accelerating harder creates bigger force peaks. That is not bad: training with speed intent is effective and recruits fast fibers. But those peaks require prepared connective tissue and technical control, especially when braking. Power equals force times velocity (P = F x v), which is why it peaks with moderate loads moved fast. Accelerate with control and never drop the bar to bounce it."
+   },
+   {
+    "h_es": "Variables que puedes cambiar",
+    "h_en": "Variables you can change",
+    "p_es": "Puedes modificar el plano de ejecución, por ejemplo usar un banco declinado o inclinado, lo que desplaza el punto crítico a otro ángulo. Puedes hacerlo desaparecer o suavizarlo con herramientas como bandas elásticas o un sling shot en el press banca. Puedes invertir el punto fijo y el móvil, por ejemplo pasar de un jalón a una dominada, lo que cambia la activación muscular. Y puedes acortar o alargar el brazo de resistencia para crear progresiones de más fácil a más difícil.",
+    "p_en": "You can change the plane of execution, for example using a decline or incline bench, which shifts the sticking point to another angle. You can remove or soften it with tools like resistance bands or a sling shot on the bench press. You can swap the fixed and moving points, such as moving from a lat pulldown to a pull-up, which changes muscle activation. And you can shorten or lengthen the resistance arm to build progressions from easier to harder."
+   },
+   {
+    "h_es": "Técnica segura en los grandes básicos",
+    "h_en": "Safe technique on the big lifts",
+    "p_es": "Para que las fuerzas externas no superen lo que tus músculos pueden controlar en cada articulación: mantén la carga cerca del cuerpo en sentadillas, pesos muertos y remos; estabiliza el tronco con una buena presión abdominal antes de mover la barra; controla la bajada en lugar de dejarla caer; y no fuerces repeticiones cuando la técnica se rompe en el punto crítico. Si te atascas siempre en el mismo punto, trabaja ese ángulo con ejercicios complementarios o isometrías.",
+    "p_en": "So external forces never exceed what your muscles can control at each joint: keep the load close to your body in squats, deadlifts and rows; brace your trunk with good abdominal pressure before moving the bar; control the descent instead of dropping it; and do not grind out reps when your technique breaks down at the sticking point. If you always stall at the same spot, train that angle with accessory exercises or isometric holds."
+   }
+  ],
+  "claves_es": [
+   "El punto crítico aparece a partir del 70-80% del 1RM.",
+   "Se debe sobre todo a una desventaja de palanca.",
+   "Fuerza = masa x aceleración; potencia = fuerza x velocidad.",
+   "Acelera con intención, pero frena con control.",
+   "Cambiar el banco o usar bandas desplaza el punto crítico.",
+   "Si siempre te atascas en el mismo punto, refuerza ese ángulo."
+  ],
+  "claves_en": [
+   "The sticking point appears from 70-80% of 1RM.",
+   "It is mainly caused by poor leverage.",
+   "Force = mass x acceleration; power = force x velocity.",
+   "Accelerate with intent, but brake with control.",
+   "Changing the bench angle or using bands shifts the sticking point.",
+   "If you always stall at the same spot, strengthen that angle."
+  ],
+  "tabla": {
+   "titulo_es": "Variables biomecánicas y su efecto",
+   "titulo_en": "Biomechanical variables and their effect",
+   "cols_es": [
+    "Variable",
+    "Ejemplo",
+    "Efecto"
+   ],
+   "cols_en": [
+    "Variable",
+    "Example",
+    "Effect"
+   ],
+   "filas": [
+    [
+     "Plano / Plane",
+     "Press declinado / Decline press",
+     "Desplaza el punto crítico / Shifts the sticking point"
+    ],
+    [
+     "Ayuda externa / External aid",
+     "Sling shot o bandas / Sling shot or bands",
+     "Suaviza el punto crítico / Softens the sticking point"
+    ],
+    [
+     "Punto fijo / Fixed point",
+     "Jalón frente a dominada / Pulldown vs pull-up",
+     "Cambia la activación / Changes activation"
+    ],
+    [
+     "Brazo de resistencia / Resistance arm",
+     "Codo flexionado o estirado / Bent or straight elbow",
+     "Más fácil o más difícil / Easier or harder"
+    ]
+   ]
+  },
+  "consejo_es": "Graba tus series pesadas de lado: verás dónde se frena la barra y si tu técnica cambia en ese punto, algo que a simple vista se escapa.",
+  "consejo_en": "Film your heavy sets from the side: you will see where the bar slows down and whether your technique changes at that point, which is easy to miss in the moment.",
+  "modulo": "10. Biomecánica"
+ },
+ {
+  "id": "poleas-y-maquinas-del-gimnasio",
+  "seccion": "entrenamiento",
+  "titulo_es": "Poleas y máquinas: cuánto peso mueves de verdad",
+  "titulo_en": "Pulleys and Machines: How Much Weight You Really Move",
+  "resumen_es": "El número que marcan las placas no siempre es el peso que llega a tu mano. Según el tipo de polea, la máquina puede redirigir, dividir o multiplicar la carga.",
+  "resumen_en": "The number on the weight stack is not always the load that reaches your hand. Depending on the pulley type, the machine can redirect, halve or double the load.",
+  "bloques": [
+   {
+    "h_es": "Poleas redireccionadoras",
+    "h_en": "Redirecting pulleys",
+    "p_es": "Son las más sencillas: solo cambian la dirección y el sentido de la fuerza. Gracias a ellas puedes levantar las placas tirando hacia abajo o en horizontal, como en un remo en polea baja o un jalón. La carga que sientes es prácticamente la misma que marcan las placas, salvo el pequeño rozamiento. Su gran ventaja es que permiten aplicar resistencia en direcciones imposibles con pesos libres, por ejemplo tensión constante en un cruce de poleas.",
+    "p_en": "These are the simplest: they only change the direction of the force. Thanks to them you can lift the stack by pulling down or horizontally, as in a seated cable row or a lat pulldown. The load you feel is practically the same as the stack shows, minus a little friction. Their big advantage is that they let you apply resistance in directions impossible with free weights, such as constant tension in a cable crossover."
+   },
+   {
+    "h_es": "Poleas desmultiplicadoras",
+    "h_en": "Reducing pulleys",
+    "p_es": "En estas la polea va enganchada directamente a las placas y el cable se reparte en dos tramos, uno anclado a la estructura y otro del que tiras tú. Resultado: te llega la mitad del peso. Si seleccionas 60 kg, mueves unos 30. A cambio, tienes que recorrer el doble de cable: para subir las placas 1 cm, tu mano se desplaza 2 cm. Esto hace el movimiento más suave y sin tirones, ideal para personas que vuelven de una lesión o que buscan una resistencia más uniforme.",
+    "p_en": "Here the pulley is attached directly to the stack and the cable splits into two sections, one anchored to the frame and one you pull. Result: you get half the weight. If you select 60 kg, you move about 30. In exchange, you pull twice the cable length: to lift the stack 1 cm, your hand travels 2 cm. This makes the movement smoother and free of jerks, ideal for people coming back from injury or wanting a more even resistance."
+   },
+   {
+    "h_es": "Poleas multiplicadoras",
+    "h_en": "Multiplying pulleys",
+    "p_es": "Aquí tiras o empujas directamente de la polea, así que soportas los dos tramos del cable a la vez y la carga se duplica: si las placas marcan 100 kg, mueves unos 200. Se usan en máquinas que necesitan mucha carga, como algunas prensas de piernas, sentadillas guiadas o remos en máquina, porque así se ahorran placas. Por eso las cifras de una prensa no son comparables con las de una sentadilla con barra ni entre máquinas de marcas distintas.",
+    "p_en": "Here you pull or push directly on the pulley, so you hold both cable sections at once and the load doubles: if the stack shows 100 kg, you move about 200. They are used on machines that need a lot of load, such as some leg presses, guided squat machines or machine rows, because it saves weight plates. That is why leg press numbers cannot be compared with barbell squat numbers, or even between different machine brands."
+   },
+   {
+    "h_es": "Consejos prácticos",
+    "h_en": "Practical tips",
+    "p_es": "Cuando cambies de gimnasio o de máquina, no intentes repetir el mismo número: empieza con una carga prudente y ajusta por sensaciones y repeticiones. Para medir tu progreso, compara siempre en la misma máquina. Aprovecha las poleas desmultiplicadoras para trabajo técnico, de rehabilitación o de alta repetición, y las redireccionadoras para cargar ángulos donde los pesos libres pierden tensión. Revisa siempre el estado de cables y pasadores antes de empezar.",
+    "p_en": "When you switch gyms or machines, do not try to match the same number: start with a cautious load and adjust by feel and reps. To track progress, always compare on the same machine. Use reducing pulleys for technique, rehab or high rep work, and redirecting pulleys to load angles where free weights lose tension. Always check the condition of cables and pins before you start."
+   }
+  ],
+  "claves_es": [
+   "Polea redireccionadora: mismo peso, distinta dirección.",
+   "Polea desmultiplicadora: mitad de peso, doble recorrido.",
+   "Polea multiplicadora: doble de peso.",
+   "Las cifras de máquinas distintas no son comparables.",
+   "Compara tu progreso siempre en la misma máquina.",
+   "Revisa cables y pasadores antes de cada serie."
+  ],
+  "claves_en": [
+   "Redirecting pulley: same weight, different direction.",
+   "Reducing pulley: half the weight, twice the travel.",
+   "Multiplying pulley: double the weight.",
+   "Numbers from different machines are not comparable.",
+   "Always compare your progress on the same machine.",
+   "Check cables and pins before each set."
+  ],
+  "tabla": {
+   "titulo_es": "Tipos de polea",
+   "titulo_en": "Pulley types",
+   "cols_es": [
+    "Tipo",
+    "Placas",
+    "Carga real",
+    "Ejemplo"
+   ],
+   "cols_en": [
+    "Type",
+    "Stack",
+    "Actual load",
+    "Example"
+   ],
+   "filas": [
+    [
+     "Redireccionadora / Redirecting",
+     "60 kg",
+     "≈ 60 kg",
+     "Remo en polea baja / Seated cable row"
+    ],
+    [
+     "Desmultiplicadora / Reducing",
+     "60 kg",
+     "≈ 30 kg",
+     "Algunas máquinas de curl / Some curl machines"
+    ],
+    [
+     "Multiplicadora / Multiplying",
+     "100 kg",
+     "≈ 200 kg",
+     "Algunas prensas de piernas / Some leg presses"
+    ]
+   ]
+  },
+  "consejo_es": "Fíjate en cómo está enganchado el cable a las placas: si la polea cuelga de las propias placas, estás moviendo la mitad del peso que marcan.",
+  "consejo_en": "Look at how the cable attaches to the stack: if the pulley hangs from the plates themselves, you are moving half the weight shown.",
+  "modulo": "10. Biomecánica"
+ },
+ {
+  "id": "valoracion-inicial-parq-y-seguridad",
+  "seccion": "valoracion",
+  "titulo_es": "Antes de empezar: PAR-Q, historial y consentimiento",
+  "titulo_en": "Before You Start: PAR-Q, History and Consent",
+  "resumen_es": "Una buena valoración previa detecta riesgos, adapta el plan a tu situación y aumenta tu motivación. El cuestionario PAR-Q es la primera puerta: si respondes que sí a alguna pregunta, toca pasar por el médico antes de empezar.",
+  "resumen_en": "A good pre-participation assessment spots risks, tailors the plan to your situation and boosts motivation. The PAR-Q questionnaire is the first gate: if you answer yes to any question, see a doctor before starting.",
+  "bloques": [
+   {
+    "h_es": "Para qué sirve la valoración previa",
+    "h_en": "What the pre-assessment is for",
+    "p_es": "Sus objetivos son identificar a las personas que no deberían hacer ejercicio sin control médico, las que deben entrenar bajo supervisión de un especialista y las que tienen factores de riesgo, así como detectar limitaciones que influyan en la práctica. También recoge tu historial deportivo, tu trabajo, tus hábitos, tu alimentación y tus gustos, porque un plan que disfrutas es un plan que mantienes. Sin estos datos se corre el riesgo de aplicar una intensidad excesiva a alguien con problemas cardiacos o a una persona sedentaria.",
+    "p_en": "Its goals are to identify people who should not exercise without medical clearance, those who should train under specialist supervision and those with risk factors, and to detect limitations that affect training. It also collects your exercise history, job, habits, diet and preferences, because a plan you enjoy is a plan you stick with. Without this information there is a risk of applying too much intensity to someone with heart problems or to a sedentary person."
+   },
+   {
+    "h_es": "El cuestionario PAR-Q",
+    "h_en": "The PAR-Q questionnaire",
+    "p_es": "Tiene entre 7 y 9 preguntas de sí o no sobre tu salud: si un médico te ha diagnosticado una enfermedad cardiaca, si tienes dolor en el pecho al hacer ejercicio o lo has tenido en el último mes, si pierdes el equilibrio o el conocimiento por mareos, si tomas medicación para la tensión o el corazón, si tienes algún problema óseo o articular que pueda empeorar con el ejercicio y si conoces alguna otra razón para no entrenar sin supervisión médica. Un solo sí significa consultar con el médico antes de empezar; todos no significa que puedes comenzar de forma progresiva.",
+    "p_en": "It has 7 to 9 yes or no questions about your health: whether a doctor has diagnosed a heart condition, whether you feel chest pain during exercise or have felt it in the past month, whether you lose balance or consciousness due to dizziness, whether you take medication for blood pressure or your heart, whether you have a bone or joint problem that exercise could worsen, and whether you know of any other reason not to train without medical supervision. A single yes means checking with a doctor before starting; all no answers mean you can begin progressively."
+   },
+   {
+    "h_es": "Consentimiento informado",
+    "h_en": "Informed consent",
+    "p_es": "Es un documento que explica qué tipo de ejercicio vas a hacer, el esfuerzo que supone, sus posibles riesgos y contraindicaciones. Puede ser general, para el trabajo habitual de sala, o específico, antes de pruebas exigentes como test de fuerza máxima o de esfuerzo. El entrenador debe explicártelo en persona hasta que lo entiendas, y ambos lo firmáis con una copia para cada uno. Además, un profesional serio cuenta con seguro de responsabilidad civil.",
+    "p_en": "It is a document explaining the type of exercise you will do, the effort involved, possible risks and contraindications. It can be general, for regular gym work, or specific, before demanding tests such as maximal strength or exercise stress tests. Your trainer should explain it in person until you understand it, and you both sign it, each keeping a copy. A serious professional also carries liability insurance."
+   },
+   {
+    "h_es": "Señales para parar y consultar",
+    "h_en": "Signs to stop and seek advice",
+    "p_es": "Durante el entrenamiento, detente y consulta a un profesional sanitario si notas dolor u opresión en el pecho, mareo, falta de aire desproporcionada, palpitaciones irregulares frecuentes o dolor articular agudo. Si tienes tensión alta, evita los cambios bruscos de intensidad y las posiciones boca abajo con la cabeza baja hasta que tu médico te indique otra cosa. La valoración no es un trámite de un solo día: conviene repetirla periódicamente para ver tu evolución y ajustar el plan.",
+    "p_en": "During training, stop and consult a healthcare professional if you feel chest pain or tightness, dizziness, disproportionate shortness of breath, frequent irregular palpitations or sharp joint pain. If you have high blood pressure, avoid sudden intensity changes and face-down, head-low positions until your doctor says otherwise. The assessment is not a one-day formality: it should be repeated periodically to track your progress and adjust the plan."
+   }
+  ],
+  "claves_es": [
+   "La valoración previa detecta riesgos y personaliza el plan.",
+   "El PAR-Q tiene 7-9 preguntas de sí o no.",
+   "Un solo sí: consulta médica antes de empezar.",
+   "El consentimiento informado explica esfuerzos y riesgos.",
+   "Para y consulta ante dolor en el pecho o mareo.",
+   "Repite la valoración cada cierto tiempo."
+  ],
+  "claves_en": [
+   "The pre-assessment spots risks and personalizes the plan.",
+   "The PAR-Q has 7-9 yes or no questions.",
+   "One yes: see a doctor before starting.",
+   "Informed consent explains effort and risks.",
+   "Stop and seek advice if you feel chest pain or dizziness.",
+   "Repeat the assessment periodically."
+  ],
+  "tabla": {
+   "titulo_es": "Qué incluye una valoración inicial completa",
+   "titulo_en": "What a full initial assessment includes",
+   "cols_es": [
+    "Elemento",
+    "Para qué sirve"
+   ],
+   "cols_en": [
+    "Element",
+    "What it is for"
+   ],
+   "filas": [
+    [
+     "PAR-Q",
+     "Detectar riesgos de salud / Screen for health risks"
+    ],
+    [
+     "Historial médico y deportivo / Medical and training history",
+     "Conocer lesiones y experiencia / Know injuries and experience"
+    ],
+    [
+     "Hábitos y gustos / Habits and preferences",
+     "Mejorar la adherencia / Improve adherence"
+    ],
+    [
+     "Consentimiento informado / Informed consent",
+     "Informar de esfuerzos y riesgos / Explain effort and risks"
+    ],
+    [
+     "Test físicos / Fitness tests",
+     "Punto de partida medible / Measurable baseline"
+    ]
+   ]
+  },
+  "consejo_es": "Responde al PAR-Q con total sinceridad: no es un examen, es la forma de que tu plan sea seguro desde el primer día.",
+  "consejo_en": "Answer the PAR-Q with complete honesty: it is not a test to pass, it is how your plan stays safe from day one.",
+  "modulo": "11. Valoración del cliente"
+ },
+ {
+  "id": "composicion-corporal",
+  "seccion": "valoracion",
+  "titulo_es": "Cómo medir tu composición corporal",
+  "titulo_en": "How to Measure Your Body Composition",
+  "resumen_es": "El peso por sí solo no dice si ganas músculo o pierdes grasa. Pliegues, perímetros, bioimpedancia, fotos y sensaciones, medidos siempre igual, te dan una imagen mucho más fiable de tu progreso.",
+  "resumen_en": "Body weight alone does not tell you whether you are gaining muscle or losing fat. Skinfolds, girths, bioimpedance, photos and how you feel, always measured the same way, give a far more reliable picture of your progress.",
+  "bloques": [
+   {
+    "h_es": "El IMC y sus límites",
+    "h_en": "BMI and its limits",
+    "p_es": "El índice de masa corporal se calcula dividiendo el peso en kilos entre la altura en metros al cuadrado. Sirve para clasificar poblaciones, pero no distingue entre grasa y músculo, así que muchas personas musculadas aparecen con sobrepeso. Por eso en valoración deportiva individual se usa poco. El índice cintura-cadera, que divide el perímetro de cintura entre el de cadera, aporta información sobre la grasa abdominal y el riesgo cardiovascular, que se valora según edad y sexo.",
+    "p_en": "Body mass index is calculated by dividing weight in kilograms by height in meters squared. It is useful to classify populations, but it does not distinguish fat from muscle, so many muscular people appear overweight. That is why it is rarely used in individual athletic assessment. The waist-to-hip ratio, which divides waist girth by hip girth, gives information on abdominal fat and cardiovascular risk, interpreted according to age and sex."
+   },
+   {
+    "h_es": "Pliegues cutáneos y antropometría",
+    "h_en": "Skinfolds and anthropometry",
+    "p_es": "La antropometría mide la grasa bajo la piel con un plicómetro, además de perímetros y diámetros óseos. El grupo español de cineantropometría recomienda seis pliegues: tricipital, subescapular, supraespinal, abdominal, muslo y pierna. Se toma siempre el lado derecho, se pinza la piel y la grasa sin atrapar músculo, se lee unos dos segundos después de aplicar el plicómetro y se repite dos o tres veces para hacer la media. Con estos datos se fracciona el peso en masa grasa, muscular, ósea y residual.",
+    "p_en": "Anthropometry measures fat under the skin with skinfold calipers, plus girths and bone widths. The Spanish kinanthropometry group recommends six skinfolds: triceps, subscapular, supraspinale, abdominal, thigh and calf. The right side is always measured, skin and fat are pinched without catching muscle, the reading is taken about two seconds after applying the caliper, and each site is repeated two or three times to average. With these data, body weight is split into fat, muscle, bone and residual mass."
+   },
+   {
+    "h_es": "Lo que puedes medir tú",
+    "h_en": "What you can measure yourself",
+    "p_es": "No necesitas laboratorio para controlar tu evolución. Usa el peso, la bioimpedancia de una báscula, que estima porcentaje de grasa, masa muscular, agua y grasa visceral, y una cinta métrica para cintura, cadera, muslo y brazo relajado y contraído. Añade fotos con la misma luz y postura, y anota sensaciones, calidad del sueño, rendimiento y, en mujeres, la fase del ciclo. Lo importante no es el número exacto, sino que la tendencia sea la correcta tras uno o dos meses.",
+    "p_en": "You do not need a lab to track your progress. Use your weight, a bioimpedance scale, which estimates body fat percentage, muscle mass, water and visceral fat, and a tape measure for waist, hips, thigh and relaxed and flexed arm. Add photos with the same lighting and pose, and note how you feel, sleep quality, performance and, for women, the menstrual cycle phase. What matters is not the exact number but that the trend moves the right way after one or two months."
+   },
+   {
+    "h_es": "Somatotipo: orientación, no destino",
+    "h_en": "Somatotype: guidance, not destiny",
+    "p_es": "El somatotipo describe tres componentes que todos tenemos en distinta proporción: endomorfia, tendencia a acumular grasa; mesomorfia, desarrollo musculoesquelético; y ectomorfia, tendencia a ser delgado y longilíneo. A grandes rasgos, quien tiende a la endomorfia se beneficia de más trabajo aeróbico y déficit calórico sin abandonar las pesas, y quien tiende a la ectomorfia necesita fuerza con ejercicios básicos, sesiones cortas e intensas y comer más de lo que gasta. Es una guía, no una etiqueta fija.",
+    "p_en": "Somatotype describes three components everyone has in different proportions: endomorphy, a tendency to store fat; mesomorphy, musculoskeletal development; and ectomorphy, a tendency to be lean and long limbed. Broadly, people leaning endomorphic benefit from more aerobic work and a calorie deficit without dropping weights, while those leaning ectomorphic need strength work with basic lifts, short intense sessions and eating more than they burn. It is a guide, not a fixed label."
+   }
+  ],
+  "claves_es": [
+   "IMC = peso (kg) / altura (m) al cuadrado.",
+   "El IMC no distingue grasa de músculo.",
+   "Índice cintura-cadera = cintura / cadera.",
+   "Se recomiendan seis pliegues medidos en el lado derecho.",
+   "Mide siempre en las mismas condiciones.",
+   "Mira la tendencia de uno o dos meses, no el dato de un día."
+  ],
+  "claves_en": [
+   "BMI = weight (kg) / height (m) squared.",
+   "BMI does not distinguish fat from muscle.",
+   "Waist-to-hip ratio = waist / hips.",
+   "Six skinfolds measured on the right side are recommended.",
+   "Always measure under the same conditions.",
+   "Watch the one to two month trend, not a single day."
+  ],
+  "tabla": {
+   "titulo_es": "Clasificación general del IMC en adultos (OMS)",
+   "titulo_en": "General adult BMI classification (WHO)",
+   "cols_es": [
+    "IMC",
+    "Clasificación"
+   ],
+   "cols_en": [
+    "BMI",
+    "Classification"
+   ],
+   "filas": [
+    [
+     "< 18,5 / < 18.5",
+     "Bajo peso / Underweight"
+    ],
+    [
+     "18,5 - 24,9 / 18.5 - 24.9",
+     "Normopeso / Normal weight"
+    ],
+    [
+     "25 - 29,9 / 25 - 29.9",
+     "Sobrepeso / Overweight"
+    ],
+    [
+     "≥ 30",
+     "Obesidad / Obesity"
+    ]
+   ]
+  },
+  "consejo_es": "Mídete una vez a la semana, en ayunas, tras ir al baño y a la misma hora; las fotos y la cinta métrica, una vez cada dos semanas.",
+  "consejo_en": "Weigh yourself once a week, fasted, after using the bathroom and at the same time; take photos and tape measurements every two weeks.",
+  "modulo": "11. Valoración del cliente"
+ },
+ {
+  "id": "test-de-movimiento-y-movilidad",
+  "seccion": "valoracion",
+  "titulo_es": "Test de movimiento y movilidad articular",
+  "titulo_en": "Movement Screens and Joint Mobility",
+  "resumen_es": "Antes de cargar peso conviene comprobar cómo te mueves. La teoría articulación por articulación y una batería de test sencillos revelan limitaciones, asimetrías y compensaciones que conviene corregir.",
+  "resumen_en": "Before loading weight, it pays to check how you move. The joint-by-joint approach and a battery of simple tests reveal limitations, asymmetries and compensations worth fixing.",
+  "bloques": [
+   {
+    "h_es": "La teoría articulación por articulación",
+    "h_en": "The joint-by-joint approach",
+    "p_es": "Propuesta por Gray Cook y Michael Boyle, sostiene que el cuerpo alterna articulaciones que necesitan sobre todo movilidad con otras que necesitan sobre todo estabilidad. El pie tiende a la inestabilidad, el tobillo a la rigidez, la rodilla a perder estabilidad, la cadera a la rigidez, la zona lumbar necesita control, la columna torácica tiende a la rigidez y la escápula necesita estabilidad. Cuando una articulación móvil se bloquea, la de al lado compensa y suele ser la que duele. Por eso un dolor de rodilla puede tener su origen en el tobillo o la cadera.",
+    "p_en": "Proposed by Gray Cook and Michael Boyle, it holds that the body alternates joints that mainly need mobility with joints that mainly need stability. The foot tends toward instability, the ankle toward stiffness, the knee toward losing stability, the hip toward stiffness, the lower back needs control, the thoracic spine tends toward stiffness and the shoulder blade needs stability. When a mobile joint locks up, its neighbor compensates and is often the one that hurts. That is why knee pain can originate in the ankle or hip."
+   },
+   {
+    "h_es": "La sentadilla por encima de la cabeza",
+    "h_en": "The overhead squat",
+    "p_es": "Es uno de los mejores test globales porque implica casi toda la cadena muscular. Con los brazos estirados por encima de la cabeza, bajas en sentadilla y alguien te observa de frente, de lado y de espaldas. Las compensaciones típicas son pies que giran o arcos que se hunden, rodillas que se van hacia dentro, tronco que se inclina demasiado, brazos que caen, hombros que suben, carga desigual entre piernas o pérdida de la curva lumbar. Cada compensación apunta a una posible falta de movilidad o de control en una zona concreta.",
+    "p_en": "It is one of the best global tests because it involves almost the entire muscle chain. With arms straight overhead, you squat down while someone watches from the front, side and back. Typical compensations are feet turning out or arches collapsing, knees caving in, the torso leaning too far forward, arms dropping, shoulders shrugging, uneven weight between legs or loss of the lower back curve. Each compensation points to a possible lack of mobility or control in a specific area."
+   },
+   {
+    "h_es": "Otros test útiles",
+    "h_en": "Other useful tests",
+    "p_es": "El paso de valla evalúa el control sobre una pierna y la estabilidad de la pelvis. La movilidad de hombros compara la capacidad de juntar las manos por detrás de la espalda con cada brazo arriba. La elevación activa de pierna estirada mide la flexibilidad de isquiotibiales y la estabilidad de la pelvis. El bird dog en cuadrupedia valora el control del tronco con movimiento de brazos y piernas. La flexión con estabilidad de tronco revela si la zona lumbar se hunde. El Y Balance mide el equilibrio dinámico en tres direcciones.",
+    "p_en": "The hurdle step assesses single leg control and pelvic stability. Shoulder mobility compares how close your hands can get behind your back with each arm on top. The active straight leg raise measures hamstring flexibility and pelvic stability. The bird dog on all fours checks trunk control while moving arms and legs. The trunk stability push-up shows whether the lower back sags. The Y Balance test measures dynamic balance in three directions."
+   },
+   {
+    "h_es": "Rangos de movilidad de referencia",
+    "h_en": "Reference ranges of motion",
+    "p_es": "La goniometría mide los grados de cada articulación y se compara siempre el lado derecho con el izquierdo. La tabla recoge valores orientativos. Una limitación frecuente es la dorsiflexión de tobillo, que dificulta sentadillas profundas, y la rotación interna de cadera. Recuerda que estos test son funcionales, no clínicos: sirven para orientar el entrenamiento, no para diagnosticar. Si un movimiento produce dolor, la evaluación y el tratamiento corresponden a un fisioterapeuta o a un médico.",
+    "p_en": "Goniometry measures the degrees of motion at each joint, always comparing right and left. The table shows reference values. A common limitation is ankle dorsiflexion, which makes deep squats difficult, along with hip internal rotation. Remember these tests are functional, not clinical: they guide training, they do not diagnose. If a movement causes pain, assessment and treatment belong to a physical therapist or a doctor."
+   }
+  ],
+  "claves_es": [
+   "El cuerpo alterna articulaciones móviles y estables.",
+   "Tobillo, cadera y columna torácica suelen necesitar movilidad.",
+   "Rodilla, zona lumbar y escápula suelen necesitar estabilidad.",
+   "La sentadilla con brazos arriba es un gran test global.",
+   "Compara siempre lado derecho e izquierdo.",
+   "Si hay dolor, acude a un fisioterapeuta o médico.",
+   "Calidad antes que cantidad: no cargues un patrón deficiente."
+  ],
+  "claves_en": [
+   "The body alternates mobile and stable joints.",
+   "Ankle, hip and thoracic spine usually need mobility.",
+   "Knee, lower back and shoulder blade usually need stability.",
+   "The overhead squat is a great global test.",
+   "Always compare right and left sides.",
+   "If there is pain, see a physical therapist or doctor.",
+   "Quality before quantity: do not load a poor pattern."
+  ],
+  "tabla": {
+   "titulo_es": "Rangos articulares de referencia (goniometría)",
+   "titulo_en": "Reference joint ranges (goniometry)",
+   "cols_es": [
+    "Movimiento",
+    "Rango aproximado"
+   ],
+   "cols_en": [
+    "Movement",
+    "Approximate range"
+   ],
+   "filas": [
+    [
+     "Flexión de hombro / Shoulder flexion",
+     "150-180º"
+    ],
+    [
+     "Abducción de hombro / Shoulder abduction",
+     "160-180º"
+    ],
+    [
+     "Rotación externa de hombro / Shoulder external rotation",
+     "70-90º"
+    ],
+    [
+     "Flexión de codo / Elbow flexion",
+     "≈150º"
+    ],
+    [
+     "Flexión de cadera (rodilla flexionada) / Hip flexion (knee bent)",
+     "120-140º"
+    ],
+    [
+     "Extensión de cadera / Hip extension",
+     "10-30º"
+    ],
+    [
+     "Rotación interna de cadera / Hip internal rotation",
+     "40-45º"
+    ],
+    [
+     "Flexión de rodilla / Knee flexion",
+     "135-150º"
+    ],
+    [
+     "Dorsiflexión de tobillo (rodilla flexionada) / Ankle dorsiflexion (knee bent)",
+     "20-30º"
+    ]
+   ]
+  },
+  "consejo_es": "Grábate haciendo una sentadilla con los brazos estirados por encima de la cabeza, de frente y de lado: es la forma más rápida de descubrir qué zona necesita movilidad.",
+  "consejo_en": "Film yourself doing an overhead squat from the front and side: it is the fastest way to find out which area needs mobility work.",
+  "modulo": "12. Valoración Funcional del Deportista / 11. Valoración del cliente"
+ },
+ {
+  "id": "estimar-tu-1rm",
+  "seccion": "valoracion",
+  "titulo_es": "Cómo estimar tu 1RM y usar porcentajes",
+  "titulo_en": "How to Estimate Your 1RM and Use Percentages",
+  "resumen_es": "El 1RM es el peso máximo que puedes levantar una vez con buena técnica. No hace falta probarlo a menudo: con el número de repeticiones que haces con una carga se puede estimar y programar por porcentajes.",
+  "resumen_en": "Your 1RM is the heaviest weight you can lift once with good form. You do not need to test it often: the number of reps you can do with a load lets you estimate it and program by percentages.",
+  "bloques": [
+   {
+    "h_es": "Relación entre porcentaje y repeticiones",
+    "h_en": "Percentage and reps relationship",
+    "p_es": "Con pesos libres, de forma orientativa, el 100% del 1RM permite 1 repetición, el 95% unas 2, el 90% unas 3, el 85% unas 4, el 80% unas 5, el 75% entre 6 y 10 y el 70% entre 10 y 12. En máquinas la relación cambia algo: hay tablas que asignan unas 10 repeticiones al 73,5%. Además depende del tipo de fibra, del ejercicio y del entrenamiento: una persona más resistente hará más repeticiones con el mismo porcentaje. Por eso estas tablas son un punto de partida que conviene ajustar con tu propia experiencia.",
+    "p_en": "With free weights, as a guide, 100% of 1RM allows 1 rep, 95% about 2, 90% about 3, 85% about 4, 80% about 5, 75% between 6 and 10 and 70% between 10 and 12. On machines the relationship shifts a bit: some tables assign about 10 reps to 73.5%. It also depends on fiber type, the exercise and your training: a more endurance-oriented person will do more reps at the same percentage. That is why these tables are a starting point you should fine-tune with your own experience."
+   },
+   {
+    "h_es": "Cómo hacer un test progresivo",
+    "h_en": "How to run a progressive test",
+    "p_es": "Si vas a buscar tu máximo, hazlo solo con técnica sólida, calentamiento completo y alguien que te asista. Una aproximación útil, tomando como referencia el máximo esperado, sería: 25% x 10, 50% x 8, 65% x 5, 75% x 3, 83% x 3, 88% x 1, 93% x 1, 98% x 1 y luego intentos al 100% y por encima en saltos pequeños. Haz pocas repeticiones por encima del 80% para no agotarte antes de tiempo, descansa varios minutos entre intentos pesados y anota condiciones como el calor o el cansancio.",
+    "p_en": "If you are going to test your max, do it only with solid technique, a full warm-up and a spotter. A useful approach, based on your expected max, is: 25% x 10, 50% x 8, 65% x 5, 75% x 3, 83% x 3, 88% x 1, 93% x 1, 98% x 1, then attempts at 100% and above in small jumps. Keep reps above 80% low so you do not tire out early, rest several minutes between heavy attempts and note conditions such as heat or fatigue."
+   },
+   {
+    "h_es": "Estimar sin llegar al máximo",
+    "h_en": "Estimating without maxing out",
+    "p_es": "Para la mayoría de personas es más seguro estimar el 1RM con una serie de 3 a 6 repeticiones hasta cerca del fallo y la tabla de porcentajes. Por ejemplo, si haces 5 repeticiones con 80 kg, tu 1RM estimado ronda los 100 kg. Otra opción es medir la velocidad de la barra con un dispositivo o una app, que permite conocer el porcentaje aproximado desde la primera repetición. Repite la estimación cada 4 a 8 semanas para actualizar tus cargas.",
+    "p_en": "For most people it is safer to estimate 1RM with a set of 3 to 6 reps close to failure and the percentage table. For example, if you do 5 reps with 80 kg, your estimated 1RM is around 100 kg. Another option is measuring bar speed with a device or app, which tells you the approximate percentage from the first rep. Repeat the estimate every 4 to 8 weeks to update your loads."
+   },
+   {
+    "h_es": "Potencia en el salto",
+    "h_en": "Jump power",
+    "p_es": "La fuerza explosiva de piernas se puede medir con un salto vertical. Te colocas de lado junto a la pared, marcas lo más alto que alcanzas con el brazo estirado y después saltas, desde media sentadilla a 90 grados o con contramovimiento, y marcas de nuevo; la diferencia es tu altura de salto, y te quedas con el mejor de tres intentos. La fórmula de Sayers estima la potencia en vatios: 61,2 x salto (cm) + 47,2 x peso (kg) - 2.223. Un jugador de 95 kg que salta 42 cm genera unos 4.831 vatios.",
+    "p_en": "Leg explosiveness can be measured with a vertical jump. Stand sideways next to a wall, mark the highest point you can reach with your arm straight, then jump, from a half squat at 90 degrees or with a countermovement, and mark again; the difference is your jump height, keeping the best of three tries. The Sayers formula estimates power in watts: 61.2 x jump (cm) + 47.2 x body weight (kg) - 2,223. A 95 kg player who jumps 42 cm produces about 4,831 watts."
+   }
+  ],
+  "claves_es": [
+   "80% del 1RM ≈ 5 repeticiones; 70% ≈ 10-12.",
+   "Las tablas son orientativas y se ajustan a cada persona.",
+   "Para probar el máximo: técnica sólida, calentamiento y asistencia.",
+   "Estimar con 3-6 repeticiones es más seguro para la mayoría.",
+   "Actualiza tu estimación cada 4-8 semanas.",
+   "El salto vertical mide tu potencia de piernas."
+  ],
+  "claves_en": [
+   "80% of 1RM ≈ 5 reps; 70% ≈ 10-12.",
+   "Tables are a guide and must be adjusted to each person.",
+   "To test a max: solid technique, warm-up and a spotter.",
+   "Estimating from 3-6 reps is safer for most people.",
+   "Update your estimate every 4-8 weeks.",
+   "The vertical jump measures your leg power."
+  ],
+  "tabla": {
+   "titulo_es": "Porcentaje del 1RM y repeticiones (pesos libres)",
+   "titulo_en": "Percentage of 1RM and reps (free weights)",
+   "cols_es": [
+    "% 1RM",
+    "Repeticiones",
+    "Ejemplo con 1RM de 100 kg"
+   ],
+   "cols_en": [
+    "% 1RM",
+    "Reps",
+    "Example with a 100 kg 1RM"
+   ],
+   "filas": [
+    [
+     "100%",
+     "1",
+     "100 kg"
+    ],
+    [
+     "95%",
+     "2",
+     "95 kg"
+    ],
+    [
+     "90%",
+     "3",
+     "90 kg"
+    ],
+    [
+     "85%",
+     "4",
+     "85 kg"
+    ],
+    [
+     "80%",
+     "5",
+     "80 kg"
+    ],
+    [
+     "75%",
+     "6-10",
+     "75 kg"
+    ],
+    [
+     "70%",
+     "10-12",
+     "70 kg"
+    ]
+   ]
+  },
+  "consejo_es": "Programa la mayoría de tus series dejando una o dos repeticiones en reserva respecto a la tabla: progresarás igual y con menos fatiga.",
+  "consejo_en": "Program most of your sets leaving one or two reps in reserve compared with the table: you will progress just as well with less fatigue.",
+  "modulo": "11. Valoración del cliente"
+ },
+ {
+  "id": "test-aerobicos-y-frecuencia-cardiaca",
+  "seccion": "valoracion",
+  "titulo_es": "Test aeróbicos y zonas de frecuencia cardiaca",
+  "titulo_en": "Aerobic Tests and Heart Rate Zones",
+  "resumen_es": "Con un cronómetro, una distancia conocida y un pulsómetro puedes estimar tu VO2máx y calcular tus zonas de entrenamiento. Las fórmulas son aproximadas, pero muy útiles para seguir tu progreso.",
+  "resumen_en": "With a stopwatch, a known distance and a heart rate monitor you can estimate your VO2max and set your training zones. The formulas are approximate but very useful for tracking progress.",
+  "bloques": [
+   {
+    "h_es": "Frecuencia cardiaca máxima y de reserva",
+    "h_en": "Maximum and reserve heart rate",
+    "p_es": "La forma más conocida de estimar la frecuencia cardiaca máxima es 220 menos la edad, aunque cada persona puede desviarse bastante: dos personas con máximos de 195 y 220 pulsaciones pueden tener el mismo nivel. El método de Karvonen es más preciso porque usa tu frecuencia en reposo: frecuencia objetivo = reposo + porcentaje x (máxima - reposo). Por ejemplo, con 40 años, 60 en reposo y un objetivo del 70%: 60 + 0,7 x (180 - 60) = 144 pulsaciones por minuto.",
+    "p_en": "The best-known way to estimate maximum heart rate is 220 minus your age, although individuals can vary quite a bit: two people with maximums of 195 and 220 beats can be equally fit. The Karvonen method is more precise because it uses your resting heart rate: target = resting + percentage x (max - resting). For example, at 40 years old, with a resting rate of 60 and a 70% target: 60 + 0.7 x (180 - 60) = 144 beats per minute."
+   },
+   {
+    "h_es": "Recomendaciones de intensidad",
+    "h_en": "Intensity guidelines",
+    "p_es": "El Colegio Americano de Medicina Deportiva (ACSM) recomienda para mejorar la capacidad aeróbica intensidades del 40% al 85% del VO2máx, o del 60% al 90% de la frecuencia cardiaca máxima. Algunos autores sitúan el primer umbral entre el 40% y el 60% del VO2máx y el segundo entre el 70% y el 90%. Si no tienes pulsómetro, la escala de Borg de esfuerzo percibido también sirve. Para tomar el pulso a mano, cuenta al menos 20 segundos y aplica: pulsaciones por minuto = 60 x latidos / segundos.",
+    "p_en": "The American College of Sports Medicine (ACSM) recommends 40% to 85% of VO2max, or 60% to 90% of maximum heart rate, to improve aerobic capacity. Some authors place the first threshold at 40% to 60% of VO2max and the second at 70% to 90%. If you do not have a heart rate monitor, the Borg rating of perceived exertion works too. To take your pulse by hand, count for at least 20 seconds and apply: beats per minute = 60 x beats / seconds."
+   },
+   {
+    "h_es": "Test de campo",
+    "h_en": "Field tests",
+    "p_es": "En el test de Cooper corres o caminas 12 minutos lo más lejos posible y estimas VO2máx = 22,35 x km recorridos - 11,29. El course navette consiste en ir y volver 20 metros a una velocidad que empieza en 8 km/h y sube cada minuto. El test de Conconi aumenta 0,5 km/h cada 200 metros y busca el punto donde la frecuencia cardiaca deja de subir de forma lineal. Para personas mayores o con baja forma, el test de caminata de 1,5 millas (2,4 km) a paso rápido es una alternativa segura.",
+    "p_en": "In the Cooper test you run or walk as far as possible in 12 minutes and estimate VO2max = 22.35 x km covered - 11.29. The shuttle run (course navette) has you go back and forth over 20 meters at a speed starting at 8 km/h and rising every minute. The Conconi test increases speed by 0.5 km/h every 200 meters and looks for the point where heart rate stops rising linearly. For older adults or people with low fitness, the 1.5 mile (2.4 km) brisk walk test is a safe alternative."
+   },
+   {
+    "h_es": "Recuperación de la frecuencia cardiaca",
+    "h_en": "Heart rate recovery",
+    "p_es": "Lo rápido que baja tu pulso al parar también informa sobre tu forma y tu salud. En pruebas de esfuerzo médicas, un descenso de 12 pulsaciones o menos en el primer minuto de recuperación, de pie, se considera una respuesta poco favorable que merece valoración. Con el entrenamiento aeróbico el corazón bombea más sangre por latido, así que la frecuencia en reposo y en esfuerzos suaves baja. Si notas un pulso anormalmente alto, irregular o que no baja al parar, consulta a un médico.",
+    "p_en": "How fast your pulse drops when you stop also says something about your fitness and health. In medical exercise tests, a drop of 12 beats or fewer in the first minute of standing recovery is considered an unfavorable response that deserves evaluation. With aerobic training the heart pumps more blood per beat, so resting and easy-effort heart rate drop. If you notice an unusually high, irregular pulse or one that does not come down when you stop, see a doctor."
+   }
+  ],
+  "claves_es": [
+   "FC máxima estimada = 220 - edad.",
+   "Karvonen: reposo + % x (máxima - reposo).",
+   "ACSM: 60-90% de la FC máxima o 40-85% del VO2máx.",
+   "Cooper: VO2máx = 22,35 x km - 11,29.",
+   "Toma el pulso durante al menos 20 segundos.",
+   "Un pulso que baja poco al parar merece consulta médica."
+  ],
+  "claves_en": [
+   "Estimated max HR = 220 - age.",
+   "Karvonen: resting + % x (max - resting).",
+   "ACSM: 60-90% of max HR or 40-85% of VO2max.",
+   "Cooper: VO2max = 22.35 x km - 11.29.",
+   "Take your pulse for at least 20 seconds.",
+   "A pulse that barely drops when you stop deserves a medical check."
+  ],
+  "tabla": {
+   "titulo_es": "Zonas orientativas con Karvonen (40 años, reposo 60)",
+   "titulo_en": "Sample Karvonen zones (age 40, resting 60)",
+   "cols_es": [
+    "Zona",
+    "% FC reserva",
+    "Pulsaciones",
+    "Uso"
+   ],
+   "cols_en": [
+    "Zone",
+    "% HR reserve",
+    "Beats per minute",
+    "Use"
+   ],
+   "filas": [
+    [
+     "Suave / Easy",
+     "50-60%",
+     "120-132",
+     "Recuperación y base / Recovery and base"
+    ],
+    [
+     "Moderada / Moderate",
+     "60-75%",
+     "132-150",
+     "Mejora aeróbica / Aerobic development"
+    ],
+    [
+     "Intensa / Hard",
+     "75-85%",
+     "150-162",
+     "Umbral / Threshold"
+    ],
+    [
+     "Muy intensa / Very hard",
+     "85-95%",
+     "162-174",
+     "Intervalos cortos / Short intervals"
+    ]
+   ]
+  },
+  "consejo_es": "Repite el mismo test cada 6 a 8 semanas, en el mismo lugar y a la misma hora: la comparación contigo mismo es lo que de verdad importa.",
+  "consejo_en": "Repeat the same test every 6 to 8 weeks, at the same place and time of day: comparing yourself with yourself is what really matters.",
+  "modulo": "11. Valoración del cliente"
+ },
+ {
+  "id": "variabilidad-de-la-frecuencia-cardiaca",
+  "seccion": "recuperacion",
+  "titulo_es": "Variabilidad de la frecuencia cardiaca (VFC)",
+  "titulo_en": "Heart Rate Variability (HRV)",
+  "resumen_es": "La VFC mide las pequeñas variaciones de tiempo entre latidos y refleja el equilibrio entre el sistema nervioso de activación y el de descanso. Medida cada mañana, te indica si estás asimilando bien el entrenamiento.",
+  "resumen_en": "HRV measures the small timing differences between heartbeats and reflects the balance between your fight-or-flight and rest-and-digest nervous systems. Measured every morning, it tells you whether you are absorbing your training well.",
+  "bloques": [
+   {
+    "h_es": "Qué indica la VFC",
+    "h_en": "What HRV tells you",
+    "p_es": "En reposo y relajado domina el sistema parasimpático, que baja el pulso y aumenta la variabilidad. Con ejercicio, estrés o ansiedad domina el simpático, que sube el pulso y reduce la variabilidad. En general, una VFC elevada respecto a tu media indica que estás preparado para entrenar fuerte, y una VFC baja sugiere priorizar la recuperación. Tras una sesión muy intensa los indicadores de descanso suelen bajar durante 24 a 48 horas. No compares tu VFC con la de otras personas: cada uno tiene la suya.",
+    "p_en": "At rest and relaxed, the parasympathetic system dominates, lowering heart rate and raising variability. With exercise, stress or anxiety, the sympathetic system dominates, raising heart rate and lowering variability. In general, HRV above your average suggests you are ready to train hard, while low HRV suggests prioritizing recovery. After a very intense session, rest-related markers usually drop for 24 to 48 hours. Do not compare your HRV with other people's: everyone has their own."
+   },
+   {
+    "h_es": "Cómo medirla bien",
+    "h_en": "How to measure it properly",
+    "p_es": "Mide nada más despertar, siempre a la misma hora y en la misma postura, tumbado boca arriba o sentado. La medición dura entre 2,5 y 10 minutos según la app. Respira de forma profunda pero sin forzar, inhalando por la nariz y soltando el aire por la boca como si soplaras por un tubo fino, notando cómo el abdomen se expande antes que el pecho. Puedes usar una banda pectoral o un sensor de dedo conectado a apps como Elite HRV, Kubios HRV o la de tu dispositivo.",
+    "p_en": "Measure right after waking, always at the same time and in the same position, lying on your back or seated. The reading lasts 2.5 to 10 minutes depending on the app. Breathe deeply without forcing it, inhaling through your nose and exhaling through your mouth as if blowing through a thin straw, feeling your belly expand before your chest. You can use a chest strap or a finger sensor connected to apps such as Elite HRV, Kubios HRV or your device's own app."
+   },
+   {
+    "h_es": "Crear tu línea base",
+    "h_en": "Building your baseline",
+    "p_es": "Necesitas entre 2 y 4 semanas de mediciones para conocer tu valor medio, y conviene repetirlo al empezar cada nueva fase de entrenamiento. Anota junto a cada dato el entrenamiento del día anterior, las horas de sueño, la alimentación y tu situación personal, porque la VFC depende también de la genética, la edad, el sexo, el peso, el estrés, el sueño y las enfermedades. Con ese registro entenderás qué provoca cada cambio. Como referencia general se cita una media de alrededor de 60, pero lo importante es tu propia tendencia.",
+    "p_en": "You need 2 to 4 weeks of readings to know your average, and it is worth repeating this at the start of each new training phase. Next to each reading, note the previous day's training, hours of sleep, diet and personal situation, because HRV also depends on genetics, age, sex, weight, stress, sleep and illness. With that log you will understand what drives each change. An average of around 60 is often quoted as a general reference, but what matters is your own trend."
+   },
+   {
+    "h_es": "Cómo actuar según los datos",
+    "h_en": "How to act on the data",
+    "p_es": "Ten en cuenta los cambios superiores al 3% respecto a tu valor de referencia. Si con la misma carga tu VFC baja de forma clara, reduce primero la intensidad de algunas sesiones; si no se recupera, reduce el volumen y añade un día de descanso. Lo normal es tener como máximo dos días de VFC baja por semana: más indica un plan demasiado exigente y ninguno puede significar que el estímulo es insuficiente. Ojo: una VFC alta constante pese a entrenar muy duro, o en plena enfermedad, también puede ser una señal de alarma.",
+    "p_en": "Pay attention to changes greater than 3% from your baseline. If your HRV drops clearly with the same training load, first reduce the intensity of a few sessions; if it does not recover, cut volume and add a rest day. Normally you should have no more than two low HRV days per week: more suggests the plan is too demanding, and none may mean the stimulus is too small. Note that a constantly high HRV despite very hard training, or during illness, can also be a warning sign."
+   }
+  ],
+  "claves_es": [
+   "VFC alta respecto a tu media: buen día para entrenar fuerte.",
+   "VFC baja: prioriza recuperación.",
+   "Mide al despertar, misma hora y postura.",
+   "Necesitas 2-4 semanas para tu línea base.",
+   "Atiende a cambios superiores al 3%.",
+   "Máximo dos días de VFC baja por semana.",
+   "No compares tu VFC con la de otras personas."
+  ],
+  "claves_en": [
+   "HRV above your average: a good day to train hard.",
+   "Low HRV: prioritize recovery.",
+   "Measure on waking, same time and position.",
+   "You need 2-4 weeks to set your baseline.",
+   "Pay attention to changes over 3%.",
+   "No more than two low HRV days per week.",
+   "Do not compare your HRV with other people's."
+  ],
+  "tabla": {
+   "titulo_es": "Qué hacer según tu VFC",
+   "titulo_en": "What to do based on your HRV",
+   "cols_es": [
+    "Situación",
+    "Acción"
+   ],
+   "cols_en": [
+    "Situation",
+    "Action"
+   ],
+   "filas": [
+    [
+     "VFC normal o alta / Normal or high HRV",
+     "Entrena según el plan / Train as planned"
+    ],
+    [
+     "VFC baja un día / Low HRV one day",
+     "Sesión suave o técnica / Easy or technique session"
+    ],
+    [
+     "VFC baja varios días / Low HRV several days",
+     "Bajar intensidad, luego volumen / Lower intensity, then volume"
+    ],
+    [
+     "Más de 2 días bajos por semana / More than 2 low days per week",
+     "Plan demasiado exigente / Plan too demanding"
+    ],
+    [
+     "Ningún día bajo en semanas / No low days for weeks",
+     "Quizá falta estímulo / Stimulus may be too low"
+    ]
+   ]
+  },
+  "consejo_es": "Combina siempre el dato de la VFC con cómo te sientes: si ambos coinciden en que estás cansado, haz caso y baja el ritmo ese día.",
+  "consejo_en": "Always combine your HRV reading with how you feel: if both say you are tired, listen and ease off that day.",
+  "modulo": "18. Nuevas Tecnologías"
+ },
+ {
+  "id": "entrenamiento-basado-en-velocidad",
+  "seccion": "entrenamiento",
+  "titulo_es": "Entrenamiento basado en la velocidad (VBT)",
+  "titulo_en": "Velocity-Based Training (VBT)",
+  "resumen_es": "Medir la velocidad con la que mueves la barra te dice qué porcentaje de tu máximo estás usando ese día y cuánta fatiga acumulas en la serie. Es una forma precisa de ajustar las cargas sin hacer test de 1RM.",
+  "resumen_en": "Measuring how fast you move the bar tells you what percentage of your max you are using that day and how much fatigue you build during a set. It is a precise way to adjust loads without 1RM testing.",
+  "bloques": [
+   {
+    "h_es": "La idea clave",
+    "h_en": "The key idea",
+    "p_es": "En los ejercicios multiarticulares existe una relación muy estrecha entre la velocidad de la fase de subida y el porcentaje del 1RM, con correlaciones de 0,94 a 0,99. Gracias a ello, con ecuaciones de referencia se puede asociar cada velocidad a un porcentaje con un margen de error de un 4-5% en ejercicios como press banca, sentadilla, peso muerto, press militar, prensa, dominadas o remos. Aunque tu 1RM cambie de un día a otro, la velocidad asociada a cada porcentaje es bastante estable. Para mayor precisión, lo ideal es crear tu propio perfil carga-velocidad.",
+    "p_en": "In multi-joint exercises there is a very close relationship between the speed of the lifting phase and the percentage of 1RM, with correlations of 0.94 to 0.99. Thanks to this, reference equations can link each speed to a percentage with a 4-5% margin of error in lifts such as the bench press, squat, deadlift, overhead press, leg press, pull-ups or rows. Even if your 1RM changes from day to day, the speed linked to each percentage is fairly stable. For more accuracy, ideally build your own load-velocity profile."
+   },
+   {
+    "h_es": "Las tres variables del VBT",
+    "h_en": "The three VBT variables",
+    "p_es": "Primero, la velocidad de la primera repetición, que indica la intensidad real de ese día. Segundo, la pérdida de velocidad dentro de la serie respecto a esa primera repetición, que refleja la fatiga: con una misma pérdida de velocidad, personas distintas hacen un porcentaje similar de sus repeticiones posibles. Tercero, el ejercicio, porque cada uno tiene su propia velocidad para cada porcentaje y genera una fatiga distinta; no cansa igual un peso muerto que un press banca. Requisito imprescindible: cada repetición debe hacerse a la máxima velocidad posible.",
+    "p_en": "First, the speed of the first rep, which shows the real intensity that day. Second, the speed loss within the set compared with that first rep, which reflects fatigue: with the same speed loss, different people complete a similar percentage of their possible reps. Third, the exercise, because each one has its own speed for each percentage and causes different fatigue; a deadlift does not tire you like a bench press. An essential requirement: every rep must be performed as fast as possible."
+   },
+   {
+    "h_es": "Dispositivos disponibles",
+    "h_en": "Available devices",
+    "p_es": "Los sistemas de cámaras 3D y las plataformas de fuerza son la referencia científica, pero muy caros. Los encoders lineales de cable, como el Vitruve, se conectan por Bluetooth y muestran recorrido, velocidad media propulsiva, velocidad máxima y potencia. Los sistemas ópticos de infrarrojos, como el Velowin, rondan los 549 euros. Los acelerómetros tipo brazalete, como Push o Beast, son más baratos pero pueden fallar en cargas muy lentas o perder repeticiones. Las apps de vídeo como My Lift necesitan un móvil que grabe al menos a 240 fotogramas por segundo.",
+    "p_en": "3D camera systems and force plates are the scientific gold standard but very expensive. Linear cable encoders, such as Vitruve, connect via Bluetooth and show range of motion, mean propulsive velocity, peak velocity and power. Infrared optical systems, such as Velowin, cost around 549 euros. Wristband accelerometers like Push or Beast are cheaper but can fail with very slow loads or miss reps. Video apps like My Lift need a phone that records at least 240 frames per second."
+   },
+   {
+    "h_es": "Cuándo usarlo",
+    "h_en": "When to use it",
+    "p_es": "El VBT tiene sentido en ejercicios multiarticulares con trayectoria lineal y relevantes para tu objetivo, como sentadilla, press banca, peso muerto o press militar. No aporta mucho en ejercicios de una sola articulación, trabajo de core o movimientos con trayectorias curvas. Sus usos principales son ajustar la carga del día, cortar la serie cuando la velocidad cae demasiado para controlar la fatiga y evaluar tu progreso viendo si mueves más rápido los mismos kilos, sin necesidad de buscar tu máximo.",
+    "p_en": "VBT makes sense in multi-joint exercises with a straight bar path that matter for your goal, such as squats, bench press, deadlifts or overhead press. It adds little to single-joint exercises, core work or movements with curved paths. Its main uses are adjusting the day's load, ending the set when speed drops too much to control fatigue, and assessing progress by seeing whether you move the same weight faster, without having to test your max."
+   }
+  ],
+  "claves_es": [
+   "La velocidad de la barra predice el % del 1RM con un 4-5% de error.",
+   "La primera repetición marca la intensidad del día.",
+   "La pérdida de velocidad en la serie mide la fatiga.",
+   "Cada ejercicio tiene su propia relación carga-velocidad.",
+   "Todas las repeticiones, a máxima velocidad intencional.",
+   "Úsalo en básicos con trayectoria recta.",
+   "Mover más rápido los mismos kilos significa que has mejorado."
+  ],
+  "claves_en": [
+   "Bar speed predicts % of 1RM within 4-5% error.",
+   "The first rep sets the day's intensity.",
+   "Speed loss during the set measures fatigue.",
+   "Each exercise has its own load-velocity relationship.",
+   "Every rep at maximal intended speed.",
+   "Use it on compound lifts with a straight bar path.",
+   "Moving the same weight faster means you have improved."
+  ],
+  "tabla": {
+   "titulo_es": "Tipos de dispositivos para medir velocidad",
+   "titulo_en": "Types of velocity measuring devices",
+   "cols_es": [
+    "Tipo",
+    "Ejemplo",
+    "Ventaja",
+    "Limitación"
+   ],
+   "cols_en": [
+    "Type",
+    "Example",
+    "Advantage",
+    "Limitation"
+   ],
+   "filas": [
+    [
+     "Cámaras 3D / 3D cameras",
+     "Vicon",
+     "Máxima precisión / Highest accuracy",
+     "Muy caro / Very expensive"
+    ],
+    [
+     "Encoder lineal / Linear encoder",
+     "Vitruve",
+     "Datos en tiempo real / Real-time data",
+     "Cable unido a la barra / Cable attached to bar"
+    ],
+    [
+     "Óptico infrarrojo / Infrared optical",
+     "Velowin (≈549 €)",
+     "Sin cables / No cables",
+     "Requiere instalación / Needs setup"
+    ],
+    [
+     "Acelerómetro / Accelerometer",
+     "Push, Beast",
+     "Portátil y barato / Portable and cheap",
+     "Falla en cargas lentas / Struggles with slow loads"
+    ],
+    [
+     "App de vídeo / Video app",
+     "My Lift",
+     "Muy económico / Very affordable",
+     "Sin tiempo real, 240 fps / Not real time, 240 fps"
+    ]
+   ]
+  },
+  "consejo_es": "Si no tienes dispositivo, aplica la misma lógica a ojo: cuando la barra empiece a ir claramente más lenta que en la primera repetición, termina la serie.",
+  "consejo_en": "If you have no device, apply the same logic by eye: when the bar starts moving clearly slower than on the first rep, end the set.",
+  "modulo": "18. Nuevas Tecnologías"
+ },
+ {
+  "id": "apps-y-wearables-para-evaluarte",
+  "seccion": "valoracion",
+  "titulo_es": "Apps y wearables para evaluarte",
+  "titulo_en": "Apps and Wearables to Assess Yourself",
+  "resumen_es": "Hoy un móvil puede medir saltos, rangos articulares, técnica de carrera o fuerza excéntrica con una fiabilidad antes reservada a laboratorios. Bien usadas, estas herramientas hacen tu entrenamiento mucho más objetivo.",
+  "resumen_en": "Today a phone can measure jumps, joint ranges, running technique or eccentric strength with accuracy once reserved for labs. Used well, these tools make your training far more objective.",
+  "bloques": [
+   {
+    "h_es": "My Jump 2 y el perfil fuerza-velocidad",
+    "h_en": "My Jump 2 and the force-velocity profile",
+    "p_es": "Esta app analiza saltos con vídeo a cámara lenta y muestra una fiabilidad muy alta comparada con plataformas de contacto que cuestan alrededor de 10.000 euros. Su función estrella es el perfil fuerza-velocidad: dos personas con la misma potencia máxima pueden tener déficits opuestos, una de fuerza y otra de velocidad, y necesitar entrenamientos distintos. Se miden la longitud de la pierna, la altura de cadera a 90 grados y el peso, y se hacen al menos 4 saltos con contramovimiento, empezando sin carga y subiendo peso hasta que no superes los 10 cm de salto.",
+    "p_en": "This app analyzes jumps using slow motion video and shows very high reliability compared with contact mats that cost around 10,000 euros. Its standout feature is the force-velocity profile: two people with the same peak power can have opposite deficits, one in force and one in speed, and need different training. You measure leg length, hip height at 90 degrees and body weight, then do at least 4 countermovement jumps, starting unloaded and adding weight until you cannot jump higher than 10 cm."
+   },
+   {
+    "h_es": "My ROM y Nordics",
+    "h_en": "My ROM and Nordics",
+    "p_es": "My ROM usa el giroscopio del móvil para medir el rango de movimiento de cuello, hombro, cadera y tobillo, entre otros, apoyando el teléfono sobre la articulación. Mide ambos lados y calcula el porcentaje de asimetría. La app Nordics graba de lado el ejercicio de curl nórdico y calcula el ángulo en el que ya no puedes frenar la caída, muy relacionado con la fuerza excéntrica de los isquiotibiales, útil para prevenir lesiones en esa zona.",
+    "p_en": "My ROM uses your phone's gyroscope to measure range of motion at the neck, shoulder, hip and ankle, among others, by placing the phone on the joint. It measures both sides and calculates the asymmetry percentage. The Nordics app films the Nordic hamstring curl from the side and calculates the angle at which you can no longer control the fall, which is closely linked to eccentric hamstring strength and useful for preventing injuries there."
+   },
+   {
+    "h_es": "Runmatic y la técnica de carrera",
+    "h_en": "Runmatic and running technique",
+    "p_es": "Para corredores, Runmatic usa la cámara lenta del móvil para calcular tiempos de contacto y de vuelo, frecuencia de zancada, rigidez de la pierna, oscilación vertical y asimetrías entre piernas, a partir de ecuaciones validadas. Puedes grabar en cinta desde atrás marcando 9 pasos seguidos o de lado en un sprint. También permite dividir un sprint por tramos, por ejemplo cinco de 10 metros, y analizar los ángulos articulares en cada fase.",
+    "p_en": "For runners, Runmatic uses the phone's slow motion camera to calculate contact and flight times, stride frequency, leg stiffness, vertical oscillation and asymmetries between legs, based on validated equations. You can film on a treadmill from behind, marking 9 consecutive steps, or from the side during a sprint. It also lets you split a sprint into sections, for example five 10 meter segments, and analyze joint angles in each phase."
+   },
+   {
+    "h_es": "Cómo sacarles partido",
+    "h_en": "How to get the most out of them",
+    "p_es": "La clave es la constancia: mismo calentamiento, mismo calzado, misma superficie, misma posición del móvil y a la misma hora. Mide cada 4 a 8 semanas en lugar de a diario, salvo la VFC o la velocidad de barra, que sí aportan información diaria. Usa los datos para tomar decisiones concretas, como reforzar el lado más débil si la asimetría es grande, y no para obsesionarte con un número. Ningún dato sustituye a una valoración profesional si tienes dolor o una lesión.",
+    "p_en": "The key is consistency: same warm-up, same shoes, same surface, same phone position and same time of day. Measure every 4 to 8 weeks rather than daily, except for HRV or bar speed, which do provide useful daily information. Use the data to make concrete decisions, such as strengthening your weaker side if asymmetry is large, not to obsess over a number. No reading replaces a professional assessment if you have pain or an injury."
+   }
+  ],
+  "claves_es": [
+   "My Jump 2 rivaliza con plataformas de unos 10.000 euros.",
+   "El perfil fuerza-velocidad indica si te falta fuerza o velocidad.",
+   "Para el perfil: mínimo 4 saltos, hasta no superar 10 cm.",
+   "My ROM mide rangos articulares y asimetrías.",
+   "Nordics estima la fuerza excéntrica de isquiotibiales.",
+   "Mide siempre en las mismas condiciones.",
+   "Usa los datos para decidir, no para obsesionarte."
+  ],
+  "claves_en": [
+   "My Jump 2 rivals contact mats costing about 10,000 euros.",
+   "The force-velocity profile shows whether you lack force or speed.",
+   "For the profile: at least 4 jumps, until you cannot exceed 10 cm.",
+   "My ROM measures joint ranges and asymmetries.",
+   "Nordics estimates eccentric hamstring strength.",
+   "Always measure under the same conditions.",
+   "Use the data to decide, not to obsess."
+  ],
+  "tabla": {
+   "titulo_es": "Apps de evaluación y para qué sirven",
+   "titulo_en": "Assessment apps and what they do",
+   "cols_es": [
+    "App",
+    "Qué mide"
+   ],
+   "cols_en": [
+    "App",
+    "What it measures"
+   ],
+   "filas": [
+    [
+     "My Jump 2",
+     "Saltos, perfil fuerza-velocidad, asimetrías / Jumps, force-velocity profile, asymmetries"
+    ],
+    [
+     "My Lift",
+     "Velocidad de barra y 1RM estimado / Bar speed and estimated 1RM"
+    ],
+    [
+     "My ROM",
+     "Rango articular y asimetrías / Joint range and asymmetries"
+    ],
+    [
+     "Nordics",
+     "Fuerza excéntrica de isquiotibiales / Eccentric hamstring strength"
+    ],
+    [
+     "Runmatic",
+     "Técnica de carrera y sprint / Running and sprint technique"
+    ],
+    [
+     "Elite HRV / Kubios",
+     "Variabilidad de la frecuencia cardiaca / Heart rate variability"
+    ]
+   ]
+  },
+  "consejo_es": "Empieza con una sola herramienta, por ejemplo la VFC por la mañana o el salto vertical mensual, y añade otras cuando la tengas convertida en hábito.",
+  "consejo_en": "Start with just one tool, such as morning HRV or a monthly vertical jump, and add others once it has become a habit.",
+  "modulo": "18. Nuevas Tecnologías"
+ },
+ {
+  "id": "buenas-practicas-y-seguridad-en-el-entrenamiento",
+  "seccion": "entrenamiento",
+  "titulo_es": "Buenas prácticas: seguridad y relación con tu entrenador",
+  "titulo_en": "Best Practices: Safety and Working With Your Coach",
+  "resumen_es": "Un buen entrenamiento no depende solo de la rutina, sino de un entorno seguro, de un plan personalizado y de una comunicación clara entre cliente y entrenador. Saber qué esperar de un profesional te ayuda a sacar el máximo partido.",
+  "resumen_en": "Good training is not just about the program but about a safe environment, a personalized plan and clear communication between client and coach. Knowing what to expect from a professional helps you get the most out of it.",
+  "bloques": [
+   {
+    "h_es": "Un entorno seguro",
+    "h_en": "A safe environment",
+    "p_es": "La seguridad es una prioridad máxima. Busca gimnasios con el material bien mantenido, limpios y ordenados, porque un buen entorno también mejora la adherencia. Antes de cada ejercicio, comprueba que cables, pasadores, bancos y discos están en buen estado y bien asegurados. Respeta las normas del centro, recoge el material y deja espacio a tu alrededor. Para los levantamientos pesados usa barras de seguridad o pide asistencia, y no fuerces repeticiones cerca de tu límite sin alguien que te ayude.",
+    "p_en": "Safety is the top priority. Look for gyms with well maintained equipment that are clean and organized, because a good environment also improves adherence. Before each exercise, check that cables, pins, benches and plates are in good condition and secured. Follow the gym rules, put your equipment away and keep space around you. For heavy lifts use safety bars or ask for a spotter, and do not grind out reps near your limit without someone to help."
+   },
+   {
+    "h_es": "Un plan realmente personalizado",
+    "h_en": "A truly personalized plan",
+    "p_es": "Un buen entrenador parte de una evaluación de salud, detecta factores de riesgo y, si es necesario, se coordina con tu médico. Tu plan no debería ser igual que el de otra persona. Además, se ajusta sobre la marcha: si un ejercicio, como el press militar, te provoca dolor de hombro, se cambia por una variante segura que trabaje algo similar. También debe saber hasta dónde subir la intensidad sin ponerte en riesgo, porque animar a cargar más cerca del límite puede ser peligroso.",
+    "p_en": "A good coach starts with a health assessment, identifies risk factors and, when needed, coordinates with your doctor. Your plan should not look like anyone else's. It is also adjusted on the fly: if an exercise like the overhead press causes shoulder pain, it is swapped for a safe variation that trains something similar. Your coach should also know how far to push intensity without putting you at risk, because encouraging heavier loads near your limit can be dangerous."
+   },
+   {
+    "h_es": "Comunicación y escucha activa",
+    "h_en": "Communication and active listening",
+    "p_es": "La relación funciona mejor cuando hay escucha activa: el entrenador presta atención, resume lo que le cuentas, pregunta para aclarar y observa tu lenguaje corporal sin dar nada por supuesto. También debe mostrar empatía, respetar lo que ya sabes y corregir con tacto los mitos. Un enfoque útil es centrarse en lo que ya te funciona bien para potenciarlo. Por tu parte, cuéntale con sinceridad cómo duermes, cómo te sientes y cualquier molestia: es información que mejora tu plan.",
+    "p_en": "The relationship works best with active listening: your coach pays attention, summarizes what you say, asks clarifying questions and reads your body language without making assumptions. They should also show empathy, respect what you already know and correct myths tactfully. A useful approach is to focus on what already works well for you and build on it. For your part, be honest about how you sleep, how you feel and any discomfort: that information makes your plan better."
+   },
+   {
+    "h_es": "Ética profesional",
+    "h_en": "Professional ethics",
+    "p_es": "Un profesional serio trabaja dentro de sus competencias: evalúa la función y el movimiento, pero no diagnostica lesiones ni enfermedades, y te deriva a un médico, fisioterapeuta o nutricionista cuando hace falta. Mantiene la confidencialidad de tus datos de salud, cuenta con un seguro de responsabilidad civil, se forma de manera continua y basa sus recomendaciones en la evidencia. Si alguien te promete resultados milagrosos o te pide ignorar el dolor, desconfía.",
+    "p_en": "A serious professional works within their scope: they assess function and movement but do not diagnose injuries or diseases, and they refer you to a doctor, physical therapist or dietitian when needed. They keep your health information confidential, carry liability insurance, keep learning and base their advice on evidence. If someone promises miracle results or tells you to ignore pain, be wary."
+   }
+  ],
+  "claves_es": [
+   "Revisa el material antes de cada ejercicio.",
+   "Usa barras de seguridad o asistencia en cargas pesadas.",
+   "Tu plan debe ser único y ajustarse sobre la marcha.",
+   "Si un ejercicio duele, se cambia por una variante segura.",
+   "Cuenta con sinceridad cómo te encuentras.",
+   "Un entrenador no diagnostica: te deriva al profesional adecuado.",
+   "Desconfía de las promesas milagrosas."
+  ],
+  "claves_en": [
+   "Check the equipment before each exercise.",
+   "Use safety bars or a spotter for heavy loads.",
+   "Your plan should be unique and adjusted on the fly.",
+   "If an exercise hurts, swap it for a safe variation.",
+   "Be honest about how you feel.",
+   "A coach does not diagnose: they refer you to the right professional.",
+   "Be wary of miracle promises."
+  ],
+  "tabla": null,
+  "consejo_es": "Antes de cada sesión dedica 30 segundos a contarte a ti mismo o a tu entrenador cómo has dormido y si tienes alguna molestia: es la forma más sencilla de entrenar con cabeza.",
+  "consejo_en": "Before each session, take 30 seconds to tell yourself or your coach how you slept and whether anything hurts: it is the simplest way to train smart.",
+  "modulo": "19. Buenas Prácticas"
+ }
+]

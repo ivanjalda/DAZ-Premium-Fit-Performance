@@ -1,0 +1,1717 @@
+[
+ {
+  "nombre_es": "Press de banca plano con barra",
+  "nombre_en": "Barbell Bench Press",
+  "musculo": "pecho",
+  "pasos_es": [
+   "Túmbate en el banco con ojos bajo la barra, pies firmes en el suelo y glúteos, hombros y cabeza apoyados.",
+   "Agarra la barra en pronación algo más abierta que los hombros y junta ligeramente las escápulas.",
+   "Saca la barra del soporte y bájala controlada hasta el centro del pecho con los codos a unos 45-70 grados del tronco.",
+   "Empuja hasta extender los brazos sin bloquear con violencia los codos."
+  ],
+  "pasos_en": [
+   "Lie on the bench with your eyes under the bar, feet planted and glutes, shoulders and head on the bench.",
+   "Grip the bar overhand slightly wider than shoulder width and lightly pull your shoulder blades together.",
+   "Unrack the bar and lower it under control to mid-chest with elbows about 45-70 degrees from your torso.",
+   "Press until your arms are extended without slamming the elbows into lockout."
+  ],
+  "errores_es": [
+   "Rebotar la barra contra el pecho.",
+   "Despegar los glúteos o la zona lumbar del banco.",
+   "Abrir los codos a 90 grados del cuerpo."
+  ],
+  "errores_en": [
+   "Bouncing the bar off the chest.",
+   "Lifting the glutes or lower back off the bench.",
+   "Flaring the elbows to 90 degrees."
+  ],
+  "respiracion_es": "Toma aire antes de bajar el peso y suéltalo al final del esfuerzo, al subirlo.",
+  "respiracion_en": "Breathe in before lowering the weight and breathe out at the end of the effort, as you lift it."
+ },
+ {
+  "nombre_es": "Press de banca inclinado con barra",
+  "nombre_en": "Incline Barbell Bench Press",
+  "musculo": "pecho",
+  "pasos_es": [
+   "Ajusta el banco a unos 30-45 grados y apoya caderas, espalda y cabeza.",
+   "Agarra la barra algo más abierta que los hombros con los pies firmes.",
+   "Baja la barra de forma controlada hacia la parte alta del pecho, cerca de la clavícula.",
+   "Empuja hacia arriba siguiendo una línea vertical sobre los hombros."
+  ],
+  "pasos_en": [
+   "Set the bench to about 30-45 degrees and keep hips, back and head supported.",
+   "Grip the bar slightly wider than shoulder width with feet planted.",
+   "Lower the bar under control toward your upper chest, near the collarbone.",
+   "Press up in a vertical line over your shoulders."
+  ],
+  "errores_es": [
+   "Inclinar demasiado el banco, que pasa el trabajo al hombro.",
+   "Arquear en exceso la espalda.",
+   "Bajar la barra al cuello o al centro del pecho."
+  ],
+  "errores_en": [
+   "Setting the bench too steep, shifting work to the shoulders.",
+   "Arching the back excessively.",
+   "Lowering the bar to the neck or mid-chest."
+  ],
+  "respiracion_es": "Toma aire antes de bajar el peso y suéltalo al final del esfuerzo, al subirlo.",
+  "respiracion_en": "Breathe in before lowering the weight and breathe out at the end of the effort, as you lift it."
+ },
+ {
+  "nombre_es": "Press de banca declinado con barra",
+  "nombre_en": "Decline Barbell Bench Press",
+  "musculo": "pecho",
+  "pasos_es": [
+   "Colócate en un banco declinado de 20-40 grados con las piernas bien sujetas.",
+   "Agarra la barra a la anchura de los hombros o algo más.",
+   "Baja la barra controlada hasta la parte baja del pecho.",
+   "Empuja hasta extender los brazos manteniendo los hombros apoyados."
+  ],
+  "pasos_en": [
+   "Lie on a 20-40 degree decline bench with your legs securely hooked.",
+   "Grip the bar at shoulder width or slightly wider.",
+   "Lower the bar under control to your lower chest.",
+   "Press up until your arms are extended, keeping your shoulders on the bench."
+  ],
+  "errores_es": [
+   "Rebotar en el pecho.",
+   "Usar demasiado peso sin compañero.",
+   "Perder el control al sacar la barra del soporte."
+  ],
+  "errores_en": [
+   "Bouncing off the chest.",
+   "Using too much weight without a spotter.",
+   "Losing control when unracking the bar."
+  ],
+  "respiracion_es": "Toma aire antes de bajar el peso y suéltalo al final del esfuerzo, al subirlo.",
+  "respiracion_en": "Breathe in before lowering the weight and breathe out at the end of the effort, as you lift it."
+ },
+ {
+  "nombre_es": "Press con mancuernas en banco plano",
+  "nombre_en": "Flat Dumbbell Press",
+  "musculo": "pecho",
+  "pasos_es": [
+   "Siéntate con las mancuernas sobre los muslos y túmbate llevándolas a la altura del pecho.",
+   "Coloca las palmas hacia los pies y los codos algo por debajo de la línea de los hombros.",
+   "Empuja las mancuernas hacia arriba hasta que casi se toquen sobre el pecho.",
+   "Bájalas despacio hasta notar un buen estiramiento del pectoral."
+  ],
+  "pasos_en": [
+   "Sit with the dumbbells on your thighs and lie back bringing them to chest level.",
+   "Turn your palms toward your feet with elbows slightly below shoulder line.",
+   "Press the dumbbells up until they almost touch over your chest.",
+   "Lower them slowly until you feel a good stretch in the chest."
+  ],
+  "errores_es": [
+   "Chocar las mancuernas arriba.",
+   "Bajar con los codos totalmente abiertos.",
+   "Recorrido demasiado corto."
+  ],
+  "errores_en": [
+   "Clanging the dumbbells together at the top.",
+   "Lowering with elbows fully flared.",
+   "Using too short a range of motion."
+  ],
+  "respiracion_es": "Toma aire antes de bajar el peso y suéltalo al final del esfuerzo, al subirlo.",
+  "respiracion_en": "Breathe in before lowering the weight and breathe out at the end of the effort, as you lift it."
+ },
+ {
+  "nombre_es": "Press con mancuernas en banco inclinado",
+  "nombre_en": "Incline Dumbbell Press",
+  "musculo": "pecho",
+  "pasos_es": [
+   "Ajusta el banco a 30-45 grados y túmbate con las mancuernas a la altura de los hombros.",
+   "Mantén los pies firmes y la espalda apoyada.",
+   "Empuja hacia arriba y ligeramente hacia dentro.",
+   "Baja controlado hasta que los codos queden algo por debajo del banco."
+  ],
+  "pasos_en": [
+   "Set the bench to 30-45 degrees and lie back with the dumbbells at shoulder level.",
+   "Keep your feet planted and your back on the bench.",
+   "Press up and slightly inward.",
+   "Lower under control until your elbows are slightly below the bench."
+  ],
+  "errores_es": [
+   "Arquear la espalda para empujar.",
+   "Bajar demasiado rápido.",
+   "Mover las muñecas hacia atrás."
+  ],
+  "errores_en": [
+   "Arching the back to press.",
+   "Lowering too fast.",
+   "Letting the wrists bend back."
+  ],
+  "respiracion_es": "Toma aire antes de bajar el peso y suéltalo al final del esfuerzo, al subirlo.",
+  "respiracion_en": "Breathe in before lowering the weight and breathe out at the end of the effort, as you lift it."
+ },
+ {
+  "nombre_es": "Aperturas con mancuernas en banco plano",
+  "nombre_en": "Flat Dumbbell Fly",
+  "musculo": "pecho",
+  "pasos_es": [
+   "Túmbate con las mancuernas sobre el pecho, palmas enfrentadas y codos ligeramente flexionados.",
+   "Abre los brazos en arco hasta que queden aproximadamente a la altura del banco.",
+   "Mantén siempre la misma flexión de codo.",
+   "Cierra los brazos en arco como si abrazaras un árbol."
+  ],
+  "pasos_en": [
+   "Lie down with the dumbbells over your chest, palms facing and elbows slightly bent.",
+   "Open your arms in an arc until they are roughly level with the bench.",
+   "Keep the same elbow bend throughout.",
+   "Bring your arms back together in an arc as if hugging a tree."
+  ],
+  "errores_es": [
+   "Estirar del todo los codos.",
+   "Bajar más allá de lo que permite el hombro.",
+   "Convertirlo en un press doblando los codos."
+  ],
+  "errores_en": [
+   "Locking the elbows straight.",
+   "Lowering beyond what the shoulder allows.",
+   "Turning it into a press by bending the elbows."
+  ],
+  "respiracion_es": "Toma aire al abrir los brazos y suéltalo al cerrarlos.",
+  "respiracion_en": "Breathe in as you open your arms and out as you bring them together."
+ },
+ {
+  "nombre_es": "Cruce de poleas",
+  "nombre_en": "Cable Crossover",
+  "musculo": "pecho",
+  "pasos_es": [
+   "Coloca las poleas a la altura de los hombros o algo por encima y da un paso al frente.",
+   "Inclina ligeramente el tronco con un pie adelantado y los codos un poco flexionados.",
+   "Junta las manos delante del pecho en un movimiento de abrazo lo más horizontal posible.",
+   "Vuelve despacio hasta notar el estiramiento."
+  ],
+  "pasos_en": [
+   "Set the pulleys at or slightly above shoulder height and take a step forward.",
+   "Lean slightly forward with one foot ahead and elbows slightly bent.",
+   "Bring your hands together in front of your chest in a hugging motion, as horizontal as possible.",
+   "Return slowly until you feel the stretch."
+  ],
+  "errores_es": [
+   "Tirar con los brazos doblándolos como en un press.",
+   "Balancear el cuerpo.",
+   "Usar poleas muy altas que pasan el trabajo al hombro."
+  ],
+  "errores_en": [
+   "Pulling with the arms by bending them like a press.",
+   "Swinging the body.",
+   "Using very high pulleys that shift work to the shoulders."
+  ],
+  "respiracion_es": "Suelta el aire mientras tiras o contraes y toma aire al volver a la posición inicial.",
+  "respiracion_en": "Breathe out as you pull or contract and breathe in as you return to the start position."
+ },
+ {
+  "nombre_es": "Fondos en paralelas",
+  "nombre_en": "Parallel Bar Dips",
+  "musculo": "pecho",
+  "pasos_es": [
+   "Sujétate en las paralelas con los brazos extendidos.",
+   "Inclina el tronco hacia delante si quieres enfatizar el pecho.",
+   "Baja flexionando los codos hasta que los hombros queden a la altura de los codos o algo por debajo, sin dolor.",
+   "Empuja hasta volver a extender los brazos."
+  ],
+  "pasos_en": [
+   "Support yourself on the bars with arms straight.",
+   "Lean your torso forward if you want to emphasize the chest.",
+   "Lower by bending your elbows until your shoulders are at or slightly below elbow level, pain-free.",
+   "Push back up until your arms are straight."
+  ],
+  "errores_es": [
+   "Bajar demasiado y forzar el hombro.",
+   "Encoger los hombros hacia las orejas.",
+   "Balancear las piernas."
+  ],
+  "errores_en": [
+   "Going too deep and straining the shoulder.",
+   "Shrugging the shoulders toward the ears.",
+   "Swinging the legs."
+  ],
+  "respiracion_es": "Toma aire antes de bajar el peso y suéltalo al final del esfuerzo, al subirlo.",
+  "respiracion_en": "Breathe in before lowering the weight and breathe out at the end of the effort, as you lift it."
+ },
+ {
+  "nombre_es": "Flexiones de brazos en el suelo",
+  "nombre_en": "Push-Ups",
+  "musculo": "pecho",
+  "pasos_es": [
+   "Apoya las manos algo más abiertas que los hombros y extiende las piernas.",
+   "Mantén el cuerpo en línea recta desde la cabeza hasta los talones apretando abdomen y glúteos.",
+   "Baja el pecho hasta casi tocar el suelo con los codos a unos 45 grados.",
+   "Empuja el suelo hasta extender los brazos."
+  ],
+  "pasos_en": [
+   "Place your hands slightly wider than shoulder width and extend your legs.",
+   "Keep your body in a straight line from head to heels by squeezing abs and glutes.",
+   "Lower your chest until it almost touches the floor with elbows at about 45 degrees.",
+   "Push the floor away until your arms are straight."
+  ],
+  "errores_es": [
+   "Hundir la cadera.",
+   "Levantar el glúteo.",
+   "Recorrido parcial."
+  ],
+  "errores_en": [
+   "Letting the hips sag.",
+   "Piking the hips up.",
+   "Partial range of motion."
+  ],
+  "respiracion_es": "Toma aire antes de bajar el peso y suéltalo al final del esfuerzo, al subirlo.",
+  "respiracion_en": "Breathe in before lowering the weight and breathe out at the end of the effort, as you lift it."
+ },
+ {
+  "nombre_es": "Aperturas en máquina contractora",
+  "nombre_en": "Machine Chest Fly (Pec Deck)",
+  "musculo": "pecho",
+  "pasos_es": [
+   "Ajusta el asiento para que los agarres queden a la altura del pecho.",
+   "Apoya bien la espalda y sujeta los agarres con los codos ligeramente flexionados.",
+   "Junta los brazos delante del pecho apretando el pectoral.",
+   "Vuelve despacio hasta notar el estiramiento sin forzar el hombro."
+  ],
+  "pasos_en": [
+   "Adjust the seat so the handles are at chest height.",
+   "Keep your back flat against the pad and hold the handles with elbows slightly bent.",
+   "Bring your arms together in front of your chest, squeezing the pecs.",
+   "Return slowly until you feel the stretch without straining the shoulder."
+  ],
+  "errores_es": [
+   "Asiento demasiado alto o bajo.",
+   "Despegar la espalda del respaldo.",
+   "Dejar caer el peso en la vuelta."
+  ],
+  "errores_en": [
+   "Seat set too high or too low.",
+   "Pulling your back off the pad.",
+   "Letting the weight drop on the way back."
+  ],
+  "respiracion_es": "Suelta el aire mientras tiras o contraes y toma aire al volver a la posición inicial.",
+  "respiracion_en": "Breathe out as you pull or contract and breathe in as you return to the start position."
+ },
+ {
+  "nombre_es": "Dominadas",
+  "nombre_en": "Pull-Ups",
+  "musculo": "espalda",
+  "pasos_es": [
+   "Cuélgate de la barra con agarre prono algo más abierto que los hombros.",
+   "Baja los hombros alejándolos de las orejas antes de tirar.",
+   "Tira llevando el pecho hacia la barra hasta pasar la barbilla por encima.",
+   "Baja controlado hasta extender casi por completo los brazos."
+  ],
+  "pasos_en": [
+   "Hang from the bar with an overhand grip slightly wider than shoulder width.",
+   "Pull your shoulders down away from your ears before pulling.",
+   "Pull your chest toward the bar until your chin clears it.",
+   "Lower under control until your arms are almost fully extended."
+  ],
+  "errores_es": [
+   "Balancearse para ganar impulso.",
+   "Hacer medias repeticiones.",
+   "Adelantar la cabeza para llegar a la barra."
+  ],
+  "errores_en": [
+   "Swinging for momentum.",
+   "Doing half reps.",
+   "Jutting the head forward to reach the bar."
+  ],
+  "respiracion_es": "Suelta el aire mientras tiras o contraes y toma aire al volver a la posición inicial.",
+  "respiracion_en": "Breathe out as you pull or contract and breathe in as you return to the start position."
+ },
+ {
+  "nombre_es": "Jalón al pecho en polea alta",
+  "nombre_en": "Lat Pulldown",
+  "musculo": "espalda",
+  "pasos_es": [
+   "Siéntate con los muslos bien sujetos bajo el rodillo y agarra la barra algo más abierta que los hombros.",
+   "Inclina ligeramente el tronco hacia atrás con el pecho alto.",
+   "Tira de la barra hacia la parte alta del pecho llevando los codos hacia abajo y atrás.",
+   "Sube despacio hasta estirar los brazos."
+  ],
+  "pasos_en": [
+   "Sit with your thighs secured under the pad and grip the bar slightly wider than shoulder width.",
+   "Lean back slightly with your chest up.",
+   "Pull the bar to your upper chest, driving your elbows down and back.",
+   "Return slowly until your arms are straight."
+  ],
+  "errores_es": [
+   "Tirar con los brazos en vez de con la espalda.",
+   "Echarse muy atrás con impulso.",
+   "Bajar la barra tras la nuca."
+  ],
+  "errores_en": [
+   "Pulling with the arms instead of the back.",
+   "Leaning far back with momentum.",
+   "Pulling the bar behind the neck."
+  ],
+  "respiracion_es": "Suelta el aire mientras tiras o contraes y toma aire al volver a la posición inicial.",
+  "respiracion_en": "Breathe out as you pull or contract and breathe in as you return to the start position."
+ },
+ {
+  "nombre_es": "Remo en polea baja con agarre estrecho",
+  "nombre_en": "Seated Cable Row (Close Grip)",
+  "musculo": "espalda",
+  "pasos_es": [
+   "Siéntate con los pies apoyados y las rodillas ligeramente flexionadas.",
+   "Agarra el triángulo con la espalda recta y el pecho alto.",
+   "Tira llevando las manos hacia el abdomen y los codos pegados al cuerpo, juntando las escápulas.",
+   "Vuelve despacio estirando los brazos sin redondear la espalda."
+  ],
+  "pasos_en": [
+   "Sit with your feet on the platform and knees slightly bent.",
+   "Grab the V-handle with a straight back and chest up.",
+   "Pull your hands toward your abdomen with elbows close to your body, squeezing your shoulder blades.",
+   "Return slowly by straightening your arms without rounding your back."
+  ],
+  "errores_es": [
+   "Balancear el tronco adelante y atrás.",
+   "Redondear la zona lumbar.",
+   "Encoger los hombros."
+  ],
+  "errores_en": [
+   "Rocking the torso back and forth.",
+   "Rounding the lower back.",
+   "Shrugging the shoulders."
+  ],
+  "respiracion_es": "Suelta el aire mientras tiras o contraes y toma aire al volver a la posición inicial.",
+  "respiracion_en": "Breathe out as you pull or contract and breathe in as you return to the start position."
+ },
+ {
+  "nombre_es": "Remo con barra",
+  "nombre_en": "Barbell Row",
+  "musculo": "espalda",
+  "pasos_es": [
+   "De pie con los pies a la anchura de las caderas, inclina el tronco hacia delante desde la cadera con la espalda neutra.",
+   "Agarra la barra un poco más abierta que los hombros con los brazos extendidos.",
+   "Tira de la barra hacia la parte baja del abdomen llevando los codos atrás.",
+   "Baja controlado sin perder la posición de la espalda."
+  ],
+  "pasos_en": [
+   "Stand with feet hip-width apart and hinge forward at the hips with a neutral spine.",
+   "Grip the bar slightly wider than shoulder width with arms straight.",
+   "Pull the bar toward your lower abdomen, driving your elbows back.",
+   "Lower under control without losing your back position."
+  ],
+  "errores_es": [
+   "Redondear la espalda.",
+   "Incorporarse con cada repetición.",
+   "Dar tirones con la cadera."
+  ],
+  "errores_en": [
+   "Rounding the back.",
+   "Standing up more with each rep.",
+   "Jerking the weight with the hips."
+  ],
+  "respiracion_es": "Inspira y aprieta el abdomen antes de empezar, mantén la presión en la parte más dura y suelta el aire al terminar la subida.",
+  "respiracion_en": "Inhale and brace your abs before starting, hold the pressure through the hardest part and breathe out as you finish the lift."
+ },
+ {
+  "nombre_es": "Remo con mancuerna a una mano",
+  "nombre_en": "One-Arm Dumbbell Row",
+  "musculo": "espalda",
+  "pasos_es": [
+   "Apoya una rodilla y una mano en el banco con la espalda paralela al suelo.",
+   "Sujeta la mancuerna con el brazo libre extendido.",
+   "Tira llevando el codo hacia la cadera, cerca del cuerpo.",
+   "Baja controlado hasta estirar el brazo."
+  ],
+  "pasos_en": [
+   "Place one knee and one hand on the bench with your back parallel to the floor.",
+   "Hold the dumbbell with your free arm extended.",
+   "Pull by driving your elbow toward your hip, close to your body.",
+   "Lower under control until your arm is straight."
+  ],
+  "errores_es": [
+   "Girar el tronco para subir el peso.",
+   "Tirar con el bíceps.",
+   "Recorrido corto."
+  ],
+  "errores_en": [
+   "Rotating the torso to lift the weight.",
+   "Pulling with the biceps.",
+   "Short range of motion."
+  ],
+  "respiracion_es": "Suelta el aire mientras tiras o contraes y toma aire al volver a la posición inicial.",
+  "respiracion_en": "Breathe out as you pull or contract and breathe in as you return to the start position."
+ },
+ {
+  "nombre_es": "Peso muerto convencional",
+  "nombre_en": "Conventional Deadlift",
+  "musculo": "espalda",
+  "pasos_es": [
+   "Coloca los pies a la anchura de las caderas con la barra sobre la mitad del pie.",
+   "Flexiona caderas y rodillas, agarra la barra por fuera de las piernas y pon la espalda neutra.",
+   "Empuja el suelo con las piernas manteniendo la barra pegada al cuerpo.",
+   "Extiende caderas y rodillas a la vez hasta quedar de pie y baja con el mismo control."
+  ],
+  "pasos_en": [
+   "Set your feet hip-width apart with the bar over mid-foot.",
+   "Bend hips and knees, grip the bar just outside your legs and set a neutral spine.",
+   "Push the floor away with your legs while keeping the bar close to your body.",
+   "Extend hips and knees together until standing, then lower with the same control."
+  ],
+  "errores_es": [
+   "Redondear la espalda.",
+   "Separar la barra del cuerpo.",
+   "Subir primero la cadera y luego la espalda.",
+   "Hiperextender la zona lumbar arriba."
+  ],
+  "errores_en": [
+   "Rounding the back.",
+   "Letting the bar drift away from the body.",
+   "Raising the hips first and then the back.",
+   "Overarching the lower back at the top."
+  ],
+  "respiracion_es": "Inspira y aprieta el abdomen antes de empezar, mantén la presión en la parte más dura y suelta el aire al terminar la subida.",
+  "respiracion_en": "Inhale and brace your abs before starting, hold the pressure through the hardest part and breathe out as you finish the lift."
+ },
+ {
+  "nombre_es": "Press militar con barra",
+  "nombre_en": "Barbell Overhead Press",
+  "musculo": "hombro",
+  "pasos_es": [
+   "De pie, apoya la barra en la parte alta del pecho con un agarre algo más abierto que los hombros.",
+   "Aprieta glúteos y abdomen para no arquear la espalda.",
+   "Empuja la barra en vertical retirando la cabeza ligeramente para dejarla pasar.",
+   "Termina con la barra sobre la cabeza y baja controlado."
+  ],
+  "pasos_en": [
+   "Standing, rest the bar on your upper chest with a grip slightly wider than shoulder width.",
+   "Squeeze glutes and abs to avoid arching your back.",
+   "Press the bar straight up, moving your head slightly back to let it pass.",
+   "Finish with the bar overhead and lower under control."
+  ],
+  "errores_es": [
+   "Arquear mucho la zona lumbar.",
+   "Empujar la barra hacia delante.",
+   "Usar las piernas para impulsar."
+  ],
+  "errores_en": [
+   "Overarching the lower back.",
+   "Pressing the bar forward.",
+   "Using the legs to drive the weight."
+  ],
+  "respiracion_es": "Inspira y aprieta el abdomen antes de empezar, mantén la presión en la parte más dura y suelta el aire al terminar la subida.",
+  "respiracion_en": "Inhale and brace your abs before starting, hold the pressure through the hardest part and breathe out as you finish the lift."
+ },
+ {
+  "nombre_es": "Press sentado con mancuernas",
+  "nombre_en": "Seated Dumbbell Shoulder Press",
+  "musculo": "hombro",
+  "pasos_es": [
+   "Siéntate en un banco con respaldo vertical y las mancuernas a la altura de los hombros.",
+   "Coloca las palmas al frente y los codos ligeramente por delante del cuerpo.",
+   "Empuja hacia arriba hasta casi extender los brazos.",
+   "Baja despacio hasta la altura de las orejas o algo por debajo."
+  ],
+  "pasos_en": [
+   "Sit on an upright bench with the dumbbells at shoulder height.",
+   "Face your palms forward with elbows slightly in front of your body.",
+   "Press up until your arms are almost straight.",
+   "Lower slowly to ear level or slightly below."
+  ],
+  "errores_es": [
+   "Separar la espalda del respaldo.",
+   "Chocar las mancuernas arriba.",
+   "Recorrido demasiado corto."
+  ],
+  "errores_en": [
+   "Pulling your back off the pad.",
+   "Clanging the dumbbells at the top.",
+   "Range of motion too short."
+  ],
+  "respiracion_es": "Toma aire antes de bajar el peso y suéltalo al final del esfuerzo, al subirlo.",
+  "respiracion_en": "Breathe in before lowering the weight and breathe out at the end of the effort, as you lift it."
+ },
+ {
+  "nombre_es": "Elevaciones laterales con mancuernas",
+  "nombre_en": "Dumbbell Lateral Raise",
+  "musculo": "hombro",
+  "pasos_es": [
+   "De pie con las mancuernas a los lados y los codos ligeramente flexionados.",
+   "Inclina un poco el tronco hacia delante.",
+   "Eleva los brazos hacia los lados hasta la altura de los hombros.",
+   "Baja despacio sin dejar caer el peso."
+  ],
+  "pasos_en": [
+   "Stand with the dumbbells at your sides and elbows slightly bent.",
+   "Lean your torso slightly forward.",
+   "Raise your arms out to the sides up to shoulder height.",
+   "Lower slowly without letting the weight drop."
+  ],
+  "errores_es": [
+   "Balancear el cuerpo para subir.",
+   "Subir por encima de los hombros encogiéndolos.",
+   "Usar demasiado peso."
+  ],
+  "errores_en": [
+   "Swinging the body to lift.",
+   "Raising above shoulder height by shrugging.",
+   "Using too much weight."
+  ],
+  "respiracion_es": "Suelta el aire mientras tiras o contraes y toma aire al volver a la posición inicial.",
+  "respiracion_en": "Breathe out as you pull or contract and breathe in as you return to the start position."
+ },
+ {
+  "nombre_es": "Elevaciones frontales con mancuerna",
+  "nombre_en": "Dumbbell Front Raise",
+  "musculo": "hombro",
+  "pasos_es": [
+   "De pie, sujeta las mancuernas delante de los muslos.",
+   "Mantén los codos ligeramente flexionados y el abdomen firme.",
+   "Eleva los brazos al frente hasta la altura de los ojos.",
+   "Baja controlado."
+  ],
+  "pasos_en": [
+   "Standing, hold the dumbbells in front of your thighs.",
+   "Keep your elbows slightly bent and your abs tight.",
+   "Raise your arms in front of you to eye level.",
+   "Lower under control."
+  ],
+  "errores_es": [
+   "Echar el tronco hacia atrás.",
+   "Usar impulso.",
+   "Subir demasiado alto."
+  ],
+  "errores_en": [
+   "Leaning the torso back.",
+   "Using momentum.",
+   "Raising too high."
+  ],
+  "respiracion_es": "Suelta el aire mientras tiras o contraes y toma aire al volver a la posición inicial.",
+  "respiracion_en": "Breathe out as you pull or contract and breathe in as you return to the start position."
+ },
+ {
+  "nombre_es": "Pájaros con mancuernas (deltoides posterior)",
+  "nombre_en": "Bent-Over Rear Delt Fly",
+  "musculo": "hombro",
+  "pasos_es": [
+   "Inclina el tronco hacia delante desde la cadera con la espalda neutra, de pie o sentado.",
+   "Deja colgar las mancuernas con los codos ligeramente flexionados.",
+   "Abre los brazos hacia los lados hasta la línea de los hombros.",
+   "Baja despacio."
+  ],
+  "pasos_en": [
+   "Hinge forward at the hips with a neutral spine, standing or seated.",
+   "Let the dumbbells hang with elbows slightly bent.",
+   "Open your arms out to the sides to shoulder line.",
+   "Lower slowly."
+  ],
+  "errores_es": [
+   "Juntar las escápulas en exceso, que pasa el trabajo a la espalda media.",
+   "Incorporar el tronco.",
+   "Usar mucho peso."
+  ],
+  "errores_en": [
+   "Squeezing the shoulder blades too much, shifting work to the mid-back.",
+   "Raising the torso.",
+   "Using too much weight."
+  ],
+  "respiracion_es": "Suelta el aire mientras tiras o contraes y toma aire al volver a la posición inicial.",
+  "respiracion_en": "Breathe out as you pull or contract and breathe in as you return to the start position."
+ },
+ {
+  "nombre_es": "Face pull en polea",
+  "nombre_en": "Cable Face Pull",
+  "musculo": "hombro",
+  "pasos_es": [
+   "Coloca la polea a la altura de la cara con una cuerda.",
+   "Agarra la cuerda y da un paso atrás con los brazos estirados.",
+   "Tira de la cuerda hacia la cara separando las manos y llevando los codos altos.",
+   "Vuelve despacio a estirar los brazos."
+  ],
+  "pasos_en": [
+   "Set the cable at face height with a rope attachment.",
+   "Grab the rope and step back with your arms straight.",
+   "Pull the rope toward your face, separating your hands and keeping elbows high.",
+   "Return slowly to straight arms."
+  ],
+  "errores_es": [
+   "Bajar los codos y convertirlo en un remo.",
+   "Echarse hacia atrás.",
+   "Peso excesivo."
+  ],
+  "errores_en": [
+   "Dropping the elbows and turning it into a row.",
+   "Leaning back.",
+   "Too much weight."
+  ],
+  "respiracion_es": "Suelta el aire mientras tiras o contraes y toma aire al volver a la posición inicial.",
+  "respiracion_en": "Breathe out as you pull or contract and breathe in as you return to the start position."
+ },
+ {
+  "nombre_es": "Rotación externa en polea",
+  "nombre_en": "Cable External Rotation",
+  "musculo": "hombro",
+  "pasos_es": [
+   "Colócate de lado a la polea, a la altura del codo.",
+   "Pega el codo al costado flexionado a 90 grados, con una toalla entre brazo y cuerpo si quieres.",
+   "Gira el antebrazo hacia fuera sin separar el codo del cuerpo.",
+   "Vuelve despacio a la posición inicial."
+  ],
+  "pasos_en": [
+   "Stand sideways to the cable set at elbow height.",
+   "Keep your elbow at your side bent to 90 degrees, with a towel between arm and body if you like.",
+   "Rotate your forearm outward without moving your elbow away from your body.",
+   "Return slowly to the start."
+  ],
+  "errores_es": [
+   "Separar el codo del cuerpo.",
+   "Girar el tronco.",
+   "Usar cargas pesadas."
+  ],
+  "errores_en": [
+   "Letting the elbow leave your side.",
+   "Rotating the torso.",
+   "Using heavy loads."
+  ],
+  "respiracion_es": "Suelta el aire mientras tiras o contraes y toma aire al volver a la posición inicial.",
+  "respiracion_en": "Breathe out as you pull or contract and breathe in as you return to the start position."
+ },
+ {
+  "nombre_es": "Curl de bíceps con barra",
+  "nombre_en": "Barbell Biceps Curl",
+  "musculo": "biceps",
+  "pasos_es": [
+   "De pie, agarra la barra en supinación a la anchura de los hombros.",
+   "Mantén los codos pegados al cuerpo y el tronco firme.",
+   "Flexiona los codos subiendo la barra hasta la altura del pecho.",
+   "Baja despacio hasta estirar casi del todo los brazos."
+  ],
+  "pasos_en": [
+   "Standing, grip the bar underhand at shoulder width.",
+   "Keep your elbows close to your body and your torso still.",
+   "Bend your elbows to raise the bar to chest height.",
+   "Lower slowly until your arms are almost fully straight."
+  ],
+  "errores_es": [
+   "Balancear la espalda.",
+   "Adelantar los codos.",
+   "Bajar dejando caer el peso."
+  ],
+  "errores_en": [
+   "Swinging the back.",
+   "Moving the elbows forward.",
+   "Dropping the weight on the way down."
+  ],
+  "respiracion_es": "Suelta el aire mientras tiras o contraes y toma aire al volver a la posición inicial.",
+  "respiracion_en": "Breathe out as you pull or contract and breathe in as you return to the start position."
+ },
+ {
+  "nombre_es": "Curl alterno con mancuernas",
+  "nombre_en": "Alternating Dumbbell Curl",
+  "musculo": "biceps",
+  "pasos_es": [
+   "De pie o sentado, sujeta las mancuernas a los lados con las palmas hacia el cuerpo.",
+   "Sube una mancuerna girando la palma hacia arriba mientras flexionas el codo.",
+   "Aprieta el bíceps arriba sin mover el codo.",
+   "Baja controlado y repite con el otro brazo."
+  ],
+  "pasos_en": [
+   "Standing or seated, hold the dumbbells at your sides with palms facing your body.",
+   "Raise one dumbbell, turning your palm up as you bend your elbow.",
+   "Squeeze the biceps at the top without moving the elbow.",
+   "Lower under control and repeat with the other arm."
+  ],
+  "errores_es": [
+   "Usar impulso del cuerpo.",
+   "Recorrido incompleto.",
+   "Mover el hombro hacia delante."
+  ],
+  "errores_en": [
+   "Using body momentum.",
+   "Incomplete range of motion.",
+   "Moving the shoulder forward."
+  ],
+  "respiracion_es": "Suelta el aire mientras tiras o contraes y toma aire al volver a la posición inicial.",
+  "respiracion_en": "Breathe out as you pull or contract and breathe in as you return to the start position."
+ },
+ {
+  "nombre_es": "Curl martillo",
+  "nombre_en": "Hammer Curl",
+  "musculo": "biceps",
+  "pasos_es": [
+   "Sujeta las mancuernas con agarre neutro, palmas enfrentadas.",
+   "Mantén los codos pegados al tronco.",
+   "Flexiona los codos sin girar las muñecas.",
+   "Baja despacio."
+  ],
+  "pasos_en": [
+   "Hold the dumbbells with a neutral grip, palms facing each other.",
+   "Keep your elbows close to your torso.",
+   "Bend your elbows without rotating your wrists.",
+   "Lower slowly."
+  ],
+  "errores_es": [
+   "Balancear el cuerpo.",
+   "Separar los codos.",
+   "Bajar sin control."
+  ],
+  "errores_en": [
+   "Swinging the body.",
+   "Letting the elbows drift.",
+   "Lowering without control."
+  ],
+  "respiracion_es": "Suelta el aire mientras tiras o contraes y toma aire al volver a la posición inicial.",
+  "respiracion_en": "Breathe out as you pull or contract and breathe in as you return to the start position."
+ },
+ {
+  "nombre_es": "Curl en banco inclinado con mancuernas",
+  "nombre_en": "Incline Dumbbell Curl",
+  "musculo": "biceps",
+  "pasos_es": [
+   "Túmbate en un banco inclinado a unos 45 grados con los brazos colgando.",
+   "Sujeta las mancuernas con las palmas hacia delante.",
+   "Flexiona los codos sin moverlos hacia delante.",
+   "Baja despacio hasta estirar el bíceps."
+  ],
+  "pasos_en": [
+   "Lie on a bench inclined to about 45 degrees with your arms hanging.",
+   "Hold the dumbbells with palms facing forward.",
+   "Bend your elbows without moving them forward.",
+   "Lower slowly until the biceps is stretched."
+  ],
+  "errores_es": [
+   "Despegar la espalda del banco.",
+   "Llevar los codos adelante.",
+   "Usar demasiado peso para el estiramiento."
+  ],
+  "errores_en": [
+   "Lifting the back off the bench.",
+   "Bringing the elbows forward.",
+   "Using too much weight for the stretched position."
+  ],
+  "respiracion_es": "Suelta el aire mientras tiras o contraes y toma aire al volver a la posición inicial.",
+  "respiracion_en": "Breathe out as you pull or contract and breathe in as you return to the start position."
+ },
+ {
+  "nombre_es": "Curl de bíceps en polea baja",
+  "nombre_en": "Cable Biceps Curl",
+  "musculo": "biceps",
+  "pasos_es": [
+   "De pie frente a la polea baja, agarra la barra en supinación.",
+   "Mantén los codos fijos a los lados.",
+   "Flexiona los codos llevando la barra hacia el pecho.",
+   "Vuelve despacio a la posición inicial."
+  ],
+  "pasos_en": [
+   "Standing facing the low cable, grip the bar underhand.",
+   "Keep your elbows fixed at your sides.",
+   "Bend your elbows to bring the bar toward your chest.",
+   "Return slowly to the start position."
+  ],
+  "errores_es": [
+   "Inclinarse hacia atrás.",
+   "Mover los codos.",
+   "Soltar la tensión abajo."
+  ],
+  "errores_en": [
+   "Leaning back.",
+   "Moving the elbows.",
+   "Losing tension at the bottom."
+  ],
+  "respiracion_es": "Suelta el aire mientras tiras o contraes y toma aire al volver a la posición inicial.",
+  "respiracion_en": "Breathe out as you pull or contract and breathe in as you return to the start position."
+ },
+ {
+  "nombre_es": "Extensión de tríceps en polea alta",
+  "nombre_en": "Triceps Pushdown",
+  "musculo": "triceps",
+  "pasos_es": [
+   "De pie frente a la polea alta, agarra la barra o cuerda con los codos pegados al cuerpo.",
+   "Flexiona ligeramente las rodillas e inclina un poco el tronco.",
+   "Extiende los codos empujando hacia abajo hasta estirar los brazos.",
+   "Vuelve despacio sin separar los codos."
+  ],
+  "pasos_en": [
+   "Standing facing the high cable, grab the bar or rope with elbows close to your body.",
+   "Bend your knees slightly and lean forward a little.",
+   "Extend your elbows, pushing down until your arms are straight.",
+   "Return slowly without moving your elbows away."
+  ],
+  "errores_es": [
+   "Separar los codos del cuerpo.",
+   "Usar el peso del cuerpo para empujar.",
+   "Recorrido corto arriba."
+  ],
+  "errores_en": [
+   "Letting the elbows flare from the body.",
+   "Using body weight to push.",
+   "Short range at the top."
+  ],
+  "respiracion_es": "Suelta el aire al extender los brazos y toma aire al volver.",
+  "respiracion_en": "Breathe out as you extend your arms and in as you return."
+ },
+ {
+  "nombre_es": "Press francés con barra Z",
+  "nombre_en": "EZ-Bar Skull Crusher",
+  "musculo": "triceps",
+  "pasos_es": [
+   "Túmbate en un banco plano con la barra sobre el pecho y los brazos estirados.",
+   "Inclina ligeramente los brazos hacia atrás.",
+   "Flexiona los codos bajando la barra hacia la frente o por detrás de la cabeza.",
+   "Extiende los codos sin moverlos hasta volver arriba."
+  ],
+  "pasos_en": [
+   "Lie on a flat bench with the bar over your chest and arms straight.",
+   "Tilt your arms slightly back.",
+   "Bend your elbows to lower the bar toward your forehead or just behind your head.",
+   "Extend your elbows without moving them to return to the top."
+  ],
+  "errores_es": [
+   "Abrir los codos hacia fuera.",
+   "Mover los hombros.",
+   "Bajar sin control cerca de la cara."
+  ],
+  "errores_en": [
+   "Flaring the elbows out.",
+   "Moving the shoulders.",
+   "Lowering without control near the face."
+  ],
+  "respiracion_es": "Toma aire antes de bajar el peso y suéltalo al final del esfuerzo, al subirlo.",
+  "respiracion_en": "Breathe in before lowering the weight and breathe out at the end of the effort, as you lift it."
+ },
+ {
+  "nombre_es": "Extensión de tríceps por encima de la cabeza con mancuerna",
+  "nombre_en": "Overhead Dumbbell Triceps Extension",
+  "musculo": "triceps",
+  "pasos_es": [
+   "Sentado o de pie, sujeta una mancuerna con ambas manos por encima de la cabeza.",
+   "Mantén los codos apuntando al frente y cerca de la cabeza.",
+   "Baja la mancuerna por detrás de la cabeza flexionando los codos.",
+   "Extiende los brazos hasta volver arriba."
+  ],
+  "pasos_en": [
+   "Seated or standing, hold one dumbbell with both hands overhead.",
+   "Keep your elbows pointing forward and close to your head.",
+   "Lower the dumbbell behind your head by bending your elbows.",
+   "Extend your arms to return to the top."
+  ],
+  "errores_es": [
+   "Abrir los codos.",
+   "Arquear la espalda.",
+   "Recorrido corto."
+  ],
+  "errores_en": [
+   "Flaring the elbows.",
+   "Arching the back.",
+   "Short range of motion."
+  ],
+  "respiracion_es": "Toma aire antes de bajar el peso y suéltalo al final del esfuerzo, al subirlo.",
+  "respiracion_en": "Breathe in before lowering the weight and breathe out at the end of the effort, as you lift it."
+ },
+ {
+  "nombre_es": "Press de banca con agarre cerrado",
+  "nombre_en": "Close-Grip Bench Press",
+  "musculo": "triceps",
+  "pasos_es": [
+   "Túmbate en el banco y agarra la barra con las manos a la anchura de los hombros o algo menos.",
+   "Mantén los codos cerca del cuerpo.",
+   "Baja la barra a la parte baja del pecho.",
+   "Empuja extendiendo los codos."
+  ],
+  "pasos_en": [
+   "Lie on the bench and grip the bar with hands at shoulder width or slightly narrower.",
+   "Keep your elbows close to your body.",
+   "Lower the bar to your lower chest.",
+   "Press up by extending your elbows."
+  ],
+  "errores_es": [
+   "Agarre demasiado estrecho que fuerza las muñecas.",
+   "Abrir los codos.",
+   "Rebotar en el pecho."
+  ],
+  "errores_en": [
+   "Grip so narrow it strains the wrists.",
+   "Flaring the elbows.",
+   "Bouncing off the chest."
+  ],
+  "respiracion_es": "Toma aire antes de bajar el peso y suéltalo al final del esfuerzo, al subirlo.",
+  "respiracion_en": "Breathe in before lowering the weight and breathe out at the end of the effort, as you lift it."
+ },
+ {
+  "nombre_es": "Fondos entre bancos",
+  "nombre_en": "Bench Dips",
+  "musculo": "triceps",
+  "pasos_es": [
+   "Apoya las manos en el borde de un banco detrás de ti y los talones en el suelo o en otro banco.",
+   "Mantén la espalda cerca del banco.",
+   "Baja flexionando los codos hasta unos 90 grados.",
+   "Empuja hasta extender los brazos."
+  ],
+  "pasos_en": [
+   "Place your hands on the edge of a bench behind you and your heels on the floor or another bench.",
+   "Keep your back close to the bench.",
+   "Lower by bending your elbows to about 90 degrees.",
+   "Push up until your arms are straight."
+  ],
+  "errores_es": [
+   "Bajar demasiado y forzar el hombro.",
+   "Alejar la espalda del banco.",
+   "Abrir los codos."
+  ],
+  "errores_en": [
+   "Going too low and straining the shoulder.",
+   "Moving the back away from the bench.",
+   "Flaring the elbows."
+  ],
+  "respiracion_es": "Toma aire antes de bajar el peso y suéltalo al final del esfuerzo, al subirlo.",
+  "respiracion_en": "Breathe in before lowering the weight and breathe out at the end of the effort, as you lift it."
+ },
+ {
+  "nombre_es": "Sentadilla trasera con barra",
+  "nombre_en": "Barbell Back Squat",
+  "musculo": "cuadriceps",
+  "pasos_es": [
+   "Coloca la barra sobre la parte alta de la espalda, no sobre el cuello, y los pies a la anchura de los hombros o algo más.",
+   "Inspira, aprieta el abdomen y empieza a bajar flexionando caderas y rodillas a la vez.",
+   "Baja con las rodillas siguiendo la dirección de las puntas de los pies hasta la profundidad que controles.",
+   "Sube empujando el suelo con todo el pie y manteniendo el pecho alto."
+  ],
+  "pasos_en": [
+   "Place the bar on your upper back, not on your neck, with feet shoulder-width apart or slightly wider.",
+   "Inhale, brace your abs and start descending by bending hips and knees together.",
+   "Lower with your knees tracking over your toes to the depth you can control.",
+   "Drive up by pushing the floor with your whole foot and keeping your chest up."
+  ],
+  "errores_es": [
+   "Juntar las rodillas hacia dentro.",
+   "Levantar los talones.",
+   "Redondear la espalda en la parte baja.",
+   "Inclinar mucho el tronco."
+  ],
+  "errores_en": [
+   "Letting the knees cave in.",
+   "Lifting the heels.",
+   "Rounding the back at the bottom.",
+   "Leaning the torso too far forward."
+  ],
+  "respiracion_es": "Inspira y aprieta el abdomen antes de empezar, mantén la presión en la parte más dura y suelta el aire al terminar la subida.",
+  "respiracion_en": "Inhale and brace your abs before starting, hold the pressure through the hardest part and breathe out as you finish the lift."
+ },
+ {
+  "nombre_es": "Sentadilla frontal con barra",
+  "nombre_en": "Barbell Front Squat",
+  "musculo": "cuadriceps",
+  "pasos_es": [
+   "Apoya la barra sobre la parte delantera de los hombros con los codos altos.",
+   "Coloca los pies a la anchura de los hombros.",
+   "Baja manteniendo el tronco lo más vertical posible.",
+   "Sube empujando con las piernas sin dejar caer los codos."
+  ],
+  "pasos_en": [
+   "Rest the bar on the front of your shoulders with elbows high.",
+   "Set your feet shoulder-width apart.",
+   "Descend keeping your torso as upright as possible.",
+   "Drive up with your legs without letting your elbows drop."
+  ],
+  "errores_es": [
+   "Bajar los codos.",
+   "Inclinar el tronco hacia delante.",
+   "Perder la tensión abdominal."
+  ],
+  "errores_en": [
+   "Dropping the elbows.",
+   "Leaning the torso forward.",
+   "Losing abdominal tension."
+  ],
+  "respiracion_es": "Inspira y aprieta el abdomen antes de empezar, mantén la presión en la parte más dura y suelta el aire al terminar la subida.",
+  "respiracion_en": "Inhale and brace your abs before starting, hold the pressure through the hardest part and breathe out as you finish the lift."
+ },
+ {
+  "nombre_es": "Prensa de piernas inclinada",
+  "nombre_en": "Leg Press",
+  "musculo": "cuadriceps",
+  "pasos_es": [
+   "Siéntate con la espalda y la cadera bien apoyadas y los pies en la plataforma a la anchura de los hombros.",
+   "Quita los seguros y baja la plataforma flexionando las rodillas.",
+   "Baja hasta donde puedas sin que la pelvis se despegue del respaldo.",
+   "Empuja hasta casi extender las piernas sin bloquear las rodillas."
+  ],
+  "pasos_en": [
+   "Sit with your back and hips firmly against the pad and feet shoulder-width apart on the platform.",
+   "Release the safeties and lower the platform by bending your knees.",
+   "Lower as far as you can without your pelvis lifting off the seat.",
+   "Push until your legs are almost straight without locking your knees."
+  ],
+  "errores_es": [
+   "Despegar la zona lumbar del respaldo.",
+   "Bloquear las rodillas arriba.",
+   "Juntar las rodillas al empujar."
+  ],
+  "errores_en": [
+   "Lifting the lower back off the pad.",
+   "Locking the knees at the top.",
+   "Letting the knees cave in as you push."
+  ],
+  "respiracion_es": "Toma aire antes de bajar el peso y suéltalo al final del esfuerzo, al subirlo.",
+  "respiracion_en": "Breathe in before lowering the weight and breathe out at the end of the effort, as you lift it."
+ },
+ {
+  "nombre_es": "Extensión de cuádriceps en máquina",
+  "nombre_en": "Leg Extension",
+  "musculo": "cuadriceps",
+  "pasos_es": [
+   "Ajusta el respaldo para que la rodilla quede alineada con el eje de la máquina.",
+   "Coloca el rodillo sobre la parte baja de la espinilla.",
+   "Extiende las rodillas hasta estirar las piernas.",
+   "Baja despacio sin dejar caer el peso."
+  ],
+  "pasos_en": [
+   "Adjust the backrest so your knee lines up with the machine's pivot point.",
+   "Place the pad on your lower shins.",
+   "Extend your knees until your legs are straight.",
+   "Lower slowly without letting the weight drop."
+  ],
+  "errores_es": [
+   "Dar tirones.",
+   "Levantar la cadera del asiento.",
+   "Recorrido corto."
+  ],
+  "errores_en": [
+   "Jerking the weight.",
+   "Lifting the hips off the seat.",
+   "Short range of motion."
+  ],
+  "respiracion_es": "Suelta el aire mientras tiras o contraes y toma aire al volver a la posición inicial.",
+  "respiracion_en": "Breathe out as you pull or contract and breathe in as you return to the start position."
+ },
+ {
+  "nombre_es": "Zancadas con mancuernas",
+  "nombre_en": "Dumbbell Lunges",
+  "musculo": "gluteo",
+  "pasos_es": [
+   "De pie con una mancuerna en cada mano, da un paso largo hacia delante.",
+   "Baja hasta que la rodilla trasera casi toque el suelo con el tronco recto.",
+   "Mantén la rodilla delantera alineada con el pie.",
+   "Empuja con la pierna delantera para volver a la posición inicial."
+  ],
+  "pasos_en": [
+   "Standing with a dumbbell in each hand, take a long step forward.",
+   "Lower until your back knee almost touches the floor with your torso upright.",
+   "Keep your front knee in line with your foot.",
+   "Push through your front leg to return to the start."
+  ],
+  "errores_es": [
+   "Paso demasiado corto.",
+   "Rodilla delantera hacia dentro.",
+   "Inclinar el tronco en exceso."
+  ],
+  "errores_en": [
+   "Step too short.",
+   "Front knee caving in.",
+   "Leaning the torso too much."
+  ],
+  "respiracion_es": "Toma aire antes de bajar el peso y suéltalo al final del esfuerzo, al subirlo.",
+  "respiracion_en": "Breathe in before lowering the weight and breathe out at the end of the effort, as you lift it."
+ },
+ {
+  "nombre_es": "Sentadilla búlgara",
+  "nombre_en": "Bulgarian Split Squat",
+  "musculo": "gluteo",
+  "pasos_es": [
+   "Apoya el empeine del pie trasero en un banco y adelanta el otro pie.",
+   "Baja flexionando la rodilla delantera con el tronco ligeramente inclinado.",
+   "Desciende hasta que el muslo delantero quede casi paralelo al suelo.",
+   "Sube empujando con el talón delantero."
+  ],
+  "pasos_en": [
+   "Rest the top of your rear foot on a bench and place the other foot forward.",
+   "Lower by bending your front knee with your torso slightly leaning forward.",
+   "Descend until your front thigh is nearly parallel to the floor.",
+   "Drive up through your front heel."
+  ],
+  "errores_es": [
+   "Pie delantero demasiado cerca del banco.",
+   "Perder el equilibrio por falta de control.",
+   "Empujar con la pierna trasera."
+  ],
+  "errores_en": [
+   "Front foot too close to the bench.",
+   "Losing balance through lack of control.",
+   "Pushing with the rear leg."
+  ],
+  "respiracion_es": "Toma aire antes de bajar el peso y suéltalo al final del esfuerzo, al subirlo.",
+  "respiracion_en": "Breathe in before lowering the weight and breathe out at the end of the effort, as you lift it."
+ },
+ {
+  "nombre_es": "Hip thrust con barra",
+  "nombre_en": "Barbell Hip Thrust",
+  "musculo": "gluteo",
+  "pasos_es": [
+   "Apoya la parte alta de la espalda en un banco y coloca la barra acolchada sobre la cadera.",
+   "Pon los pies a la anchura de las caderas con las rodillas flexionadas.",
+   "Eleva la cadera apretando los glúteos hasta que el tronco quede alineado con los muslos.",
+   "Baja controlado sin apoyar del todo la cadera en el suelo."
+  ],
+  "pasos_en": [
+   "Rest your upper back on a bench and place the padded bar over your hips.",
+   "Set your feet hip-width apart with knees bent.",
+   "Raise your hips by squeezing your glutes until your torso is in line with your thighs.",
+   "Lower under control without fully resting your hips on the floor."
+  ],
+  "errores_es": [
+   "Arquear la zona lumbar arriba en lugar de extender la cadera.",
+   "Pies demasiado lejos o cerca.",
+   "Empujar con las puntas de los pies."
+  ],
+  "errores_en": [
+   "Arching the lower back at the top instead of extending the hips.",
+   "Feet too far or too close.",
+   "Pushing through the toes."
+  ],
+  "respiracion_es": "Toma aire abajo, mantén el abdomen firme al subir y suelta el aire arriba al apretar los glúteos.",
+  "respiracion_en": "Inhale at the bottom, keep your abs tight as you rise and exhale at the top as you squeeze your glutes."
+ },
+ {
+  "nombre_es": "Puente de glúteo en el suelo",
+  "nombre_en": "Glute Bridge",
+  "musculo": "gluteo",
+  "pasos_es": [
+   "Túmbate boca arriba con las rodillas flexionadas y los pies apoyados.",
+   "Coloca los brazos a los lados.",
+   "Eleva la cadera contrayendo los glúteos hasta alinear rodillas, cadera y hombros.",
+   "Baja despacio."
+  ],
+  "pasos_en": [
+   "Lie on your back with knees bent and feet flat.",
+   "Place your arms at your sides.",
+   "Raise your hips by squeezing your glutes until knees, hips and shoulders are aligned.",
+   "Lower slowly."
+  ],
+  "errores_es": [
+   "Arquear la espalda.",
+   "Empujar con las puntas.",
+   "Subir sin apretar el glúteo."
+  ],
+  "errores_en": [
+   "Arching the back.",
+   "Pushing through the toes.",
+   "Rising without squeezing the glutes."
+  ],
+  "respiracion_es": "Suelta el aire mientras tiras o contraes y toma aire al volver a la posición inicial.",
+  "respiracion_en": "Breathe out as you pull or contract and breathe in as you return to the start position."
+ },
+ {
+  "nombre_es": "Patada de glúteo en polea baja",
+  "nombre_en": "Cable Glute Kickback",
+  "musculo": "gluteo",
+  "pasos_es": [
+   "Coloca la tobillera en la polea baja y sujétate a la máquina.",
+   "Inclina ligeramente el tronco con el abdomen firme.",
+   "Lleva la pierna hacia atrás extendiendo la cadera.",
+   "Vuelve despacio sin arquear la espalda."
+  ],
+  "pasos_en": [
+   "Attach the ankle strap to the low cable and hold the machine.",
+   "Lean your torso slightly forward with abs tight.",
+   "Drive your leg back by extending the hip.",
+   "Return slowly without arching your back."
+  ],
+  "errores_es": [
+   "Arquear la zona lumbar.",
+   "Balancear la pierna.",
+   "Rotar la cadera."
+  ],
+  "errores_en": [
+   "Arching the lower back.",
+   "Swinging the leg.",
+   "Rotating the hips."
+  ],
+  "respiracion_es": "Suelta el aire mientras tiras o contraes y toma aire al volver a la posición inicial.",
+  "respiracion_en": "Breathe out as you pull or contract and breathe in as you return to the start position."
+ },
+ {
+  "nombre_es": "Abducción de cadera en máquina",
+  "nombre_en": "Machine Hip Abduction",
+  "musculo": "gluteo",
+  "pasos_es": [
+   "Siéntate con la espalda apoyada y las rodillas contra los rodillos.",
+   "Separa las piernas hacia fuera de forma controlada.",
+   "Mantén un segundo la posición abierta.",
+   "Vuelve despacio sin que choquen los pesos."
+  ],
+  "pasos_en": [
+   "Sit with your back supported and your knees against the pads.",
+   "Push your legs outward under control.",
+   "Hold the open position for a second.",
+   "Return slowly without letting the weights clang."
+  ],
+  "errores_es": [
+   "Usar impulso.",
+   "Despegar la espalda.",
+   "Recorrido corto."
+  ],
+  "errores_en": [
+   "Using momentum.",
+   "Lifting the back off the pad.",
+   "Short range of motion."
+  ],
+  "respiracion_es": "Suelta el aire mientras tiras o contraes y toma aire al volver a la posición inicial.",
+  "respiracion_en": "Breathe out as you pull or contract and breathe in as you return to the start position."
+ },
+ {
+  "nombre_es": "Peso muerto rumano",
+  "nombre_en": "Romanian Deadlift",
+  "musculo": "isquios",
+  "pasos_es": [
+   "De pie con la barra en las manos a la altura de los muslos y las rodillas ligeramente flexionadas.",
+   "Lleva la cadera hacia atrás bajando la barra pegada a las piernas con la espalda neutra.",
+   "Baja hasta notar el estiramiento de los isquiotibiales, normalmente por debajo de las rodillas.",
+   "Sube empujando la cadera hacia delante y apretando los glúteos."
+  ],
+  "pasos_en": [
+   "Stand holding the bar at thigh level with knees slightly bent.",
+   "Push your hips back, sliding the bar down your legs with a neutral spine.",
+   "Lower until you feel a hamstring stretch, usually below the knees.",
+   "Rise by driving your hips forward and squeezing your glutes."
+  ],
+  "errores_es": [
+   "Redondear la espalda.",
+   "Flexionar demasiado las rodillas y convertirlo en sentadilla.",
+   "Separar la barra de las piernas."
+  ],
+  "errores_en": [
+   "Rounding the back.",
+   "Bending the knees too much, turning it into a squat.",
+   "Letting the bar drift away from the legs."
+  ],
+  "respiracion_es": "Inspira y aprieta el abdomen antes de empezar, mantén la presión en la parte más dura y suelta el aire al terminar la subida.",
+  "respiracion_en": "Inhale and brace your abs before starting, hold the pressure through the hardest part and breathe out as you finish the lift."
+ },
+ {
+  "nombre_es": "Curl femoral tumbado en máquina",
+  "nombre_en": "Lying Leg Curl",
+  "musculo": "isquios",
+  "pasos_es": [
+   "Túmbate boca abajo con las rodillas justo por fuera del banco y el rodillo sobre los tobillos.",
+   "Sujeta los agarres y mantén la cadera pegada al banco.",
+   "Flexiona las rodillas llevando los talones hacia los glúteos.",
+   "Baja despacio hasta casi estirar las piernas."
+  ],
+  "pasos_en": [
+   "Lie face down with your knees just off the bench and the pad on your ankles.",
+   "Hold the handles and keep your hips pressed into the bench.",
+   "Bend your knees to bring your heels toward your glutes.",
+   "Lower slowly until your legs are almost straight."
+  ],
+  "errores_es": [
+   "Levantar la cadera.",
+   "Dar tirones.",
+   "Bajar sin control."
+  ],
+  "errores_en": [
+   "Lifting the hips.",
+   "Jerking the weight.",
+   "Lowering without control."
+  ],
+  "respiracion_es": "Suelta el aire mientras tiras o contraes y toma aire al volver a la posición inicial.",
+  "respiracion_en": "Breathe out as you pull or contract and breathe in as you return to the start position."
+ },
+ {
+  "nombre_es": "Curl femoral sentado en máquina",
+  "nombre_en": "Seated Leg Curl",
+  "musculo": "isquios",
+  "pasos_es": [
+   "Ajusta la máquina para que la rodilla quede alineada con el eje y fija bien los muslos.",
+   "Coloca el rodillo detrás de los tobillos.",
+   "Flexiona las rodillas llevando los talones hacia abajo y atrás.",
+   "Vuelve despacio a la posición inicial."
+  ],
+  "pasos_en": [
+   "Adjust the machine so your knee lines up with the pivot and secure your thighs.",
+   "Place the pad behind your ankles.",
+   "Bend your knees, pulling your heels down and back.",
+   "Return slowly to the start position."
+  ],
+  "errores_es": [
+   "Separar la espalda del respaldo.",
+   "Recorrido corto.",
+   "Usar impulso."
+  ],
+  "errores_en": [
+   "Pulling your back off the pad.",
+   "Short range of motion.",
+   "Using momentum."
+  ],
+  "respiracion_es": "Suelta el aire mientras tiras o contraes y toma aire al volver a la posición inicial.",
+  "respiracion_en": "Breathe out as you pull or contract and breathe in as you return to the start position."
+ },
+ {
+  "nombre_es": "Elevación de talones de pie",
+  "nombre_en": "Standing Calf Raise",
+  "musculo": "gemelo",
+  "pasos_es": [
+   "Colócate en la máquina o un escalón con la parte delantera del pie apoyada.",
+   "Baja los talones hasta notar el estiramiento del gemelo.",
+   "Sube de puntillas lo más alto posible.",
+   "Mantén un segundo arriba y baja despacio."
+  ],
+  "pasos_en": [
+   "Stand on the machine or a step with the balls of your feet on the edge.",
+   "Lower your heels until you feel a calf stretch.",
+   "Rise onto your toes as high as possible.",
+   "Hold a second at the top and lower slowly."
+  ],
+  "errores_es": [
+   "Rebotar abajo.",
+   "Doblar las rodillas para ayudarse.",
+   "Recorrido corto."
+  ],
+  "errores_en": [
+   "Bouncing at the bottom.",
+   "Bending the knees to help.",
+   "Short range of motion."
+  ],
+  "respiracion_es": "Suelta el aire mientras tiras o contraes y toma aire al volver a la posición inicial.",
+  "respiracion_en": "Breathe out as you pull or contract and breathe in as you return to the start position."
+ },
+ {
+  "nombre_es": "Elevación de talones sentado",
+  "nombre_en": "Seated Calf Raise",
+  "musculo": "gemelo",
+  "pasos_es": [
+   "Siéntate en la máquina con el rodillo sobre los muslos, cerca de las rodillas.",
+   "Apoya la parte delantera del pie en la plataforma.",
+   "Baja los talones al máximo y sube de puntillas.",
+   "Controla tanto la subida como la bajada."
+  ],
+  "pasos_en": [
+   "Sit on the machine with the pad on your thighs, near the knees.",
+   "Place the balls of your feet on the platform.",
+   "Lower your heels fully and rise onto your toes.",
+   "Control both the lifting and lowering phases."
+  ],
+  "errores_es": [
+   "Rebotar.",
+   "Movimientos rápidos sin control.",
+   "No llegar al estiramiento completo."
+  ],
+  "errores_en": [
+   "Bouncing.",
+   "Fast uncontrolled reps.",
+   "Not reaching the full stretch."
+  ],
+  "respiracion_es": "Suelta el aire mientras tiras o contraes y toma aire al volver a la posición inicial.",
+  "respiracion_en": "Breathe out as you pull or contract and breathe in as you return to the start position."
+ },
+ {
+  "nombre_es": "Encogimiento abdominal (crunch)",
+  "nombre_en": "Crunch",
+  "musculo": "abdomen",
+  "pasos_es": [
+   "Túmbate boca arriba con las rodillas flexionadas y las manos junto a las sienes o cruzadas en el pecho.",
+   "Despega la cabeza y los hombros del suelo acercando las costillas a la pelvis.",
+   "Mantén la zona lumbar apoyada.",
+   "Baja despacio sin dejar caer la cabeza."
+  ],
+  "pasos_en": [
+   "Lie on your back with knees bent and hands by your temples or crossed on your chest.",
+   "Lift your head and shoulders off the floor by bringing your ribs toward your pelvis.",
+   "Keep your lower back on the floor.",
+   "Lower slowly without dropping your head."
+  ],
+  "errores_es": [
+   "Tirar del cuello con las manos.",
+   "Subir con impulso.",
+   "Despegar la zona lumbar."
+  ],
+  "errores_en": [
+   "Pulling on the neck with the hands.",
+   "Using momentum.",
+   "Lifting the lower back."
+  ],
+  "respiracion_es": "Suelta el aire al subir y tómalo al bajar.",
+  "respiracion_en": "Breathe out as you curl up and in as you lower."
+ },
+ {
+  "nombre_es": "Crunch en polea alta",
+  "nombre_en": "Cable Crunch",
+  "musculo": "abdomen",
+  "pasos_es": [
+   "Arrodíllate frente a la polea alta y sujeta la cuerda junto a la cabeza.",
+   "Mantén la cadera quieta.",
+   "Redondea la columna acercando el pecho a la pelvis.",
+   "Vuelve despacio estirando el tronco."
+  ],
+  "pasos_en": [
+   "Kneel facing the high cable and hold the rope beside your head.",
+   "Keep your hips still.",
+   "Round your spine, bringing your chest toward your pelvis.",
+   "Return slowly by lengthening your torso."
+  ],
+  "errores_es": [
+   "Tirar con los brazos.",
+   "Sentarse sobre los talones moviendo la cadera.",
+   "Peso excesivo."
+  ],
+  "errores_en": [
+   "Pulling with the arms.",
+   "Sitting back on the heels by moving the hips.",
+   "Too much weight."
+  ],
+  "respiracion_es": "Suelta el aire al redondear la columna y tómalo al volver.",
+  "respiracion_en": "Breathe out as you round your spine and in as you return."
+ },
+ {
+  "nombre_es": "Plancha frontal",
+  "nombre_en": "Front Plank",
+  "musculo": "abdomen",
+  "pasos_es": [
+   "Apoya los antebrazos bajo los hombros y las puntas de los pies.",
+   "Alinea cabeza, espalda y cadera en una línea recta.",
+   "Aprieta glúteos y lleva las costillas hacia la pelvis.",
+   "Mantén la posición el tiempo programado."
+  ],
+  "pasos_en": [
+   "Place your forearms under your shoulders and rest on your toes.",
+   "Align head, back and hips in a straight line.",
+   "Squeeze your glutes and pull your ribs toward your pelvis.",
+   "Hold the position for the programmed time."
+  ],
+  "errores_es": [
+   "Hundir la cadera.",
+   "Levantar mucho el glúteo.",
+   "Aguantar la respiración."
+  ],
+  "errores_en": [
+   "Letting the hips sag.",
+   "Raising the glutes too high.",
+   "Holding the breath."
+  ],
+  "respiracion_es": "Respira de forma lenta y continua sin perder la tensión del abdomen.",
+  "respiracion_en": "Breathe slowly and steadily without losing abdominal tension."
+ },
+ {
+  "nombre_es": "Plancha lateral",
+  "nombre_en": "Side Plank",
+  "musculo": "abdomen",
+  "pasos_es": [
+   "Túmbate de lado apoyando el antebrazo bajo el hombro.",
+   "Eleva la cadera hasta alinear cabeza, cadera y pies.",
+   "Mantén el cuerpo sin girar hacia delante ni atrás.",
+   "Aguanta el tiempo programado y cambia de lado."
+  ],
+  "pasos_en": [
+   "Lie on your side with your forearm under your shoulder.",
+   "Lift your hips until head, hips and feet are aligned.",
+   "Keep your body from rotating forward or back.",
+   "Hold for the programmed time and switch sides."
+  ],
+  "errores_es": [
+   "Dejar caer la cadera.",
+   "Girar el tronco.",
+   "Encoger el hombro de apoyo."
+  ],
+  "errores_en": [
+   "Letting the hips drop.",
+   "Rotating the torso.",
+   "Shrugging the supporting shoulder."
+  ],
+  "respiracion_es": "Respira con normalidad durante toda la posición.",
+  "respiracion_en": "Breathe normally throughout the hold."
+ },
+ {
+  "nombre_es": "Dead bug",
+  "nombre_en": "Dead Bug",
+  "musculo": "abdomen",
+  "pasos_es": [
+   "Túmbate boca arriba con brazos hacia el techo y caderas y rodillas a 90 grados.",
+   "Pega la zona lumbar al suelo.",
+   "Extiende a la vez un brazo hacia atrás y la pierna contraria hacia delante sin despegar la espalda.",
+   "Vuelve al centro y alterna lados."
+  ],
+  "pasos_en": [
+   "Lie on your back with arms toward the ceiling and hips and knees at 90 degrees.",
+   "Press your lower back into the floor.",
+   "Extend one arm back and the opposite leg forward at the same time without lifting your back.",
+   "Return to center and alternate sides."
+  ],
+  "errores_es": [
+   "Arquear la zona lumbar.",
+   "Ir demasiado rápido.",
+   "Aguantar la respiración."
+  ],
+  "errores_en": [
+   "Arching the lower back.",
+   "Moving too fast.",
+   "Holding the breath."
+  ],
+  "respiracion_es": "Suelta el aire mientras extiendes brazo y pierna y tómalo al volver al centro.",
+  "respiracion_en": "Breathe out as you extend the arm and leg and in as you return to center."
+ },
+ {
+  "nombre_es": "Press Pallof",
+  "nombre_en": "Pallof Press",
+  "musculo": "abdomen",
+  "pasos_es": [
+   "Colócate de lado a una polea o banda a la altura del pecho y sujeta el agarre con ambas manos.",
+   "Separa los pies a la anchura de los hombros y aprieta el abdomen.",
+   "Empuja las manos al frente sin dejar que el tronco gire.",
+   "Mantén un segundo y vuelve al pecho."
+  ],
+  "pasos_en": [
+   "Stand sideways to a cable or band at chest height and hold the handle with both hands.",
+   "Set your feet shoulder-width apart and brace your abs.",
+   "Press your hands straight forward without letting your torso rotate.",
+   "Hold for a second and bring them back to your chest."
+  ],
+  "errores_es": [
+   "Girar el tronco hacia la polea.",
+   "Estar demasiado cerca del anclaje.",
+   "Arquear la espalda."
+  ],
+  "errores_en": [
+   "Rotating the torso toward the cable.",
+   "Standing too close to the anchor.",
+   "Arching the back."
+  ],
+  "respiracion_es": "Suelta el aire al empujar y tómalo al volver.",
+  "respiracion_en": "Breathe out as you press and in as you return."
+ },
+ {
+  "nombre_es": "Elevación de piernas colgado",
+  "nombre_en": "Hanging Leg Raise",
+  "musculo": "abdomen",
+  "pasos_es": [
+   "Cuélgate de una barra con los brazos extendidos.",
+   "Sube las rodillas o las piernas estiradas redondeando la pelvis hacia arriba.",
+   "Evita balancearte.",
+   "Baja despacio."
+  ],
+  "pasos_en": [
+   "Hang from a bar with your arms straight.",
+   "Raise your knees or straight legs by curling your pelvis upward.",
+   "Avoid swinging.",
+   "Lower slowly."
+  ],
+  "errores_es": [
+   "Balancearse.",
+   "Subir solo las piernas sin mover la pelvis.",
+   "Bajar dejando caer las piernas."
+  ],
+  "errores_en": [
+   "Swinging.",
+   "Lifting only the legs without curling the pelvis.",
+   "Dropping the legs on the way down."
+  ],
+  "respiracion_es": "Suelta el aire al subir las piernas y tómalo al bajarlas.",
+  "respiracion_en": "Breathe out as you raise your legs and in as you lower them."
+ },
+ {
+  "nombre_es": "Paseo del granjero",
+  "nombre_en": "Farmer's Walk",
+  "musculo": "abdomen",
+  "pasos_es": [
+   "Sujeta una mancuerna o kettlebell pesada en cada mano.",
+   "Ponte erguido con los hombros abajo y el abdomen firme.",
+   "Camina con pasos cortos y controlados sin inclinarte.",
+   "Recorre la distancia o el tiempo programado y deja el peso con la espalda recta."
+  ],
+  "pasos_en": [
+   "Hold a heavy dumbbell or kettlebell in each hand.",
+   "Stand tall with shoulders down and abs tight.",
+   "Walk with short, controlled steps without leaning.",
+   "Cover the programmed distance or time and set the weights down with a straight back."
+  ],
+  "errores_es": [
+   "Inclinarse hacia un lado.",
+   "Encoger los hombros.",
+   "Pasos demasiado largos."
+  ],
+  "errores_en": [
+   "Leaning to one side.",
+   "Shrugging the shoulders.",
+   "Steps too long."
+  ],
+  "respiracion_es": "Respira de forma corta y controlada manteniendo el abdomen firme.",
+  "respiracion_en": "Take short, controlled breaths while keeping your abs braced."
+ },
+ {
+  "nombre_es": "Flexión de muñecas con barra",
+  "nombre_en": "Barbell Wrist Curl",
+  "musculo": "antebrazo",
+  "pasos_es": [
+   "Siéntate con los antebrazos sobre los muslos o un banco y las palmas hacia arriba.",
+   "Deja que la barra baje hasta extender las muñecas.",
+   "Flexiona las muñecas subiendo la barra todo lo posible.",
+   "Baja despacio."
+  ],
+  "pasos_en": [
+   "Sit with your forearms on your thighs or a bench, palms up.",
+   "Let the bar roll down until your wrists are extended.",
+   "Curl your wrists to raise the bar as high as possible.",
+   "Lower slowly."
+  ],
+  "errores_es": [
+   "Mover los antebrazos.",
+   "Usar demasiado peso.",
+   "Recorrido corto."
+  ],
+  "errores_en": [
+   "Moving the forearms.",
+   "Using too much weight.",
+   "Short range of motion."
+  ],
+  "respiracion_es": "Suelta el aire mientras tiras o contraes y toma aire al volver a la posición inicial.",
+  "respiracion_en": "Breathe out as you pull or contract and breathe in as you return to the start position."
+ },
+ {
+  "nombre_es": "Extensión de muñecas con barra",
+  "nombre_en": "Barbell Reverse Wrist Curl",
+  "musculo": "antebrazo",
+  "pasos_es": [
+   "Siéntate con los antebrazos apoyados y las palmas hacia abajo.",
+   "Deja bajar la barra flexionando las muñecas.",
+   "Extiende las muñecas subiendo la barra.",
+   "Baja de forma controlada."
+  ],
+  "pasos_en": [
+   "Sit with your forearms supported, palms down.",
+   "Let the bar lower by bending your wrists.",
+   "Extend your wrists to raise the bar.",
+   "Lower under control."
+  ],
+  "errores_es": [
+   "Peso excesivo.",
+   "Levantar los antebrazos.",
+   "Movimiento brusco."
+  ],
+  "errores_en": [
+   "Too much weight.",
+   "Lifting the forearms.",
+   "Jerky movement."
+  ],
+  "respiracion_es": "Suelta el aire mientras tiras o contraes y toma aire al volver a la posición inicial.",
+  "respiracion_en": "Breathe out as you pull or contract and breathe in as you return to the start position."
+ },
+ {
+  "nombre_es": "Curl de bíceps con agarre prono",
+  "nombre_en": "Reverse-Grip Barbell Curl",
+  "musculo": "antebrazo",
+  "pasos_es": [
+   "De pie, agarra la barra en pronación a la anchura de los hombros.",
+   "Mantén los codos pegados al cuerpo.",
+   "Flexiona los codos subiendo la barra hasta el pecho.",
+   "Baja despacio y controlado."
+  ],
+  "pasos_en": [
+   "Standing, grip the bar overhand at shoulder width.",
+   "Keep your elbows close to your body.",
+   "Bend your elbows to raise the bar to your chest.",
+   "Lower slowly and under control."
+  ],
+  "errores_es": [
+   "Doblar las muñecas.",
+   "Balancear el cuerpo.",
+   "Mover los codos."
+  ],
+  "errores_en": [
+   "Bending the wrists.",
+   "Swinging the body.",
+   "Moving the elbows."
+  ],
+  "respiracion_es": "Suelta el aire mientras tiras o contraes y toma aire al volver a la posición inicial.",
+  "respiracion_en": "Breathe out as you pull or contract and breathe in as you return to the start position."
+ }
+]

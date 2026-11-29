@@ -1,0 +1,948 @@
+[
+ {
+  "id": "objetivos-smart",
+  "seccion": "mentalidad",
+  "titulo_es": "Objetivos SMART: metas claras que sí se cumplen",
+  "titulo_en": "SMART Goals: Clear Targets You Actually Hit",
+  "resumen_es": "Un objetivo bien definido dirige tu atención, moviliza tu esfuerzo y te mantiene constante. El método SMART convierte un deseo vago en una meta concreta, medible y con fecha.",
+  "resumen_en": "A well-defined goal directs your attention, mobilizes your effort and keeps you consistent. The SMART method turns a vague wish into a concrete, measurable goal with a deadline.",
+  "bloques": [
+   {
+    "h_es": "Por qué funcionan los objetivos",
+    "h_en": "Why goals work",
+    "p_es": "La investigación en deporte muestra que fijar objetivos tiene un efecto potente y consistente sobre la conducta. Un objetivo concentra la atención en lo importante de la tarea, aumenta el esfuerzo, alarga la persistencia cuando las cosas cuestan y empuja a buscar nuevas estrategias. Los factores que más multiplican su eficacia son una dificultad moderada, la especificidad, el compromiso personal y recibir información sobre el progreso. Por eso merece la pena dedicar tiempo a definirlos bien.",
+    "p_en": "Sports research shows that goal setting has a powerful and consistent effect on behavior. A goal focuses attention on what matters in the task, increases effort, extends persistence when things get hard and pushes you to find new strategies. The factors that boost its effectiveness the most are moderate difficulty, specificity, personal commitment and getting feedback on progress. That is why it is worth taking time to define them well."
+   },
+   {
+    "h_es": "Las cinco letras",
+    "h_en": "The five letters",
+    "p_es": "SMART significa específico, medible, alcanzable, relevante y temporal. Específico: dice exactamente qué quieres. Medible: puedes comprobarlo con un número. Alcanzable: es un reto, pero posible con tus recursos actuales. Relevante: está conectado con lo que de verdad te importa. Temporal: tiene una fecha límite. Si falta alguna de las cinco, el objetivo pierde fuerza y es más fácil abandonarlo. Revisa tu objetivo con esta lista.",
+    "p_en": "SMART stands for specific, measurable, achievable, relevant and time-bound. Specific: it states exactly what you want. Measurable: you can check it with a number. Achievable: it is a challenge, but possible with your current resources. Relevant: it connects to what truly matters to you. Time-bound: it has a deadline. If any of the five is missing, the goal loses power and is easier to drop. Check your goal against this list."
+   },
+   {
+    "h_es": "De vago a SMART",
+    "h_en": "From vague to SMART",
+    "p_es": "Quiero ponerme en forma es un deseo, no un objetivo. Una versión SMART sería: entrenar fuerza cuatro días por semana y bajar de 84 a 80 kilos en doce semanas, perdiendo unos 300 a 400 gramos por semana. Ahora sabes qué hacer, cómo medirlo y cuándo revisar. Dividir una meta grande en pequeños hitos semanales hace que el progreso sea visible y que la motivación se mantenga.",
+    "p_en": "I want to get in shape is a wish, not a goal. A SMART version would be: lift four days a week and go from 84 to 80 kilos in twelve weeks, losing about 300 to 400 grams per week. Now you know what to do, how to measure it and when to check in. Breaking a big goal into small weekly milestones makes progress visible and keeps motivation alive."
+   },
+   {
+    "h_es": "Objetivos de resultado, rendimiento y proceso",
+    "h_en": "Outcome, performance and process goals",
+    "p_es": "Los objetivos de resultado, como ganar una competición, dependen en parte de otros. Los de rendimiento, como levantar 100 kilos en sentadilla, dependen de ti. Los de proceso, como dormir ocho horas o no saltarte ningún entrenamiento, son los que controlas cada día. La combinación ideal es un objetivo de resultado que inspire, uno de rendimiento que mida y varios de proceso que guíen tu semana. Así nunca pierdes el rumbo.",
+    "p_en": "Outcome goals, like winning a competition, partly depend on others. Performance goals, like squatting 100 kilos, depend on you. Process goals, like sleeping eight hours or never skipping a workout, are the ones you control every day. The ideal mix is an outcome goal that inspires, a performance goal that measures and several process goals that guide your week. That way you never lose your direction."
+   }
+  ],
+  "claves_es": [
+   "Un objetivo concreto rinde más que un deseo vago.",
+   "SMART: específico, medible, alcanzable, relevante y temporal.",
+   "Elige una dificultad moderada: reto posible.",
+   "Divide la meta grande en hitos semanales.",
+   "Combina objetivos de resultado, rendimiento y proceso.",
+   "Apunta tu progreso: la información alimenta la motivación."
+  ],
+  "claves_en": [
+   "A concrete goal beats a vague wish.",
+   "SMART: specific, measurable, achievable, relevant and time-bound.",
+   "Pick moderate difficulty: a doable challenge.",
+   "Split the big goal into weekly milestones.",
+   "Combine outcome, performance and process goals.",
+   "Track your progress: feedback fuels motivation."
+  ],
+  "tabla": {
+   "titulo_es": "Ejemplo de objetivo SMART",
+   "titulo_en": "SMART goal example",
+   "cols_es": [
+    "Letra",
+    "Pregunta",
+    "Ejemplo"
+   ],
+   "cols_en": [
+    "Letter",
+    "Question",
+    "Example"
+   ],
+   "filas": [
+    [
+     "S",
+     "¿Qué exactamente? / What exactly?",
+     "Bajar grasa entrenando fuerza 4 días / Lose fat lifting 4 days a week"
+    ],
+    [
+     "M",
+     "¿Cómo lo mido? / How do I measure it?",
+     "De 84 a 80 kg / From 84 to 80 kg"
+    ],
+    [
+     "A",
+     "¿Es posible? / Is it doable?",
+     "300-400 g por semana / 300-400 g per week"
+    ],
+    [
+     "R",
+     "¿Por qué me importa? / Why does it matter?",
+     "Más energía y salud / More energy and health"
+    ],
+    [
+     "T",
+     "¿Para cuándo? / By when?",
+     "12 semanas / 12 weeks"
+    ]
+   ]
+  },
+  "consejo_es": "Escribe tu objetivo SMART en una frase y ponlo donde lo veas cada día, como la pantalla del móvil o el espejo del baño.",
+  "consejo_en": "Write your SMART goal in one sentence and put it where you see it every day, like your phone screen or bathroom mirror.",
+  "modulo": "Coaching Deportivo 2.0 - 4. La Planificación de Objetivos"
+ },
+ {
+  "id": "plan-de-accion-paso-a-paso",
+  "seccion": "mentalidad",
+  "titulo_es": "Plan de acción: del objetivo a la agenda",
+  "titulo_en": "Action Plan: From Goal to Calendar",
+  "resumen_es": "Un objetivo sin plan se queda en intención. El plan de acción es el puente entre tu situación actual y la deseada, y se construye respondiendo a preguntas muy concretas.",
+  "resumen_en": "A goal without a plan stays an intention. The action plan is the bridge between where you are and where you want to be, and you build it by answering very specific questions.",
+  "bloques": [
+   {
+    "h_es": "Situación actual y situación deseada",
+    "h_en": "Current and desired situation",
+    "p_es": "Todo plan parte de dos puntos: dónde estás hoy y dónde quieres llegar. Describe ambos con datos: tu peso, tus marcas, tus hábitos, tu horario. Cuanto más clara sea la foto de partida y la de llegada, más fácil será diseñar el camino. El plan de acción es el vehículo que te lleva de un punto al otro, paso a paso.",
+    "p_en": "Every plan starts from two points: where you are today and where you want to go. Describe both with data: your weight, your lifts, your habits, your schedule. The clearer the starting and finishing pictures, the easier it is to design the route. The action plan is the vehicle that takes you from one to the other, step by step."
+   },
+   {
+    "h_es": "Las preguntas clave",
+    "h_en": "The key questions",
+    "p_es": "Primero: qué vas a hacer exactamente, entre todas las opciones posibles. Segundo: cuándo lo vas a hacer, con día y hora, porque lo que no está en la agenda rara vez ocurre. Tercero: esta acción, ¿te lleva de verdad a tu meta? Cuarto: qué obstáculos pueden aparecer y cómo los vas a superar. Quinto: qué apoyo necesitas y de quién. Sexto: del uno al diez, cuánto compromiso tienes con hacerlo.",
+    "p_en": "First: what exactly will you do, out of all possible options. Second: when will you do it, with day and time, because what is not on the calendar rarely happens. Third: does this action really lead to your goal? Fourth: what obstacles might appear and how will you overcome them. Fifth: what support do you need and from whom. Sixth: on a scale of one to ten, how committed are you to doing it."
+   },
+   {
+    "h_es": "Anticipar obstáculos",
+    "h_en": "Anticipating obstacles",
+    "p_es": "Prevenir es más fácil que improvisar. Si sabes que los jueves sales tarde del trabajo, decide de antemano un entrenamiento corto de 30 minutos para ese día. Si las cenas fuera rompen tu dieta, piensa qué pedirás antes de llegar. Esta técnica, conocida como si pasa esto, entonces haré aquello, multiplica las probabilidades de mantener el plan cuando surgen imprevistos.",
+    "p_en": "Preventing is easier than improvising. If you know you leave work late on Thursdays, decide ahead of time on a short 30 minute workout for that day. If eating out derails your diet, decide what you will order before you arrive. This technique, known as if this happens, then I will do that, greatly increases the odds of sticking to the plan when surprises pop up."
+   },
+   {
+    "h_es": "Compromiso y seguimiento",
+    "h_en": "Commitment and follow-up",
+    "p_es": "Si tu compromiso es menor de ocho sobre diez, ajusta la acción hasta que lo sea: mejor un plan algo más pequeño que se cumple que uno ambicioso que se abandona. Revisa el plan cada semana: qué ha funcionado, qué no y qué vas a cambiar. Medir y ajustar es lo que convierte un buen plan en resultados reales. Lo que se mide, mejora.",
+    "p_en": "If your commitment is below eight out of ten, adjust the action until it is: better a slightly smaller plan you follow than an ambitious one you abandon. Review the plan every week: what worked, what did not and what you will change. Measuring and adjusting is what turns a good plan into real results. What gets measured gets improved."
+   }
+  ],
+  "claves_es": [
+   "Define con datos dónde estás y dónde quieres llegar.",
+   "Concreta qué harás, cuándo y con quién.",
+   "Si no está en la agenda, no existe.",
+   "Prepara un plan B para cada obstáculo previsible.",
+   "Compromiso de 8 sobre 10 o más; si no, ajusta.",
+   "Revisa y ajusta el plan cada semana."
+  ],
+  "claves_en": [
+   "Define with data where you are and where you want to be.",
+   "Pin down what you will do, when and with whom.",
+   "If it is not on the calendar, it does not exist.",
+   "Have a plan B for every foreseeable obstacle.",
+   "Commitment of 8 out of 10 or higher; if not, adjust.",
+   "Review and adjust the plan every week."
+  ],
+  "tabla": {
+   "titulo_es": "Plantilla de plan de acción",
+   "titulo_en": "Action plan template",
+   "cols_es": [
+    "Pregunta",
+    "Ejemplo"
+   ],
+   "cols_en": [
+    "Question",
+    "Example"
+   ],
+   "filas": [
+    [
+     "¿Qué haré? / What will I do?",
+     "Entrenar fuerza 4 días / Lift 4 days a week"
+    ],
+    [
+     "¿Cuándo? / When?",
+     "Lunes, martes, jueves y sábado a las 19:00 / Mon, Tue, Thu and Sat at 7 pm"
+    ],
+    [
+     "¿Me acerca a la meta? / Does it move me toward the goal?",
+     "Sí, mantiene el músculo en déficit / Yes, it keeps muscle in a deficit"
+    ],
+    [
+     "¿Obstáculos? / Obstacles?",
+     "Jueves con reuniones: rutina de 30 min / Thursday meetings: 30 min routine"
+    ],
+    [
+     "¿Apoyo? / Support?",
+     "Compañero de entreno / Training partner"
+    ],
+    [
+     "Compromiso 1-10 / Commitment 1-10",
+     "9"
+    ]
+   ]
+  },
+  "consejo_es": "El domingo por la noche, dedica diez minutos a meter tus entrenamientos de la semana en el calendario del móvil como si fueran citas médicas.",
+  "consejo_en": "On Sunday evening, spend ten minutes putting your week's workouts into your phone calendar as if they were doctor's appointments.",
+  "modulo": "Coaching Deportivo 2.0 - 4. La Planificación de Objetivos"
+ },
+ {
+  "id": "habitos-y-adherencia",
+  "seccion": "mentalidad",
+  "titulo_es": "Hábitos y adherencia: cómo hacer que dure",
+  "titulo_en": "Habits and Adherence: How to Make It Last",
+  "resumen_es": "Los resultados no llegan de un mes perfecto, sino de años de hábitos razonables. Entender cómo se aprende una conducta te ayuda a pasar del esfuerzo consciente al piloto automático.",
+  "resumen_en": "Results do not come from one perfect month but from years of reasonable habits. Understanding how a behavior is learned helps you move from conscious effort to autopilot.",
+  "bloques": [
+   {
+    "h_es": "Las cuatro etapas del aprendizaje",
+    "h_en": "The four stages of learning",
+    "p_es": "Primero está la incompetencia inconsciente: no sabes lo que no sabes, por ejemplo, no ves que tus hábitos te frenan. Luego la incompetencia consciente: te das cuenta y aparece cierta incomodidad. Después la competencia consciente: cambias, pero te cuesta y requiere atención. Por último, la competencia inconsciente: el hábito está tan integrado que lo haces sin pensar. El objetivo es llegar a esa última fase.",
+    "p_en": "First comes unconscious incompetence: you do not know what you do not know, for example, you do not see that your habits hold you back. Then conscious incompetence: you realize it and some discomfort appears. Next, conscious competence: you change, but it takes effort and attention. Finally, unconscious competence: the habit is so ingrained you do it without thinking. The goal is to reach that last stage."
+   },
+   {
+    "h_es": "Empieza ridículamente pequeño",
+    "h_en": "Start ridiculously small",
+    "p_es": "Los cambios grandes y bruscos agotan la fuerza de voluntad. Es mucho más eficaz empezar con un hábito tan pequeño que sea casi imposible fallar: ponerte la ropa de deporte, hacer diez sentadillas, añadir una pieza de fruta al desayuno. Cuando se vuelve automático, lo amplías. La constancia construye identidad, y la identidad sostiene el hábito. Lo importante al principio es repetir, no la intensidad.",
+    "p_en": "Big, sudden changes drain willpower. It is far more effective to start with a habit so small it is almost impossible to fail: putting on your gym clothes, doing ten squats, adding a piece of fruit to breakfast. Once it is automatic, you expand it. Consistency builds identity, and identity sustains the habit. At the start, what matters is repetition, not intensity."
+   },
+   {
+    "h_es": "Señal, rutina y recompensa",
+    "h_en": "Cue, routine and reward",
+    "p_es": "Todo hábito sigue un ciclo: una señal que lo dispara, la rutina en sí y una recompensa que hace que quieras repetirlo. Vincula el nuevo hábito a algo que ya haces, por ejemplo, entrenar justo al salir del trabajo o tomar la creatina con el café. Prepara el entorno: deja la bolsa del gimnasio lista la noche antes. Y celebra cada pequeña victoria para reforzar el ciclo.",
+    "p_en": "Every habit follows a loop: a cue that triggers it, the routine itself and a reward that makes you want to repeat it. Link the new habit to something you already do, such as training right after work or taking creatine with your coffee. Set up your environment: pack your gym bag the night before. And celebrate every small win to reinforce the loop."
+   },
+   {
+    "h_es": "Nunca falles dos veces",
+    "h_en": "Never miss twice",
+    "p_es": "Fallar un día es normal y no arruina nada. Lo que rompe un hábito es encadenar fallos y pensar que ya da igual. Adopta una regla sencilla: puedes fallar un día, pero nunca dos seguidos. Esta mentalidad elimina el pensamiento de todo o nada y te devuelve al camino rápidamente, que es lo que de verdad marca la diferencia a largo plazo.",
+    "p_en": "Missing one day is normal and ruins nothing. What breaks a habit is stringing misses together and thinking it no longer matters. Adopt a simple rule: you can miss one day, but never two in a row. This mindset removes all-or-nothing thinking and quickly gets you back on track, which is what truly makes the difference in the long run."
+   }
+  ],
+  "claves_es": [
+   "La meta es que el hábito sea automático.",
+   "Empieza con algo tan pequeño que no puedas fallar.",
+   "Vincula el nuevo hábito a uno que ya tienes.",
+   "Prepara el entorno para que lo fácil sea lo correcto.",
+   "Celebra las pequeñas victorias.",
+   "Puedes fallar un día, nunca dos seguidos."
+  ],
+  "claves_en": [
+   "The aim is for the habit to become automatic.",
+   "Start with something so small you cannot fail.",
+   "Link the new habit to one you already have.",
+   "Set up your environment so the easy choice is the right one.",
+   "Celebrate small wins.",
+   "You can miss one day, never two in a row."
+  ],
+  "tabla": {
+   "titulo_es": "Las cuatro etapas del aprendizaje",
+   "titulo_en": "The four stages of learning",
+   "cols_es": [
+    "Etapa",
+    "Qué pasa",
+    "Qué hacer"
+   ],
+   "cols_en": [
+    "Stage",
+    "What happens",
+    "What to do"
+   ],
+   "filas": [
+    [
+     "Incompetencia inconsciente / Unconscious incompetence",
+     "No ves el problema / You do not see the problem",
+     "Observar y medir / Observe and measure"
+    ],
+    [
+     "Incompetencia consciente / Conscious incompetence",
+     "Lo ves y te incomoda / You see it and feel uneasy",
+     "Dar el primer paso pequeño / Take a small first step"
+    ],
+    [
+     "Competencia consciente / Conscious competence",
+     "Lo haces con esfuerzo / You do it with effort",
+     "Repetir y apoyarte en el entorno / Repeat and lean on your environment"
+    ],
+    [
+     "Competencia inconsciente / Unconscious competence",
+     "Sale solo / It happens on its own",
+     "Subir el siguiente escalón / Move to the next step"
+    ]
+   ]
+  },
+  "consejo_es": "Marca en un calendario cada día que cumples tu hábito: ver la cadena de cruces crecer es una de las recompensas más potentes que existen.",
+  "consejo_en": "Mark every day you complete your habit on a calendar: watching the chain of check marks grow is one of the most powerful rewards there is.",
+  "modulo": "Coaching Deportivo 2.0 - 2. Metodología y Herramientas del Coaching Deportivo"
+ },
+ {
+  "id": "motivacion-que-dura",
+  "seccion": "mentalidad",
+  "titulo_es": "Motivación: encuentra tu porqué",
+  "titulo_en": "Motivation: Find Your Why",
+  "resumen_es": "La motivación es la energía que te pone en marcha, pero no toda motivación dura lo mismo. La que nace de tus propios valores aguanta mucho más que la que depende de premios o de la opinión de otros.",
+  "resumen_en": "Motivation is the energy that gets you moving, but not all motivation lasts equally. The kind that comes from your own values lasts much longer than the kind that depends on rewards or other people's opinions.",
+  "bloques": [
+   {
+    "h_es": "Motivación interna y externa",
+    "h_en": "Internal and external motivation",
+    "p_es": "La motivación externa viene de fuera: un premio, una foto para redes, la aprobación de alguien. Funciona para arrancar, pero suele apagarse pronto. La motivación interna nace del disfrute, del sentido de progreso o de valores personales como la salud o ser un buen ejemplo para tus hijos. Es más estable y resiste mejor los días malos. Lo ideal es usar la externa como chispa y cultivar la interna como motor.",
+    "p_en": "External motivation comes from outside: a prize, a photo for social media, someone's approval. It works to get started but tends to fade quickly. Internal motivation comes from enjoyment, a sense of progress or personal values such as health or being a good example for your kids. It is steadier and holds up better on bad days. Ideally, use external motivation as a spark and grow internal motivation as the engine."
+   },
+   {
+    "h_es": "Encuentra tu porqué profundo",
+    "h_en": "Find your deep why",
+    "p_es": "Pregúntate para qué quieres conseguir tu objetivo, y vuelve a preguntártelo sobre la respuesta varias veces. Quiero perder diez kilos, para sentirme mejor, para tener energía con mis hijos, para estar sano muchos años. Ese último porqué es el que te sacará de la cama un día de lluvia. Escríbelo y tenlo presente: es tu ancla cuando la motivación del principio desaparezca.",
+    "p_en": "Ask yourself why you want to reach your goal, then ask again about the answer several times. I want to lose ten kilos, to feel better, to have energy with my kids, to stay healthy for many years. That last why is what will get you out of bed on a rainy day. Write it down and keep it in sight: it is your anchor when early motivation fades."
+   },
+   {
+    "h_es": "Las tres necesidades básicas",
+    "h_en": "The three basic needs",
+    "p_es": "La motivación crece cuando se cubren tres necesidades: autonomía, sentir que eliges tú; competencia, notar que mejoras; y relación, sentirte parte de un grupo. Por eso ayuda elegir actividades que te gusten, medir pequeños progresos y entrenar con personas que te apoyen. Un buen entrenador no impone, sino que pregunta, ofrece opciones y celebra los avances. Cuida estas tres necesidades y la motivación se sostiene sola.",
+    "p_en": "Motivation grows when three needs are met: autonomy, feeling that you choose; competence, noticing that you improve; and relatedness, feeling part of a group. That is why it helps to choose activities you enjoy, measure small progress and train with people who support you. A good coach does not impose but asks questions, offers options and celebrates progress. Take care of these three needs and motivation sustains itself."
+   }
+  ],
+  "claves_es": [
+   "La motivación externa arranca; la interna mantiene.",
+   "Pregúntate para qué varias veces hasta llegar al fondo.",
+   "Escribe tu porqué y tenlo a la vista.",
+   "Elige actividades que disfrutes.",
+   "Mide pequeños avances para sentir que mejoras.",
+   "Rodéate de personas que te apoyen."
+  ],
+  "claves_en": [
+   "External motivation starts you; internal motivation sustains you.",
+   "Ask yourself why several times until you reach the core.",
+   "Write down your why and keep it visible.",
+   "Choose activities you enjoy.",
+   "Track small wins to feel yourself improving.",
+   "Surround yourself with supportive people."
+  ],
+  "tabla": null,
+  "consejo_es": "Graba un audio de un minuto explicando por qué empezaste y escúchalo el día que no tengas ganas de entrenar.",
+  "consejo_en": "Record a one minute voice memo explaining why you started and play it on the day you do not feel like training.",
+  "modulo": "Coaching Deportivo 2.0 - 1. Introducción al Coaching Deportivo"
+ },
+ {
+  "id": "disciplina-frente-a-motivacion",
+  "seccion": "mentalidad",
+  "titulo_es": "Disciplina frente a motivación: el autoliderazgo",
+  "titulo_en": "Discipline vs Motivation: Self-Leadership",
+  "resumen_es": "La motivación sube y baja; la disciplina es lo que te mantiene en marcha cuando no hay ganas. El autoliderazgo consiste en dirigirte a ti mismo con la misma claridad con la que un buen entrenador dirige a su equipo.",
+  "resumen_en": "Motivation rises and falls; discipline is what keeps you going when you do not feel like it. Self-leadership means leading yourself with the same clarity a good coach uses to lead a team.",
+  "bloques": [
+   {
+    "h_es": "Por qué no basta la motivación",
+    "h_en": "Why motivation is not enough",
+    "p_es": "La motivación depende del estado de ánimo, del sueño, del estrés y hasta del tiempo que hace. Si solo entrenas cuando te apetece, tu progreso será irregular. La disciplina no significa sufrir, sino haber decidido antes qué vas a hacer, de modo que no tengas que negociar contigo cada día. Cuantas menos decisiones dependan del momento, más fácil es cumplir.",
+    "p_en": "Motivation depends on mood, sleep, stress and even the weather. If you only train when you feel like it, your progress will be erratic. Discipline does not mean suffering; it means having decided beforehand what you will do, so you do not have to negotiate with yourself every day. The fewer decisions left to the moment, the easier it is to follow through."
+   },
+   {
+    "h_es": "El autoliderazgo",
+    "h_en": "Self-leadership",
+    "p_es": "Liderarte a ti mismo implica conocerte, saber qué te frena, qué te impulsa y qué valores guían tus decisiones. Implica responsabilizarte de tus resultados sin buscar excusas fuera y gestionar tus emociones en lugar de dejarte llevar por ellas. Igual que un líder coach inspira a su equipo con el ejemplo, tú te inspiras cumpliendo lo que te prometes, aunque sea en pequeño.",
+    "p_en": "Leading yourself means knowing yourself: what holds you back, what drives you and which values guide your choices. It means owning your results without blaming outside factors and managing your emotions instead of being carried away by them. Just as a coach-leader inspires a team by example, you inspire yourself by keeping the promises you make to yourself, even small ones."
+   },
+   {
+    "h_es": "Sistemas mejor que fuerza de voluntad",
+    "h_en": "Systems over willpower",
+    "p_es": "La fuerza de voluntad se gasta a lo largo del día. Por eso funcionan mejor los sistemas: horarios fijos de entrenamiento, comidas preparadas con antelación, la bolsa del gimnasio en el coche, un compañero que te espera. Cuando el sistema está bien diseñado, hacer lo correcto requiere menos esfuerzo que no hacerlo. Así la disciplina se vuelve casi automática. Diseña tu entorno para ganar.",
+    "p_en": "Willpower runs down over the day. That is why systems work better: fixed training times, meals prepped in advance, your gym bag in the car, a partner waiting for you. When the system is well designed, doing the right thing takes less effort than skipping it. That is how discipline becomes almost automatic. Design your environment to win, so the right choice is always the easy one."
+   },
+   {
+    "h_es": "La regla de los cinco minutos",
+    "h_en": "The five minute rule",
+    "p_es": "Los días sin ganas, comprométete solo a empezar: cinco minutos de calentamiento. Si después de cinco minutos quieres irte, puedes hacerlo. Casi siempre te quedarás, porque lo más difícil es arrancar. Y si te vas, habrás mantenido el hábito vivo. Una sesión floja es mucho mejor que ninguna sesión. Lo que cuenta es aparecer, una y otra vez, durante meses.",
+    "p_en": "On days with no drive, commit only to starting: five minutes of warm-up. If after five minutes you want to leave, you can. You will almost always stay, because starting is the hardest part. And if you leave, you will have kept the habit alive. A weak session is far better than no session at all. What counts is showing up, again and again, for months."
+   }
+  ],
+  "claves_es": [
+   "La motivación es variable; la disciplina, constante.",
+   "Decide de antemano para no negociar cada día.",
+   "Responsabilízate de tus resultados.",
+   "Diseña sistemas que hagan fácil lo correcto.",
+   "En días sin ganas, comprométete solo a empezar.",
+   "Una sesión floja vale más que ninguna."
+  ],
+  "claves_en": [
+   "Motivation varies; discipline stays.",
+   "Decide ahead of time so you do not negotiate daily.",
+   "Take ownership of your results.",
+   "Design systems that make the right thing easy.",
+   "On low days, commit only to starting.",
+   "A weak session beats no session."
+  ],
+  "tabla": {
+   "titulo_es": "Motivación frente a disciplina",
+   "titulo_en": "Motivation vs discipline",
+   "cols_es": [
+    "Aspecto",
+    "Motivación",
+    "Disciplina"
+   ],
+   "cols_en": [
+    "Aspect",
+    "Motivation",
+    "Discipline"
+   ],
+   "filas": [
+    [
+     "Origen / Source",
+     "Emoción del momento / Emotion of the moment",
+     "Decisión previa / Prior decision"
+    ],
+    [
+     "Duración / Duration",
+     "Variable / Variable",
+     "Estable / Stable"
+    ],
+    [
+     "Depende de / Depends on",
+     "Ánimo, sueño, estrés / Mood, sleep, stress",
+     "Sistemas y hábitos / Systems and habits"
+    ],
+    [
+     "Mejor uso / Best use",
+     "Arrancar / Getting started",
+     "Mantener / Keeping going"
+    ]
+   ]
+  },
+  "consejo_es": "No esperes a tener ganas para entrenar: entrena y las ganas llegarán durante la sesión.",
+  "consejo_en": "Do not wait to feel like training: train and the drive will show up during the session.",
+  "modulo": "Coaching Deportivo 2.0 - 5. El Entrenador como Líder Coach"
+ },
+ {
+  "id": "modelo-grow",
+  "seccion": "mentalidad",
+  "titulo_es": "El modelo GROW: tu sesión de coaching personal",
+  "titulo_en": "The GROW Model: Your Personal Coaching Session",
+  "resumen_es": "GROW es una estructura sencilla de cuatro pasos para pasar de un problema a un plan: meta, realidad, opciones y voluntad. La puedes usar contigo mismo o con tus clientes.",
+  "resumen_en": "GROW is a simple four-step structure for going from a problem to a plan: goal, reality, options and will. You can use it on yourself or with your clients.",
+  "bloques": [
+   {
+    "h_es": "Por qué preguntas y no consejos",
+    "h_en": "Why questions instead of advice",
+    "p_es": "El coaching parte de una idea clave: la persona tiene dentro muchas de las respuestas que necesita, y el papel del coach es ayudarla a descubrirlas con buenas preguntas. Cuando la solución sale de ti, te comprometes mucho más con ella que cuando te la imponen. GROW ordena esas preguntas para que la conversación avance desde lo que quieres hasta lo que vas a hacer.",
+    "p_en": "Coaching starts from a key idea: people hold many of the answers they need, and the coach's role is to help them uncover those answers with good questions. When the solution comes from you, you commit to it far more than when it is imposed. GROW organizes those questions so the conversation moves from what you want to what you will do."
+   },
+   {
+    "h_es": "Meta y realidad",
+    "h_en": "Goal and reality",
+    "p_es": "La G de goal es la meta: qué quieres conseguir exactamente, cómo sabrás que lo has logrado, para cuándo. La R de reality es la realidad: dónde estás ahora, qué has probado ya, qué ha funcionado y qué no, qué te está frenando. Ser honesto en este punto es esencial: una buena foto de la situación actual evita planes irreales y muestra recursos que ya tienes.",
+    "p_en": "The G is goal: what exactly you want to achieve, how you will know you got there, and by when. The R is reality: where you are now, what you have already tried, what worked and what did not, what is holding you back. Honesty here is essential: a clear picture of the current situation prevents unrealistic plans and reveals resources you already have."
+   },
+   {
+    "h_es": "Opciones y voluntad",
+    "h_en": "Options and will",
+    "p_es": "La O de options son las opciones: qué podrías hacer, qué más, qué haría alguien a quien admiras, qué harías si no tuvieras miedo. Aquí se trata de generar muchas alternativas sin juzgarlas. La W de will es la voluntad o el camino a seguir: qué opción eliges, cuándo empiezas, qué obstáculos prevés y cuánto compromiso tienes del uno al diez.",
+    "p_en": "The O is options: what could you do, what else, what would someone you admire do, what would you do if you were not afraid. The point is to generate many alternatives without judging them. The W is will, or way forward: which option you choose, when you start, which obstacles you foresee and how committed you are from one to ten."
+   },
+   {
+    "h_es": "Un ejemplo rápido",
+    "h_en": "A quick example",
+    "p_es": "Meta: hacer cuatro entrenamientos por semana durante dos meses. Realidad: ahora hago dos, porque llego cansado del trabajo. Opciones: entrenar por la mañana, sesiones más cortas, entrenar en casa dos días, buscar un compañero. Voluntad: entrenaré martes y jueves a las siete de la mañana durante 40 minutos, empiezo el próximo martes, y mi compromiso es de nueve sobre diez.",
+    "p_en": "Goal: four workouts a week for two months. Reality: I currently do two, because I get home tired from work. Options: train in the morning, shorter sessions, train at home two days, find a partner. Will: I will train Tuesdays and Thursdays at seven in the morning for 40 minutes, starting next Tuesday, and my commitment is nine out of ten."
+   }
+  ],
+  "claves_es": [
+   "GROW: meta, realidad, opciones y voluntad.",
+   "Las respuestas propias generan más compromiso.",
+   "Define la meta con claridad y fecha.",
+   "Describe tu realidad con honestidad.",
+   "Genera muchas opciones antes de elegir.",
+   "Cierra con una acción concreta y un nivel de compromiso."
+  ],
+  "claves_en": [
+   "GROW: goal, reality, options and will.",
+   "Your own answers create more commitment.",
+   "Define the goal clearly with a date.",
+   "Describe your reality honestly.",
+   "Generate many options before choosing.",
+   "Close with a concrete action and a commitment level."
+  ],
+  "tabla": {
+   "titulo_es": "Preguntas del modelo GROW",
+   "titulo_en": "GROW model questions",
+   "cols_es": [
+    "Fase",
+    "Preguntas clave"
+   ],
+   "cols_en": [
+    "Phase",
+    "Key questions"
+   ],
+   "filas": [
+    [
+     "Meta / Goal",
+     "¿Qué quieres conseguir? ¿Cómo sabrás que lo lograste? / What do you want? How will you know you got it?"
+    ],
+    [
+     "Realidad / Reality",
+     "¿Dónde estás ahora? ¿Qué te frena? / Where are you now? What holds you back?"
+    ],
+    [
+     "Opciones / Options",
+     "¿Qué podrías hacer? ¿Qué más? / What could you do? What else?"
+    ],
+    [
+     "Voluntad / Will",
+     "¿Qué harás, cuándo y cuánto compromiso tienes? / What will you do, when, and how committed are you?"
+    ]
+   ]
+  },
+  "consejo_es": "Haz tu propia sesión GROW por escrito una vez al mes: quince minutos con papel y bolígrafo pueden desbloquear semanas de estancamiento.",
+  "consejo_en": "Run your own written GROW session once a month: fifteen minutes with pen and paper can unlock weeks of being stuck.",
+  "modulo": "Coaching Deportivo 2.0 - 2. Metodología y Herramientas del Coaching Deportivo"
+ },
+ {
+  "id": "creencias-limitantes",
+  "seccion": "mentalidad",
+  "titulo_es": "Creencias limitantes: cómo cambiarlas",
+  "titulo_en": "Limiting Beliefs: How to Change Them",
+  "resumen_es": "Lo que crees sobre ti mismo condiciona lo que intentas y lo que consigues. Detectar una creencia limitante y sustituirla por una potenciadora es una habilidad que se puede entrenar.",
+  "resumen_en": "What you believe about yourself shapes what you attempt and what you achieve. Spotting a limiting belief and replacing it with an empowering one is a trainable skill.",
+  "bloques": [
+   {
+    "h_es": "Qué es una creencia limitante",
+    "h_en": "What a limiting belief is",
+    "p_es": "Es una idea que das por cierta y que te impide avanzar: no tengo genética para ganar músculo, soy de los que siempre abandonan, a mi edad ya no se puede. Muchas nacen de experiencias pasadas o de frases que escuchamos de pequeños. No son hechos, son interpretaciones, y como tales se pueden revisar. Las creencias potenciadoras, en cambio, te abren posibilidades: si otros lo han logrado empezando como yo, yo también puedo.",
+    "p_en": "It is an idea you take as true that keeps you from moving forward: I do not have the genetics to build muscle, I am the kind who always quits, at my age it is too late. Many come from past experiences or phrases we heard as kids. They are not facts but interpretations, and as such they can be reviewed. Empowering beliefs, on the other hand, open possibilities: if others did it starting where I am, I can too."
+   },
+   {
+    "h_es": "Los niveles neurológicos",
+    "h_en": "Neurological levels",
+    "p_es": "El modelo de Robert Dilts organiza el cambio en niveles: entorno, conducta, capacidades, creencias y valores, identidad y propósito. Un cambio en un nivel alto arrastra a los inferiores. Por eso decir soy una persona que entrena es más potente que decir tengo que ir al gimnasio: cuando el cambio toca la identidad, las conductas se alinean casi solas. Trabaja siempre desde el nivel más alto posible.",
+    "p_en": "Robert Dilts' model organizes change into levels: environment, behavior, capabilities, beliefs and values, identity and purpose. A change at a higher level pulls the lower ones along. That is why saying I am someone who trains is more powerful than saying I have to go to the gym: when change touches identity, behaviors line up almost by themselves. Always work from the highest level possible, starting with who you want to be."
+   },
+   {
+    "h_es": "Ejercicio para cambiar una creencia",
+    "h_en": "Exercise to change a belief",
+    "p_es": "Primero, escribe la creencia de forma clara. Segundo, pregúntate de dónde viene y qué miedo la sostiene. Tercero, anota qué te está costando mantenerla: qué te pierdes por creerla. Cuarto, busca pruebas en contra: personas, momentos o datos que la contradicen. Quinto, redacta una nueva creencia más útil y realista. Sexto, escribe qué harías diferente esta semana si creyeras eso de verdad, y hazlo.",
+    "p_en": "First, write the belief clearly. Second, ask yourself where it came from and what fear keeps it alive. Third, note what holding it is costing you: what you miss out on by believing it. Fourth, look for evidence against it: people, moments or data that contradict it. Fifth, draft a new, more useful and realistic belief. Sixth, write what you would do differently this week if you truly believed it, and do it."
+   },
+   {
+    "h_es": "Las acciones cambian creencias",
+    "h_en": "Actions change beliefs",
+    "p_es": "No hace falta creértelo del todo para empezar. Cada pequeña acción que contradice la creencia antigua es una prueba nueva para tu cerebro. Si crees que nunca eres constante, cumplir cuatro semanas seguidas de entrenamiento es la mejor demostración de lo contrario. Registra esas pruebas: con el tiempo, la nueva creencia se vuelve tu nueva realidad. La confianza se construye haciendo.",
+    "p_en": "You do not need to fully believe it to begin. Every small action that contradicts the old belief is fresh evidence for your brain. If you think you are never consistent, completing four straight weeks of training is the best proof otherwise. Record that evidence: over time, the new belief becomes your new reality. Confidence is built by doing, one small step at a time."
+   }
+  ],
+  "claves_es": [
+   "Las creencias son interpretaciones, no hechos.",
+   "Detecta frases como no puedo, nunca o siempre.",
+   "Pregúntate qué te cuesta mantener esa creencia.",
+   "Busca pruebas que la contradigan.",
+   "Cambia a nivel de identidad: soy alguien que entrena.",
+   "Cada acción pequeña refuerza la nueva creencia."
+  ],
+  "claves_en": [
+   "Beliefs are interpretations, not facts.",
+   "Watch for phrases like I cannot, never or always.",
+   "Ask what holding that belief is costing you.",
+   "Look for evidence that contradicts it.",
+   "Change at the identity level: I am someone who trains.",
+   "Every small action strengthens the new belief."
+  ],
+  "tabla": {
+   "titulo_es": "De limitante a potenciadora",
+   "titulo_en": "From limiting to empowering",
+   "cols_es": [
+    "Creencia limitante",
+    "Creencia potenciadora"
+   ],
+   "cols_en": [
+    "Limiting belief",
+    "Empowering belief"
+   ],
+   "filas": [
+    [
+     "No tengo genética / I lack the genetics",
+     "Puedo mejorar mucho respecto a mí mismo / I can improve a lot compared to myself"
+    ],
+    [
+     "Siempre abandono / I always quit",
+     "Puedo volver cada vez que fallo / I can come back every time I slip"
+    ],
+    [
+     "Soy demasiado mayor / I am too old",
+     "El músculo responde a cualquier edad / Muscle responds at any age"
+    ],
+    [
+     "No tengo tiempo / I have no time",
+     "Tres sesiones de 40 minutos bastan / Three 40 minute sessions are enough"
+    ]
+   ]
+  },
+  "consejo_es": "Escucha cómo terminas la frase yo no soy de los que...: ahí suele esconderse la creencia que más te frena.",
+  "consejo_en": "Listen to how you finish the sentence I am not the kind of person who...: that is usually where your biggest limiting belief hides.",
+  "modulo": "Coaching Deportivo 2.0 - 6. Las Creencias en el Deporte"
+ },
+ {
+  "id": "inteligencia-emocional-en-el-entrenamiento",
+  "seccion": "mentalidad",
+  "titulo_es": "Inteligencia emocional en el entrenamiento",
+  "titulo_en": "Emotional Intelligence in Training",
+  "resumen_es": "Las emociones no son buenas ni malas: lo que importa es lo que haces con ellas. Aprender a reconocerlas y gestionarlas mejora tu rendimiento, tu constancia y tu relación con el deporte.",
+  "resumen_en": "Emotions are neither good nor bad: what matters is what you do with them. Learning to recognize and manage them improves your performance, consistency and relationship with exercise.",
+  "bloques": [
+   {
+    "h_es": "Qué es la inteligencia emocional",
+    "h_en": "What emotional intelligence is",
+    "p_es": "Es la capacidad de reconocer tus emociones y las de los demás, entender qué las provoca y gestionarlas para actuar de forma útil. Incluye cinco habilidades: autoconocimiento, autocontrol, automotivación, empatía y habilidades sociales. En el deporte marca la diferencia entre bloquearse tras un fallo o usarlo para aprender, y entre abandonar ante la frustración o perseverar. Y, como cualquier músculo, se puede entrenar con práctica diaria.",
+    "p_en": "It is the ability to recognize your own and others' emotions, understand what triggers them and manage them to act usefully. It includes five skills: self-awareness, self-control, self-motivation, empathy and social skills. In sport it makes the difference between freezing after a mistake or learning from it, and between quitting out of frustration or persevering. And, like any muscle, it can be trained with daily practice."
+   },
+   {
+    "h_es": "Entrenar también la mente",
+    "h_en": "Training the mind too",
+    "p_es": "Muchas personas dedican horas a su físico y ninguna a su mente, aunque el factor mental es el que suele marcar la diferencia en los resultados. Ansiedad antes de una marca, frustración por un estancamiento, culpa tras un fin de semana de excesos: todas son emociones normales. Reconocerlas sin juzgarte es el primer paso para que no decidan por ti.",
+    "p_en": "Many people spend hours on their body and none on their mind, even though the mental side is often what makes the difference in results. Anxiety before a max attempt, frustration with a plateau, guilt after a weekend of overindulging: all are normal emotions. Recognizing them without judging yourself is the first step to stop them from deciding for you."
+   },
+   {
+    "h_es": "Herramientas prácticas",
+    "h_en": "Practical tools",
+    "p_es": "Ponle nombre a la emoción: decir estoy nervioso reduce su intensidad. Respira lento, inspirando en cuatro segundos y soltando en seis, para calmar el sistema nervioso antes de una serie importante. Lleva un diario breve tras cada entrenamiento con cómo te sentiste y por qué. Y separa la emoción de la acción: puedes sentir pereza y aun así ir a entrenar. Con la práctica, estas herramientas se vuelven automáticas.",
+    "p_en": "Name the emotion: saying I am nervous lowers its intensity. Breathe slowly, inhaling for four seconds and exhaling for six, to calm your nervous system before a big set. Keep a short journal after each workout noting how you felt and why. And separate emotion from action: you can feel lazy and still go train. With practice, these tools become automatic."
+   },
+   {
+    "h_es": "Empatía en el gimnasio",
+    "h_en": "Empathy at the gym",
+    "p_es": "La inteligencia emocional también se aplica a los demás. Un compañero o entrenador empático sabe cuándo animar y cuándo dar espacio, escucha antes de aconsejar y adapta su mensaje a cada persona. Practicar la escucha activa, sin interrumpir y con preguntas abiertas, mejora cualquier relación de entrenamiento y crea un ambiente donde todos rinden más. Un buen ambiente es contagioso y hace que todos quieran volver.",
+    "p_en": "Emotional intelligence also applies to others. An empathetic partner or coach knows when to cheer and when to give space, listens before advising and adapts their message to each person. Practicing active listening, without interrupting and with open questions, improves any training relationship and creates an environment where everyone performs better. A good atmosphere is contagious and makes everyone want to come back."
+   }
+  ],
+  "claves_es": [
+   "Las emociones no son buenas ni malas.",
+   "Ponles nombre para reducir su intensidad.",
+   "Respira 4 segundos dentro y 6 fuera para calmarte.",
+   "Lleva un diario breve de cómo te sientes al entrenar.",
+   "Puedes sentir pereza y aun así actuar.",
+   "Escucha antes de aconsejar a otros."
+  ],
+  "claves_en": [
+   "Emotions are neither good nor bad.",
+   "Name them to lower their intensity.",
+   "Breathe in for 4 seconds and out for 6 to calm down.",
+   "Keep a short journal of how you feel when training.",
+   "You can feel lazy and still take action.",
+   "Listen before advising others."
+  ],
+  "tabla": {
+   "titulo_es": "Las cinco habilidades emocionales",
+   "titulo_en": "The five emotional skills",
+   "cols_es": [
+    "Habilidad",
+    "En el entrenamiento"
+   ],
+   "cols_en": [
+    "Skill",
+    "In training"
+   ],
+   "filas": [
+    [
+     "Autoconocimiento / Self-awareness",
+     "Saber qué te bloquea / Knowing what blocks you"
+    ],
+    [
+     "Autocontrol / Self-control",
+     "Calmarte antes de una marca / Calming down before a max"
+    ],
+    [
+     "Automotivación / Self-motivation",
+     "Seguir sin aplausos / Keeping going without applause"
+    ],
+    [
+     "Empatía / Empathy",
+     "Entender al compañero / Understanding your partner"
+    ],
+    [
+     "Habilidades sociales / Social skills",
+     "Crear buen ambiente / Building a good atmosphere"
+    ]
+   ]
+  },
+  "consejo_es": "Antes de tu serie más pesada, haz tres respiraciones lentas y di en voz baja cómo te sientes: pasarás de la tensión al foco.",
+  "consejo_en": "Before your heaviest set, take three slow breaths and quietly name how you feel: you will move from tension to focus.",
+  "modulo": "Coaching Deportivo 2.0 - 7. La Inteligencia Emocional en el Deporte"
+ },
+ {
+  "id": "dialogo-interno-y-visualizacion",
+  "seccion": "mentalidad",
+  "titulo_es": "Diálogo interno y visualización",
+  "titulo_en": "Self-Talk and Visualization",
+  "resumen_es": "Lo que te dices y lo que imaginas influye en cómo rindes. Un diálogo interno útil y una visualización bien hecha preparan a tu cuerpo y a tu mente para ejecutar mejor.",
+  "resumen_en": "What you tell yourself and what you imagine influence how you perform. Useful self-talk and well-done visualization prepare your body and mind to execute better.",
+  "bloques": [
+   {
+    "h_es": "El poder del diálogo interno",
+    "h_en": "The power of self-talk",
+    "p_es": "Todos tenemos una voz interna que comenta lo que hacemos. Si dice no vas a poder, tu cuerpo se prepara para fallar. Si dice controla la bajada, empuja fuerte, tu atención se centra en lo que importa. El diálogo interno eficaz es corto, positivo, en presente y centrado en la tarea, no en el resultado. Frases como pecho arriba, rodillas fuera o una más funcionan mejor que no falles.",
+    "p_en": "We all have an inner voice that comments on what we do. If it says you cannot do this, your body prepares to fail. If it says control the descent, push hard, your attention locks onto what matters. Effective self-talk is short, positive, in the present and focused on the task, not the outcome. Phrases like chest up, knees out or one more work better than do not fail."
+   },
+   {
+    "h_es": "Por qué funciona la visualización",
+    "h_en": "Why visualization works",
+    "p_es": "Cuando imaginas una acción con detalle, el cerebro activa muchas de las mismas zonas que al ejecutarla de verdad. Por eso la visualización permite practicar sin desgaste físico, reforzar la técnica y llegar con más confianza. Para que sea eficaz debe ser lo más vívida posible e incluir lo que ves, lo que oyes y lo que sientes en el cuerpo.",
+    "p_en": "When you imagine an action in detail, the brain activates many of the same areas as when you actually perform it. That is why visualization lets you practice without physical wear, reinforce technique and show up with more confidence. To be effective it must be as vivid as possible and include what you see, hear and feel in your body."
+   },
+   {
+    "h_es": "Cómo visualizar paso a paso",
+    "h_en": "How to visualize step by step",
+    "p_es": "Busca un lugar tranquilo y relájate con unas respiraciones lentas. Elige una habilidad concreta, como tu sentadilla con 100 kilos. Imagina el lugar: la barra, el sonido de los discos, el olor del gimnasio. Visualízate ejecutando con técnica perfecta, sintiendo la fuerza en las piernas y la barra subiendo. Termina siempre con una imagen de éxito. Dedica cinco minutos, varias veces por semana.",
+    "p_en": "Find a quiet place and relax with a few slow breaths. Pick a specific skill, such as your 100 kilo squat. Imagine the place: the bar, the sound of the plates, the smell of the gym. Picture yourself executing with perfect form, feeling the power in your legs and the bar rising. Always finish with an image of success. Spend five minutes, several times a week."
+   },
+   {
+    "h_es": "Concentración en el aquí y ahora",
+    "h_en": "Focus on the here and now",
+    "p_es": "La concentración es la capacidad de mantener la atención en lo relevante e ignorar lo demás. Durante una serie, piensa en la ejecución, no en el móvil ni en lo que falta del entrenamiento. Una rutina previa fija, como colocar las manos, respirar y decir tu palabra clave, ayuda a entrar en foco cada vez. Visualiza siempre lo que quieres que pase, nunca los fallos.",
+    "p_en": "Focus is the ability to keep your attention on what matters and ignore the rest. During a set, think about execution, not your phone or how much of the workout is left. A fixed pre-set routine, like placing your hands, breathing and saying your cue word, helps you lock in every time. Always visualize what you want to happen, never the mistakes."
+   }
+  ],
+  "claves_es": [
+   "Habla contigo en frases cortas, positivas y técnicas.",
+   "Céntrate en la tarea, no en el resultado.",
+   "Visualiza con vista, oído y sensaciones.",
+   "Imagina siempre la ejecución con éxito.",
+   "Cinco minutos varias veces por semana bastan.",
+   "Crea una rutina previa a cada serie importante."
+  ],
+  "claves_en": [
+   "Talk to yourself in short, positive, technical phrases.",
+   "Focus on the task, not the outcome.",
+   "Visualize with sight, sound and sensation.",
+   "Always picture successful execution.",
+   "Five minutes several times a week is enough.",
+   "Build a pre-set routine for every big set."
+  ],
+  "tabla": {
+   "titulo_es": "Cambia tu diálogo interno",
+   "titulo_en": "Change your self-talk",
+   "cols_es": [
+    "En lugar de",
+    "Prueba con"
+   ],
+   "cols_en": [
+    "Instead of",
+    "Try"
+   ],
+   "filas": [
+    [
+     "No voy a poder / I cannot do this",
+     "Una repetición más / One more rep"
+    ],
+    [
+     "No falles / Do not fail",
+     "Controla y empuja / Control and push"
+    ],
+    [
+     "Estoy agotado / I am exhausted",
+     "Respira y sigue / Breathe and keep going"
+    ],
+    [
+     "Esto se me da fatal / I am terrible at this",
+     "Estoy aprendiendo / I am learning"
+    ]
+   ]
+  },
+  "consejo_es": "Elige una palabra clave para tu ejercicio favorito, como explota o firme, y repítela justo antes de cada serie.",
+  "consejo_en": "Choose a cue word for your favorite lift, like explode or steady, and repeat it right before every set.",
+  "modulo": "Coaching Deportivo 2.0 - 3. PNL y Coaching Deportivo"
+ },
+ {
+  "id": "superar-el-estancamiento-mental",
+  "seccion": "mentalidad",
+  "titulo_es": "Cómo superar un estancamiento con la mente",
+  "titulo_en": "How to Beat a Plateau Mentally",
+  "resumen_es": "Todos los que entrenan se estancan alguna vez. Más allá de ajustar el programa, cambiar la forma de mirar el estancamiento te ayuda a mantener la constancia y a encontrar soluciones.",
+  "resumen_en": "Everyone who trains hits a plateau at some point. Beyond tweaking your program, changing how you view the plateau helps you stay consistent and find solutions.",
+  "bloques": [
+   {
+    "h_es": "El estancamiento es parte del proceso",
+    "h_en": "Plateaus are part of the process",
+    "p_es": "El progreso nunca es una línea recta. Al principio se avanza rápido y después cada mejora cuesta más. Un estancamiento no significa que hayas fracasado, sino que tu cuerpo se ha adaptado al estímulo actual y necesita uno nuevo. Verlo así reduce la frustración y te pone en modo de resolver problemas en lugar de en modo de abandonar. Cada estancamiento superado te hace más fuerte.",
+    "p_en": "Progress is never a straight line. At first you advance quickly, and later each improvement costs more. A plateau does not mean you have failed; it means your body has adapted to the current stimulus and needs a new one. Seeing it that way reduces frustration and puts you in problem-solving mode instead of quitting mode. Every plateau you break through makes you stronger."
+   },
+   {
+    "h_es": "Revisa la realidad con honestidad",
+    "h_en": "Review your reality honestly",
+    "p_es": "Antes de cambiarlo todo, analiza los datos. ¿Estás durmiendo lo suficiente? ¿Comes la proteína y las calorías que crees? ¿Cumples el plan o te saltas sesiones? ¿Llevas meses con el mismo programa? Muchas veces el estancamiento no está en el programa, sino en la constancia o en la recuperación. Un registro de entrenamientos y comidas te dará respuestas objetivas. Los datos no mienten.",
+    "p_en": "Before changing everything, look at the data. Are you sleeping enough? Are you eating the protein and calories you think you are? Do you follow the plan or skip sessions? Have you been on the same program for months? Often the plateau lies not in the program but in consistency or recovery. A training and food log will give you objective answers. Data does not lie."
+   },
+   {
+    "h_es": "Cambia el foco del objetivo",
+    "h_en": "Shift your goal focus",
+    "p_es": "Si llevas semanas sin subir de peso en press de banca, mira otros indicadores: ¿haces más repeticiones con el mismo peso? ¿Tu técnica es más limpia? ¿Recuperas mejor? Celebrar estos avances mantiene la motivación. También ayuda fijar objetivos de proceso para cuatro semanas, como completar todas las sesiones o dormir siete horas, en lugar de obsesionarte solo con el número.",
+    "p_en": "If you have gone weeks without adding weight to your bench press, look at other markers: are you doing more reps with the same weight? Is your technique cleaner? Do you recover better? Celebrating these wins keeps motivation up. It also helps to set four-week process goals, such as completing every session or sleeping seven hours, instead of obsessing only over the number."
+   },
+   {
+    "h_es": "Pide perspectiva externa",
+    "h_en": "Get an outside perspective",
+    "p_es": "A veces estás demasiado cerca del problema para verlo. Un entrenador, un compañero con experiencia o incluso grabarte en vídeo puede revelar algo que pasabas por alto. Hazte preguntas de coaching: ¿qué haría diferente alguien que admiro?, ¿qué he dejado de hacer que antes funcionaba?, ¿qué pequeño cambio podría probar esta semana? Una mirada nueva suele encontrar la solución que tú no veías.",
+    "p_en": "Sometimes you are too close to the problem to see it. A coach, an experienced training partner or even filming yourself can reveal something you had missed. Ask yourself coaching questions: what would someone I admire do differently? What did I stop doing that used to work? What small change could I try this week? A fresh pair of eyes often spots the solution you could not see."
+   }
+  ],
+  "claves_es": [
+   "El estancamiento es adaptación, no fracaso.",
+   "Revisa sueño, comida y constancia antes de cambiarlo todo.",
+   "Lleva un registro para tener datos objetivos.",
+   "Celebra otros avances: repeticiones, técnica, recuperación.",
+   "Fija objetivos de proceso para 4 semanas.",
+   "Grábate o pide la opinión de alguien con experiencia."
+  ],
+  "claves_en": [
+   "A plateau is adaptation, not failure.",
+   "Check sleep, food and consistency before changing everything.",
+   "Keep a log to have objective data.",
+   "Celebrate other gains: reps, technique, recovery.",
+   "Set 4-week process goals.",
+   "Film yourself or ask someone experienced."
+  ],
+  "tabla": null,
+  "consejo_es": "Cuando te estanques, cambia una sola variable durante tres o cuatro semanas: así sabrás exactamente qué te hizo avanzar de nuevo.",
+  "consejo_en": "When you plateau, change just one variable for three or four weeks: that way you will know exactly what got you moving again.",
+  "modulo": "Coaching Deportivo 2.0 - 2. Metodología y Herramientas del Coaching Deportivo"
+ },
+ {
+  "id": "preguntas-de-coaching-para-ti",
+  "seccion": "mentalidad",
+  "titulo_es": "Preguntas de coaching para hacerte a ti mismo",
+  "titulo_en": "Coaching Questions to Ask Yourself",
+  "resumen_es": "Las preguntas adecuadas te ayudan a tomar conciencia, aclarar lo que quieres y comprometerte con la acción. Aquí tienes una batería lista para usar en tu entrenamiento y tu vida.",
+  "resumen_en": "The right questions help you become aware, clarify what you want and commit to action. Here is a ready-to-use set for your training and your life.",
+  "bloques": [
+   {
+    "h_es": "Preguntas abiertas y poderosas",
+    "h_en": "Open, powerful questions",
+    "p_es": "Una pregunta poderosa es abierta, empieza por qué, cómo, para qué o cuándo, y no se responde con un sí o un no. Obliga a pensar, abre nuevas perspectivas y pone el foco en las soluciones. Evita los por qué que buscan culpables, como por qué siempre fallo, y cámbialos por qué puedo hacer diferente, que te empujan hacia delante.",
+    "p_en": "A powerful question is open, starts with what, how, what for or when, and cannot be answered with yes or no. It forces you to think, opens new perspectives and focuses on solutions. Avoid why questions that look for blame, such as why do I always fail, and swap them for what can I do differently, which push you forward."
+   },
+   {
+    "h_es": "Para tomar conciencia",
+    "h_en": "For awareness",
+    "p_es": "El coaching se apoya en dos pilares: conciencia y responsabilidad. Primero hay que ver con claridad la situación. Pregúntate: ¿qué está pasando realmente?, ¿qué parte depende de mí?, ¿qué me estoy contando que quizá no sea cierto?, ¿qué haría si supiera que no puedo fallar? Responder por escrito multiplica la claridad. Cuanto más honesta sea tu respuesta, más útil será el siguiente paso que decidas dar.",
+    "p_en": "Coaching rests on two pillars: awareness and responsibility. First you need to see the situation clearly. Ask yourself: what is really happening? Which part depends on me? What story am I telling myself that may not be true? What would I do if I knew I could not fail? Answering in writing multiplies clarity. The more honest your answer, the more useful the next step you decide to take will be."
+   },
+   {
+    "h_es": "Para comprometerte",
+    "h_en": "For commitment",
+    "p_es": "Una vez tienes claridad, toca pasar a la acción. Pregúntate: ¿cuál es el primer paso más pequeño que puedo dar hoy?, ¿cuándo exactamente lo haré?, ¿qué me podría impedir hacerlo y cómo lo evitaré?, ¿quién me puede ayudar?, del uno al diez, ¿cuánto me comprometo? Si la respuesta a la última es baja, ajusta el paso hasta que suba. Un compromiso alto vale más que un plan perfecto.",
+    "p_en": "Once you have clarity, it is time to act. Ask yourself: what is the smallest first step I can take today? When exactly will I do it? What could stop me and how will I prevent it? Who can help me? On a scale of one to ten, how committed am I? If the answer to the last one is low, adjust the step until it rises. A strong commitment is worth more than a perfect plan."
+   },
+   {
+    "h_es": "Para revisar cada semana",
+    "h_en": "For your weekly review",
+    "p_es": "Dedica unos minutos cada domingo a tres preguntas: ¿qué ha salido bien esta semana y por qué?, ¿qué he aprendido?, ¿qué voy a hacer diferente la próxima? Este hábito convierte cada semana, buena o mala, en una oportunidad de mejora, y te mantiene responsable de tu progreso sin depender de nadie. Solo necesitas papel, bolígrafo y diez minutos de calma para hacerlo bien.",
+    "p_en": "Spend a few minutes every Sunday on three questions: what went well this week and why? What did I learn? What will I do differently next week? This habit turns every week, good or bad, into a chance to improve, and keeps you accountable for your progress without depending on anyone. All you need is pen, paper and ten quiet minutes to do it well."
+   }
+  ],
+  "claves_es": [
+   "Usa preguntas abiertas: qué, cómo, para qué, cuándo.",
+   "Cambia por qué fallo por qué puedo hacer diferente.",
+   "Conciencia primero, responsabilidad después.",
+   "Responde por escrito para ganar claridad.",
+   "Termina siempre con un primer paso y una fecha.",
+   "Haz una revisión semanal de tres preguntas."
+  ],
+  "claves_en": [
+   "Use open questions: what, how, what for, when.",
+   "Swap why do I fail for what can I do differently.",
+   "Awareness first, responsibility second.",
+   "Answer in writing to gain clarity.",
+   "Always end with a first step and a date.",
+   "Do a weekly three-question review."
+  ],
+  "tabla": {
+   "titulo_es": "Banco de preguntas",
+   "titulo_en": "Question bank",
+   "cols_es": [
+    "Objetivo",
+    "Pregunta"
+   ],
+   "cols_en": [
+    "Purpose",
+    "Question"
+   ],
+   "filas": [
+    [
+     "Claridad / Clarity",
+     "¿Qué quiero conseguir exactamente? / What exactly do I want to achieve?"
+    ],
+    [
+     "Conciencia / Awareness",
+     "¿Qué parte depende de mí? / Which part depends on me?"
+    ],
+    [
+     "Opciones / Options",
+     "¿Qué haría alguien que admiro? / What would someone I admire do?"
+    ],
+    [
+     "Acción / Action",
+     "¿Cuál es el primer paso de hoy? / What is today's first step?"
+    ],
+    [
+     "Compromiso / Commitment",
+     "Del 1 al 10, ¿cuánto me comprometo? / From 1 to 10, how committed am I?"
+    ],
+    [
+     "Revisión / Review",
+     "¿Qué aprendí esta semana? / What did I learn this week?"
+    ]
+   ]
+  },
+  "consejo_es": "Guarda estas preguntas en una nota del móvil y léelas cada vez que sientas que no avanzas.",
+  "consejo_en": "Save these questions in a note on your phone and read them whenever you feel stuck.",
+  "modulo": "Coaching Deportivo 2.0 - 2. Metodología y Herramientas del Coaching Deportivo"
+ },
+ {
+  "id": "entrenar-en-equipo-o-en-pareja",
+  "seccion": "mentalidad",
+  "titulo_es": "Entrenar en equipo o en pareja",
+  "titulo_en": "Team and Partner Training",
+  "resumen_es": "Entrenar con otros aumenta la constancia, el esfuerzo y la diversión. Para que funcione, el grupo necesita un objetivo común, buena comunicación y roles claros.",
+  "resumen_en": "Training with others boosts consistency, effort and fun. For it to work, the group needs a shared goal, good communication and clear roles.",
+  "bloques": [
+   {
+    "h_es": "Por qué rinde más un grupo",
+    "h_en": "Why groups perform better",
+    "p_es": "Cuando alguien te espera, es mucho más difícil saltarte el entrenamiento. Además, la presencia de otros suele aumentar el esfuerzo y hace que las sesiones duras se lleven mejor. Un equipo bien coordinado consigue más que la suma de sus individuos, porque cada miembro aporta su energía, su experiencia y su apoyo en los momentos difíciles. Además, aprender de otros acelera tu progreso técnico.",
+    "p_en": "When someone is waiting for you, skipping training gets much harder. The presence of others also tends to increase effort and makes tough sessions easier to handle. A well-coordinated team achieves more than the sum of its individuals, because each member brings energy, experience and support in hard moments. Learning from others also speeds up your technical progress and keeps sessions fun."
+   },
+   {
+    "h_es": "Objetivo común y compromiso",
+    "h_en": "Shared goal and commitment",
+    "p_es": "Un equipo empieza por un propósito compartido. Si uno quiere ganar fuerza y el otro solo charlar, la pareja no funcionará. Acordad objetivos, horarios y reglas básicas: puntualidad, cuántos días a la semana, qué pasa si alguien no puede ir. Cuando todos saben hacia dónde van y qué se espera de ellos, el compromiso crece y los conflictos disminuyen. Las reglas claras evitan malentendidos.",
+    "p_en": "A team starts with a shared purpose. If one person wants to get stronger and the other just wants to chat, the partnership will not work. Agree on goals, schedules and basic rules: punctuality, how many days per week, what happens if someone cannot make it. When everyone knows where they are going and what is expected, commitment grows and conflicts shrink. Clear rules prevent misunderstandings."
+   },
+   {
+    "h_es": "Comunicación efectiva",
+    "h_en": "Effective communication",
+    "p_es": "La comunicación es el pegamento del equipo. Escucha activamente, sin interrumpir; da feedback concreto y constructivo, centrado en la conducta y no en la persona; y reconoce en público los logros de los demás. Frases como buena profundidad en esa sentadilla son más útiles que muy bien. Y cuando haya un problema, háblalo pronto y con respeto. Un equipo que se comunica bien entrena mejor y disfruta más.",
+    "p_en": "Communication is the glue of the team. Listen actively without interrupting; give specific, constructive feedback focused on behavior, not on the person; and publicly recognize others' achievements. Phrases like great depth on that squat are more useful than nice job. And when there is a problem, address it early and respectfully. A team that communicates well trains better and enjoys it more."
+   },
+   {
+    "h_es": "Roles y el papel del líder",
+    "h_en": "Roles and the leader's role",
+    "p_es": "En pareja, podéis alternar roles: uno ayuda y anima mientras el otro hace la serie. En grupos mayores, el entrenador o líder coach no solo da instrucciones, también crea clima de confianza, saca lo mejor de cada persona y ayuda a que el equipo encuentre sus propias soluciones. Un buen líder adapta su estilo a cada miembro y celebra los logros del grupo.",
+    "p_en": "In pairs, you can alternate roles: one spots and encourages while the other does the set. In larger groups, the coach or leader does not just give instructions but also builds trust, brings out the best in each person and helps the team find its own solutions. A good leader adapts their style to each member and celebrates the group's wins."
+   }
+  ],
+  "claves_es": [
+   "Entrenar con alguien hace más difícil saltarte sesiones.",
+   "Acordad objetivos, horarios y reglas desde el principio.",
+   "Busca un compañero con metas parecidas.",
+   "Da feedback concreto y centrado en la conducta.",
+   "Alternad roles: uno entrena, otro ayuda y anima.",
+   "Celebrad juntos los logros."
+  ],
+  "claves_en": [
+   "Training with someone makes skipping sessions harder.",
+   "Agree on goals, schedules and rules from day one.",
+   "Find a partner with similar goals.",
+   "Give specific, behavior-focused feedback.",
+   "Swap roles: one trains, the other spots and cheers.",
+   "Celebrate wins together."
+  ],
+  "tabla": null,
+  "consejo_es": "Busca un compañero de entrenamiento con un horario parecido al tuyo y cerrad un compromiso de cuatro semanas: después decidís si seguís.",
+  "consejo_en": "Find a training partner with a schedule similar to yours and commit to four weeks together: then decide whether to continue.",
+  "modulo": "Coaching Deportivo 2.0 - 8. Coaching de Equipos"
+ }
+]
