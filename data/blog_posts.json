@@ -1,14 +1,15 @@
 {
-  "updated_at": "2026-11-28 16:01 UTC",
+  "updated_at": "2026-11-29 02:04 UTC",
   "posts": [
     {
-      "id": "creatina-dosis-real",
-      "category": "NUTRICIÓN CLÍNICA",
-      "date": "28/11/2026",
-      "read_time": "3 min",
-      "title": "Por qué la dosis estándar de 5g de Creatina se queda corta en atletas de +85 kg",
-      "summary": "El cálculo científico basado en peso corporal (0.1g/kg) optimiza la saturación muscular y cognitiva frente a la recomendación genérica.",
-      "content": "La mayoría de fabricantes imprimen 5 gramos como dosis universal. Sin embargo, los estudios farmacocinéticos demuestran que un atleta de 90 kg requiere entre 8 y 9 gramos diarios de creatina monohidrato pura para mantener los depósitos de fosfocreatina al 100%, acelerando la resíntesis de ATP entre series pesadas."
+      "id": "creatina-dosis-correcta",
+      "category": "SUPLEMENTACIÓN",
+      "date": "29/11/2026",
+      "read_time": "2 min",
+      "title": "Creatina: por qué 3–5 g al día es la dosis correcta",
+      "summary": "La creatina monohidrato es el suplemento con más evidencia para fuerza y masa muscular. No hace falta fase de carga ni dosis gigantes.",
+      "content": "3–5 g al día saturan el músculo en 3–4 semanas; con carga (20 g/día 5 días) se llega antes, pero el resultado final es el mismo. Se toma todos los días, también en descanso. La hora del día no cambia el resultado.",
+      "page": "blog-creatina-dosis-correcta.html"
     },
     {
       "id": "frecuencia-entrenamiento-natural",
