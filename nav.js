@@ -337,6 +337,7 @@
     { href: "index.html", label: t.nav_planner },
     { href: "rutina.html", label: currentLang === "en" ? "🏋️ Build your routine" : "🏋️ Crea tu rutina" },
 { href: "ejercicios.html", label: currentLang === "en" ? "Exercises" : "Ejercicios" },
+{ href: "guia.html", label: currentLang === "en" ? "📚 Guide" : "📚 Guía" },
 { href: "entrenamiento.html", label: t.nav_training },
     { href: "nutricion.html", label: t.nav_nutrition },
     { href: "suplementacion.html", label: t.nav_supps },
