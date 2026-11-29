@@ -365,6 +365,9 @@ def patch_nav() -> None:
     if "rutina.html" not in js and first in js and os.path.exists("rutina.html"):
         js = js.replace(first, '{ href: "rutina.html", label: currentLang === "en" ? "🏋️ Build your routine" : "🏋️ Crea tu rutina" },\n' + first, 1)
         hechos.append("Menú ampliado: Crea tu rutina")
+    if "ejercicios.html" not in js and first in js and os.path.exists("ejercicios.html"):
+        js = js.replace(first, '{ href: "ejercicios.html", label: currentLang === "en" ? "Exercises" : "Ejercicios" },\n' + first, 1)
+        hechos.append("Menú ampliado: Ejercicios")
     if "biblioteca.html" not in js and anchor in js and os.path.exists("biblioteca.html"):
         js = js.replace(anchor, '{ href: "biblioteca.html", label: currentLang === "en" ? "Library" : "Biblioteca" },\n' + anchor, 1)
         hechos.append("Menú ampliado: Biblioteca")
