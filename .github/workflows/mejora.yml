@@ -35,6 +35,9 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python scripts/ejercicios_build.py
 
+      - name: Guía DAZ (temario del entrenador)
+        run: python scripts/guia_build.py
+
       - name: Mejorar la web
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
