@@ -340,7 +340,9 @@
     { href: "suplementacion.html", label: t.nav_supps },
     { href: "ciencia.html", label: t.nav_blog },
     { href: "perfil.html", label: t.nav_profile },
-    { href: "premium.html", label: "⭐ Premium" }
+    { href: "calculadoras.html", label: currentLang === "en" ? "Calculators" : "Calculadoras" },
+{ href: "faq.html", label: currentLang === "en" ? "FAQ" : "Preguntas" },
+{ href: "premium.html", label: "⭐ Premium" }
   ];
 
   const topHTML = `
