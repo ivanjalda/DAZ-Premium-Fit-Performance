@@ -20,8 +20,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Crear la publicación del día con el logo
+      - name: Crear foto, historia y vídeo del día con el logo
         run: |
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
           pip install pillow
           python scripts/social_daily.py
       - name: Guardar en la web

@@ -1,0 +1,37 @@
+name: DAZ Redes · Publicar en Facebook e Instagram
+
+on:
+  schedule:
+    - cron: "17 9 * * *"
+    - cron: "47 14 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daz-social-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Publicar Reel, historia y foto del día
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scripts/meta_publisher.py
+      - name: Guardar registro
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "DAZ Social Bot"
+          git add -A social
+          git diff --staged --quiet || (git commit -m "Registro de publicaciones en redes" && git pull --rebase && git push)
