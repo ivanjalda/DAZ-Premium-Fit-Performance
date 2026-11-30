@@ -23,6 +23,22 @@ TG_TOKEN = os.environ.get("TELEGRAM_TOKEN", "").strip()
 OWNER = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
 FOTOS_DESDE = os.environ.get("FOTOS_DESDE", "2026-12-14")
 STATE = "social/published.json"
+WORKER = os.environ.get("CF_WORKER_URL", "").rstrip("/")
+ADMIN = os.environ.get("ADMIN_SECRET", "")
+ULTIMA_HORA_UTC = 20  # si el dueño no responde, se publica a partir de las 21:00 (hora de España)
+
+
+def aprobacion(date):
+    """Lo que ha dicho el dueño por Telegram: yes / no / pending / none."""
+    if not (WORKER and ADMIN):
+        return "yes"
+    try:
+        req = urllib.request.Request(f"{WORKER}/owner/approval?date={date}",
+                                     headers={"Authorization": f"Bearer {ADMIN}", **UA})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return json.loads(r.read().decode()).get("status", "none")
+    except Exception:
+        return "yes"
 UA = {"User-Agent": "Mozilla/5.0 (DAZ Social Bot)"}
 done, errors = [], []
 
@@ -110,6 +126,14 @@ def main():
         return
     if not reachable(p["image"]):
         print("[META] La imagen de hoy todavía no está en la web; se reintenta más tarde.")
+        return
+    decision = aprobacion(today)
+    hora = datetime.datetime.now(datetime.timezone.utc).hour
+    if decision == "no":
+        print("[META] El dueño ha dicho que hoy no se publique.")
+        return
+    if decision in ("pending", "none") and hora < ULTIMA_HORA_UTC:
+        print("[META] Esperando el sí del dueño por Telegram.")
         return
     state_all = json.load(open(STATE, encoding="utf-8")) if os.path.exists(STATE) else {}
     st = state_all.setdefault(today, {})
