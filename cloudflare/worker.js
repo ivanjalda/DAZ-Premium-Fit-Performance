@@ -211,6 +211,7 @@ async function askGemini(env, question, context) {
 async function ownerChat(env, text) {
   const t = text.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
   const d = hoyES();
+  if (/estado|como va|resumen|motor|funciona|panel/.test(t)) return ownerStatus(env);
   if (/no (publiques|publicar|subas)|cancela|para (la )?publicacion|hoy no/.test(t)) {
     await setPub(env, d, "no");
     return "❌ Entendido: hoy no se publica nada en redes.";
@@ -224,7 +225,6 @@ async function ownerChat(env, text) {
     const packs = Object.entries(s.packs).map(([k, v]) => `• ${PACK_NAMES[k] ? PACK_NAMES[k].es : k}: ${v}`).join("\n");
     return `👥 Usuarios activos: ${s.total}\n💳 Suscripciones de pago: ${s.pago}${packs ? "\n" + packs : ""}`;
   }
-  if (/estado|como va|resumen|motor|funciona|panel/.test(t)) return ownerStatus(env);
   const g = await askGemini(env, text, await ownerStatus(env));
   if (g) return g;
   return `🤖 Te entiendo con frases como:\n• "estado" o "¿cómo va?"\n• "¿cuántos suscriptores tengo?"\n• "no publiques hoy" / "publica"\n• /r ID mensaje → responder a un cliente\n\nCada mañana te mando lo que se va a publicar con botones ✅ Sí / ❌ No, y te aviso de cada nueva suscripción y de cualquier fallo.`;
