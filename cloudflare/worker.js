@@ -133,6 +133,7 @@ async function handleStripe(request, env) {
         ? `✅ ${PACK_NAMES[pack].en} activated! You'll get it every morning here. Thank you 💪`
         : `✅ ¡${PACK_NAMES[pack].es} activado! Lo recibirás aquí cada mañana. Gracias 💪`);
     }
+    await send(env, OWNER_ID, `💰 NUEVA SUSCRIPCIÓN\n👤 ${chatId ? ((await env.DAZ_USERS.get(`user_${chatId}`, "json")) || {}).name || "Cliente" : "Cliente"}\n📦 ${PACK_NAMES[pack] ? PACK_NAMES[pack].es : pack}\n💶 ${obj.amount_total ? (obj.amount_total / 100).toFixed(2) + " €" : ""}`);
   } else if (event.type === "customer.subscription.deleted") {
     const raw = await env.DAZ_USERS.get(`sub_${obj.id}`);
     if (raw) {
@@ -149,6 +150,7 @@ async function handleStripe(request, env) {
         await send(env, info.chatId, L === "en"
           ? `Your ${PACK_NAMES[info.pack].en} has ended. Come back anytime: /premium`
           : `Tu ${PACK_NAMES[info.pack].es} ha terminado. Puedes volver cuando quieras: /premium`);
+        await send(env, OWNER_ID, `👋 BAJA: ${user.name || "Cliente"} ha cancelado ${PACK_NAMES[info.pack] ? PACK_NAMES[info.pack].es : info.pack}`);
       }
     }
   }
@@ -156,6 +158,118 @@ async function handleStripe(request, env) {
 }
 
 const OWNER_ID = "5568511513"; // chat privado del dueño: recibe las dudas que el bot no sabe responder
+
+// ===================== PANEL DEL DUEÑO (Telegram) =====================
+function hoyES() {
+  return new Date().toLocaleDateString("en-CA", { timeZone: "Europe/Madrid" });
+}
+
+async function countSubs(env) {
+  let total = 0, pago = 0, cursor;
+  const packs = {};
+  do {
+    const list = await env.DAZ_USERS.list({ prefix: "user_", cursor });
+    for (const k of list.keys) {
+      const u = await env.DAZ_USERS.get(k.name, "json");
+      if (!u || !u.active) continue;
+      total++;
+      const ps = userPacks(u);
+      if (ps.length) { pago++; ps.forEach((p) => { packs[p] = (packs[p] || 0) + 1; }); }
+    }
+    cursor = list.list_complete ? null : list.cursor;
+  } while (cursor);
+  return { total, pago, packs };
+}
+
+async function ownerStatus(env) {
+  const d = hoyES();
+  const pub = (await env.DAZ_USERS.get(`pub_${d}`, "json")) || {};
+  const s = await countSubs(env);
+  const packs = Object.entries(s.packs).map(([k, v]) => `   • ${PACK_NAMES[k] ? PACK_NAMES[k].es : k}: ${v}`).join("\n");
+  const est = { yes: "✅ aprobada", no: "❌ cancelada", pending: "⏳ esperando tu respuesta" }[pub.status] || "— aún no creada";
+  return `📊 DAZ PERFORMANCE · ESTADO\n\n👥 Usuarios activos: ${s.total}\n💳 De pago: ${s.pago}${packs ? "\n" + packs : ""}\n📲 Publicación de hoy: ${est}\n\nPuedes escribirme normal: "¿cuántos suscriptores tengo?", "no publiques hoy", "publica", "estado".`;
+}
+
+async function setPub(env, date, status) {
+  const cur = (await env.DAZ_USERS.get(`pub_${date}`, "json")) || {};
+  cur.status = status; cur.at = new Date().toISOString();
+  await env.DAZ_USERS.put(`pub_${date}`, JSON.stringify(cur), { expirationTtl: 60 * 86400 });
+}
+
+async function askGemini(env, question, context) {
+  if (!env.GEMINI_API_KEY) return null;
+  try {
+    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${env.GEMINI_API_KEY}`, {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ contents: [{ parts: [{ text: `Eres el asistente del dueño de DAZ Performance (web de fitness con suscripciones y bot de Telegram). Responde en español sencillo, breve y en positivo. Datos actuales:\n${context}\n\nMensaje del dueño: ${question}` }] }] }),
+    });
+    const j = await r.json();
+    return j.candidates[0].content.parts[0].text.slice(0, 3500);
+  } catch (e) { return null; }
+}
+
+async function ownerChat(env, text) {
+  const t = text.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  const d = hoyES();
+  if (/no (publiques|publicar|subas)|cancela|para (la )?publicacion|hoy no/.test(t)) {
+    await setPub(env, d, "no");
+    return "❌ Entendido: hoy no se publica nada en redes.";
+  }
+  if (/^(si|vale|ok|dale)\b|publica|aprueb|adelante/.test(t)) {
+    await setPub(env, d, "yes");
+    return "✅ Perfecto: la publicación de hoy queda aprobada. Sale en la próxima hora en Facebook e Instagram.";
+  }
+  if (/suscri|cliente|usuario|ventas|cuant/.test(t)) {
+    const s = await countSubs(env);
+    const packs = Object.entries(s.packs).map(([k, v]) => `• ${PACK_NAMES[k] ? PACK_NAMES[k].es : k}: ${v}`).join("\n");
+    return `👥 Usuarios activos: ${s.total}\n💳 Suscripciones de pago: ${s.pago}${packs ? "\n" + packs : ""}`;
+  }
+  if (/estado|como va|resumen|motor|funciona|panel/.test(t)) return ownerStatus(env);
+  const g = await askGemini(env, text, await ownerStatus(env));
+  if (g) return g;
+  return `🤖 Te entiendo con frases como:\n• "estado" o "¿cómo va?"\n• "¿cuántos suscriptores tengo?"\n• "no publiques hoy" / "publica"\n• /r ID mensaje → responder a un cliente\n\nCada mañana te mando lo que se va a publicar con botones ✅ Sí / ❌ No, y te aviso de cada nueva suscripción y de cualquier fallo.`;
+}
+
+async function handleOwnerApi(request, env, url) {
+  if (request.headers.get("Authorization") !== `Bearer ${env.ADMIN_SECRET}`) return new Response("Unauthorized", { status: 401 });
+  if (url.pathname === "/owner/approval" && request.method === "GET") {
+    const d = url.searchParams.get("date") || hoyES();
+    const pub = (await env.DAZ_USERS.get(`pub_${d}`, "json")) || {};
+    return new Response(JSON.stringify({ date: d, status: pub.status || "none" }), { headers: { "Content-Type": "application/json" } });
+  }
+  const body = await request.json().catch(() => ({}));
+  if (url.pathname === "/owner/approval") {
+    const d = body.date || hoyES();
+    const cur = (await env.DAZ_USERS.get(`pub_${d}`, "json")) || {};
+    if (cur.status && cur.status !== "pending") return new Response(JSON.stringify(cur));
+    const caption = `📲 PUBLICACIÓN DE HOY (${d})\nFacebook + Instagram: foto, historia y vídeo\n\n${(body.caption || "").slice(0, 700)}\n\n¿La publico? Si no respondes, sale sola a las 21:00.`;
+    const kb = { inline_keyboard: [[{ text: "✅ Sí, publicar", callback_data: `pub_yes_${d}` }, { text: "❌ No", callback_data: `pub_no_${d}` }]] };
+    if (body.video) await tg(env, "sendVideo", { chat_id: OWNER_ID, video: body.video, caption: "🎬 Vídeo de hoy" });
+    const r = await tg(env, "sendPhoto", { chat_id: OWNER_ID, photo: body.image, caption, reply_markup: kb });
+    if (!r.ok) await tg(env, "sendMessage", { chat_id: OWNER_ID, text: caption, reply_markup: kb });
+    await env.DAZ_USERS.put(`pub_${d}`, JSON.stringify({ status: "pending", at: new Date().toISOString() }), { expirationTtl: 60 * 86400 });
+    return new Response(JSON.stringify({ status: "pending" }));
+  }
+  if (url.pathname === "/owner/notify") {
+    if (body.text) await send(env, OWNER_ID, String(body.text).slice(0, 3900));
+    return new Response("OK");
+  }
+  return new Response("Not found", { status: 404 });
+}
+
+async function handleCallback(env, cq) {
+  const data = cq.data || "";
+  const m = data.match(/^pub_(yes|no)_(\d{4}-\d{2}-\d{2})$/);
+  if (!m || String(cq.from.id) !== OWNER_ID) {
+    await tg(env, "answerCallbackQuery", { callback_query_id: cq.id });
+    return;
+  }
+  await setPub(env, m[2], m[1]);
+  const txt = m[1] === "yes" ? "✅ Aprobada: se publica en la próxima hora" : "❌ Cancelada: hoy no se publica";
+  await tg(env, "answerCallbackQuery", { callback_query_id: cq.id, text: txt });
+  await tg(env, "editMessageReplyMarkup", { chat_id: cq.message.chat.id, message_id: cq.message.message_id, reply_markup: { inline_keyboard: [[{ text: txt, callback_data: "ok" }]] } });
+}
+
 const DAYS_BY_SPLIT = { ppl6: 6, ul4: 4, fb3: 3, spec_arms: 5, spec_legs: 5 };
 
 function sendKb(env, chatId, text, rows) {
@@ -325,6 +439,7 @@ export default {
     const url = new URL(request.url);
 
     if (url.pathname === "/stripe" && request.method === "POST") return handleStripe(request, env);
+    if (url.pathname.startsWith("/owner/")) return handleOwnerApi(request, env, url);
 
     // 1. GitHub Actions lee los clientes cada mañana (solo claves user_)
     if (url.pathname === "/subscribers" && request.method === "GET") {
@@ -347,8 +462,19 @@ export default {
     if (request.method === "POST") {
       let update;
       try { update = await request.json(); } catch (e) { return new Response("OK"); }
+      if (update.callback_query) { await handleCallback(env, update.callback_query); return new Response("OK"); }
       const msg = update.message;
       if (!msg || !msg.text) return new Response("OK");
+      if (String(msg.chat.id) === OWNER_ID) {
+        const ot = msg.text.trim();
+        if (ot === "/panel" || ot === "/estado" || ot === "/start") {
+          await send(env, OWNER_ID, await ownerStatus(env));
+          if (ot !== "/start") return new Response("OK");
+        } else if (!ot.startsWith("/")) {
+          await send(env, OWNER_ID, await ownerChat(env, ot));
+          return new Response("OK");
+        }
+      }
       const chatId = msg.chat.id;
       const name = (msg.from && msg.from.first_name) || "Atleta";
       const text = msg.text.trim();
