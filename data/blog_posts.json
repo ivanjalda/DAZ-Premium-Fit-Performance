@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-11-30 16:20 UTC",
+  "updated_at": "2026-11-30 16:22 UTC",
   "posts": [
+    {
+      "id": "proteina-diaria-cuanta",
+      "category": "NUTRICIÓN",
+      "date": "30/11/2026",
+      "read_time": "2 min",
+      "title": "¿Cuánta proteína necesitas al día para ganar músculo?",
+      "summary": "Las revisiones científicas sitúan el punto óptimo entre 1,6 y 2,2 g por kilo de peso corporal al día.",
+      "content": "Por encima de ~1,6 g/kg el beneficio extra es pequeño, pero 2 g/kg da margen de seguridad. En déficit calórico conviene ir a la parte alta (2–2,4 g/kg) para proteger el músculo.",
+      "page": "blog-proteina-diaria-cuanta.html"
+    },
+    {
+      "id": "creatina-dosis-correcta",
+      "category": "SUPLEMENTACIÓN",
+      "date": "29/11/2026",
+      "read_time": "2 min",
+      "title": "Creatina: por qué 3–5 g al día es la dosis correcta",
+      "summary": "La creatina monohidrato es el suplemento con más evidencia para fuerza y masa muscular. No hace falta fase de carga ni dosis gigantes.",
+      "content": "3–5 g al día saturan el músculo en 3–4 semanas; con carga (20 g/día 5 días) se llega antes, pero el resultado final es el mismo. Se toma todos los días, también en descanso. La hora del día no cambia el resultado.",
+      "page": "blog-creatina-dosis-correcta.html"
+    },
     {
       "id": "keto-vs-carbohidratos-rendimiento",
       "category": "METABOLISMO",
@@ -27,15 +47,6 @@
       "title": "Tensión Mecánica vs. Estrés Metabólico: Qué construye tejido contráctil real",
       "summary": "Las últimas 5 repeticiones efectivas cerca del fallo muscular reclutan las unidades motoras de alto umbral responsables de la hipertrofia miofibrilar.",
       "content": "Acumular series sin intensidad real solo genera fatiga del sistema nervioso. Para maximizar el crecimiento, prioriza ejercicios estables donde puedas aplicar sobrecarga progresiva entre 6 y 12 repeticiones, manteniendo un RIR (repeticiones en recámara) de 1 a 2 y controlando la fase excéntrica durante 2-3 segundos."
-    },
-    {
-      "id": "creatina-dosis-real",
-      "category": "NUTRICIÓN CLÍNICA",
-      "date": "30/11/2026",
-      "read_time": "3 min",
-      "title": "Por qué la dosis estándar de 5g de Creatina se queda corta en atletas de +85 kg",
-      "summary": "El cálculo científico basado en peso corporal (0.1g/kg) optimiza la saturación muscular y cognitiva frente a la recomendación genérica.",
-      "content": "La mayoría de fabricantes imprimen 5 gramos como dosis universal. Sin embargo, los estudios farmacocinéticos demuestran que un atleta de 90 kg requiere entre 8 y 9 gramos diarios de creatina monohidrato pura para mantener los depósitos de fosfocreatina al 100%, acelerando la resíntesis de ATP entre series pesadas."
     },
     {
       "id": "frecuencia-entrenamiento-natural",

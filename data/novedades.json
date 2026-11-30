@@ -1,20 +1,25 @@
 {
-  "fecha": "29/11/2026",
+  "fecha": "30/11/2026",
   "items": [
     {
+      "t": "Guía",
+      "n": "Palancas, planos y brazo de momento",
+      "u": "guia-palancas-planos-y-brazo-de-momento.html"
+    },
+    {
       "t": "Artículo",
-      "n": "Creatina: por qué 3–5 g al día es la dosis correcta",
-      "u": "blog-creatina-dosis-correcta.html"
+      "n": "¿Cuánta proteína necesitas al día para ganar músculo?",
+      "u": "blog-proteina-diaria-cuanta.html"
     },
     {
       "t": "Ejercicio",
-      "n": "Sentadilla con barra",
-      "u": "ejercicio-sentadilla-barra.html"
+      "n": "Press de banca",
+      "u": "ejercicio-press-banca.html"
     },
     {
       "t": "Receta",
-      "n": "Bowl de pollo, arroz y verduras",
-      "u": "receta-bowl-pollo-arroz.html"
+      "n": "Tortitas de avena y claras",
+      "u": "receta-tortilla-claras-avena.html"
     }
   ]
 }

@@ -1,6 +1,14 @@
 {
   "ejercicios": [
     {
+      "id": "press-banca",
+      "name": "Press de banca",
+      "musc": "Pectoral, tríceps y hombro",
+      "page": "ejercicio-press-banca.html",
+      "iso": "2026-11-30",
+      "date": "30/11/2026"
+    },
+    {
       "id": "sentadilla-barra",
       "name": "Sentadilla con barra",
       "musc": "Cuádriceps y glúteo",
@@ -10,6 +18,16 @@
     }
   ],
   "recetas": [
+    {
+      "id": "tortilla-claras-avena",
+      "name": "Tortitas de avena y claras",
+      "obj": "Desayuno alto en proteína",
+      "kcal": 420,
+      "prot": 34,
+      "page": "receta-tortilla-claras-avena.html",
+      "iso": "2026-11-30",
+      "date": "30/11/2026"
+    },
     {
       "id": "bowl-pollo-arroz",
       "name": "Bowl de pollo, arroz y verduras",
