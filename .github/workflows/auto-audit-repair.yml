@@ -1,12 +1,13 @@
-name: DAZ Guardián (revisa y repara cada 4 horas)
+name: DAZ Guardián (revisa, repara y relanza motores cada 2 horas)
 
 on:
   schedule:
-    - cron: "17 */4 * * *"
+    - cron: "17 */2 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: daz-guardian
@@ -23,6 +24,11 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+
+      - name: Relanzar motores que GitHub no haya arrancado hoy
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/relanzar_motores.py
 
       - name: Instalar Pillow
         run: pip install pillow
