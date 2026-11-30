@@ -31,3 +31,9 @@ jobs:
           git config --local user.name "DAZ Social Bot"
           git add -A social
           git diff --staged --quiet || bash scripts/guardar.sh "Publicación diaria para redes"
+
+      - name: Pedir el sí del dueño por Telegram
+        env:
+          CF_WORKER_URL: ${{ secrets.CF_WORKER_URL }}
+          ADMIN_SECRET: ${{ secrets.ADMIN_SECRET }}
+        run: python scripts/pedir_aprobacion.py || true

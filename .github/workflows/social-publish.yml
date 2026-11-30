@@ -2,8 +2,7 @@ name: DAZ Redes · Publicar en Facebook e Instagram
 
 on:
   schedule:
-    - cron: "17 9 * * *"
-    - cron: "47 14 * * *"
+    - cron: "17 8-20 * * *"
   workflow_dispatch:
 
 permissions:
@@ -28,6 +27,8 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          CF_WORKER_URL: ${{ secrets.CF_WORKER_URL }}
+          ADMIN_SECRET: ${{ secrets.ADMIN_SECRET }}
         run: python scripts/meta_publisher.py
       - name: Guardar registro
         run: |
