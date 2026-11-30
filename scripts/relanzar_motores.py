@@ -8,6 +8,7 @@ lo lanza él mismo. Así nunca se queda un día sin web mejorada ni sin redes.
 import datetime as dt
 import json
 import os
+import time
 import urllib.request
 
 REPO = os.environ.get("GITHUB_REPOSITORY", "ivanjalda/DAZ-Premium-Fit-Performance")
@@ -59,6 +60,7 @@ def main() -> None:
             try:
                 gh("POST", f"/actions/workflows/{wf}/dispatches", {"ref": "main"})
                 lanzados.append(wf)
+                time.sleep(75)  # uno detrás de otro, para que no choquen al guardar
                 print(f"{wf}: tocaban {debidas}, iban {hechas} -> relanzado")
             except Exception as e:
                 print(f"{wf}: no se pudo relanzar ({e})")
