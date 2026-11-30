@@ -17,7 +17,7 @@ import urllib.request
 
 API = "https://graph.facebook.com/v21.0"
 TOKEN = os.environ.get("META_TOKEN", "").strip()
-PAGE = os.environ.get("FB_PAGE_ID", "").strip()
+PAGE = os.environ.get("FB_PAGE_ID", "").strip() or "1521333467721963"  # página DAZ Performance
 IG = os.environ.get("IG_USER_ID", "").strip()
 TG_TOKEN = os.environ.get("TELEGRAM_TOKEN", "").strip()
 OWNER = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
@@ -56,6 +56,8 @@ def reachable(url):
 
 
 def ig_publish(params, label, wait=False):
+    if not IG:
+        raise RuntimeError("sin cuenta de Instagram")
     c = call(f"{IG}/media", params)["id"]
     if wait:
         for _ in range(40):
@@ -79,10 +81,27 @@ def step(state, key, fn):
         errors.append(f"{key}: {e}")
 
 
-def main():
-    if not (TOKEN and PAGE and IG):
-        print("[META] Sin claves todavía: no se publica nada.")
+def prepare():
+    """Con la llave del usuario del sistema, saca la llave de la página y la cuenta de Instagram."""
+    global TOKEN, IG
+    try:
+        info = call(PAGE, {"fields": "access_token,instagram_business_account"}, "GET")
+    except Exception as e:
+        print(f"[META] No se pudo leer la página: {e}")
         return
+    if info.get("access_token"):
+        TOKEN = info["access_token"]
+    if not IG and info.get("instagram_business_account"):
+        IG = info["instagram_business_account"]["id"]
+
+
+def main():
+    if not TOKEN:
+        print("[META] Sin llave todavía: no se publica nada.")
+        return
+    prepare()
+    if not IG:
+        print("[META] No se encontró la cuenta de Instagram de la página.")
     posts = json.load(open("social/posts.json", encoding="utf-8"))
     today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
     p = next((x for x in posts if x.get("date") == today), None)
