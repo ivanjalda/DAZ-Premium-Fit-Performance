@@ -48,4 +48,4 @@ jobs:
           git config user.name "DAZ Guardian Bot"
           git config user.email "action@github.com"
           git add -A
-          git diff --staged --quiet || (git commit -m "Guardián: reparaciones automáticas" && git pull --rebase && git push)
+          git diff --staged --quiet || bash scripts/guardar.sh "Guardián: reparaciones automáticas"

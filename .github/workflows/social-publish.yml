@@ -34,4 +34,4 @@ jobs:
           git config --local user.email "action@github.com"
           git config --local user.name "DAZ Social Bot"
           git add -A social
-          git diff --staged --quiet || (git commit -m "Registro de publicaciones en redes" && git pull --rebase && git push)
+          git diff --staged --quiet || bash scripts/guardar.sh "Registro de publicaciones en redes"

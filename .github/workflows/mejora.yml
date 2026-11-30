@@ -51,4 +51,4 @@ jobs:
           git config user.name "DAZ Mejora Bot"
           git config user.email "action@github.com"
           git add -A
-          git diff --staged --quiet || (git commit -m "Mejora diaria: blog, calidad y mapa del sitio" && git pull --rebase && git push)
+          git diff --staged --quiet || bash scripts/guardar.sh "Mejora diaria: blog, calidad y mapa del sitio"
