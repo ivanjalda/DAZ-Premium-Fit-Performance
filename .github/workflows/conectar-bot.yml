@@ -1,0 +1,32 @@
+name: DAZ Bot · Conectar Telegram con el asistente de asesorías
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "41 */6 * * *"
+
+jobs:
+  conectar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Comprobar y conectar el bot
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          CF_WORKER_URL: ${{ secrets.CF_WORKER_URL }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.parse
+          tok = os.environ["TELEGRAM_TOKEN"]; worker = os.environ["CF_WORKER_URL"].rstrip("/") + "/"
+          def call(m, **p):
+              data = urllib.parse.urlencode(p).encode() if p else None
+              return json.loads(urllib.request.urlopen(f"https://api.telegram.org/bot{tok}/{m}", data=data, timeout=30).read())
+          me = call("getMe")["result"]
+          info = call("getWebhookInfo")["result"]
+          print("Bot:", me.get("first_name"), "@" + me.get("username", ""))
+          print("Conectado ahora a:", info.get("url") or "(nada: otro programa lee los mensajes)")
+          if info.get("url") != worker:
+              print(call("setWebhook", url=worker, allowed_updates='["message","callback_query"]'))
+              print("✅ Conectado al asistente de asesorías DAZ Performance")
+          else:
+              print("✅ Ya estaba bien conectado")
+          PY
