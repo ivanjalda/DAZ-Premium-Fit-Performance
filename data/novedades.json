@@ -1,25 +1,25 @@
 {
-  "fecha": "30/11/2026",
+  "fecha": "01/12/2026",
   "items": [
     {
       "t": "Guía",
-      "n": "Palancas, planos y brazo de momento",
-      "u": "guia-palancas-planos-y-brazo-de-momento.html"
+      "n": "Tipos de fibras y unidades motoras",
+      "u": "guia-fibras-musculares-y-unidades-motoras.html"
     },
     {
       "t": "Artículo",
-      "n": "¿Cuánta proteína necesitas al día para ganar músculo?",
-      "u": "blog-proteina-diaria-cuanta.html"
+      "n": "Cómo perder grasa sin perder músculo",
+      "u": "blog-deficit-calorico-perder-grasa.html"
     },
     {
       "t": "Ejercicio",
-      "n": "Press de banca",
-      "u": "ejercicio-press-banca.html"
+      "n": "Peso muerto convencional",
+      "u": "ejercicio-peso-muerto.html"
     },
     {
       "t": "Receta",
-      "n": "Tortitas de avena y claras",
-      "u": "receta-tortilla-claras-avena.html"
+      "n": "Salmón al horno con patata",
+      "u": "receta-salmon-patata.html"
     }
   ]
 }

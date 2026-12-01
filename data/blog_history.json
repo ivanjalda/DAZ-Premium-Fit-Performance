@@ -1,5 +1,22 @@
 [
   {
+    "id": "deficit-calorico-perder-grasa",
+    "category": "DEFINICIÓN",
+    "title": "Cómo perder grasa sin perder músculo",
+    "summary": "Un déficit moderado, proteína alta y entrenamiento de fuerza son los tres pilares de una buena definición.",
+    "points": [
+      "Déficit de 300–500 kcal/día: pérdida de 0,5–1 % del peso por semana.",
+      "Mantén las cargas del gimnasio: es la señal que le dice al cuerpo que conserve el músculo.",
+      "Proteína a 2 g/kg o más y 7–9 h de sueño.",
+      "Los pasos diarios (8.000–10.000) suman gasto sin cansar tanto como el cardio intenso."
+    ],
+    "tip": "Pésate 3 veces por semana a la misma hora y mira la media semanal, no el dato de un día.",
+    "date": "01/12/2026",
+    "iso": "2026-12-01",
+    "read_time": "2 min",
+    "page": "blog-deficit-calorico-perder-grasa.html"
+  },
+  {
     "id": "proteina-diaria-cuanta",
     "category": "NUTRICIÓN",
     "title": "¿Cuánta proteína necesitas al día para ganar músculo?",
