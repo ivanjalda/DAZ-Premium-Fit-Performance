@@ -1,6 +1,14 @@
 {
   "ejercicios": [
     {
+      "id": "dominadas",
+      "name": "Dominadas",
+      "musc": "Dorsal y bíceps",
+      "page": "ejercicio-dominadas.html",
+      "iso": "2026-12-02",
+      "date": "02/12/2026"
+    },
+    {
       "id": "peso-muerto",
       "name": "Peso muerto convencional",
       "musc": "Cadena posterior completa",
@@ -26,6 +34,16 @@
     }
   ],
   "recetas": [
+    {
+      "id": "skyr-frutos-rojos",
+      "name": "Skyr con frutos rojos y nueces",
+      "obj": "Merienda rápida",
+      "kcal": 310,
+      "prot": 26,
+      "page": "receta-skyr-frutos-rojos.html",
+      "iso": "2026-12-02",
+      "date": "02/12/2026"
+    },
     {
       "id": "salmon-patata",
       "name": "Salmón al horno con patata",

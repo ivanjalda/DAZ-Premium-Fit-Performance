@@ -1,25 +1,25 @@
 {
-  "fecha": "01/12/2026",
+  "fecha": "02/12/2026",
   "items": [
     {
       "t": "Guía",
-      "n": "Tipos de fibras y unidades motoras",
-      "u": "guia-fibras-musculares-y-unidades-motoras.html"
+      "n": "Antes de empezar: PAR-Q, historial y consentimiento",
+      "u": "guia-valoracion-inicial-parq-y-seguridad.html"
     },
     {
       "t": "Artículo",
-      "n": "Cómo perder grasa sin perder músculo",
-      "u": "blog-deficit-calorico-perder-grasa.html"
+      "n": "Volumen limpio: el superávit justo para ganar músculo",
+      "u": "blog-volumen-limpio-superavit.html"
     },
     {
       "t": "Ejercicio",
-      "n": "Peso muerto convencional",
-      "u": "ejercicio-peso-muerto.html"
+      "n": "Dominadas",
+      "u": "ejercicio-dominadas.html"
     },
     {
       "t": "Receta",
-      "n": "Salmón al horno con patata",
-      "u": "receta-salmon-patata.html"
+      "n": "Skyr con frutos rojos y nueces",
+      "u": "receta-skyr-frutos-rojos.html"
     }
   ]
 }

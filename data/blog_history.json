@@ -1,5 +1,22 @@
 [
   {
+    "id": "volumen-limpio-superavit",
+    "category": "VOLUMEN",
+    "title": "Volumen limpio: el superávit justo para ganar músculo",
+    "summary": "Comer de más no hace crecer más rápido. Un superávit pequeño maximiza músculo y minimiza grasa.",
+    "points": [
+      "Superávit de 200–300 kcal/día en intermedios; principiantes pueden subir algo más.",
+      "Objetivo: ganar 0,25–0,5 % del peso por semana.",
+      "Si subes más rápido, la mayor parte suele ser grasa.",
+      "Progresión de cargas cada semana: sin estímulo, el superávit se convierte en grasa."
+    ],
+    "tip": "Si en 2 semanas la báscula no se mueve, suma 100–150 kcal; si sube muy rápido, quita las mismas.",
+    "date": "02/12/2026",
+    "iso": "2026-12-02",
+    "read_time": "2 min",
+    "page": "blog-volumen-limpio-superavit.html"
+  },
+  {
     "id": "deficit-calorico-perder-grasa",
     "category": "DEFINICIÓN",
     "title": "Cómo perder grasa sin perder músculo",
