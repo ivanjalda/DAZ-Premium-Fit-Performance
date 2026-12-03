@@ -1,25 +1,25 @@
 {
-  "fecha": "02/12/2026",
+  "fecha": "03/12/2026",
   "items": [
     {
       "t": "Guía",
-      "n": "Antes de empezar: PAR-Q, historial y consentimiento",
-      "u": "guia-valoracion-inicial-parq-y-seguridad.html"
+      "n": "Apps y wearables para evaluarte",
+      "u": "guia-apps-y-wearables-para-evaluarte.html"
     },
     {
       "t": "Artículo",
-      "n": "Volumen limpio: el superávit justo para ganar músculo",
-      "u": "blog-volumen-limpio-superavit.html"
+      "n": "¿Cuántas series por músculo a la semana?",
+      "u": "blog-series-por-musculo-semana.html"
     },
     {
       "t": "Ejercicio",
-      "n": "Dominadas",
-      "u": "ejercicio-dominadas.html"
+      "n": "Remo con barra",
+      "u": "ejercicio-remo-barra.html"
     },
     {
       "t": "Receta",
-      "n": "Skyr con frutos rojos y nueces",
-      "u": "receta-skyr-frutos-rojos.html"
+      "n": "Pasta integral con ternera",
+      "u": "receta-pasta-ternera.html"
     }
   ]
 }

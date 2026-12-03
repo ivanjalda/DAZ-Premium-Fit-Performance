@@ -1,5 +1,22 @@
 [
   {
+    "id": "series-por-musculo-semana",
+    "category": "PROGRAMACIÓN",
+    "title": "¿Cuántas series por músculo a la semana?",
+    "summary": "El volumen semanal es uno de los motores de la hipertrofia. La mayoría progresa bien entre 10 y 20 series efectivas.",
+    "points": [
+      "Empieza por la parte baja (10–12 series) y sube solo si te recuperas bien.",
+      "Una serie 'efectiva' termina cerca del fallo (0–3 repeticiones en reserva).",
+      "Repartir el volumen en 2 sesiones por semana suele funcionar mejor que una sola sesión enorme.",
+      "Más volumen no sirve si baja la calidad técnica o la recuperación."
+    ],
+    "tip": "Apunta tus series por músculo durante una semana: te sorprenderá lo desequilibrado que está.",
+    "date": "03/12/2026",
+    "iso": "2026-12-03",
+    "read_time": "2 min",
+    "page": "blog-series-por-musculo-semana.html"
+  },
+  {
     "id": "volumen-limpio-superavit",
     "category": "VOLUMEN",
     "title": "Volumen limpio: el superávit justo para ganar músculo",

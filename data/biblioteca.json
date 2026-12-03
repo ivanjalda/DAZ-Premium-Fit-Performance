@@ -1,6 +1,14 @@
 {
   "ejercicios": [
     {
+      "id": "remo-barra",
+      "name": "Remo con barra",
+      "musc": "Espalda media y dorsal",
+      "page": "ejercicio-remo-barra.html",
+      "iso": "2026-12-03",
+      "date": "03/12/2026"
+    },
+    {
       "id": "dominadas",
       "name": "Dominadas",
       "musc": "Dorsal y bíceps",
@@ -34,6 +42,16 @@
     }
   ],
   "recetas": [
+    {
+      "id": "pasta-ternera",
+      "name": "Pasta integral con ternera",
+      "obj": "Volumen",
+      "kcal": 700,
+      "prot": 50,
+      "page": "receta-pasta-ternera.html",
+      "iso": "2026-12-03",
+      "date": "03/12/2026"
+    },
     {
       "id": "skyr-frutos-rojos",
       "name": "Skyr con frutos rojos y nueces",
