@@ -1,6 +1,14 @@
 {
   "ejercicios": [
     {
+      "id": "press-militar",
+      "name": "Press militar de pie",
+      "musc": "Hombros y tríceps",
+      "page": "ejercicio-press-militar.html",
+      "iso": "2026-12-04",
+      "date": "04/12/2026"
+    },
+    {
       "id": "remo-barra",
       "name": "Remo con barra",
       "musc": "Espalda media y dorsal",
@@ -42,6 +50,16 @@
     }
   ],
   "recetas": [
+    {
+      "id": "ensalada-atun-garbanzos",
+      "name": "Ensalada de atún y garbanzos",
+      "obj": "Definición",
+      "kcal": 480,
+      "prot": 40,
+      "page": "receta-ensalada-atun-garbanzos.html",
+      "iso": "2026-12-04",
+      "date": "04/12/2026"
+    },
     {
       "id": "pasta-ternera",
       "name": "Pasta integral con ternera",

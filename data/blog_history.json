@@ -1,5 +1,22 @@
 [
   {
+    "id": "sobrecarga-progresiva-guia",
+    "category": "PROGRESIÓN",
+    "title": "Sobrecarga progresiva: la regla número uno para crecer",
+    "summary": "Para seguir mejorando el músculo necesita un estímulo un poco mayor con el tiempo.",
+    "points": [
+      "Progresa en repeticiones dentro de un rango (ej. 8–12) y, al llegar arriba, sube el peso.",
+      "Subidas pequeñas: +2,5 kg en básicos de tren inferior, +1–2 kg en tren superior.",
+      "Mantén la técnica constante: progresar con peor técnica no cuenta.",
+      "Cuando te estancas 2–3 semanas, una semana de descarga ayuda a volver a subir."
+    ],
+    "tip": "Lleva un registro (papel o móvil). Lo que no se apunta, no se progresa.",
+    "date": "04/12/2026",
+    "iso": "2026-12-04",
+    "read_time": "2 min",
+    "page": "blog-sobrecarga-progresiva-guia.html"
+  },
+  {
     "id": "series-por-musculo-semana",
     "category": "PROGRAMACIÓN",
     "title": "¿Cuántas series por músculo a la semana?",

@@ -1,25 +1,25 @@
 {
-  "fecha": "03/12/2026",
+  "fecha": "04/12/2026",
   "items": [
     {
       "t": "Guía",
-      "n": "Apps y wearables para evaluarte",
-      "u": "guia-apps-y-wearables-para-evaluarte.html"
+      "n": "Cómo estimar tu 1RM y usar porcentajes",
+      "u": "guia-estimar-tu-1rm.html"
     },
     {
       "t": "Artículo",
-      "n": "¿Cuántas series por músculo a la semana?",
-      "u": "blog-series-por-musculo-semana.html"
+      "n": "Sobrecarga progresiva: la regla número uno para crecer",
+      "u": "blog-sobrecarga-progresiva-guia.html"
     },
     {
       "t": "Ejercicio",
-      "n": "Remo con barra",
-      "u": "ejercicio-remo-barra.html"
+      "n": "Press militar de pie",
+      "u": "ejercicio-press-militar.html"
     },
     {
       "t": "Receta",
-      "n": "Pasta integral con ternera",
-      "u": "receta-pasta-ternera.html"
+      "n": "Ensalada de atún y garbanzos",
+      "u": "receta-ensalada-atun-garbanzos.html"
     }
   ]
 }
