@@ -18,7 +18,7 @@ RAW = "https://raw.githubusercontent.com/ivanjalda/DAZ-Premium-Fit-Performance/m
 
 def post(url, data, headers=None):
     req = urllib.request.Request(url, data=json.dumps(data).encode(), method="POST",
-                                 headers={"Content-Type": "application/json", **(headers or {})})
+                                 headers={"Content-Type": "application/json", "User-Agent": "Mozilla/5.0 (DAZ Performance Bot)", **(headers or {})})
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
             return r.status, r.read().decode()[:300]
