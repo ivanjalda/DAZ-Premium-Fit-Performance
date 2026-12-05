@@ -1,6 +1,14 @@
 {
   "ejercicios": [
     {
+      "id": "hip-thrust",
+      "name": "Hip thrust",
+      "musc": "Glúteo",
+      "page": "ejercicio-hip-thrust.html",
+      "iso": "2026-12-05",
+      "date": "05/12/2026"
+    },
+    {
       "id": "press-militar",
       "name": "Press militar de pie",
       "musc": "Hombros y tríceps",
@@ -50,6 +58,16 @@
     }
   ],
   "recetas": [
+    {
+      "id": "revuelto-huevos-pavo",
+      "name": "Revuelto de huevos y pavo con tostada",
+      "obj": "Desayuno salado",
+      "kcal": 450,
+      "prot": 36,
+      "page": "receta-revuelto-huevos-pavo.html",
+      "iso": "2026-12-05",
+      "date": "05/12/2026"
+    },
     {
       "id": "ensalada-atun-garbanzos",
       "name": "Ensalada de atún y garbanzos",

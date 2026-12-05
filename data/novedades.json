@@ -1,25 +1,25 @@
 {
-  "fecha": "04/12/2026",
+  "fecha": "05/12/2026",
   "items": [
     {
       "t": "Guía",
-      "n": "Cómo estimar tu 1RM y usar porcentajes",
-      "u": "guia-estimar-tu-1rm.html"
+      "n": "Cómo medir tu composición corporal",
+      "u": "guia-composicion-corporal.html"
     },
     {
       "t": "Artículo",
-      "n": "Sobrecarga progresiva: la regla número uno para crecer",
-      "u": "blog-sobrecarga-progresiva-guia.html"
+      "n": "¿Cuánto descansar entre series?",
+      "u": "blog-descanso-entre-series.html"
     },
     {
       "t": "Ejercicio",
-      "n": "Press militar de pie",
-      "u": "ejercicio-press-militar.html"
+      "n": "Hip thrust",
+      "u": "ejercicio-hip-thrust.html"
     },
     {
       "t": "Receta",
-      "n": "Ensalada de atún y garbanzos",
-      "u": "receta-ensalada-atun-garbanzos.html"
+      "n": "Revuelto de huevos y pavo con tostada",
+      "u": "receta-revuelto-huevos-pavo.html"
     }
   ]
 }

@@ -1,5 +1,22 @@
 [
   {
+    "id": "descanso-entre-series",
+    "category": "ENTRENAMIENTO",
+    "title": "¿Cuánto descansar entre series?",
+    "summary": "Descansar más en los ejercicios pesados permite mover más carga y acumular más trabajo útil.",
+    "points": [
+      "Básicos pesados (sentadilla, peso muerto, press): 2–3 minutos.",
+      "Ejercicios de aislamiento: 60–90 segundos.",
+      "Descansos demasiado cortos reducen las repeticiones de las series siguientes.",
+      "Si buscas ahorrar tiempo, usa superseries de músculos opuestos."
+    ],
+    "tip": "Usa el cronómetro del móvil: casi todo el mundo descansa menos de lo que cree.",
+    "date": "05/12/2026",
+    "iso": "2026-12-05",
+    "read_time": "2 min",
+    "page": "blog-descanso-entre-series.html"
+  },
+  {
     "id": "sobrecarga-progresiva-guia",
     "category": "PROGRESIÓN",
     "title": "Sobrecarga progresiva: la regla número uno para crecer",
