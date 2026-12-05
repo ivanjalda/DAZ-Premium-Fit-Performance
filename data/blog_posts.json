@@ -1,76 +1,6 @@
 {
-  "updated_at": "2026-12-05 10:57 UTC",
+  "updated_at": "2026-12-05 16:10 UTC",
   "posts": [
-    {
-      "id": "descanso-entre-series",
-      "category": "ENTRENAMIENTO",
-      "date": "05/12/2026",
-      "read_time": "2 min",
-      "title": "¿Cuánto descansar entre series?",
-      "summary": "Descansar más en los ejercicios pesados permite mover más carga y acumular más trabajo útil.",
-      "content": "Básicos pesados (sentadilla, peso muerto, press): 2–3 minutos. Ejercicios de aislamiento: 60–90 segundos.",
-      "page": "blog-descanso-entre-series.html"
-    },
-    {
-      "id": "sobrecarga-progresiva-guia",
-      "category": "PROGRESIÓN",
-      "date": "04/12/2026",
-      "read_time": "2 min",
-      "title": "Sobrecarga progresiva: la regla número uno para crecer",
-      "summary": "Para seguir mejorando el músculo necesita un estímulo un poco mayor con el tiempo.",
-      "content": "Progresa en repeticiones dentro de un rango (ej. 8–12) y, al llegar arriba, sube el peso. Subidas pequeñas: +2,5 kg en básicos de tren inferior, +1–2 kg en tren superior.",
-      "page": "blog-sobrecarga-progresiva-guia.html"
-    },
-    {
-      "id": "series-por-musculo-semana",
-      "category": "PROGRAMACIÓN",
-      "date": "03/12/2026",
-      "read_time": "2 min",
-      "title": "¿Cuántas series por músculo a la semana?",
-      "summary": "El volumen semanal es uno de los motores de la hipertrofia. La mayoría progresa bien entre 10 y 20 series efectivas.",
-      "content": "Empieza por la parte baja (10–12 series) y sube solo si te recuperas bien. Una serie 'efectiva' termina cerca del fallo (0–3 repeticiones en reserva).",
-      "page": "blog-series-por-musculo-semana.html"
-    },
-    {
-      "id": "volumen-limpio-superavit",
-      "category": "VOLUMEN",
-      "date": "02/12/2026",
-      "read_time": "2 min",
-      "title": "Volumen limpio: el superávit justo para ganar músculo",
-      "summary": "Comer de más no hace crecer más rápido. Un superávit pequeño maximiza músculo y minimiza grasa.",
-      "content": "Superávit de 200–300 kcal/día en intermedios; principiantes pueden subir algo más. Objetivo: ganar 0,25–0,5 % del peso por semana.",
-      "page": "blog-volumen-limpio-superavit.html"
-    },
-    {
-      "id": "deficit-calorico-perder-grasa",
-      "category": "DEFINICIÓN",
-      "date": "01/12/2026",
-      "read_time": "2 min",
-      "title": "Cómo perder grasa sin perder músculo",
-      "summary": "Un déficit moderado, proteína alta y entrenamiento de fuerza son los tres pilares de una buena definición.",
-      "content": "Déficit de 300–500 kcal/día: pérdida de 0,5–1 % del peso por semana. Mantén las cargas del gimnasio: es la señal que le dice al cuerpo que conserve el músculo.",
-      "page": "blog-deficit-calorico-perder-grasa.html"
-    },
-    {
-      "id": "proteina-diaria-cuanta",
-      "category": "NUTRICIÓN",
-      "date": "30/11/2026",
-      "read_time": "2 min",
-      "title": "¿Cuánta proteína necesitas al día para ganar músculo?",
-      "summary": "Las revisiones científicas sitúan el punto óptimo entre 1,6 y 2,2 g por kilo de peso corporal al día.",
-      "content": "Por encima de ~1,6 g/kg el beneficio extra es pequeño, pero 2 g/kg da margen de seguridad. En déficit calórico conviene ir a la parte alta (2–2,4 g/kg) para proteger el músculo.",
-      "page": "blog-proteina-diaria-cuanta.html"
-    },
-    {
-      "id": "creatina-dosis-correcta",
-      "category": "SUPLEMENTACIÓN",
-      "date": "29/11/2026",
-      "read_time": "2 min",
-      "title": "Creatina: por qué 3–5 g al día es la dosis correcta",
-      "summary": "La creatina monohidrato es el suplemento con más evidencia para fuerza y masa muscular. No hace falta fase de carga ni dosis gigantes.",
-      "content": "3–5 g al día saturan el músculo en 3–4 semanas; con carga (20 g/día 5 días) se llega antes, pero el resultado final es el mismo. Se toma todos los días, también en descanso. La hora del día no cambia el resultado.",
-      "page": "blog-creatina-dosis-correcta.html"
-    },
     {
       "id": "keto-vs-carbohidratos-rendimiento",
       "category": "METABOLISMO",
@@ -97,6 +27,15 @@
       "title": "Tensión Mecánica vs. Estrés Metabólico: Qué construye tejido contráctil real",
       "summary": "Las últimas 5 repeticiones efectivas cerca del fallo muscular reclutan las unidades motoras de alto umbral responsables de la hipertrofia miofibrilar.",
       "content": "Acumular series sin intensidad real solo genera fatiga del sistema nervioso. Para maximizar el crecimiento, prioriza ejercicios estables donde puedas aplicar sobrecarga progresiva entre 6 y 12 repeticiones, manteniendo un RIR (repeticiones en recámara) de 1 a 2 y controlando la fase excéntrica durante 2-3 segundos."
+    },
+    {
+      "id": "creatina-dosis-real",
+      "category": "NUTRICIÓN CLÍNICA",
+      "date": "05/12/2026",
+      "read_time": "3 min",
+      "title": "Por qué la dosis estándar de 5g de Creatina se queda corta en atletas de +85 kg",
+      "summary": "El cálculo científico basado en peso corporal (0.1g/kg) optimiza la saturación muscular y cognitiva frente a la recomendación genérica.",
+      "content": "La mayoría de fabricantes imprimen 5 gramos como dosis universal. Sin embargo, los estudios farmacocinéticos demuestran que un atleta de 90 kg requiere entre 8 y 9 gramos diarios de creatina monohidrato pura para mantener los depósitos de fosfocreatina al 100%, acelerando la resíntesis de ATP entre series pesadas."
     },
     {
       "id": "frecuencia-entrenamiento-natural",
