@@ -34,6 +34,33 @@
 #modal .close{position:sticky;top:0;float:right;background:none;border:0;color:#fff;font-size:28px;cursor:pointer}
 .more{text-align:center;margin:20px 0}
 .count{color:var(--text-muted);margin-bottom:12px}
+
+.demo img.a{animation:daz-a 2.8s cubic-bezier(.45,0,.55,1) infinite}
+.demo img.b{animation:daz-b 2.8s cubic-bezier(.45,0,.55,1) infinite}
+@keyframes daz-a{0%,30%{opacity:1;transform:scale(1)}50%,80%{opacity:0;transform:scale(1.015)}100%{opacity:1;transform:scale(1)}}
+@keyframes daz-b{0%,30%{opacity:0;transform:scale(1)}50%,80%{opacity:1;transform:scale(1.015)}100%{opacity:0;transform:scale(1)}}
+.demo.slow img{animation-duration:4.6s}.demo.paused img{animation-play-state:paused}
+.demo .ph{position:absolute;left:8px;bottom:8px;z-index:3;display:flex;gap:6px}
+.demo .ph span{font-size:.62rem;font-weight:900;letter-spacing:.5px;padding:3px 7px;border-radius:5px;background:rgba(11,11,11,.78);color:#f3d266;text-transform:uppercase}
+.demo .bar{position:absolute;left:0;bottom:0;height:3px;background:linear-gradient(90deg,#ef4444,#d4af37);z-index:3;animation:daz-bar 2.8s linear infinite}
+.demo.slow .bar{animation-duration:4.6s}.demo.paused .bar{animation-play-state:paused}
+@keyframes daz-bar{from{width:0}to{width:100%}}
+.ctl{display:flex;gap:8px;flex-wrap:wrap;padding:10px;background:#0b0d12;border-top:1px solid var(--border)}
+.ctl button{background:#151922;border:1px solid var(--border);color:#fff;border-radius:8px;padding:7px 12px;font-weight:800;cursor:pointer;font-size:.8rem}
+.ctl button.on{border-color:var(--gold);color:var(--gold)}
+.anat{display:grid;grid-template-columns:minmax(260px,380px) 1fr;gap:22px;background:linear-gradient(135deg,#0b0d12,#121620);border:1px solid var(--border-gold);border-radius:16px;padding:20px;margin:6px 0 22px}
+@media(max-width:860px){.anat{grid-template-columns:1fr}}
+.anat svg{width:100%;height:auto;display:block}
+.anat .mk{font-size:.72rem;color:var(--gold);font-weight:900;letter-spacing:1px;text-transform:uppercase}
+.anat h2{margin:4px 0 12px;font-size:1.5rem}
+.anat .mu{border-left:3px solid #ef4444;padding:8px 12px;margin-bottom:10px;background:rgba(239,68,68,.06);border-radius:0 8px 8px 0}
+.anat .mu b{color:#fff;display:block;margin-bottom:3px}.anat .mu p{color:#cbd5e1;font-size:.92rem;line-height:1.55;margin:0}
+.anat ul{padding-left:18px;color:#e5e7eb;line-height:1.7}
+.anat .leg{display:flex;gap:14px;flex-wrap:wrap;font-size:.75rem;color:#cbd5e1;margin-top:8px}
+.anat .leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-2px}
+.sel{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.sel button{background:var(--gold-soft);border:1px solid var(--gold);color:#f3d266;border-radius:20px;padding:6px 12px;font-weight:800;font-size:.8rem;cursor:pointer}
+.exc.esn{border-color:rgba(212,175,55,.55)}
 </style>
 <script>(function(){var l='es';try{l=localStorage.getItem('daz_lang')||'es'}catch(x){}document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l;})();</script>
 <style>html[data-lang="en"] [data-l="es"],html:not([data-lang="en"]) [data-l="en"]{display:none!important}
@@ -72,6 +99,7 @@
 </section>
 <main class="daz-container">
 <div class="mus-grid" id="mus"></div>
+<section class="anat" id="anat"></section>
 <div class="filters">
 <input id="q">
 <select id="feq"></select>
@@ -85,7 +113,7 @@
 <section class="card" style="margin-top:22px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
 <div><h3><span data-l="es">Convierte estos ejercicios en tu plan</span><span data-l="en">Turn these exercises into your plan</span></h3><p style="color:var(--text-muted)"><span data-l="es">Elige objetivo, días y músculo a priorizar y te creamos la rutina completa con series, descansos, cardio y nutrición.</span><span data-l="en">Choose your goal, days and priority muscle and get a full routine with sets, rest, cardio and nutrition.</span></p></div>
 <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn-primary" href="rutina.html"><span data-l="es">Crear mi plan de entrenamiento</span><span data-l="en">Build my training plan</span></a><a class="btn-outline" href="guia.html"><span data-l="es">Guía DAZ</span><span data-l="en">DAZ Guide</span></a></div></section>
-<p style="color:var(--text-muted);font-size:.75rem;margin-top:16px"><span data-l="es">Imágenes de técnica: Free Exercise DB (dominio público). Técnica DAZ: elaborada por entrenadores certificados.</span><span data-l="en">Technique images: Free Exercise DB (public domain). DAZ technique: written by certified coaches.</span></p>
+<p style="color:var(--text-muted);font-size:.75rem;margin-top:16px"><span data-l="es">Imágenes de técnica: Free Exercise DB (dominio público). Mapa muscular, anatomía y Técnica DAZ: elaborados por DAZ Performance con entrenadores certificados.</span><span data-l="en">Technique images: Free Exercise DB (public domain). Muscle map, anatomy and DAZ technique: created by DAZ Performance with certified coaches.</span></p>
 </main>
 <div id="modal" onclick="if(event.target.id==='modal')closeM()"><div class="box" id="mbox"></div></div>
 <script>
@@ -96,17 +124,18 @@ const W={"abdomen":"abs","abductores":"abductors","aductores":"adductors","anteb
 "barra":"barbell","mancuernas":"dumbbells","peso corporal":"bodyweight","otro":"other","polea":"cable","sin material":"no equipment","máquina":"machine","kettlebell":"kettlebell","bandas":"bands","balón medicinal":"medicine ball","fitball":"exercise ball","rodillo":"foam roller","barra Z":"EZ bar",
 "principiante":"beginner","intermedio":"intermediate","avanzado":"advanced","compuesto":"compound","aislamiento":"isolation","empuje":"push","tirón":"pull","estático":"static","fuerza":"strength","estiramiento":"stretching","pliometría":"plyometrics"};
 const w=s=>EN?(W[s]||s):s;
-let ALL=[], TEC={}, cur="pecho", shown=24, list=[];
+let ANA={}, SEL={}, ESN=new Set(), ALL=[], TEC={}, cur="pecho", shown=24, list=[];
 const R="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/";
-function img(id,n){return `<img loading="lazy" alt="" ${n?'class="b"':''} src="assets/ejercicios/${id}-${n}.jpg" onerror="this.onerror=null;this.src='${R}${id}/${n}.jpg'">`}
+function demo(id,big){return `<div class="demo"${big?' id="mdemo" style="aspect-ratio:auto;min-height:340px"':''}>${img(id,0)}${img(id,1)}<div class="ph"><span>1 · ${T("Inicio","Start")}</span><span>2 · ${T("Final","Finish")}</span></div><div class="bar"></div></div>`}
+function img(id,n){return `<img loading="lazy" alt="" class="${n?'b':'a'}" src="assets/ejercicios/${id}-${n}.jpg" onerror="this.onerror=null;this.src='${R}${id}/${n}.jpg'">`}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
 const nm=e=>EN?(e.en||e.n):e.n;
 document.getElementById("q").placeholder=T("Buscar ejercicio (ej. press, remo, curl, sentadilla…)","Search exercise (e.g. press, row, curl, squat…)");
 document.getElementById("flv").innerHTML=`<option value="">${T("Todos los niveles","All levels")}</option>`+["principiante","intermedio","avanzado"].map(v=>`<option value="${v}">${w(v)}</option>`).join("");
 document.getElementById("ft").innerHTML=`<option value="">${T("Compuestos y aislamiento","Compound & isolation")}</option><option value="compuesto">${T("Solo compuestos","Compound only")}</option><option value="aislamiento">${T("Solo aislamiento","Isolation only")}</option>`;
 document.getElementById("fc").innerHTML=`<option value="fuerza">${w("fuerza")}</option><option value="">${T("Todo (incluye estiramientos)","All (incl. stretching)")}</option><option value="estiramiento">${w("estiramiento")}</option><option value="pliometría">${w("pliometría")}</option>`;
-Promise.all([fetch("data/ejercicios.json").then(r=>r.json()),fetch("data/tecnica_daz.json").then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(([d,t])=>{
- ALL=d.items; TEC=t||{};
+Promise.all([fetch("data/ejercicios.json").then(r=>r.json()),fetch("data/tecnica_daz.json").then(r=>r.ok?r.json():{}).catch(()=>({})),fetch("data/anatomia.json").then(r=>r.ok?r.json():{}).catch(()=>({})),fetch("data/seleccion_daz.json").then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(([d,t,an,se])=>{
+ ALL=d.items; TEC=t||{}; ANA=an||{}; SEL=se||{}; Object.values(SEL).forEach(v=>v.forEach(x=>ESN.add(x.id)));
  const eqs=[...new Set(ALL.map(e=>e.eq))].filter(Boolean).sort();
  document.getElementById("feq").innerHTML=`<option value="">${T("Todo el material","All equipment")}</option>`+eqs.map(e=>`<option value="${esc(e)}">${esc(w(e))}</option>`).join("");
  const h=location.hash.slice(1); if(MUS.some(m=>m[0]===h)) cur=h;
@@ -116,15 +145,18 @@ function drawMus(){
  document.getElementById("mus").innerHTML=MUS.map(([k,n,ne])=>{const c=ALL.filter(e=>e.g===k&&e.cat==="fuerza").length;return c?`<button class="${k===cur?'on':''}" onclick="setM('${k}')">${EN?ne:n}<span>${c} ${T("ejercicios","exercises")}</span></button>`:""}).join("");
 }
 function setM(k){cur=k;shown=24;location.hash=k;drawMus();render();}
+function spd(m,b){const d=document.getElementById("mdemo");d.classList.toggle("slow",m===1);d.classList.toggle("paused",m===2);b.parentNode.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));}
 ["q","feq","flv","ft","fc"].forEach(id=>document.getElementById(id).addEventListener("input",()=>{shown=24;render();}));
 function norm(s){return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");}
 function render(){
  const q=norm(document.getElementById("q").value);
  const eq=document.getElementById("feq").value, lv=document.getElementById("flv").value, t=document.getElementById("ft").value, c=document.getElementById("fc").value;
  list=ALL.filter(e=>(q? norm(e.n+" "+e.en).includes(q) : e.g===cur)&&(!eq||e.eq===eq)&&(!lv||e.lv===lv)&&(!t||e.t===t)&&(!c||e.cat===c));
+ list.sort((a,b)=>(ESN.has(b.id)-ESN.has(a.id)));
  const m=MUS.find(x=>x[0]===cur)||[,"",""];
+ drawAnat(q);
  document.getElementById("count").textContent=q?`${list.length} ${T("resultados","results")}`:(EN?`${list.length} ${m[2].toLowerCase()} exercises`:`${list.length} ejercicios de ${m[1].toLowerCase()}`);
- document.getElementById("grid").innerHTML=list.slice(0,shown).map((e,i)=>`<div class="exc" onclick="openM(${i})"><div class="demo">${img(e.id,0)}${img(e.id,1)}</div><div class="body"><h3>${esc(nm(e))}</h3><div class="chips"><span class="g">${esc(w(e.eq))}</span><span>${esc(w(e.t))}</span>${e.lv?`<span>${esc(w(e.lv))}</span>`:""}${TEC[e.id]?`<span class="g">★ DAZ</span>`:""}</div></div></div>`).join("");
+ document.getElementById("grid").innerHTML=list.slice(0,shown).map((e,i)=>`<div class="exc${ESN.has(e.id)?" esn":""}" onclick="openM(${i})">${demo(e.id)}<div class="body"><h3>${esc(nm(e))}</h3><div class="chips"><span class="g">${esc(w(e.eq))}</span><span>${esc(w(e.t))}</span>${e.lv?`<span>${esc(w(e.lv))}</span>`:""}${ESN.has(e.id)?`<span class="g">★ ${T("Esencial DAZ","DAZ essential")}</span>`:TEC[e.id]?`<span class="g">★ DAZ</span>`:""}</div></div></div>`).join("");
  document.getElementById("moreBtn").style.display=list.length>shown?"inline-block":"none";
 }
 function more(){shown+=24;render();}
@@ -138,12 +170,38 @@ function openM(i){
   const ps=(EN?td.pasos_en:td.pasos_es)||[], er=(EN?td.errores_en:td.errores_es)||[], rs=EN?td.respiracion_en:td.respiracion_es;
   daz=`<div class="tdaz"><h3>★ ${T("Técnica DAZ (entrenador certificado)","DAZ technique (certified coach)")}</h3>${ps.length?`<ul>${ps.map(s=>`<li>${esc(s)}</li>`).join("")}</ul>`:""}${er.length?`<p style="margin:8px 0 4px;color:#fca5a5;font-weight:800">${T("Errores frecuentes","Common mistakes")}</p><ul>${er.map(s=>`<li>${esc(s)}</li>`).join("")}</ul>`:""}${rs?`<p style="margin-top:8px;color:#d1d5db"><b style="color:#f3d266">${T("Respiración:","Breathing:")}</b> ${esc(rs)}</p>`:""}</div>`;
  }
- document.getElementById("mbox").innerHTML=`<div class="demo" style="aspect-ratio:auto;min-height:320px">${img(e.id,0)}${img(e.id,1)}</div><div class="info"><button class="close" onclick="closeM()">×</button><h2>${esc(nm(e))}</h2>
+ document.getElementById("mbox").innerHTML=`<div>${demo(e.id,1)}<div class="ctl"><button onclick="spd(0,this)" class="on">${T("▶ Normal","▶ Normal")}</button><button onclick="spd(1,this)">${T("🐢 Lento","🐢 Slow")}</button><button onclick="spd(2,this)">${T("⏸ Pausa","⏸ Pause")}</button></div><div style="padding:10px">${bodySVG(e.g,90)}</div></div><div class="info"><button class="close" onclick="closeM()">×</button><h2>${esc(nm(e))}</h2>
  <div class="chips"><span class="g">${esc(w(e.eq))}</span><span>${esc(w(e.t))}</span>${e.lv?`<span>${esc(w(e.lv))}</span>`:""}${e.f?`<span>${esc(w(e.f))}</span>`:""}</div>
  <p style="margin-top:12px;color:#d1d5db"><b style="color:var(--gold)">${T("Músculo principal:","Main muscle:")}</b> ${esc(e.m.map(w).join(", "))}${e.s.length?`<br><b style="color:var(--gold)">${T("También trabaja:","Also works:")}</b> ${esc(e.s.map(w).join(", "))}`:""}</p>${daz}${steps}
  <p style="margin-top:14px"><a class="btn-primary" href="rutina.html">${T("Añadirlo a mi plan","Add it to my plan")}</a></p></div>`;
  document.getElementById("modal").style.display="flex";
 }
+
+/* ===== Mapa muscular DAZ (dibujo original) ===== */
+const RG={F:{neck:"M93,50 L107,50 L108,62 L92,62 Z",trapF:"M92,58 L77,66 L86,70 L95,63 Z",delt:"M77,65 Q55,63 49,82 Q49,96 55,103 Q63,90 73,82 L80,70 Z",pec:"M98,72 L82,70 Q67,77 62,96 Q71,113 98,111 Z",bic:"M56,105 Q49,122 50,141 Q56,151 62,147 Q67,126 64,105 Z",fore:"M49,151 Q41,177 39,214 L49,217 Q58,186 62,153 Z",obl:"M84,115 L68,113 Q65,151 73,193 L84,199 Z",abs:"M87,114 h11 v19 h-11 Z M87,135 h11 v19 h-11 Z M87,156 h11 v19 h-11 Z M87,177 h11 v24 h-11 Z",quad:"M73,224 Q66,262 73,316 Q82,327 91,320 Q95,282 92,232 Z",add:"M94,228 Q99,262 97,298 L92,302 Q93,262 92,232 Z",shin:"M76,339 Q71,371 77,410 L86,410 Q90,371 88,339 Z"},
+B:{neck:"M93,48 L107,48 L108,60 L92,60 Z",lat:"M80,82 Q64,92 64,111 Q68,151 83,178 L97,160 L97,118 Z",mid:"M98,70 L84,74 L82,104 L98,114 Z",trapB:"M100,48 L91,55 L74,66 L86,76 L100,126 Z",delt:"M77,65 Q55,63 49,82 Q49,96 55,103 Q63,90 73,82 L80,70 Z",tri:"M55,103 Q48,124 50,145 L61,147 Q66,124 63,104 Z",fore:"M49,151 Q41,177 39,214 L49,217 Q58,186 62,153 Z",low:"M98,160 L86,168 L85,206 L98,211 Z",gmed:"M70,203 L86,205 L77,222 Q68,220 70,203 Z",glu:"M100,213 L76,214 Q66,236 72,262 Q88,270 100,259 Z",ham:"M72,266 Q67,296 75,327 L94,327 Q99,296 97,264 Z",calf:"M74,337 Q65,362 75,390 L88,392 Q95,362 90,337 Z"}};
+const BASE={torso:"M100,57 L92,57 L78,65 Q52,63 47,84 L50,101 L59,105 Q63,151 67,200 Q65,212 69,219 L100,223 Z",arm:"M47,84 Q41,111 45,149 Q37,181 35,219 L33,241 L44,245 L50,221 Q60,186 64,151 Q68,121 62,101 Z",leg:"M69,214 Q63,271 71,331 Q67,371 73,413 L69,429 L91,429 L91,413 Q95,371 92,335 Q100,291 100,222 Z"};
+const GM={pecho:{F:["pec"]},espalda:{B:["lat","mid"]},hombro:{F:["delt"],B:["delt"]},biceps:{F:["bic"]},triceps:{B:["tri"]},antebrazo:{F:["fore"],B:["fore"]},trapecio:{F:["trapF"],B:["trapB"]},cuadriceps:{F:["quad"]},femoral:{B:["ham"]},gluteo:{B:["glu"]},gemelo:{B:["calf"],F:["shin"]},abdomen:{F:["abs","obl"]},lumbar:{B:["low"]},aductores:{F:["add"]},abductores:{B:["gmed"]},cuello:{F:["neck"],B:["neck"]}};
+function fig(side,on,sy,x0,lab){
+ const half=(Object.values(BASE).map(d=>`<path d="${d}" class="bs"/>`).join(""))+Object.entries(RG[side]).map(([k,d])=>`<path d="${d}" class="${on.has(k)?"m1":sy.has(k)?"m2":"m0"}"/>`).join("");
+ return `<g transform="translate(${x0},0)"><circle cx="100" cy="30" r="19" class="bs"/>${half}<g transform="matrix(-1 0 0 1 200 0)">${half}</g><text x="100" y="452" text-anchor="middle" class="lb">${lab}</text></g>`;
+}
+function bodySVG(g,h){
+ const on={F:new Set((GM[g]||{}).F||[]),B:new Set((GM[g]||{}).B||[])}, sy={F:new Set(),B:new Set()};
+ ((ANA[g]||{}).sin||[]).forEach(s=>{const m=GM[s]||{};(m.F||[]).forEach(k=>on.F.has(k)||sy.F.add(k));(m.B||[]).forEach(k=>on.B.has(k)||sy.B.add(k));});
+ return `<svg viewBox="0 0 400 462" role="img" aria-label="${T("Mapa muscular","Muscle map")}" ${h?`style="max-height:${h*3}px"`:""}><defs><linearGradient id="gR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6b6b"/><stop offset="1" stop-color="#b91c1c"/></linearGradient><filter id="gw"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><style>.bs{fill:#1b2130;stroke:#2c3445;stroke-width:1}.m0{fill:#262e3e;stroke:#3a4458;stroke-width:.8}.m1{fill:url(#gR);stroke:#fecaca;stroke-width:.8;filter:url(#gw)}.m2{fill:rgba(212,175,55,.55);stroke:#d4af37;stroke-width:.8}.lb{fill:#9ca3af;font:800 12px system-ui;letter-spacing:2px}</style>${fig("F",on.F,sy.F,0,T("FRONTAL","FRONT"))}${fig("B",on.B,sy.B,200,T("POSTERIOR","BACK"))}</svg>`;
+}
+function drawAnat(q){
+ const el=document.getElementById("anat"), a=ANA[cur], m=MUS.find(x=>x[0]===cur);
+ if(q||!a||!m){el.style.display="none";return;} el.style.display="grid";
+ const se=(SEL[cur]||[]);
+ el.innerHTML=`<div>${bodySVG(cur)}<div class="leg"><span><i style="background:#ef4444"></i>${T("Músculo principal","Target muscle")}</span><span><i style="background:#d4af37"></i>${T("Músculos que ayudan","Assisting muscles")}</span></div></div>
+ <div><span class="mk">${T("Anatomía DAZ · Mapa muscular","DAZ anatomy · Muscle map")}</span><h2>${EN?m[2]:m[1]}</h2>
+ ${a.mus.map(x=>`<div class="mu"><b>${esc(EN?x.en:x.es)}</b><p>${esc(EN?x.den:x.des)}</p></div>`).join("")}
+ <h3 style="margin:14px 0 6px;color:#f3d266">${T("Claves del entrenador","Coach's keys")}</h3><ul>${(EN?a.claves_en:a.claves_es).map(c=>`<li>${esc(c)}</li>`).join("")}</ul>
+ ${se.length?`<h3 style="margin:14px 0 4px;color:#f3d266">★ ${T("Ejercicios esenciales DAZ","DAZ essential exercises")}</h3><div class="sel">${se.map(x=>`<button onclick="openId('${x.id}')">${esc(EN?x.en:x.es)}</button>`).join("")}</div>`:""}</div>`;
+}
+function openId(id){const i=list.findIndex(e=>e.id===id);if(i>=0)return openM(i);const e=ALL.find(x=>x.id===id);if(e){list=[e].concat(list);openM(0);list.shift();}}
 function closeM(){document.getElementById("modal").style.display="none";}
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeM();});
 document.addEventListener('click',function(ev){if(ev.target.closest('.lang-switch'))setTimeout(function(){location.reload()},80);});
