@@ -1,0 +1,597 @@
+{
+"pecho": [
+{
+"es": "Press en banco plano",
+"en": "Flat bench press",
+"id": "Barbell_Bench_Press_-_Medium_Grip"
+},
+{
+"es": "Press de banco inclinado",
+"en": "Incline bench press",
+"id": "Barbell_Incline_Bench_Press_-_Medium_Grip"
+},
+{
+"es": "Press de banco declinado",
+"en": "Decline bench press",
+"id": "Decline_Barbell_Bench_Press"
+},
+{
+"es": "Press con mancuernas en banco plano",
+"en": "Flat dumbbell press",
+"id": "Dumbbell_Bench_Press"
+},
+{
+"es": "Press con mancuernas en banco inclinado",
+"en": "Incline dumbbell press",
+"id": "Incline_Dumbbell_Press"
+},
+{
+"es": "Press inclinado en máquina convergente",
+"en": "Incline converging machine press",
+"id": "Leverage_Incline_Chest_Press"
+},
+{
+"es": "Press de banco plano, manos juntas",
+"en": "Close-grip bench press",
+"id": "Close-Grip_Barbell_Bench_Press"
+},
+{
+"es": "Aperturas en banco inclinado",
+"en": "Incline flyes",
+"id": "Incline_Dumbbell_Flyes"
+},
+{
+"es": "Aperturas en banco declinado",
+"en": "Decline flyes",
+"id": "Decline_Dumbbell_Flyes"
+},
+{
+"es": "Aperturas en contractor de pecho",
+"en": "Pec deck flyes",
+"id": "Butterfly"
+},
+{
+"es": "Cruces de pie con poleas",
+"en": "Standing cable crossover",
+"id": "Cable_Crossover"
+},
+{
+"es": "Fondos en paralelas",
+"en": "Parallel bar dips",
+"id": "Dips_-_Chest_Version"
+},
+{
+"es": "Pull-over",
+"en": "Pullover",
+"id": "Straight-Arm_Dumbbell_Pullover"
+}
+],
+"espalda": [
+{
+"es": "Dominadas en barra fija",
+"en": "Pull-ups",
+"id": "Pullups"
+},
+{
+"es": "Dominadas con agarre estrecho en supinación",
+"en": "Close-grip chin-ups",
+"id": "Chin-Up"
+},
+{
+"es": "Jalón al pecho en polea alta",
+"en": "Lat pulldown",
+"id": "Wide-Grip_Lat_Pulldown"
+},
+{
+"es": "Polea al pecho con agarre estrecho",
+"en": "Close-grip pulldown",
+"id": "Close-Grip_Front_Lat_Pulldown"
+},
+{
+"es": "Jalón tras nuca en polea alta",
+"en": "Behind-the-neck pulldown",
+"id": "Wide-Grip_Pulldown_Behind_The_Neck"
+},
+{
+"es": "Remo horizontal con barra",
+"en": "Barbell row",
+"id": "Bent_Over_Barbell_Row"
+},
+{
+"es": "Remo a una mano con mancuerna",
+"en": "One-arm dumbbell row",
+"id": "One-Arm_Dumbbell_Row"
+},
+{
+"es": "Remo en barra T sin apoyo",
+"en": "T-bar row",
+"id": "Bent_Over_Two-Arm_Long_Bar_Row"
+},
+{
+"es": "Remo en polea baja, agarre estrecho",
+"en": "Close-grip seated cable row",
+"id": "Seated_Cable_Rows"
+},
+{
+"es": "Remo en polea baja con barra ancha",
+"en": "Wide-grip seated cable row",
+"id": "Elevated_Cable_Rows"
+},
+{
+"es": "Pull-over en polea alta con brazos extendidos",
+"en": "Straight-arm cable pullover",
+"id": "Straight-Arm_Pulldown"
+},
+{
+"es": "Peso muerto con barra",
+"en": "Barbell deadlift",
+"id": "Barbell_Deadlift"
+},
+{
+"es": "Peso muerto con barra trap",
+"en": "Trap bar deadlift",
+"id": "Trap_Bar_Deadlift"
+}
+],
+"lumbar": [
+{
+"es": "Extensión del tronco en banco",
+"en": "Back extension",
+"id": "Hyperextensions_Back_Extensions"
+},
+{
+"es": "Extensión del tronco en máquina",
+"en": "Machine back extension",
+"id": "Hyperextensions_With_No_Hyperextension_Bench"
+},
+{
+"es": "Peso muerto con barra",
+"en": "Barbell deadlift",
+"id": "Barbell_Deadlift"
+}
+],
+"hombro": [
+{
+"es": "Press de hombro con barra",
+"en": "Barbell shoulder press",
+"id": "Standing_Military_Press"
+},
+{
+"es": "Press sentado con mancuernas",
+"en": "Seated dumbbell press",
+"id": "Seated_Dumbbell_Press"
+},
+{
+"es": "Press tras la nuca con barra",
+"en": "Behind-the-neck press",
+"id": "Standing_Barbell_Press_Behind_Neck"
+},
+{
+"es": "Press con rotación de muñeca (Arnold)",
+"en": "Arnold press",
+"id": "Arnold_Dumbbell_Press"
+},
+{
+"es": "Elevaciones laterales con mancuernas",
+"en": "Dumbbell lateral raise",
+"id": "Side_Lateral_Raise"
+},
+{
+"es": "Elevaciones laterales alternas en polea baja",
+"en": "Alternating low-cable lateral raise",
+"id": "Standing_Low-Pulley_Deltoid_Raise"
+},
+{
+"es": "Elevaciones laterales acostado de lado",
+"en": "Lying side lateral raise",
+"id": "Lying_One-Arm_Lateral_Raise"
+},
+{
+"es": "Elevaciones anteriores alternas con mancuernas",
+"en": "Alternating front raise",
+"id": "Front_Dumbbell_Raise"
+},
+{
+"es": "Elevaciones frontales con barra",
+"en": "Barbell front raise",
+"id": "Standing_Front_Barbell_Raise_Over_Head"
+},
+{
+"es": "Elevaciones frontales con una mancuerna",
+"en": "Single dumbbell front raise",
+"id": "Single_Dumbbell_Raise"
+},
+{
+"es": "Elevaciones anteriores en polea baja",
+"en": "Low-cable front raise",
+"id": "Front_Cable_Raise"
+},
+{
+"es": "Pájaro (tronco inclinado)",
+"en": "Bent-over rear delt raise",
+"id": "Seated_Bent-Over_Rear_Delt_Raise"
+},
+{
+"es": "Deltoides posterior en máquina",
+"en": "Reverse pec deck",
+"id": "Reverse_Machine_Flyes"
+},
+{
+"es": "Cara posterior en polea doble",
+"en": "Cable rear delt fly",
+"id": "Cable_Rear_Delt_Fly"
+},
+{
+"es": "Elevaciones laterales en polea, tronco inclinado",
+"en": "Bent-over low-cable lateral",
+"id": "Bent_Over_Low-Pulley_Side_Lateral"
+},
+{
+"es": "Remo al cuello con manos juntas",
+"en": "Upright row",
+"id": "Upright_Barbell_Row"
+},
+{
+"es": "Rotación externa del brazo en polea",
+"en": "Cable external rotation",
+"id": "External_Rotation_with_Cable"
+}
+],
+"trapecio": [
+{
+"es": "Encogimiento de hombros con barra",
+"en": "Barbell shrug",
+"id": "Barbell_Shrug"
+},
+{
+"es": "Encogimientos con mancuernas",
+"en": "Dumbbell shrug",
+"id": "Dumbbell_Shrug"
+},
+{
+"es": "Encogimientos en máquina guiada",
+"en": "Machine shrug",
+"id": "Smith_Machine_Behind_the_Back_Shrug"
+}
+],
+"biceps": [
+{
+"es": "Curl de bíceps con barra",
+"en": "Barbell curl",
+"id": "Barbell_Curl"
+},
+{
+"es": "Curl en banco Scott",
+"en": "Preacher curl",
+"id": "Preacher_Curl"
+},
+{
+"es": "Curl con mancuerna en banco inclinado",
+"en": "Incline dumbbell curl",
+"id": "Incline_Dumbbell_Curl"
+},
+{
+"es": "Curl alterno en polea baja",
+"en": "Alternating low-cable curl",
+"id": "Standing_One-Arm_Cable_Curl"
+},
+{
+"es": "Curl de bíceps en polea",
+"en": "Cable biceps curl",
+"id": "Standing_Biceps_Cable_Curl"
+},
+{
+"es": "Curl con brazos en cruz en polea alta",
+"en": "Overhead cable curl",
+"id": "Overhead_Cable_Curl"
+}
+],
+"triceps": [
+{
+"es": "Press francés con barra",
+"en": "Lying triceps press (skull crusher)",
+"id": "Lying_Triceps_Press"
+},
+{
+"es": "Press francés con mancuerna en banco plano",
+"en": "Dumbbell skull crusher",
+"id": "Lying_Dumbbell_Tricep_Extension"
+},
+{
+"es": "Extensión de tríceps en polea alta",
+"en": "Triceps pushdown",
+"id": "Triceps_Pushdown"
+},
+{
+"es": "Tríceps en polea con agarre supino",
+"en": "Reverse-grip pushdown",
+"id": "Reverse_Grip_Triceps_Pushdown"
+},
+{
+"es": "Extensión sentado con mancuerna a dos manos",
+"en": "Seated overhead dumbbell extension",
+"id": "Seated_Triceps_Press"
+},
+{
+"es": "Extensión sentado con barra",
+"en": "Seated overhead barbell extension",
+"id": "Standing_Overhead_Barbell_Triceps_Extension"
+},
+{
+"es": "Extensión vertical alternada con mancuerna",
+"en": "One-arm overhead extension",
+"id": "Dumbbell_One-Arm_Triceps_Extension"
+},
+{
+"es": "Patada de tríceps",
+"en": "Triceps kickback",
+"id": "Tricep_Dumbbell_Kickback"
+},
+{
+"es": "Fondos entre dos bancos",
+"en": "Bench dips",
+"id": "Bench_Dips"
+},
+{
+"es": "Fondos en paralelas para tríceps",
+"en": "Triceps dips",
+"id": "Dips_-_Triceps_Version"
+}
+],
+"antebrazo": [
+{
+"es": "Extensión de las muñecas con barra",
+"en": "Reverse wrist curl",
+"id": "Palms-Down_Wrist_Curl_Over_A_Bench"
+},
+{
+"es": "Curl de muñeca con barra",
+"en": "Barbell wrist curl",
+"id": "Palms-Up_Barbell_Wrist_Curl_Over_A_Bench"
+},
+{
+"es": "Curl de muñeca en polea",
+"en": "Cable wrist curl",
+"id": "Cable_Wrist_Curl"
+}
+],
+"abdomen": [
+{
+"es": "Crunch con pies apoyados en banco",
+"en": "Feet-on-bench crunch",
+"id": "Crunches"
+},
+{
+"es": "Crunch en polea alta",
+"en": "Cable crunch",
+"id": "Cable_Crunch"
+},
+{
+"es": "Crunch en máquina",
+"en": "Machine crunch",
+"id": "Ab_Crunch_Machine"
+},
+{
+"es": "Elevaciones del tronco en el suelo",
+"en": "Sit-up",
+"id": "Sit-Up"
+},
+{
+"es": "Elevaciones del tronco en banco inclinado",
+"en": "Decline sit-up",
+"id": "Decline_Crunch"
+},
+{
+"es": "Elevaciones de piernas colgado en barra",
+"en": "Hanging leg raise",
+"id": "Hanging_Leg_Raise"
+},
+{
+"es": "Elevaciones de rodillas en paralelas",
+"en": "Knee raise on parallel bars",
+"id": "Knee_Hip_Raise_On_Parallel_Bars"
+},
+{
+"es": "Elevaciones de piernas en plancha inclinada",
+"en": "Incline reverse crunch",
+"id": "Decline_Reverse_Crunch"
+},
+{
+"es": "Plancha",
+"en": "Plank",
+"id": "Plank"
+},
+{
+"es": "Plancha lateral",
+"en": "Side plank",
+"id": "Side_Bridge"
+},
+{
+"es": "Flexión lateral del tronco con mancuerna",
+"en": "Dumbbell side bend",
+"id": "Dumbbell_Side_Bend"
+},
+{
+"es": "Leñador o rotación",
+"en": "Cable wood chop",
+"id": "Standing_Cable_Wood_Chop"
+},
+{
+"es": "Rotación del tronco con bastón",
+"en": "Seated bar twist",
+"id": "Seated_Barbell_Twist"
+}
+],
+"cuadriceps": [
+{
+"es": "Sentadilla trasnuca",
+"en": "Back squat",
+"id": "Barbell_Squat"
+},
+{
+"es": "Sentadilla con piernas separadas",
+"en": "Wide-stance squat",
+"id": "Wide_Stance_Barbell_Squat"
+},
+{
+"es": "Sentadilla frontal con barra",
+"en": "Front squat",
+"id": "Front_Barbell_Squat"
+},
+{
+"es": "Box squat",
+"en": "Box squat",
+"id": "Box_Squat"
+},
+{
+"es": "Prensa",
+"en": "Leg press",
+"id": "Leg_Press"
+},
+{
+"es": "Hack squat",
+"en": "Hack squat",
+"id": "Hack_Squat"
+},
+{
+"es": "Sentadilla sissy",
+"en": "Sissy squat",
+"id": "Weighted_Sissy_Squat"
+},
+{
+"es": "Extensión de rodillas en máquina",
+"en": "Leg extension",
+"id": "Leg_Extensions"
+},
+{
+"es": "Zancadas con mancuernas",
+"en": "Dumbbell lunges",
+"id": "Dumbbell_Lunges"
+},
+{
+"es": "Sentadilla búlgara",
+"en": "Bulgarian split squat",
+"id": "Split_Squat_with_Dumbbells"
+}
+],
+"femoral": [
+{
+"es": "Femoral tumbado (leg curl)",
+"en": "Lying leg curl",
+"id": "Lying_Leg_Curls"
+},
+{
+"es": "Femoral sentado en máquina",
+"en": "Seated leg curl",
+"id": "Seated_Leg_Curl"
+},
+{
+"es": "Femoral alterno de pie en máquina",
+"en": "Standing leg curl",
+"id": "Standing_Leg_Curl"
+},
+{
+"es": "Flexión anterior de tronco (buenos días)",
+"en": "Good morning",
+"id": "Good_Morning"
+},
+{
+"es": "Peso muerto piernas rígidas",
+"en": "Stiff-leg deadlift",
+"id": "Stiff-Legged_Barbell_Deadlift"
+},
+{
+"es": "Peso muerto estilo sumo",
+"en": "Sumo deadlift",
+"id": "Sumo_Deadlift"
+}
+],
+"gluteo": [
+{
+"es": "Elevación de la pelvis en el suelo",
+"en": "Glute bridge",
+"id": "Butt_Lift_Bridge"
+},
+{
+"es": "Hip thrust",
+"en": "Hip thrust",
+"id": "Barbell_Hip_Thrust"
+},
+{
+"es": "Extensión de cadera en el suelo",
+"en": "Quadruped glute kickback",
+"id": "Glute_Kickback"
+},
+{
+"es": "Extensión de cadera en polea baja",
+"en": "Cable glute kickback",
+"id": "One-Legged_Cable_Kickback"
+},
+{
+"es": "Peso muerto a una pierna",
+"en": "Single-leg deadlift",
+"id": "Romanian_Deadlift"
+},
+{
+"es": "Sentadilla búlgara",
+"en": "Bulgarian split squat",
+"id": "Split_Squat_with_Dumbbells"
+},
+{
+"es": "Zancadas con mancuernas",
+"en": "Dumbbell lunges",
+"id": "Dumbbell_Lunges"
+}
+],
+"abductores": [
+{
+"es": "Abductores sentado en máquina",
+"en": "Seated hip abduction machine",
+"id": "Thigh_Abductor"
+}
+],
+"aductores": [
+{
+"es": "Aductores en máquina",
+"en": "Hip adduction machine",
+"id": "Thigh_Adductor"
+},
+{
+"es": "Aductores en polea baja",
+"en": "Cable hip adduction",
+"id": "Cable_Hip_Adduction"
+}
+],
+"gemelo": [
+{
+"es": "Gemelos de pie en máquina",
+"en": "Standing calf raise",
+"id": "Standing_Calf_Raises"
+},
+{
+"es": "Gemelos sentado en máquina (sóleo)",
+"en": "Seated calf raise",
+"id": "Seated_Calf_Raise"
+},
+{
+"es": "Sóleos con barra",
+"en": "Seated barbell calf raise",
+"id": "Barbell_Seated_Calf_Raise"
+},
+{
+"es": "Extensión de un pie con mancuerna",
+"en": "Single-leg dumbbell calf raise",
+"id": "Dumbbell_Seated_One-Leg_Calf_Raise"
+},
+{
+"es": "Gemelos tipo burro",
+"en": "Donkey calf raise",
+"id": "Donkey_Calf_Raises"
+},
+{
+"es": "Gemelos en prensa",
+"en": "Leg press calf raise",
+"id": "Calf_Press_On_The_Leg_Press_Machine"
+}
+]
+}
