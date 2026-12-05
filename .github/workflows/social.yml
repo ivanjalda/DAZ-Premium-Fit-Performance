@@ -36,4 +36,5 @@ jobs:
         env:
           CF_WORKER_URL: ${{ secrets.CF_WORKER_URL }}
           ADMIN_SECRET: ${{ secrets.ADMIN_SECRET }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
         run: python scripts/pedir_aprobacion.py || true
