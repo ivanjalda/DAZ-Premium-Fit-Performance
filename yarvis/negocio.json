@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "DAZ-Premium-Fit-Performance",
-  "url": "https://ivanjalda.github.io/DAZ-Premium-Fit-Performance/",
+  "url": "https://dazperformance.com/",
   "nombre": "DAZ Performance",
   "marca": {
     "nombre": "DAZ Performance",
@@ -14,17 +14,56 @@
       "#d4af37"
     ]
   },
-  "tipo": "contenido",
-  "descripcion": "Ofrece entrenamientos de fuerza, nutrición, suplementación y planificación atlética basada en datos científicos para atletas y físicos de élite.",
-  "productos": [],
-  "enlaces_pago": [],
+  "tipo": "suscripcion",
+  "descripcion": "Asesoría deportiva online: coaching personalizado de entrenamiento, nutrición y suplementación por Telegram, con revisión semanal. ES/EN.",
+  "productos": [
+    {
+      "nombre": "Prueba gratis",
+      "precio_eur": 0,
+      "periodo": "7 días",
+      "enlace": "https://dazperformance.com/perfil.html"
+    },
+    {
+      "nombre": "Pack Suplementos",
+      "precio_eur": 1.99,
+      "periodo": "mes",
+      "enlace": "https://buy.stripe.com/9B614oafibGQbmKgX41gZ0Z"
+    },
+    {
+      "nombre": "Pack Entrenamiento",
+      "precio_eur": 2.99,
+      "periodo": "mes",
+      "enlace": "https://buy.stripe.com/cNi3cw87acKU8ay22a1gZ0X"
+    },
+    {
+      "nombre": "Pack Nutrición",
+      "precio_eur": 2.99,
+      "periodo": "mes",
+      "enlace": "https://buy.stripe.com/4gM8wQ7365is9eC5em1gZ0Y"
+    },
+    {
+      "nombre": "Pack Completo",
+      "precio_eur": 4.99,
+      "periodo": "mes",
+      "enlace": "https://buy.stripe.com/fZueVefzC9yI0I66iq1gY2W"
+    }
+  ],
+  "enlaces_pago": [
+    "https://buy.stripe.com/9B614oafibGQbmKgX41gZ0Z",
+    "https://buy.stripe.com/cNi3cw87acKU8ay22a1gZ0X",
+    "https://buy.stripe.com/4gM8wQ7365is9eC5em1gZ0Y",
+    "https://buy.stripe.com/fZueVefzC9yI0I66iq1gY2W"
+  ],
   "idiomas": [
     "es",
     "en"
   ],
-  "paises": [],
-  "publico": "Atletas y personas interesadas en el entrenamiento de fuerza, hipertrofia, nutrición y suplementación deportiva",
-  "llamada_a_la_accion": "EXPLORAR TIENDA OFICIAL DAZ",
+  "paises": [
+    "US",
+    "ES"
+  ],
+  "publico": "Adultos que entrenan en gimnasio y quieren ganar músculo, perder grasa o recomponer, en EE. UU. y España",
+  "llamada_a_la_accion": "Empieza gratis 7 días",
   "objetivo_mensual_eur": null,
   "stripe": {
     "productos": [],
@@ -50,5 +89,15 @@
     "social.yml"
   ],
   "creada": "2026-12-04",
-  "revisada_por_dueno": false
+  "revisada_por_dueno": false,
+  "telegram": {
+    "bot": "@DPFPerformance_bot",
+    "personal_por_usuario": true,
+    "enlace_personal": "https://t.me/DPFPerformance_bot?start=<idioma>_<rutina>_<peso>_<objetivo> (se crea en perfil.html)",
+    "datos_usuarios": "Cloudflare KV privado DAZ_USERS"
+  },
+  "correo": {
+    "social": "social@dazperformance.com",
+    "contacto": "community16jalda@gmail.com"
+  }
 }
