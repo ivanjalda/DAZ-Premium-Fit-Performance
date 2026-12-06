@@ -1,11 +1,10 @@
 {
-  "fecha_utc": "2026-12-06 21:49 UTC",
+  "fecha_utc": "2026-12-06 22:16 UTC",
   "estado": "OK",
   "archivos_verificados": 5,
   "paginas_verificadas": 6,
   "cambios_detectados": [
-    "index.html",
-    "nav.js"
+    "index.html"
   ],
   "errores": []
 }
