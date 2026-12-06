@@ -129,7 +129,7 @@
     m.className = "dzp-modal";
     m.innerHTML = `<div class="dzp-box"><h3>${t.modalTitle}</h3>
       ${["full", "entreno", "nutricion", "suplementos"].map((id) => packRow(id, highlight)).join("")}
-      <a class="dzp-trial" href="perfil.html">${t.trial}</a>
+      <a class="dzp-trial" href="start.html">${t.trial}</a>
       <button class="dzp-close" type="button">${t.close}</button></div>`;
     m.addEventListener("click", (e) => {
       if (e.target === m || e.target.classList.contains("dzp-close")) m.remove();
