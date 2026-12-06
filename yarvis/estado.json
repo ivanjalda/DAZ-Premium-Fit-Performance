@@ -1,0 +1,132 @@
+{
+ "negocio": "DAZ Performance",
+ "repo": "DAZ-Premium-Fit-Performance",
+ "director": "comun",
+ "director_version": 1,
+ "actualizado": "2026-12-06T20:16:13+00:00",
+ "dominio": "dazperformance.com",
+ "web": {
+  "responde": true,
+  "codigo": 200,
+  "boton_cobro_en_portada": true,
+  "redes_enlazadas": {
+   "instagram": false,
+   "facebook": false,
+   "tiktok": false,
+   "youtube": false,
+   "pinterest": false,
+   "threads": false
+  },
+  "url": "https://dazperformance.com/"
+ },
+ "canales": {
+  "stripe": false,
+  "meta": true,
+  "threads": false,
+  "tiktok": false,
+  "youtube": false,
+  "pinterest": false,
+  "bing": false,
+  "amazon": false,
+  "google_merchant": false,
+  "correo": false,
+  "telegram": true
+ },
+ "automatizaciones": {
+  "auto-audit-repair.yml": [
+   "17 */2 * * *"
+  ],
+  "brand.yml": [],
+  "conectar-bot.yml": [
+   "41 */6 * * *"
+  ],
+  "daz_update.yml": [
+   "0 7 * * *"
+  ],
+  "director-yarvis.yml": [
+   "11 */3 * * *"
+  ],
+  "engine.yml": [
+   "0 6 * * *"
+  ],
+  "mejora.yml": [
+   "43 7 * * *"
+  ],
+  "revision.yml": [
+   "0 19 * * *"
+  ],
+  "social-publish.yml": [
+   "17 8-20 * * *"
+  ],
+  "social.yml": [
+   "23 6 * * *"
+  ]
+ },
+ "ejecuciones": {
+  "social-publish.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T17:04:10Z",
+   "fallos_recientes": 0
+  },
+  "mejora.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T16:37:27Z",
+   "fallos_recientes": 0
+  },
+  "daz_update.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T16:13:04Z",
+   "fallos_recientes": 0
+  },
+  "social.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T15:50:16Z",
+   "fallos_recientes": 0
+  },
+  "engine.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T15:24:43Z",
+   "fallos_recientes": 0
+  },
+  "auto-audit-repair.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T13:46:54Z",
+   "fallos_recientes": 0
+  },
+  "revision.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T10:03:10Z",
+   "fallos_recientes": 0
+  },
+  "conectar-bot.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T08:11:43Z",
+   "fallos_recientes": 3
+  }
+ },
+ "problemas": [
+  {
+   "gravedad": "medio",
+   "codigo": "inestable_conectar-bot.yml",
+   "texto": "conectar-bot.yml falló 3 de sus 10 últimas ejecuciones"
+  }
+ ],
+ "pendientes": [
+  {
+   "codigo": "tiktok",
+   "texto": "Falta publicación automática en TikTok"
+  },
+  {
+   "codigo": "youtube",
+   "texto": "Falta publicación automática en YouTube"
+  },
+  {
+   "codigo": "pinterest",
+   "texto": "Falta publicación automática en Pinterest"
+  },
+  {
+   "codigo": "bing",
+   "texto": "Falta publicación automática en Bing"
+  }
+ ]
+}
