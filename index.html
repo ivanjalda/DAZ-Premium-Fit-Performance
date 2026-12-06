@@ -3,213 +3,103 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DAZ Performance | Centro de Mando & Planificador Total</title>
+  <script>(function(){var l='es';try{l=localStorage.getItem('daz_lang')||'es'}catch(x){}document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l;})();</script>
+  <title>DAZ Performance | Coaching online de entrenamiento y nutrición · Online training &amp; nutrition coaching</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    :root {
-      --gold: #d4af37;
-      --border-gold: rgba(212, 175, 55, 0.3);
-      --border: rgba(255, 255, 255, 0.1);
-      --text-muted: #a0aec0;
-      --bg-dark: #07080b;
-    }
-    body {
-      width: 100vw;
-      overflow-x: hidden;
-      background: #0b0b0b;
-      color: #ffffff;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    }
-    .daz-banner-top {
-      width: 100%;
-      background: linear-gradient(90deg, #1a1402, #332705, #1a1402);
-      border-bottom: 1px solid var(--border-gold);
-      padding: 14px 20px;
-      text-align: center;
-      font-size: 0.92rem;
-      font-weight: 700;
-      color: var(--gold);
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      gap: 16px;
-      flex-wrap: wrap;
-    }
-    .daz-page-banner {
-      width: 100%;
-      background: linear-gradient(180deg, #12151c 0%, #090b0f 100%);
-      padding: 50px 30px;
-      border-bottom: 1px solid var(--border);
-    }
-    .hero-split {
-      width: 100%;
-      display: grid;
-      grid-template-columns: 1.35fr 1fr;
-      gap: 36px;
-      align-items: center;
-    }
-    .showcase-panel {
-      background: linear-gradient(145deg, #12151c, #090b0f);
-      border: 1px solid var(--border-gold);
-      border-radius: 12px;
-      padding: 24px;
-      width: 100%;
-    }
-    .showcase-panel h3 {
-      color: var(--gold);
-      font-size: 0.84rem;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      margin-bottom: 14px;
-    }
-    .showcase-link {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 13px 15px;
-      background: #07080b;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      margin-bottom: 10px;
-      text-decoration: none;
-      color: #fff;
-      transition: all 0.2s;
-    }
-    .showcase-link:hover { border-color: var(--gold); transform: translateX(4px); }
-    .showcase-link small { display: block; color: var(--text-muted); font-size: 0.78rem; }
+    html[data-lang="en"] [data-l="es"], html:not([data-lang="en"]) [data-l="en"] { display: none !important; }
+    :root { --gold:#d4af37; --gold-2:#f3d266; --border-gold:rgba(212,175,55,.3); --border:rgba(255,255,255,.1); --text-muted:#a0aec0; --bg:#0b0b0b; --card:#12151c; }
+    body { width:100%; overflow-x:hidden; background:var(--bg); color:#fff; font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+    a { color:inherit; }
+    .wrap { width:100%; padding:0 clamp(16px,4vw,64px); }
+    section { width:100%; }
+    .kicker { display:inline-block; font-size:.78rem; font-weight:900; color:var(--gold); letter-spacing:1.6px; text-transform:uppercase; margin-bottom:12px; }
+    h1 { font-size:clamp(2rem,4.2vw,3.4rem); font-weight:900; line-height:1.08; margin-bottom:18px; }
+    h1 .g { color:var(--gold); }
+    h2 { font-size:clamp(1.5rem,2.6vw,2.3rem); font-weight:900; line-height:1.15; margin-bottom:10px; }
+    h3 { font-size:1.12rem; font-weight:800; margin-bottom:8px; }
+    p { color:var(--text-muted); line-height:1.65; }
+    .btn { display:inline-flex; align-items:center; gap:8px; font-weight:900; padding:15px 26px; border-radius:10px; text-decoration:none; font-size:1rem; transition:transform .15s,opacity .15s; border:1px solid transparent; cursor:pointer; }
+    .btn:hover { transform:translateY(-2px); }
+    .btn-gold { background:linear-gradient(135deg,var(--gold),var(--gold-2)); color:#0b0b0b; }
+    .btn-ghost { background:transparent; color:#fff; border-color:var(--border); }
+    .btn-ghost:hover { border-color:var(--gold); color:var(--gold); }
 
-    .daz-container {
-      width: 100%;
-      padding: 40px 30px;
-    }
-    .grid-4 {
-      width: 100%;
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 20px;
-    }
-    .grid-3 {
-      width: 100%;
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-      margin-top: 20px;
-    }
-    .card {
-      width: 100%;
-      background: #12151c;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 24px;
-    }
-    .tag {
-      display: inline-block;
-      font-size: 0.72rem;
-      font-weight: 800;
-      color: var(--gold);
-      background: rgba(212, 175, 55, 0.1);
-      padding: 4px 8px;
-      border-radius: 4px;
-      text-transform: uppercase;
-      margin-bottom: 10px;
-    }
-    .kicker {
-      display: block;
-      font-size: 0.8rem;
-      font-weight: 800;
-      color: var(--gold);
-      letter-spacing: 1.5px;
-      margin-bottom: 8px;
-    }
-    h1 { font-size: 2.4rem; font-weight: 900; line-height: 1.2; margin-bottom: 14px; color: #fff; }
-    p { color: var(--text-muted); line-height: 1.6; font-size: 1rem; }
-    
-    .btn-primary {
-      display: inline-block;
-      background: var(--gold);
-      color: #0b0b0b;
-      font-weight: 900;
-      padding: 14px 28px;
-      border-radius: 8px;
-      text-decoration: none;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      border: none;
-      cursor: pointer;
-      transition: opacity 0.2s;
-      font-size: 0.95rem;
-    }
-    .btn-primary:hover { opacity: 0.9; }
+    .hero { background:radial-gradient(1200px 500px at 80% -10%,rgba(212,175,55,.18),transparent 60%),linear-gradient(180deg,#12151c 0%,#090b0f 100%); border-bottom:1px solid var(--border); padding:clamp(40px,7vw,90px) 0; }
+    .hero-grid { display:grid; grid-template-columns:1.25fr 1fr; gap:clamp(24px,4vw,56px); align-items:center; }
+    .hero-sub { font-size:1.12rem; max-width:720px; margin-bottom:26px; }
+    .hero-ctas { display:flex; gap:14px; flex-wrap:wrap; margin-bottom:18px; }
+    .hero-note { font-size:.88rem; color:#cbd5e1; }
+    .coach { background:linear-gradient(145deg,#141821,#0a0c11); border:1px solid var(--border-gold); border-radius:18px; padding:26px; box-shadow:0 30px 80px rgba(0,0,0,.45); }
+    .coach .badge { display:inline-block; font-size:.7rem; font-weight:900; letter-spacing:1.2px; color:#0b0b0b; background:var(--gold); border-radius:6px; padding:4px 8px; margin-bottom:12px; }
+    .coach ul { list-style:none; margin:14px 0 4px; }
+    .coach li { display:flex; gap:10px; align-items:flex-start; padding:9px 0; border-bottom:1px solid rgba(255,255,255,.06); color:#e5e7eb; }
+    .coach li:last-child { border-bottom:0; }
+    .tg { margin-top:16px; background:#0e1621; border:1px solid #1f3a56; border-radius:14px; padding:14px; font-size:.9rem; color:#dbeafe; line-height:1.55; white-space:pre-line; }
+    .tg b { color:#fff; }
 
-    .btn-outline {
-      display: inline-block;
-      background: transparent;
-      color: #fff;
-      border: 1px solid var(--border);
-      font-weight: 700;
-      padding: 12px 20px;
-      border-radius: 8px;
-      text-decoration: none;
-      transition: all 0.2s;
-      font-size: 0.9rem;
-    }
-    .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
+    .trust { background:#0e1117; border-bottom:1px solid var(--border); padding:16px 0; }
+    .trust-row { display:flex; justify-content:space-between; flex-wrap:wrap; gap:14px 28px; font-size:.9rem; color:#e5e7eb; }
+    .trust-row span b { color:var(--gold); }
 
-    .calc-grid {
-      width: 100%;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 16px;
-      margin-bottom: 20px;
-    }
-    .field label {
-      display: block;
-      font-size: 0.76rem;
-      font-weight: 800;
-      color: var(--text-muted);
-      text-transform: uppercase;
-      margin-bottom: 6px;
-    }
-    .field input, .field select {
-      width: 100%;
-      background: #060709;
-      border: 1px solid var(--border);
-      color: #fff;
-      padding: 12px;
-      border-radius: 6px;
-      font-size: 1rem;
-    }
-    .kpi-row {
-      width: 100%;
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 14px;
-      margin-top: 22px;
-    }
-    .kpi-card {
-      background: #060709;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 16px;
-      text-align: center;
-      width: 100%;
-    }
-    .kpi-card strong { display: block; font-size: 1.65rem; color: var(--gold); font-weight: 900; }
-    .kpi-card span { font-size: 0.8rem; color: var(--text-muted); }
+    .block { padding:clamp(48px,7vw,90px) 0; border-bottom:1px solid var(--border); }
+    .head { max-width:860px; margin-bottom:34px; }
+    .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .step { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:26px; }
+    .step .n { width:42px; height:42px; border-radius:50%; display:grid; place-items:center; background:rgba(212,175,55,.12); border:1px solid var(--border-gold); color:var(--gold); font-weight:900; margin-bottom:14px; }
 
-    @media (max-width: 1024px) {
-      .grid-4 { grid-template-columns: repeat(2, 1fr); }
-      .grid-3 { grid-template-columns: 1fr; }
-    }
-    @media (max-width: 900px) {
-      .hero-split { grid-template-columns: 1fr; }
-      .kpi-row { grid-template-columns: repeat(2, 1fr); }
-      .grid-4 { grid-template-columns: 1fr; }
-      .daz-container, .daz-page-banner { padding: 25px 15px; }
-      h1 { font-size: 1.9rem; }
-    }
+    .plans { display:grid; grid-template-columns:repeat(5,1fr); gap:16px; align-items:stretch; }
+    .plan { position:relative; background:var(--card); border:1px solid var(--border); border-radius:18px; padding:24px 20px; display:flex; flex-direction:column; }
+    .plan.best { border-color:var(--gold); background:linear-gradient(180deg,#1a170b,#12151c 45%); box-shadow:0 20px 60px rgba(212,175,55,.12); }
+    .plan .ribbon { position:absolute; top:-12px; left:20px; background:var(--gold); color:#0b0b0b; font-size:.7rem; font-weight:900; letter-spacing:1px; padding:5px 10px; border-radius:6px; }
+    .plan .ico { font-size:1.7rem; margin-bottom:8px; }
+    .price { font-size:2.1rem; font-weight:900; margin:8px 0 2px; }
+    .price small { font-size:.9rem; color:var(--text-muted); font-weight:700; }
+    .plan ul { list-style:none; margin:14px 0 20px; flex:1; }
+    .plan li { font-size:.9rem; color:#d1d5db; padding:6px 0 6px 22px; position:relative; line-height:1.45; }
+    .plan li::before { content:"✓"; position:absolute; left:0; color:var(--gold); font-weight:900; }
+    .plan .btn { justify-content:center; width:100%; }
+    .plans-note { margin-top:18px; font-size:.88rem; color:#cbd5e1; }
+
+    .inc { display:grid; grid-template-columns:repeat(4,1fr); gap:20px; }
+    .inc .card, .tools .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:24px; }
+    .inc .card .e { font-size:1.6rem; margin-bottom:10px; }
+    .creds { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-top:26px; }
+    .cred { border:1px solid var(--border-gold); border-radius:14px; padding:18px; background:rgba(212,175,55,.05); }
+    .cred b { display:block; color:var(--gold-2); margin-bottom:4px; }
+
+    .tools { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-top:22px; }
+    .tools .card a { display:inline-block; margin-top:12px; color:var(--gold); font-weight:800; text-decoration:none; }
+    .planner { background:var(--card); border:1px solid var(--border-gold); border-radius:18px; padding:26px; }
+    .calc-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:14px; margin:18px 0; }
+    .field label { display:block; font-size:.74rem; font-weight:800; color:var(--text-muted); text-transform:uppercase; margin-bottom:6px; }
+    .field input, .field select { width:100%; background:#060709; border:1px solid var(--border); color:#fff; padding:12px; border-radius:8px; font-size:1rem; }
+    .kpi-row { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-top:20px; }
+    .kpi { background:#060709; border:1px solid var(--border); border-radius:10px; padding:16px; text-align:center; }
+    .kpi strong { display:block; font-size:1.6rem; color:var(--gold); font-weight:900; }
+    .kpi span { font-size:.8rem; color:var(--text-muted); }
+    .upsell { margin-top:18px; display:flex; flex-wrap:wrap; gap:14px; align-items:center; justify-content:space-between; background:#0e1117; border:1px dashed var(--border-gold); border-radius:12px; padding:16px 18px; }
+
+    .faq details { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:16px 18px; margin-bottom:12px; }
+    .faq summary { cursor:pointer; font-weight:800; }
+    .faq details p { margin-top:10px; }
+
+    .final { text-align:center; padding:clamp(56px,8vw,100px) 0; background:radial-gradient(900px 400px at 50% 0%,rgba(212,175,55,.16),transparent 70%); }
+    .final .hero-ctas { justify-content:center; }
+
+    .site-foot { width:100%; background:#07080b; border-top:1px solid rgba(255,255,255,.08); color:#a0aec0; padding:40px clamp(16px,4vw,64px); font-size:.88rem; }
+    .site-foot .cols { display:flex; flex-wrap:wrap; justify-content:space-between; gap:28px; }
+    .site-foot h4 { color:#fff; font-size:.95rem; margin-bottom:10px; text-transform:uppercase; letter-spacing:1px; }
+    .site-foot a { color:#cbd5e1; text-decoration:none; }
+    .site-foot a:hover { color:var(--gold); }
+    .site-foot .links a { display:block; margin-bottom:8px; }
+    .site-foot .disc { margin-top:24px; border-top:1px solid rgba(255,255,255,.05); padding-top:18px; font-size:.78rem; color:#718096; }
+
+    @media (max-width:1200px) { .plans { grid-template-columns:repeat(3,1fr); } .inc, .tools, .creds { grid-template-columns:repeat(2,1fr); } }
+    @media (max-width:900px) { .hero-grid, .steps { grid-template-columns:1fr; } .plans { grid-template-columns:1fr 1fr; } .kpi-row { grid-template-columns:repeat(2,1fr); } }
+    @media (max-width:600px) { .plans, .inc, .tools, .creds { grid-template-columns:1fr; } }
   </style>
-  <meta name="description" content="DAZ Performance: entrenamientos por objetivos, nutrición, macros, suplementación y planificación atlética con datos científicos." />
+  <meta name="description" content="Coaching online personalizado de entrenamiento, nutrición y suplementación por Telegram desde 1,99 €/mes. Plan diario según tu peso, objetivo y días de entreno, y revisión semanal. 7 días gratis. · Personalized online training and nutrition coaching on Telegram from €1.99/mo." />
 <!-- DAZ-BRAND:START -->
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" />
@@ -222,227 +112,273 @@
   <link rel="canonical" href="https://dazperformance.com/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="DAZ Performance" />
-  <meta property="og:title" content="DAZ Performance | Centro de Mando &amp; Planificador Total" />
-  <meta property="og:description" content="DAZ Performance: entrenamientos por objetivos, nutrición, macros, suplementación y planificación atlética con datos científicos." />
+  <meta property="og:title" content="DAZ Performance | Coaching online de entrenamiento y nutrición" />
+  <meta property="og:description" content="Tu plan diario de entrenamiento y nutrición en Telegram, hecho para ti, desde 1,99 €/mes. 7 días gratis." />
   <meta property="og:url" content="https://dazperformance.com/" />
   <meta property="og:image" content="https://dazperformance.com/assets/og-image.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="DAZ Performance | Centro de Mando &amp; Planificador Total" />
-  <meta name="twitter:description" content="DAZ Performance: entrenamientos por objetivos, nutrición, macros, suplementación y planificación atlética con datos científicos." />
+  <meta name="twitter:title" content="DAZ Performance | Coaching online de entrenamiento y nutrición" />
+  <meta name="twitter:description" content="Tu plan diario de entrenamiento y nutrición en Telegram, hecho para ti, desde 1,99 €/mes. 7 días gratis." />
   <meta name="twitter:image" content="https://dazperformance.com/assets/og-image.jpg" />
-  <script src="/premium.js" defer></script><script src="/store-links.js" defer></script><script src="/support.js" defer></script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://dazperformance.com/#organization", "name": "DAZ Performance", "url": "https://dazperformance.com/", "logo": {"@type": "ImageObject", "url": "https://dazperformance.com/assets/logo-512.png", "width": 512, "height": 512}, "image": "https://dazperformance.com/assets/og-image.jpg", "parentOrganization": {"@type": "Organization", "name": "Community16 LLC"}, "sameAs": ["https://t.me/DPFPerformance_bot"]}, {"@type": "WebSite", "@id": "https://dazperformance.com/#website", "name": "DAZ Performance", "url": "https://dazperformance.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://dazperformance.com/#organization"}}]}</script>
+  <script src="/premium.js" defer></script><script src="/support.js" defer></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://dazperformance.com/#organization", "name": "DAZ Performance", "url": "https://dazperformance.com/", "logo": {"@type": "ImageObject", "url": "https://dazperformance.com/assets/logo-512.png", "width": 512, "height": 512}, "image": "https://dazperformance.com/assets/og-image.jpg", "parentOrganization": {"@type": "Organization", "name": "Community16 LLC"}, "sameAs": ["https://t.me/DPFPerformance_bot"]}, {"@type": "WebSite", "@id": "https://dazperformance.com/#website", "name": "DAZ Performance", "url": "https://dazperformance.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://dazperformance.com/#organization"}}, {"@type": "Service", "@id": "https://dazperformance.com/#coaching", "name": "DAZ Performance · Coaching online de entrenamiento y nutrición", "serviceType": "Online personal training and sports nutrition coaching", "provider": {"@id": "https://dazperformance.com/#organization"}, "areaServed": ["US", "ES"], "availableLanguage": ["es", "en"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Packs DAZ Performance", "itemListElement": [{"@type": "Offer", "name": "Pack Suplementos", "price": "1.99", "priceCurrency": "EUR", "url": "https://buy.stripe.com/9B614oafibGQbmKgX41gZ0Z"}, {"@type": "Offer", "name": "Pack Entrenamiento", "price": "2.99", "priceCurrency": "EUR", "url": "https://buy.stripe.com/cNi3cw87acKU8ay22a1gZ0X"}, {"@type": "Offer", "name": "Pack Nutrición", "price": "2.99", "priceCurrency": "EUR", "url": "https://buy.stripe.com/4gM8wQ7365is9eC5em1gZ0Y"}, {"@type": "Offer", "name": "Pack Completo", "price": "4.99", "priceCurrency": "EUR", "url": "https://buy.stripe.com/fZueVefzC9yI0I66iq1gY2W"}]}}]}</script>
 <!-- DAZ-BRAND:END -->
 </head>
 <body>
 
-<div class="daz-banner-top">
-  <span>⚡ OFERTA ACTIVA: PLAN DE 30 DÍAS DE ACCESO TOTAL Y SOPORTE CIENTÍFICO</span>
-  <span id="countdown" style="background:#000; padding:4px 10px; border-radius:4px; border:1px solid var(--border-gold);">03h 45m 12s</span>
-  <a href="https://buy.stripe.com/placeholder_30dias" target="_blank" rel="noopener" class="btn-primary" style="padding: 8px 16px; font-size: 0.85rem;">ACCEDER AHORA CON STRIPE</a>
+<section class="hero" id="tab-planner-hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker"><span data-l="es">Asesoría deportiva online · Coaching personalizado</span><span data-l="en">Online fitness coaching · Personalized plans</span></span>
+      <h1><span data-l="es">Tu entrenador y tu nutricionista <span class="g">en el móvil</span>, desde 1,99 €/mes</span><span data-l="en">Your personal trainer and nutrition coach <span class="g">on your phone</span>, from €1.99/mo</span></h1>
+      <p class="hero-sub"><span data-l="es">Cada mañana recibes en Telegram tu entrenamiento, tu menú en gramos y tus suplementos, calculados para tu peso, tu objetivo y tus días de entreno. Cada semana revisamos tu progreso y ajustamos el plan.</span><span data-l="en">Every morning you get your workout, your meal plan in grams and your supplements on Telegram, calculated for your weight, your goal and your training days. Every week we review your progress and adjust the plan.</span></p>
+      <div class="hero-ctas">
+        <a class="btn btn-gold" href="perfil.html"><span data-l="es">🎁 Empieza gratis 7 días</span><span data-l="en">🎁 Start your 7-day free trial</span></a>
+        <a class="btn btn-ghost" href="#planes"><span data-l="es">Ver planes y precios</span><span data-l="en">See plans &amp; pricing</span></a>
+      </div>
+      <p class="hero-note"><span data-l="es">Sin tarjeta para probar · Sin permanencia · Cancela cuando quieras</span><span data-l="en">No card needed to try · No commitment · Cancel anytime</span></p>
+    </div>
+    <aside class="coach" aria-label="Coach">
+      <span class="badge"><span data-l="es">TU COACH DAZ</span><span data-l="en">YOUR DAZ COACH</span></span>
+      <h3><span data-l="es">Formación del entrenador que diseña tu plan</span><span data-l="en">Your coach's qualifications</span></h3>
+      <ul>
+        <li>🎓 <span><span data-l="es">Máster en Nutrición Deportiva</span><span data-l="en">Master's in Sports Nutrition</span></span></li>
+        <li>🏋️ <span><span data-l="es">Entrenador Personal certificado</span><span data-l="en">Certified Personal Trainer</span></span></li>
+        <li>🧠 <span><span data-l="es">Coaching Deportivo</span><span data-l="en">Sports Coaching</span></span></li>
+        <li>💊 <span><span data-l="es">Suplementación Deportiva</span><span data-l="en">Sports Supplementation</span></span></li>
+      </ul>
+      <div class="tg"><span data-l="es"><b>📲 Así llega cada mañana (ejemplo)</b>
+🏋️ Hoy: Empuje · Pecho, hombro y tríceps
+🍽️ 2.450 kcal · 180 g proteína · menú en gramos
+💊 Creatina 5 g con el desayuno
+📋 El domingo: revisión semanal con tu coach</span><span data-l="en"><b>📲 What you get every morning (example)</b>
+🏋️ Today: Push · Chest, shoulders and triceps
+🍽️ 2,450 kcal · 180 g protein · meal plan in grams
+💊 Creatine 5 g with breakfast
+📋 Sunday: weekly check-in with your coach</span></div>
+    </aside>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="wrap trust-row">
+    <span>🔒 <b><span data-l="es">Pago seguro</span><span data-l="en">Secure payment</span></b> <span data-l="es">con Stripe</span><span data-l="en">with Stripe</span></span>
+    <span>📲 <b><span data-l="es">Plan personal</span><span data-l="en">Personal plan</span></b> <span data-l="es">en tu Telegram</span><span data-l="en">on your Telegram</span></span>
+    <span>🔄 <b><span data-l="es">Sin permanencia</span><span data-l="en">No commitment</span></b></span>
+    <span>🇪🇸 🇺🇸 <b><span data-l="es">Español e inglés</span><span data-l="en">Spanish &amp; English</span></b></span>
+    <span>🏢 <b>Community16 LLC</b> · <span data-l="es">EE. UU.</span><span data-l="en">USA</span></span>
+  </div>
 </div>
 
-<section class="daz-page-banner">
-  <div class="hero-split">
-    <div>
-      <span class="kicker" id="hero-kicker">DIVISIÓN CIENTÍFICA DE RENDIMIENTO • DAZ PERFORMANCE</span>
-      <h1 id="hero-headline">CIENCIA APLICADA Y ENTRENAMIENTO DE FUERZA PARA EL FÍSICO DE ÉLITE</h1>
-      <p id="hero-sub">Arquitectura avanzada de hipertrofia, biomecánica aplicada, nutrición de precisión basada en macronutrientes exactos y protocolos de suplementación deportiva conectados con la tienda oficial DAZ Premium Fit.</p>
-      <div style="margin-top: 24px; display: flex; gap: 14px; flex-wrap: wrap;">
-        <a href="https://buy.stripe.com/placeholder_30dias" target="_blank" rel="noopener" class="btn-primary">ACCESO DIRECTO 30 DÍAS (STRIPE)</a>
-        <a href="https://dazpremiumfit.com" target="_blank" rel="noopener" class="btn-outline">EXPLORAR TIENDA OFICIAL</a>
-        <a href="entrenamiento.html" class="btn-outline" style="padding: 13px 22px;">Ir a Entrenamiento Élite →</a>
-      </div>
+<section class="block" id="como-funciona">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker"><span data-l="es">Cómo funciona</span><span data-l="en">How it works</span></span>
+      <h2><span data-l="es">Empieza en 1 minuto. Sin apps nuevas.</span><span data-l="en">Get started in 1 minute. No new apps.</span></h2>
     </div>
-    <div class="showcase-panel">
-      <h3>Escaparate Oficial • Selección Destacada</h3>
-      <div id="hero-showcase-list"></div>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3><span data-l="es">Cuéntanos tu objetivo</span><span data-l="en">Tell us your goal</span></h3><p><span data-l="es">Peso, altura, edad, objetivo (ganar músculo, perder grasa o recomposición) y los días que puedes entrenar.</span><span data-l="en">Weight, height, age, goal (build muscle, lose fat or recomposition) and the days you can train.</span></p></div>
+      <div class="step"><div class="n">2</div><h3><span data-l="es">Recibe tu plan cada mañana</span><span data-l="en">Get your plan every morning</span></h3><p><span data-l="es">Pulsa «Activar en Telegram» y el bot de DAZ Performance te manda en privado tu sesión, tu menú y tus suplementos del día.</span><span data-l="en">Tap "Activate on Telegram" and the DAZ Performance bot sends you, privately, today's session, meals and supplements.</span></p></div>
+      <div class="step"><div class="n">3</div><h3><span data-l="es">Revisión semanal y ajustes</span><span data-l="en">Weekly check-in and adjustments</span></h3><p><span data-l="es">Cada semana respondes 7 preguntas (peso, sueño, agua, entrenos, energía, dieta y notas). Tu coach lo revisa, te contesta y ajusta el plan.</span><span data-l="en">Each week you answer 7 questions (weight, sleep, water, workouts, energy, diet and notes). Your coach reviews it, replies and adjusts your plan.</span></p></div>
     </div>
   </div>
 </section>
 
-<div style="width: 100%; background: #0e1117; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 16px 20px;">
-  <div style="width: 100%; display: flex; justify-content: space-around; align-items: center; flex-wrap: wrap; gap: 20px; font-size: 0.85rem; color: #fff;">
-    <div style="display: flex; align-items: center; gap: 8px;"><span>🔒</span> <span style="color: var(--gold);">Checkout Seguro Cifrado (Stripe)</span></div>
-    <div style="display: flex; align-items: center; gap: 8px;"><span>⚡</span> <span style="color: var(--gold);">Acceso Inmediato 100% Digital</span></div>
-    <div style="display: flex; align-items: center; gap: 8px;"><span>🔬</span> <span style="color: var(--gold);">Metodología Basada en Evidencia</span></div>
-    <div style="display: flex; align-items: center; gap: 8px;"><span>🛡️</span> <span style="color: var(--gold);">Respaldo Oficial Community16 LLC</span></div>
+<section class="block" id="planes">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker"><span data-l="es">Planes y precios</span><span data-l="en">Plans &amp; pricing</span></span>
+      <h2><span data-l="es">Elige tu coaching. Paga solo lo que necesitas.</span><span data-l="en">Choose your coaching. Pay only for what you need.</span></h2>
+      <p><span data-l="es">Precios mensuales. Sin permanencia: cancela cuando quieras.</span><span data-l="en">Monthly prices. No commitment: cancel anytime.</span></p>
+    </div>
+    <div class="plans">
+      <div class="plan">
+        <div class="ico">🎁</div>
+        <h3><span data-l="es">Prueba gratis</span><span data-l="en">Free trial</span></h3>
+        <div class="price">0 € <small><span data-l="es">7 días</span><span data-l="en">7 days</span></small></div>
+        <ul>
+          <li><span data-l="es">El plan completo en Telegram durante 7 días</span><span data-l="en">The full plan on Telegram for 7 days</span></li>
+          <li><span data-l="es">Guías, ejercicios y calculadoras gratis siempre</span><span data-l="en">Guides, exercises and calculators free forever</span></li>
+          <li><span data-l="es">Sin tarjeta</span><span data-l="en">No card needed</span></li>
+        </ul>
+        <a class="btn btn-ghost" href="perfil.html"><span data-l="es">Empezar gratis</span><span data-l="en">Start free</span></a>
+      </div>
+      <div class="plan">
+        <div class="ico">💊</div>
+        <h3><span data-l="es">Pack Suplementos</span><span data-l="en">Supplements Pack</span></h3>
+        <div class="price"><span data-l="es">1,99 €</span><span data-l="en">€1.99</span> <small><span data-l="es">/mes</span><span data-l="en">/mo</span></small></div>
+        <ul>
+          <li><span data-l="es">Tus suplementos con dosis y horario</span><span data-l="en">Your supplements with doses and timing</span></li>
+          <li><span data-l="es">Solo los que tienen evidencia científica</span><span data-l="en">Only evidence-based supplements</span></li>
+          <li><span data-l="es">Ajustado a tu peso y objetivo</span><span data-l="en">Adjusted to your weight and goal</span></li>
+        </ul>
+        <a class="btn btn-ghost" href="https://buy.stripe.com/9B614oafibGQbmKgX41gZ0Z" target="_blank" rel="noopener"><span data-l="es">Elegir</span><span data-l="en">Choose</span></a>
+      </div>
+      <div class="plan">
+        <div class="ico">🏋️</div>
+        <h3><span data-l="es">Pack Entrenamiento</span><span data-l="en">Training Pack</span></h3>
+        <div class="price"><span data-l="es">2,99 €</span><span data-l="en">€2.99</span> <small><span data-l="es">/mes</span><span data-l="en">/mo</span></small></div>
+        <ul>
+          <li><span data-l="es">Tu sesión diaria en Telegram</span><span data-l="en">Your daily session on Telegram</span></li>
+          <li><span data-l="es">Rutina según tus días (3 a 6)</span><span data-l="en">Routine for your days (3 to 6)</span></li>
+          <li><span data-l="es">Todas las rutinas de la web desbloqueadas</span><span data-l="en">Every routine on the site unlocked</span></li>
+        </ul>
+        <a class="btn btn-ghost" href="https://buy.stripe.com/cNi3cw87acKU8ay22a1gZ0X" target="_blank" rel="noopener"><span data-l="es">Elegir</span><span data-l="en">Choose</span></a>
+      </div>
+      <div class="plan">
+        <div class="ico">🍽️</div>
+        <h3><span data-l="es">Pack Nutrición</span><span data-l="en">Nutrition Pack</span></h3>
+        <div class="price"><span data-l="es">2,99 €</span><span data-l="en">€2.99</span> <small><span data-l="es">/mes</span><span data-l="en">/mo</span></small></div>
+        <ul>
+          <li><span data-l="es">Tu menú diario en gramos</span><span data-l="en">Your daily meal plan in grams</span></li>
+          <li><span data-l="es">Calorías y macros para tu objetivo</span><span data-l="en">Calories and macros for your goal</span></li>
+          <li><span data-l="es">Recetas fáciles de preparar</span><span data-l="en">Easy-to-make recipes</span></li>
+        </ul>
+        <a class="btn btn-ghost" href="https://buy.stripe.com/4gM8wQ7365is9eC5em1gZ0Y" target="_blank" rel="noopener"><span data-l="es">Elegir</span><span data-l="en">Choose</span></a>
+      </div>
+      <div class="plan best">
+        <span class="ribbon"><span data-l="es">COACHING COMPLETO</span><span data-l="en">FULL COACHING</span></span>
+        <div class="ico">⭐</div>
+        <h3><span data-l="es">Pack Completo</span><span data-l="en">Complete Pack</span></h3>
+        <div class="price"><span data-l="es">4,99 €</span><span data-l="en">€4.99</span> <small><span data-l="es">/mes</span><span data-l="en">/mo</span></small></div>
+        <ul>
+          <li><span data-l="es">Entrenamiento + nutrición + suplementos</span><span data-l="en">Training + nutrition + supplements</span></li>
+          <li><span data-l="es">Revisión semanal con tu coach</span><span data-l="en">Weekly check-in with your coach</span></li>
+          <li><span data-l="es">Mensajes directos al coach por Telegram</span><span data-l="en">Direct messages to your coach on Telegram</span></li>
+          <li><span data-l="es">Ahorras 2,98 € al mes frente a los packs sueltos</span><span data-l="en">Save €2.98/mo vs. separate packs</span></li>
+        </ul>
+        <a class="btn btn-gold" href="https://buy.stripe.com/fZueVefzC9yI0I66iq1gY2W" target="_blank" rel="noopener"><span data-l="es">Quiero el coaching completo</span><span data-l="en">Get full coaching</span></a>
+      </div>
+    </div>
+    <p class="plans-note"><span data-l="es">💡 Después de pagar, abre «Mi cuenta», rellena tus datos y pulsa «Activar en Telegram». Si ya tienes el bot abierto, escribe /plan para ver tu pack.</span><span data-l="en">💡 After paying, open "My account", fill in your details and tap "Activate on Telegram". If you already use the bot, send /plan to see your pack.</span></p>
   </div>
-</div>
+</section>
 
-<main class="daz-container">
-  <!-- ACCESOS DIRECTOS A LOS MÓDULOS ESPECIALIZADOS -->
-  <div class="grid-4" style="margin-bottom: 34px;">
-    <div class="card">
-      <span class="tag">MÓDULO 01</span>
-      <h3>Entrenamiento Élite</h3>
-      <p style="font-size:0.88rem; color:var(--text-muted); margin-bottom:14px;">Rutinas por grupo muscular con diagramas SVG, por días (3-6), Push-Pull-Legs y frecuencia.</p>
-      <a href="entrenamiento.html" class="btn-outline">Abrir Módulo →</a>
+<section class="block" id="incluye">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker"><span data-l="es">Qué incluye el coaching</span><span data-l="en">What coaching includes</span></span>
+      <h2><span data-l="es">Un plan hecho para ti, no una plantilla</span><span data-l="en">A plan built for you, not a template</span></h2>
     </div>
-    <div class="card">
-      <span class="tag">MÓDULO 02</span>
-      <h3>Nutrición & Báscula</h3>
-      <p style="font-size:0.88rem; color:var(--text-muted); margin-bottom:14px;">Calcula gramos exactos en crudo de cada alimento según tu peso, alimentos de élite y dieta Keto.</p>
-      <a href="nutricion.html" class="btn-outline">Abrir Módulo →</a>
+    <div class="inc">
+      <div class="card"><div class="e">🏋️</div><h3><span data-l="es">Entrenamiento</span><span data-l="en">Training</span></h3><p><span data-l="es">Rutina según tu nivel, tu objetivo y los días que entrenas: series, repeticiones, descansos y técnica de cada ejercicio.</span><span data-l="en">A routine for your level, goal and training days: sets, reps, rest and technique for every exercise.</span></p></div>
+      <div class="card"><div class="e">🍽️</div><h3><span data-l="es">Nutrición</span><span data-l="en">Nutrition</span></h3><p><span data-l="es">Calorías y macros calculados para ti y un menú diario en gramos, con alimentos normales del supermercado.</span><span data-l="en">Calories and macros calculated for you and a daily meal plan in grams, with regular supermarket food.</span></p></div>
+      <div class="card"><div class="e">💊</div><h3><span data-l="es">Suplementación</span><span data-l="en">Supplements</span></h3><p><span data-l="es">Solo lo que tiene respaldo científico (creatina, proteína, cafeína, vitamina D…), con dosis y horario.</span><span data-l="en">Only what science supports (creatine, protein, caffeine, vitamin D…), with doses and timing.</span></p></div>
+      <div class="card"><div class="e">📋</div><h3><span data-l="es">Seguimiento</span><span data-l="en">Follow-up</span></h3><p><span data-l="es">Revisión semanal, cambio de peso con /peso y preguntas al coach cuando lo necesites. El plan cambia contigo.</span><span data-l="en">Weekly check-in, weight updates with /peso and questions to your coach whenever you need. Your plan evolves with you.</span></p></div>
     </div>
-    <div class="card">
-      <span class="tag">MÓDULO 03</span>
-      <h3>Suplementación Total</h3>
-      <p style="font-size:0.88rem; color:var(--text-muted); margin-bottom:14px;">Asesor por edad/objetivo y enciclopedia por masa muscular, pérdida de grasa, salud, alivio y cabello.</p>
-      <a href="suplementacion.html" class="btn-outline">Abrir Módulo →</a>
-    </div>
-    <div class="card">
-      <span class="tag">MÓDULO 04</span>
-      <h3>Ciencia & Blog</h3>
-      <p style="font-size:0.88rem; color:var(--text-muted); margin-bottom:14px;">Investigación diaria sobre hipertrofia, farmacocinética, descanso y rendimiento natural.</p>
-      <a href="ciencia.html" class="btn-outline">Leer Artículos →</a>
+    <div class="creds">
+      <div class="cred"><b><span data-l="es">Máster en Nutrición Deportiva</span><span data-l="en">Master's in Sports Nutrition</span></b><span data-l="es">Dietas por objetivo y deporte.</span><span data-l="en">Diets by goal and sport.</span></div>
+      <div class="cred"><b><span data-l="es">Entrenador Personal</span><span data-l="en">Personal Trainer</span></b><span data-l="es">Programación de fuerza e hipertrofia.</span><span data-l="en">Strength and hypertrophy programming.</span></div>
+      <div class="cred"><b><span data-l="es">Coaching Deportivo</span><span data-l="en">Sports Coaching</span></b><span data-l="es">Hábitos, constancia y objetivos.</span><span data-l="en">Habits, consistency and goals.</span></div>
+      <div class="cred"><b><span data-l="es">Suplementación Deportiva</span><span data-l="en">Sports Supplementation</span></b><span data-l="es">Dosis seguras y con evidencia.</span><span data-l="en">Safe, evidence-based doses.</span></div>
     </div>
   </div>
+</section>
 
-  <!-- PLANIFICADOR TOTAL SINÉRGICO -->
-  <div class="card" style="margin-bottom: 26px;">
-    <span class="tag">MOTOR METABÓLICO MIFFLIN-ST JEOR</span>
-    <h2 style="font-size:1.6rem; margin-bottom:6px;">Planificador Total Sinérgico</h2>
-    <p style="color:var(--text-muted); font-size:0.92rem; margin-bottom:20px;">Cruza tu gasto calórico exacto con la distribución óptima de macronutrientes, estructura de entrenamiento avanzada y protocolo de suplementación.</p>
-
-    <div class="calc-grid">
-      <div class="field">
-        <label for="p-sex">Sexo</label>
-        <select id="p-sex" aria-label="Selecciona el sexo biológico"><option value="male">Hombre</option><option value="female">Mujer</option></select>
-      </div>
-      <div class="field">
-        <label for="p-age">Edad</label>
-        <input type="number" id="p-age" value="37" aria-label="Ingresa tu edad en años" />
-      </div>
-      <div class="field">
-        <label for="p-weight">Peso (kg)</label>
-        <input type="number" id="p-weight" value="92" aria-label="Ingresa tu peso corporal en kilogramos" />
-      </div>
-      <div class="field">
-        <label for="p-height">Altura (cm)</label>
-        <input type="number" id="p-height" value="177" aria-label="Ingresa tu altura en centímetros" />
-      </div>
-      <div class="field">
-        <label for="p-act">Actividad</label>
-        <select id="p-act" aria-label="Selecciona tu nivel de actividad física">
-          <option value="1.55">Moderada (3-4 días)</option>
-          <option value="1.725" selected>Alta (5-6 días hipertrofia)</option>
-          <option value="1.9">Atleta / Trabajo Físico</option>
-        </select>
-      </div>
-      <div class="field">
-        <label for="p-goal">Objetivo</label>
-        <select id="p-goal" aria-label="Selecciona tu objetivo principal">
-          <option value="volumen">Volumen Limpio (+350 kcal)</option>
-          <option value="recomposicion">Recomposición (Mantenimiento)</option>
-          <option value="definicion">Definición (-450 kcal)</option>
-        </select>
-      </div>
+<section class="block" id="tab-planner">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker"><span data-l="es">Herramienta gratis</span><span data-l="en">Free tool</span></span>
+      <h2><span data-l="es">Calcula tus calorías y macros ahora</span><span data-l="en">Calculate your calories and macros now</span></h2>
+      <p><span data-l="es">Fórmula Mifflin-St Jeor. Es un punto de partida: en el coaching lo ajustamos cada semana con tu progreso real.</span><span data-l="en">Mifflin-St Jeor formula. It's a starting point: in coaching we adjust it every week with your real progress.</span></p>
     </div>
-
-    <button class="btn-primary" onclick="runPlanner()">CALCULAR PROTOCOLO INTEGRAL</button>
-
-    <div class="kpi-row">
-      <div class="kpi-card"><strong id="out-kcal">3,589</strong><span>Kcal Diarias</span></div>
-      <div class="kpi-card"><strong id="out-prot">193 g</strong><span>Proteína</span></div>
-      <div class="kpi-card"><strong id="out-carb">518 g</strong><span>Carbohidratos</span></div>
-      <div class="kpi-card"><strong id="out-fat">83 g</strong><span>Grasas Esenciales</span></div>
+    <div class="planner">
+      <div class="calc-grid">
+        <div class="field"><label for="p-sex"><span data-l="es">Sexo</span><span data-l="en">Sex</span></label><select id="p-sex"><option value="male">♂</option><option value="female">♀</option></select></div>
+        <div class="field"><label for="p-age"><span data-l="es">Edad</span><span data-l="en">Age</span></label><input type="number" id="p-age" value="30" min="16" max="90" /></div>
+        <div class="field"><label for="p-weight"><span data-l="es">Peso (kg)</span><span data-l="en">Weight (kg)</span></label><input type="number" id="p-weight" value="80" min="35" max="250" /></div>
+        <div class="field"><label for="p-height"><span data-l="es">Altura (cm)</span><span data-l="en">Height (cm)</span></label><input type="number" id="p-height" value="175" min="120" max="230" /></div>
+        <div class="field"><label for="p-act"><span data-l="es">Actividad</span><span data-l="en">Activity</span></label><select id="p-act"><option value="1.375">1-2</option><option value="1.55" selected>3-4</option><option value="1.725">5-6</option><option value="1.9">Atleta / Athlete</option></select></div>
+        <div class="field"><label for="p-goal"><span data-l="es">Objetivo</span><span data-l="en">Goal</span></label><select id="p-goal"><option value="volumen">+ 💪</option><option value="recomposicion">= ⚖️</option><option value="definicion">− 🔥</option></select></div>
+      </div>
+      <button class="btn btn-gold" type="button" onclick="runPlanner()"><span data-l="es">Calcular</span><span data-l="en">Calculate</span></button>
+      <div class="kpi-row">
+        <div class="kpi"><strong id="out-kcal">—</strong><span>kcal</span></div>
+        <div class="kpi"><strong id="out-prot">—</strong><span><span data-l="es">Proteína</span><span data-l="en">Protein</span></span></div>
+        <div class="kpi"><strong id="out-carb">—</strong><span><span data-l="es">Carbohidratos</span><span data-l="en">Carbs</span></span></div>
+        <div class="kpi"><strong id="out-fat">—</strong><span><span data-l="es">Grasas</span><span data-l="en">Fats</span></span></div>
+      </div>
+      <div class="upsell"><span><span data-l="es">¿Quieres esto convertido en un menú en gramos y una rutina para cada día?</span><span data-l="en">Want this turned into a meal plan in grams and a routine for every day?</span></span><a class="btn btn-gold" href="perfil.html"><span data-l="es">Pruébalo 7 días gratis</span><span data-l="en">Try it free for 7 days</span></a></div>
+    </div>
+    <div class="tools">
+      <div class="card" id="tab-training"><h3>🏋️ <span data-l="es">Entrenamiento y ejercicios</span><span data-l="en">Training &amp; exercises</span></h3><p><span data-l="es">Rutinas por días, mapa muscular y técnica de cada ejercicio.</span><span data-l="en">Routines by days, muscle map and technique for every exercise.</span></p><a href="ejercicios.html"><span data-l="es">Abrir →</span><span data-l="en">Open →</span></a></div>
+      <div class="card" id="tab-nutrition"><h3>🍽️ <span data-l="es">Nutrición y recetas</span><span data-l="en">Nutrition &amp; recipes</span></h3><p><span data-l="es">Gramos por alimento, recetas y calculadoras.</span><span data-l="en">Grams per food, recipes and calculators.</span></p><a href="nutricion.html"><span data-l="es">Abrir →</span><span data-l="en">Open →</span></a></div>
+      <div class="card" id="tab-supplements"><h3>💊 <span data-l="es">Suplementación</span><span data-l="en">Supplements</span></h3><p><span data-l="es">Qué funciona, dosis y qué evitar.</span><span data-l="en">What works, doses and what to avoid.</span></p><a href="suplementacion.html"><span data-l="es">Abrir →</span><span data-l="en">Open →</span></a></div>
+      <div class="card" id="tab-blog"><h3>📚 <span data-l="es">Guía DAZ (120 temas)</span><span data-l="en">DAZ Guide (120 topics)</span></h3><p><span data-l="es">Ciencia del entrenamiento explicada fácil.</span><span data-l="en">Training science made simple.</span></p><a href="guia.html"><span data-l="es">Abrir →</span><span data-l="en">Open →</span></a></div>
     </div>
   </div>
+</section>
 
-  <div class="grid-3" id="planner-synergy"></div>
-</main>
+<section class="block faq" id="faq">
+  <div class="wrap">
+    <div class="head"><span class="kicker"><span data-l="es">Preguntas frecuentes</span><span data-l="en">FAQ</span></span><h2><span data-l="es">Antes de empezar</span><span data-l="en">Before you start</span></h2></div>
+    <details><summary><span data-l="es">¿El plan es personalizado de verdad?</span><span data-l="en">Is the plan really personalized?</span></summary><p><span data-l="es">Sí. Se calcula con tu peso, altura, edad, objetivo y días de entreno, y se ajusta cada semana con tu revisión. Puedes escribir al coach por Telegram cuando lo necesites.</span><span data-l="en">Yes. It's calculated from your weight, height, age, goal and training days, and adjusted every week with your check-in. You can message your coach on Telegram whenever you need.</span></p></details>
+    <details><summary><span data-l="es">¿Qué pasa al terminar los 7 días gratis?</span><span data-l="en">What happens after the 7 free days?</span></summary><p><span data-l="es">Nada se cobra solo. Si te gusta, eliges el pack que quieras. Si no, simplemente dejas de recibir el plan.</span><span data-l="en">Nothing is charged automatically. If you like it, pick the pack you want. If not, you just stop receiving the plan.</span></p></details>
+    <details><summary><span data-l="es">¿Cómo cancelo?</span><span data-l="en">How do I cancel?</span></summary><p><span data-l="es">Cuando quieras y sin permanencia: escríbenos a community16jalda@gmail.com o por Telegram y lo cancelamos al momento.</span><span data-l="en">Anytime, no commitment: email community16jalda@gmail.com or message us on Telegram and we cancel right away.</span></p></details>
+    <details><summary><span data-l="es">¿Necesito gimnasio?</span><span data-l="en">Do I need a gym?</span></summary><p><span data-l="es">El plan está pensado para gimnasio. Si entrenas en casa, indícalo al coach y adaptamos los ejercicios.</span><span data-l="en">The plan is designed for the gym. If you train at home, tell your coach and we'll adapt the exercises.</span></p></details>
+    <details><summary><span data-l="es">¿Sustituye al médico?</span><span data-l="en">Does it replace a doctor?</span></summary><p><span data-l="es">No. Es asesoría de entrenamiento y nutrición deportiva para personas sanas. Si tienes una enfermedad, lesión o estás embarazada, consulta antes con tu médico.</span><span data-l="en">No. It's training and sports nutrition coaching for healthy adults. If you have a medical condition, an injury or are pregnant, check with your doctor first.</span></p></details>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2><span data-l="es">Empieza hoy. Mañana recibes tu primer plan.</span><span data-l="en">Start today. Get your first plan tomorrow morning.</span></h2>
+    <p style="margin-bottom:24px"><span data-l="es">7 días gratis, sin tarjeta y sin permanencia.</span><span data-l="en">7 days free, no card, no commitment.</span></p>
+    <div class="hero-ctas">
+      <a class="btn btn-gold" href="perfil.html"><span data-l="es">🎁 Empezar gratis</span><span data-l="en">🎁 Start free</span></a>
+      <a class="btn btn-ghost" href="https://buy.stripe.com/fZueVefzC9yI0I66iq1gY2W" target="_blank" rel="noopener"><span data-l="es">⭐ Coaching completo · 4,99 €/mes</span><span data-l="en">⭐ Full coaching · €4.99/mo</span></a>
+    </div>
+  </div>
+</section>
 
 <script src="nav.js"></script>
 <script>
-  fetch("data/marketing_showcase.json")
-    .then(r => r.json())
-    .then(data => {
-      document.getElementById("hero-kicker").textContent = data.badge;
-      document.getElementById("hero-headline").textContent = data.headline;
-      document.getElementById("hero-sub").textContent = data.subheadline;
-      document.getElementById("hero-showcase-list").innerHTML = data.featured_items.map(i => `
-        <a class="showcase-link" href="${i.url}" target="_blank" rel="noopener">
-          <div><strong>${i.title}</strong><small>${i.tag}</small></div>
-          <span style="color:var(--gold); font-weight:900;">VER ↗</span>
-        </a>
-      `).join("");
-    })
-    .catch(() => {});
-
   function runPlanner() {
-    const sex = document.getElementById("p-sex").value;
-    const age = parseFloat(document.getElementById("p-age").value) || 37;
-    const weight = parseFloat(document.getElementById("p-weight").value) || 92;
-    const height = parseFloat(document.getElementById("p-height").value) || 177;
-    const act = parseFloat(document.getElementById("p-act").value) || 1.725;
-    const goal = document.getElementById("p-goal").value;
-
-    let bmr = (10 * weight) + (6.25 * height) - (5 * age) + (sex === "male" ? 5 : -161);
-    let tdee = bmr * act;
-    let pMult = 2.1, fMult = 0.85, split = "Push Pull Legs (Enfoque Glúteo, Pierna y Torso Equilibrado)", stack = `Creatina ${(weight >= 60 ? 5 : 3)}g + Whey Isolate + Pre-Entreno`;
-
-    if (goal === "volumen") { tdee += 350; }
-    else if (goal === "definicion") {
-      tdee -= 450; pMult = 2.4; fMult = 0.75;
-      split = "Torso / Pierna / Glúteo Especializado (Cargas pesadas)";
-      stack = `Whey Isolate + Creatina ${(weight >= 60 ? 5 : 3)}g + Omega-3 + Berberina`;
-    }
-
-    const kcal = Math.round(tdee);
-    const prot = Math.round(weight * pMult);
-    const fat = Math.round(weight * fMult);
-    const carbs = Math.max(40, Math.round((kcal - prot * 4 - fat * 9) / 4));
-
-    document.getElementById("out-kcal").textContent = kcal.toLocaleString();
+    var v = function (id, d) { var x = parseFloat(document.getElementById(id).value); return isFinite(x) ? x : d; };
+    var sex = document.getElementById("p-sex").value, age = v("p-age", 30), w = v("p-weight", 80), h = v("p-height", 175), act = v("p-act", 1.55), goal = document.getElementById("p-goal").value;
+    var tdee = (10 * w + 6.25 * h - 5 * age + (sex === "male" ? 5 : -161)) * act, pM = 2.0, fM = 0.9;
+    if (goal === "volumen") tdee += 300; else if (goal === "definicion") { tdee -= 450; pM = 2.3; fM = 0.8; }
+    var kcal = Math.round(tdee), prot = Math.round(w * pM), fat = Math.round(w * fM), carb = Math.max(40, Math.round((kcal - prot * 4 - fat * 9) / 4));
+    var en = document.documentElement.getAttribute("data-lang") === "en";
+    document.getElementById("out-kcal").textContent = kcal.toLocaleString(en ? "en-US" : "es-ES");
     document.getElementById("out-prot").textContent = prot + " g";
-    document.getElementById("out-carb").textContent = carbs + " g";
+    document.getElementById("out-carb").textContent = carb + " g";
     document.getElementById("out-fat").textContent = fat + " g";
-
-    document.getElementById("planner-synergy").innerHTML = `
-      <div class="card">
-        <span class="tag">1. NUTRICIÓN EXACTA</span>
-        <h3>${kcal} kcal • ${prot}g Proteína</h3>
-        <p style="font-size:0.9rem; color:var(--text-muted); margin-bottom:12px;">Calcula ahora cuántos gramos exactos en crudo de pollo, ternera, arroz y aceite debes pesar.</p>
-        <a href="nutricion.html" class="btn-outline">Ir a Báscula de Alimentos →</a>
-      </div>
-      <div class="card">
-        <span class="tag">2. ENTRENAMIENTO AVANZADO</span>
-        <h3>${split}</h3>
-        <p style="font-size:0.9rem; color:var(--text-muted); margin-bottom:12px;">Incluye base de datos ampliada con Hip Thrust con carga, Sentadillas Búlgaras, Zancadas con peldaño y mancuernas, Peso Muerto Rumano y máxima variedad multi-articular para todos los grupos musculares.</p>
-        <a href="entrenamiento.html" class="btn-outline">Ver Rutinas e Ilustraciones →</a>
-      </div>
-      <div class="card">
-        <span class="tag">3. SUPLEMENTACIÓN</span>
-        <h3>Protocolo ${weight} kg / ${age} años</h3>
-        <p style="font-size:0.9rem; color:var(--text-muted); margin-bottom:12px;">${stack}.</p>
-        <a href="suplementacion.html" class="btn-outline">Personalizar Stack →</a>
-      </div>
-    `;
   }
+  (function () {
+    var en = document.documentElement.getAttribute("data-lang") === "en";
+    var O = { "p-sex": en ? ["Male", "Female"] : ["Hombre", "Mujer"],
+      "p-act": en ? ["1-2 days/week", "3-4 days/week", "5-6 days/week", "Athlete / physical job"] : ["1-2 días/semana", "3-4 días/semana", "5-6 días/semana", "Atleta / trabajo físico"],
+      "p-goal": en ? ["Build muscle (+300 kcal)", "Recomposition", "Lose fat (−450 kcal)"] : ["Ganar músculo (+300 kcal)", "Recomposición", "Perder grasa (−450 kcal)"] };
+    Object.keys(O).forEach(function (id) { var opts = document.getElementById(id).options; O[id].forEach(function (t, i) { if (opts[i]) opts[i].textContent = t; }); });
+  })();
   runPlanner();
 </script>
-  <script src="self-heal.js"></script>
-  <footer style="width: 100%; background: #07080b; border-top: 1px solid rgba(255, 255, 255, 0.08); color: #a0aec0; padding: 40px 30px; font-size: 0.88rem; box-sizing: border-box;">
-    <div style="width: 100%; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 30px; align-items: flex-start;">
-      <div style="flex: 1; min-width: 280px;">
-        <h4 style="color: #fff; font-size: 1rem; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 1px;">Community16 LLC</h4>
-        <p style="margin: 0 0 8px 0;">Dirección: 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA</p>
-        <p style="margin: 0 0 8px 0;">Correo: <a href="mailto:community16jalda@gmail.com" style="color: var(--gold, #d4af37); text-decoration: none;">community16jalda@gmail.com</a></p>
-        <p style="margin: 0;">Teléfono: <a href="tel:+15054375675" style="color: var(--gold, #d4af37); text-decoration: none;">+1 505 437 5675</a></p>
-      </div>
-      <div style="flex: 1; min-width: 240px; display: flex; flex-direction: column; gap: 10px;">
-        <h4 style="color: #fff; font-size: 1rem; margin-bottom: 2px; text-transform: uppercase; letter-spacing: 1px;">Legal y Privacidad</h4>
-        <a href="index.html" style="color: #a0aec0; text-decoration: none; transition: color 0.2s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#a0aec0'">Aviso Legal</a>
-        <a href="index.html" style="color: #a0aec0; text-decoration: none; transition: color 0.2s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#a0aec0'">Política de Privacidad</a>
-        <a href="index.html" style="color: #a0aec0; text-decoration: none; transition: color 0.2s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#a0aec0'">Términos de Servicio</a>
-      </div>
+<script src="self-heal.js"></script>
+<footer class="site-foot">
+  <div class="cols">
+    <div style="min-width:260px;flex:1">
+      <h4>DAZ Performance</h4>
+      <p><span data-l="es">Asesoría deportiva online: entrenamiento, nutrición y suplementación.</span><span data-l="en">Online fitness coaching: training, nutrition and supplements.</span></p>
+      <p style="margin-top:10px">Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA</p>
+      <p><a href="mailto:community16jalda@gmail.com">community16jalda@gmail.com</a> · <a href="tel:+15054375675">+1 505 437 5675</a></p>
     </div>
-    <div style="width: 100%; margin-top: 30px; border-top: 1px solid rgba(255, 255, 255, 0.04); padding-top: 20px; text-align: center; font-size: 0.78rem; color: #718096;">
-      &copy; Community16 LLC. Todos los derechos reservados.
+    <div class="links" style="min-width:200px">
+      <h4><span data-l="es">Coaching</span><span data-l="en">Coaching</span></h4>
+      <a href="#planes"><span data-l="es">Planes y precios</span><span data-l="en">Plans &amp; pricing</span></a>
+      <a href="perfil.html"><span data-l="es">Mi cuenta · Telegram</span><span data-l="en">My account · Telegram</span></a>
+      <a href="faq.html"><span data-l="es">Preguntas frecuentes</span><span data-l="en">FAQ</span></a>
     </div>
-  </footer>
+    <div class="links" style="min-width:200px">
+      <h4><span data-l="es">Legal</span><span data-l="en">Legal</span></h4>
+      <a href="legal.html#aviso"><span data-l="es">Aviso legal</span><span data-l="en">Legal notice</span></a>
+      <a href="legal.html#privacidad"><span data-l="es">Política de privacidad</span><span data-l="en">Privacy policy</span></a>
+      <a href="legal.html#terminos"><span data-l="es">Términos y cancelación</span><span data-l="en">Terms &amp; cancellation</span></a>
+    </div>
+  </div>
+  <p class="disc"><span data-l="es">La información de DAZ Performance es orientativa y no sustituye el consejo médico. © Community16 LLC.</span><span data-l="en">DAZ Performance information is for guidance only and does not replace medical advice. © Community16 LLC.</span></p>
+</footer>
 </body>
 </html>

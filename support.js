@@ -55,7 +55,7 @@
     document.head.appendChild(el("style", {}, css));
     var b = el("button", { id: "dz-sup-b", "aria-label": T.btn }, "💬 " + T.btn);
     var p = el("div", { id: "dz-sup", role: "dialog" },
-      '<header><img src="/daz-performance-logo.jpg" alt="DAZ"><span>' + T.title + '</span><button aria-label="x">×</button></header>' +
+      '<header><img src="/assets/logo-192.png" alt="DAZ"><span>' + T.title + '</span><button aria-label="x">×</button></header>' +
       '<div id="dz-log"></div><div id="dz-q"></div><form id="dz-f"><input placeholder="' + T.ph + '" maxlength="300"><button>' + T.send + "</button></form>");
     document.body.appendChild(b); document.body.appendChild(p);
     var log = p.querySelector("#dz-log"), q = p.querySelector("#dz-q"), inp = p.querySelector("input");

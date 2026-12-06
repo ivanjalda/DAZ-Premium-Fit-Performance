@@ -12,8 +12,10 @@
     bar.className = "daz-nov";
     bar.innerHTML = "<b>Novedades de hoy · " + d.fecha + "</b>" +
       d.items.map(i => '<a href="' + i.u + '"><span>' + i.t + "</span>" + i.n + " →</a>").join("");
+    const trust = document.querySelector(".trust");
     const header = document.querySelector(".daz-header");
-    if (header && header.nextSibling) header.parentNode.insertBefore(bar, header.nextSibling);
+    if (trust && trust.nextSibling) trust.parentNode.insertBefore(bar, trust.nextSibling);
+    else if (header && header.nextSibling) header.parentNode.insertBefore(bar, header.nextSibling);
     else document.body.prepend(bar);
   }).catch(() => {});
 })();

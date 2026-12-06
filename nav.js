@@ -11,7 +11,7 @@
       nav_supps: "Suplementación",
       nav_blog: "Ciencia & Blog",
       nav_profile: "Mi Cuenta & Telegram",
-      nav_shop: "Tienda Oficial ↗",
+      nav_shop: "⭐ Coaching desde 1,99 €",
       eco_title: "ECOSISTEMA OFICIAL • COMMUNITY16 GROUP",
       eco_dpf: "DAZ PREMIUM FIT (Ropa Deportiva & Suplementación) ↗",
       eco_daz: "DAZMOND® (Moda & Calzado) ↗",
@@ -26,7 +26,7 @@
       nav_supps: "Supplements",
       nav_blog: "Science & Blog",
       nav_profile: "My Account & Telegram",
-      nav_shop: "Official Store ↗",
+      nav_shop: "⭐ Coaching from €1.99",
       eco_title: "OFFICIAL ECOSYSTEM • COMMUNITY16 GROUP",
       eco_dpf: "DAZ PREMIUM FIT (Bodybuilding Apparel & Supplements) ↗",
       eco_daz: "DAZMOND® (Fashion & Footwear) ↗",
@@ -325,6 +325,9 @@
     }
     @media (max-width: 860px) {
       .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+      .daz-nav { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; width: 100%; padding-bottom: 4px; }
+      .daz-nav::-webkit-scrollbar { display: none; }
+      .daz-nav a.nav-link, .daz-nav .lang-switch, .daz-nav a.nav-cta { white-space: nowrap; flex: 0 0 auto; }
     }
   `;
 
@@ -352,14 +355,6 @@
   ];
 
   const topHTML = `
-    <div class="daz-eco-bar">
-      <span class="eco-title">${t.eco_title}</span>
-      <div class="daz-eco-links">
-        <a href="${STORE_DPF}" target="_blank" rel="noopener">${t.eco_dpf}</a>
-        <a href="${STORE_DAZMOND}" target="_blank" rel="noopener">${t.eco_daz}</a>
-        <a href="${STORE_VALMONT}" target="_blank" rel="noopener">${t.eco_val}</a>
-      </div>
-    </div>
     <header class="daz-header">
       <a href="index.html" class="daz-brand"><img class="daz-brand-logo" src="assets/logo-192.png" alt="DAZ Performance" width="38" height="38" />
         <span>DAZ <span class="gold">PERFORMANCE</span></span>
@@ -367,66 +362,15 @@
       <nav class="daz-nav">
         ${pages.map(p => `<a href="${p.href}" class="nav-link ${path === p.href ? 'active' : ''}">${p.label}</a>`).join("")}
         <button class="lang-switch" onclick="toggleDazLang()">${currentLang === "es" ? "🇺🇸 EN (USA)" : "🇪🇸 ES"}</button>
-        <a href="${STORE_DPF}" target="_blank" rel="noopener" class="nav-cta">${t.nav_shop}</a>
+        <a href="index.html#planes" class="nav-cta">${t.nav_shop}</a>
       </nav>
     </header>
   `;
 
   const bottomHTML = `
-    <section class="daz-luxury-showcase">
-      <div class="daz-luxury-head">
-        <div>
-          <span>${t.univ_kicker}</span>
-          <h2>${t.univ_title}</h2>
-        </div>
-      </div>
-      <div class="grid-3">
-        <div class="daz-ad-card">
-          <div class="daz-ad-img-wrap">
-            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=900&q=80" alt="DAZ Premium Fit Bodybuilding Apparel" loading="lazy" />
-            <div class="daz-ad-img-overlay"></div>
-          </div>
-          <div class="daz-ad-body">
-            <div>
-              <small>BODYBUILDING APPAREL & SUPPLEMENTS</small>
-              <h3>DAZ PREMIUM FIT®</h3>
-              <p>${currentLang === "en" ? "Engineered bodybuilding apparel, heavyweight pump tees, compression gear, and clinical-grade essentials." : "Ropa deportiva técnica diseñada para el físico atlético, cortes oversized de alto gramaje, prendas de compresión y suplementación esencial."}</p>
-            </div>
-            <a href="${STORE_DPF}" target="_blank" rel="noopener" class="btn-outline">${currentLang === "en" ? "Shop DAZ Premium Fit ↗" : "Visitar Tienda DAZ Premium Fit ↗"}</a>
-          </div>
-        </div>
-        <div class="daz-ad-card">
-          <div class="daz-ad-img-wrap">
-            <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=900&q=80" alt="DAZMOND Luxury Fashion" loading="lazy" />
-            <div class="daz-ad-img-overlay"></div>
-          </div>
-          <div class="daz-ad-body">
-            <div>
-              <small>FASHION, FOOTWEAR & ACCESSORIES • US TRADEMARK</small>
-              <h3>DAZMOND® & CO.</h3>
-              <p>${currentLang === "en" ? "Contemporary luxury streetwear, exclusive footwear, and signature accessories." : "Estética urbana sofisticada, calzado exclusivo y accesorios diseñados con identidad propia para destacar fuera del gimnasio."}</p>
-            </div>
-            <a href="${STORE_DAZMOND}" target="_blank" rel="noopener" class="btn-outline">${currentLang === "en" ? "Explore DAZMOND® ↗" : "Explorar Colección DAZMOND® ↗"}</a>
-          </div>
-        </div>
-        <div class="daz-ad-card">
-          <div class="daz-ad-img-wrap">
-            <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=900&q=80" alt="Valmont & Co Financial Academy" loading="lazy" />
-            <div class="daz-ad-img-overlay"></div>
-          </div>
-          <div class="daz-ad-body">
-            <div>
-              <small>GLOBAL MARKETS & INVESTMENT ACADEMY</small>
-              <h3>VALMONT & CO.</h3>
-              <p>${currentLang === "en" ? "Advanced financial education, equity & real estate protocols led by Ivan J. Valmont." : "Formación financiera avanzada, protocolos de inversión bursátil e inmobiliaria liderados por Ivan J. Valmont."}</p>
-            </div>
-            <a href="${STORE_VALMONT}" target="_blank" rel="noopener" class="btn-outline">${currentLang === "en" ? "Access Valmont & Co. ↗" : "Acceder a Valmont & Co. ↗"}</a>
-          </div>
-        </div>
-      </div>
-    </section>
+
     <footer class="daz-footer">
-      <p><strong>DAZ PERFORMANCE</strong> • División Científica de <a href="${STORE_DPF}" target="_blank" style="color:var(--gold); text-decoration:none;">DAZ Premium Fit®</a> • Community16 LLC</p>
+      <p><strong>DAZ PERFORMANCE</strong> • ${currentLang === "en" ? "Online fitness coaching" : "Asesoría deportiva online"} • Community16 LLC • <a href="legal.html#aviso" style="color:var(--gold); text-decoration:none;">${currentLang === "en" ? "Legal" : "Aviso legal"}</a> • <a href="legal.html#privacidad" style="color:var(--gold); text-decoration:none;">${currentLang === "en" ? "Privacy" : "Privacidad"}</a> • <a href="legal.html#terminos" style="color:var(--gold); text-decoration:none;">${currentLang === "en" ? "Terms" : "Términos"}</a></p>
     </footer>
   `;
 
