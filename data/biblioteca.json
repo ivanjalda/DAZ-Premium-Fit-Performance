@@ -1,6 +1,14 @@
 {
   "ejercicios": [
     {
+      "id": "zancadas",
+      "name": "Zancadas con mancuernas",
+      "musc": "Cuádriceps y glúteo",
+      "page": "ejercicio-zancadas.html",
+      "iso": "2026-12-06",
+      "date": "06/12/2026"
+    },
+    {
       "id": "hip-thrust",
       "name": "Hip thrust",
       "musc": "Glúteo",
@@ -58,6 +66,16 @@
     }
   ],
   "recetas": [
+    {
+      "id": "merluza-quinoa",
+      "name": "Merluza con quinoa y verduras",
+      "obj": "Definición",
+      "kcal": 470,
+      "prot": 40,
+      "page": "receta-merluza-quinoa.html",
+      "iso": "2026-12-06",
+      "date": "06/12/2026"
+    },
     {
       "id": "revuelto-huevos-pavo",
       "name": "Revuelto de huevos y pavo con tostada",

@@ -1,5 +1,22 @@
 [
   {
+    "id": "sueno-y-musculo",
+    "category": "RECUPERACIÓN",
+    "title": "Dormir para crecer: el sueño también es entrenamiento",
+    "summary": "Dormir poco reduce la fuerza, empeora la recuperación y favorece la pérdida de músculo en déficit.",
+    "points": [
+      "Objetivo: 7–9 horas por noche.",
+      "Horario regular: acostarse y levantarse a la misma hora ayuda más que dormir mucho un día.",
+      "Habitación oscura, fresca y sin pantallas 30–60 minutos antes.",
+      "Evita la cafeína en las 6–8 horas previas a dormir."
+    ],
+    "tip": "Pon una alarma para irte a la cama, no solo para levantarte.",
+    "date": "06/12/2026",
+    "iso": "2026-12-06",
+    "read_time": "2 min",
+    "page": "blog-sueno-y-musculo.html"
+  },
+  {
     "id": "descanso-entre-series",
     "category": "ENTRENAMIENTO",
     "title": "¿Cuánto descansar entre series?",

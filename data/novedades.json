@@ -1,25 +1,25 @@
 {
-  "fecha": "05/12/2026",
+  "fecha": "06/12/2026",
   "items": [
     {
       "t": "Guía",
-      "n": "Cómo medir tu composición corporal",
-      "u": "guia-composicion-corporal.html"
+      "n": "Test aeróbicos y zonas de frecuencia cardiaca",
+      "u": "guia-test-aerobicos-y-frecuencia-cardiaca.html"
     },
     {
       "t": "Artículo",
-      "n": "¿Cuánto descansar entre series?",
-      "u": "blog-descanso-entre-series.html"
+      "n": "Dormir para crecer: el sueño también es entrenamiento",
+      "u": "blog-sueno-y-musculo.html"
     },
     {
       "t": "Ejercicio",
-      "n": "Hip thrust",
-      "u": "ejercicio-hip-thrust.html"
+      "n": "Zancadas con mancuernas",
+      "u": "ejercicio-zancadas.html"
     },
     {
       "t": "Receta",
-      "n": "Revuelto de huevos y pavo con tostada",
-      "u": "receta-revuelto-huevos-pavo.html"
+      "n": "Merluza con quinoa y verduras",
+      "u": "receta-merluza-quinoa.html"
     }
   ]
 }
