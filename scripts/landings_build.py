@@ -1,0 +1,202 @@
+#!/usr/bin/env python3
+"""Páginas de búsqueda (SEO) de DAZ Performance para EE. UU., en inglés y en español.
+Cada página es de un solo idioma, apunta a lo que busca la gente y lleva a la prueba gratis (start.html)
+y a los planes con los enlaces de pago que ya existen. Solo librería estándar."""
+import html
+import json
+import os
+
+SITE = "https://dazperformance.com"
+PAY = {
+    "sup": "https://buy.stripe.com/9B614oafibGQbmKgX41gZ0Z",
+    "train": "https://buy.stripe.com/cNi3cw87acKU8ay22a1gZ0X",
+    "nutri": "https://buy.stripe.com/4gM8wQ7365is9eC5em1gZ0Y",
+    "full": "https://buy.stripe.com/fZueVefzC9yI0I66iq1gY2W",
+}
+
+T = {
+    "en": {
+        "trial": "Start your 7-day free trial", "plans": "See plans", "nocard": "No card · No commitment · Cancel anytime",
+        "how": "How it works", "steps": [("Tell us your goal", "Weight, goal and the days you can train. One minute."),
+                                         ("Get your plan every morning", "Your workout, meals in grams and supplements arrive privately on Telegram."),
+                                         ("Weekly check-in", "Answer 7 quick questions each week. Your coach reviews them and adjusts the plan.")],
+        "plans_t": "Plans", "per": "/mo", "eur": "Billed in euros by Stripe; your bank converts it to dollars automatically.",
+        "p": [("🎁", "Free trial", "$0 · 7 days", "Full plan on Telegram for 7 days", "start.html?lang=en", "Start free"),
+              ("💊", "Supplements Pack", "€1.99", "Your supplements with doses and timing", PAY["sup"], "Choose"),
+              ("🏋️", "Training Pack", "€2.99", "Your daily workout on Telegram", PAY["train"], "Choose"),
+              ("🍽️", "Nutrition Pack", "€2.99", "Your daily meal plan in grams and macros", PAY["nutri"], "Choose"),
+              ("⭐", "Complete Pack", "€4.99", "Training + nutrition + supplements + weekly check-in", PAY["full"], "Get full coaching")],
+        "coach": "Your coach's qualifications", "creds": ["Master's in Sports Nutrition", "Certified Personal Trainer", "Sports Coaching", "Sports Supplementation"],
+        "faq": "FAQ", "home": "index.html", "other": "Ver en español", "disc": "Guidance for healthy adults. It does not replace medical advice.",
+    },
+    "es": {
+        "trial": "Empieza gratis 7 días", "plans": "Ver planes", "nocard": "Sin tarjeta · Sin permanencia · Cancela cuando quieras",
+        "how": "Cómo funciona", "steps": [("Cuéntanos tu objetivo", "Peso, objetivo y los días que puedes entrenar. Un minuto."),
+                                          ("Recibe tu plan cada mañana", "Tu entrenamiento, tu menú en gramos y tus suplementos te llegan en privado por Telegram."),
+                                          ("Revisión semanal", "Cada semana respondes 7 preguntas rápidas. Tu coach las revisa y ajusta el plan.")],
+        "plans_t": "Planes", "per": "/mes", "eur": "Se cobra en euros con Stripe; si pagas desde EE. UU., tu banco lo convierte a dólares solo.",
+        "p": [("🎁", "Prueba gratis", "0 € · 7 días", "El plan completo en Telegram durante 7 días", "start.html?lang=es", "Empezar gratis"),
+              ("💊", "Pack Suplementos", "1,99 €", "Tus suplementos con dosis y horario", PAY["sup"], "Elegir"),
+              ("🏋️", "Pack Entrenamiento", "2,99 €", "Tu entrenamiento diario en Telegram", PAY["train"], "Elegir"),
+              ("🍽️", "Pack Nutrición", "2,99 €", "Tu menú diario en gramos y tus macros", PAY["nutri"], "Elegir"),
+              ("⭐", "Pack Completo", "4,99 €", "Entreno + nutrición + suplementos + revisión semanal", PAY["full"], "Quiero el coaching completo")],
+        "coach": "Formación de tu coach", "creds": ["Máster en Nutrición Deportiva", "Entrenador Personal certificado", "Coaching Deportivo", "Suplementación Deportiva"],
+        "faq": "Preguntas frecuentes", "home": "index.html", "other": "View in English", "disc": "Orientación para adultos sanos. No sustituye el consejo médico.",
+    },
+}
+
+PAGES = [
+    {"file": "online-personal-trainer.html", "lang": "en", "pair": "entrenador-personal-online.html",
+     "title": "Affordable Online Personal Trainer from €1.99/mo | DAZ Performance",
+     "desc": "A certified online personal trainer on your phone: a daily workout for your goal and schedule, weekly check-ins and coach messages on Telegram. 7-day free trial.",
+     "kicker": "Online personal training", "h1": "An online personal trainer that fits your budget",
+     "lead": "Get a workout built for your goal and the days you can train, delivered every morning on Telegram, with weekly check-ins from a certified coach. Ideal if you train at a gym in Miami, New York, Los Angeles or anywhere in the U.S.",
+     "points": [("Built for your schedule", "3, 4, 5 or 6 training days a week. Sets, reps, rest and technique for every exercise."),
+                ("Real progression", "Your plan moves with you: update your weight with /peso and your coach adjusts the load and volume."),
+                ("Much cheaper than in-person", "A full coaching plan costs less per month than a single gym session with a trainer.")],
+     "faq": [("Is this a real personal trainer or an app?", "Your plan is designed with your data and reviewed weekly by a certified personal trainer with a Master's in Sports Nutrition. You can message your coach on Telegram."),
+             ("Do I need a gym?", "The plan is designed for the gym. If you train at home, tell your coach and the exercises are adapted."),
+             ("How do I cancel?", "Anytime, no commitment: email community16jalda@gmail.com or message us on Telegram.")]},
+    {"file": "online-nutrition-coach.html", "lang": "en", "pair": "nutricionista-deportivo-online.html",
+     "title": "Online Nutrition Coach & Macro Meal Plan from €2.99/mo | DAZ Performance",
+     "desc": "Personalized macros and a daily meal plan in grams for fat loss or muscle gain, from a coach with a Master's in Sports Nutrition. Delivered on Telegram. 7 days free.",
+     "kicker": "Online nutrition coaching", "h1": "Your macros and meal plan, done for you every day",
+     "lead": "Stop guessing. Get calories and macros calculated for your body and goal, plus a daily meal plan in grams with regular grocery-store food, delivered on Telegram and adjusted every week.",
+     "points": [("Fat loss or muscle gain", "Calories set for your goal: cut, lean bulk or recomposition."),
+                ("Meals in grams", "Exactly how much chicken, rice, eggs or oats to weigh. Easy recipes included."),
+                ("Adjusted weekly", "Your weekly check-in (weight, sleep, energy, diet) tells your coach what to change.")],
+     "faq": [("Is this a medical diet?", "No. It is sports nutrition coaching for healthy adults. If you have a medical condition, check with your doctor first."),
+             ("Can I eat foods I like?", "Yes. Tell your coach on Telegram what you don't eat and the menu is adapted."),
+             ("What does it cost?", "The Nutrition Pack is €2.99/mo; the Complete Pack with training and supplements is €4.99/mo. 7 days free first.")]},
+    {"file": "workout-and-meal-plan.html", "lang": "en", "pair": "plan-de-entrenamiento-y-dieta.html",
+     "title": "Personalized Workout and Meal Plan on Your Phone | DAZ Performance",
+     "desc": "A custom workout and meal plan for your goal, sent every morning on Telegram: workouts, macros, meals in grams and supplements. 7-day free trial, then from €1.99/mo.",
+     "kicker": "Custom workout + meal plan", "h1": "A workout and meal plan made for you, not a template",
+     "lead": "Training, nutrition and supplements in one plan, calculated with your weight, goal and training days. Every morning it's on your phone; every week it gets better.",
+     "points": [("Everything in one place", "Today's workout, today's meals and today's supplements in one Telegram message."),
+                ("Science-based", "Built on evidence about hypertrophy, fat loss and supplements. No fads."),
+                ("Free tools too", "Macro calculator, 838 exercises with technique and a 120-topic guide, free forever.")],
+     "faq": [("What happens after 7 days?", "Nothing is charged automatically. If you like it, choose a pack. If not, you just stop getting the plan."),
+             ("Do I need to download an app?", "Only Telegram, which is free. Your plan arrives as a private message."),
+             ("Is it in English?", "Yes. The whole plan, the bot and the website are available in English and Spanish.")]},
+    {"file": "entrenador-personal-online.html", "lang": "es", "pair": "online-personal-trainer.html",
+     "title": "Entrenador Personal Online Barato desde 1,99 €/mes | DAZ Performance",
+     "desc": "Entrenador personal online certificado en tu móvil: rutina diaria para tu objetivo y tus días, revisión semanal y mensajes con tu coach por Telegram. 7 días gratis.",
+     "kicker": "Entrenamiento personal online", "h1": "Un entrenador personal online que cabe en tu bolsillo",
+     "lead": "Recibe cada mañana en Telegram una rutina hecha para tu objetivo y los días que puedes entrenar, con revisión semanal de un coach certificado. Para hispanos en Miami, Houston, Los Ángeles, Nueva York o cualquier lugar de EE. UU. y España.",
+     "points": [("Hecho a tu horario", "3, 4, 5 o 6 días a la semana. Series, repeticiones, descansos y técnica de cada ejercicio."),
+                ("Progresión real", "Tu plan avanza contigo: actualiza tu peso con /peso y tu coach ajusta cargas y volumen."),
+                ("Mucho más barato que en persona", "Un mes de coaching completo cuesta menos que una sola sesión con entrenador en el gimnasio.")],
+     "faq": [("¿Es un entrenador de verdad o una app?", "Tu plan se diseña con tus datos y lo revisa cada semana un entrenador personal certificado con máster en nutrición deportiva. Puedes escribirle por Telegram."),
+             ("¿Necesito gimnasio?", "El plan está pensado para gimnasio. Si entrenas en casa, díselo a tu coach y adaptamos los ejercicios."),
+             ("¿Cómo cancelo?", "Cuando quieras, sin permanencia: escribe a community16jalda@gmail.com o por Telegram.")]},
+    {"file": "nutricionista-deportivo-online.html", "lang": "es", "pair": "online-nutrition-coach.html",
+     "title": "Nutricionista Deportivo Online: Dieta y Macros desde 2,99 €/mes | DAZ Performance",
+     "desc": "Macros personalizados y menú diario en gramos para perder grasa o ganar músculo, de un coach con máster en nutrición deportiva. Por Telegram. 7 días gratis.",
+     "kicker": "Asesoría de nutrición deportiva online", "h1": "Tu dieta y tus macros, hechos para ti cada día",
+     "lead": "Deja de adivinar. Recibe tus calorías y macros calculados para tu cuerpo y tu objetivo, y un menú diario en gramos con comida normal del supermercado, en Telegram y ajustado cada semana.",
+     "points": [("Perder grasa o ganar músculo", "Calorías según tu objetivo: definición, volumen limpio o recomposición."),
+                ("Menú en gramos", "Cuánto pollo, arroz, huevos o avena pesar exactamente. Con recetas fáciles."),
+                ("Ajustado cada semana", "Tu revisión semanal (peso, sueño, energía, dieta) le dice a tu coach qué cambiar.")],
+     "faq": [("¿Es una dieta médica?", "No. Es asesoría de nutrición deportiva para adultos sanos. Si tienes una enfermedad, consulta antes con tu médico."),
+             ("¿Puedo comer lo que me gusta?", "Sí. Dile a tu coach por Telegram lo que no comes y adaptamos el menú."),
+             ("¿Cuánto cuesta?", "El Pack Nutrición cuesta 2,99 €/mes y el Pack Completo, con entrenamiento y suplementos, 4,99 €/mes. Primero, 7 días gratis.")]},
+    {"file": "plan-de-entrenamiento-y-dieta.html", "lang": "es", "pair": "workout-and-meal-plan.html",
+     "title": "Plan de Entrenamiento y Dieta Personalizado en tu Móvil | DAZ Performance",
+     "desc": "Rutina y dieta personalizadas para tu objetivo, cada mañana en Telegram: entrenamiento, macros, menú en gramos y suplementos. 7 días gratis y después desde 1,99 €/mes.",
+     "kicker": "Rutina + dieta personalizadas", "h1": "Un plan de entrenamiento y dieta hecho para ti, no una plantilla",
+     "lead": "Entrenamiento, nutrición y suplementos en un solo plan, calculado con tu peso, tu objetivo y tus días de entreno. Cada mañana en tu móvil; cada semana, mejor.",
+     "points": [("Todo en un sitio", "El entreno, las comidas y los suplementos del día en un solo mensaje de Telegram."),
+                ("Con base científica", "Basado en la evidencia sobre hipertrofia, pérdida de grasa y suplementos. Sin modas."),
+                ("Herramientas gratis", "Calculadora de macros, 838 ejercicios con técnica y una guía de 120 temas, gratis siempre.")],
+     "faq": [("¿Qué pasa después de los 7 días?", "No se cobra nada solo. Si te gusta, eliges un pack. Si no, dejas de recibir el plan."),
+             ("¿Tengo que descargar una app?", "Solo Telegram, que es gratis. Tu plan llega como mensaje privado."),
+             ("¿Está en español?", "Sí. El plan, el bot y la web están en español y en inglés.")]},
+]
+
+CSS = """*{box-sizing:border-box;margin:0;padding:0}body{width:100%;overflow-x:hidden;background:#0b0b0b;color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{width:100%;padding:0 clamp(16px,4vw,64px)}.hero{padding:clamp(40px,7vw,88px) 0;background:radial-gradient(1100px 480px at 80% -10%,rgba(212,175,55,.18),transparent 60%),linear-gradient(180deg,#12151c,#090b0f);border-bottom:1px solid rgba(255,255,255,.1)}
+.k{display:inline-block;font-size:.78rem;font-weight:900;color:#d4af37;letter-spacing:1.6px;text-transform:uppercase;margin-bottom:12px}h1{font-size:clamp(2rem,4.2vw,3.3rem);font-weight:900;line-height:1.08;margin-bottom:16px;max-width:1000px}
+h2{font-size:clamp(1.4rem,2.4vw,2.1rem);font-weight:900;margin-bottom:18px}h3{font-size:1.08rem;margin-bottom:6px}p{color:#a0aec0;line-height:1.65}.lead{font-size:1.12rem;max-width:860px;margin-bottom:24px}
+.b{display:inline-flex;align-items:center;justify-content:center;font-weight:900;padding:15px 24px;border-radius:10px;text-decoration:none;border:1px solid transparent}.g{background:linear-gradient(135deg,#d4af37,#f3d266);color:#0b0b0b}.o{border-color:rgba(255,255,255,.18);color:#fff}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:12px}.note{font-size:.88rem;color:#cbd5e1}.s{padding:clamp(44px,6vw,80px) 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.g5{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.c{background:#12151c;border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:22px}
+.c.best{border-color:#d4af37;background:linear-gradient(180deg,#1a170b,#12151c 45%)}.pr{font-size:1.8rem;font-weight:900;margin:6px 0}.pr small{font-size:.85rem;color:#a0aec0}.c .b{width:100%;margin-top:14px}
+.cred{display:flex;flex-wrap:wrap;gap:10px}.cred span{border:1px solid rgba(212,175,55,.4);border-radius:20px;padding:8px 14px;color:#f3d266;font-weight:700;font-size:.9rem}
+details{background:#12151c;border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:16px 18px;margin-bottom:12px}summary{cursor:pointer;font-weight:800}details p{margin-top:8px}
+.n{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(212,175,55,.4);color:#d4af37;font-weight:900;margin-bottom:12px}
+.f{padding:30px clamp(16px,4vw,64px);font-size:.85rem;color:#718096}.f a{color:#cbd5e1}
+@media(max-width:1100px){.g5{grid-template-columns:repeat(3,1fr)}}@media(max-width:800px){.g3,.g5{grid-template-columns:1fr}}"""
+
+
+def e(s):
+    return html.escape(s, quote=True)
+
+
+def page(pg):
+    t = T[pg["lang"]]
+    L = pg["lang"]
+    url = f"{SITE}/{pg['file']}"
+    faq_ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in pg["faq"]]},
+        {"@type": "Service", "name": pg["h1"], "serviceType": "Online fitness and nutrition coaching", "areaServed": ["US", "ES"],
+         "provider": {"@type": "Organization", "name": "DAZ Performance", "url": SITE + "/", "parentOrganization": {"@type": "Organization", "name": "Community16 LLC"}},
+         "offers": [{"@type": "Offer", "name": n, "price": p.replace("€", "").replace(",", ".").strip(), "priceCurrency": "EUR", "url": u}
+                    for _, n, p, _, u, _ in t["p"][1:]]}]}
+    plans = "".join(
+        f'<div class="c{" best" if i == 4 else ""}"><div style="font-size:1.6rem">{ic}</div><h3>{e(n)}</h3>'
+        f'<div class="pr">{e(p)}{"" if i == 0 else f" <small>{t["per"]}</small>"}</div><p>{e(d)}</p>'
+        f'<a class="b {"g" if i in (0, 4) else "o"}" href="{e(u)}"{"" if i == 0 else " target=\"_blank\" rel=\"noopener\""}>{e(btn)}</a></div>'
+        for i, (ic, n, p, d, u, btn) in enumerate(t["p"]))
+    steps = "".join(f'<div class="c"><div class="n">{i + 1}</div><h3>{e(a)}</h3><p>{e(b)}</p></div>' for i, (a, b) in enumerate(t["steps"]))
+    pts = "".join(f'<div class="c"><h3>{e(a)}</h3><p>{e(b)}</p></div>' for a, b in pg["points"])
+    faq = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in pg["faq"])
+    creds = "".join(f"<span>🎓 {e(c)}</span>" for c in t["creds"])
+    return f"""<!DOCTYPE html>
+<html lang="{L}" data-lang="{L}">
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>try{{localStorage.setItem('daz_lang','{L}')}}catch(x){{}}</script>
+<title>{e(pg['title'])}</title>
+<meta name="description" content="{e(pg['desc'])}" />
+<link rel="canonical" href="{url}" />
+<link rel="alternate" hreflang="{L}" href="{url}" />
+<link rel="alternate" hreflang="{'es' if L == 'en' else 'en'}" href="{SITE}/{pg['pair']}" />
+<link rel="icon" href="/favicon.ico" sizes="any" /><link rel="icon" type="image/png" sizes="192x192" href="/assets/logo-192.png" />
+<meta name="theme-color" content="#0b0b0b" />
+<meta property="og:type" content="website" /><meta property="og:site_name" content="DAZ Performance" />
+<meta property="og:title" content="{e(pg['title'])}" /><meta property="og:description" content="{e(pg['desc'])}" />
+<meta property="og:url" content="{url}" /><meta property="og:image" content="{SITE}/assets/og-image.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<script type="application/ld+json">{json.dumps(faq_ld, ensure_ascii=False)}</script>
+<style>{CSS}</style>
+</head>
+<body>
+<section class="hero"><div class="w">
+<span class="k">{e(pg['kicker'])}</span><h1>{e(pg['h1'])}</h1><p class="lead">{e(pg['lead'])}</p>
+<div class="ctas"><a class="b g" href="start.html?lang={L}">🎁 {e(t['trial'])}</a><a class="b o" href="#plans">{e(t['plans'])}</a></div>
+<p class="note">{e(t['nocard'])}</p>
+</div></section>
+<section class="s"><div class="w"><div class="g3">{pts}</div></div></section>
+<section class="s"><div class="w"><h2>{e(t['how'])}</h2><div class="g3">{steps}</div></div></section>
+<section class="s" id="plans"><div class="w"><h2>{e(t['plans_t'])}</h2><div class="g5">{plans}</div><p class="note" style="margin-top:14px">💳 {e(t['eur'])}</p></div></section>
+<section class="s"><div class="w"><h2>{e(t['coach'])}</h2><div class="cred">{creds}</div></div></section>
+<section class="s"><div class="w"><h2>{e(t['faq'])}</h2>{faq}
+<div class="ctas" style="margin-top:22px"><a class="b g" href="start.html?lang={L}">🎁 {e(t['trial'])}</a></div></div></section>
+<footer class="f"><p>DAZ Performance · Community16 LLC · <a href="{t['home']}">dazperformance.com</a> · <a href="{pg['pair']}">{e(t['other'])}</a> · <a href="legal.html">Legal</a></p><p style="margin-top:6px">{e(t['disc'])}</p></footer>
+<script src="nav.js"></script><script src="/support.js" defer></script>
+</body>
+</html>
+"""
+
+
+def main():
+    for pg in PAGES:
+        with open(pg["file"], "w", encoding="utf-8") as f:
+            f.write(page(pg))
+        print("OK", pg["file"])
+
+
+if __name__ == "__main__":
+    os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+    main()
