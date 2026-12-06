@@ -3,7 +3,7 @@
 Cada día crea:
 - social/img/AAAA-MM-DD.jpg       (cuadrada 1080x1080: Instagram, Facebook, Threads)
 - social/img/AAAA-MM-DD-pin.jpg   (vertical 1000x1500: Pinterest, historias)
-- social/posts.json               (texto listo para copiar y pegar en cada red)
+- social/posts.json               (texto en español y en inglés para cada red)
 - social/feed.xml                 (feed RSS: Pinterest y otras webs lo publican solas)
 Todas las imágenes llevan el logo y venden la suscripción Premium.
 Solo usa Pillow (gratis).
@@ -83,6 +83,29 @@ POSTS = [
      "Si cada semana subes un poco el peso o las repeticiones, creces. Así de simple.", None,
      "Apunta, progresa, repite. Tu sesión diaria te dice qué hacer."),
 ]
+# Texto en inglés de cada publicación (todas las redes van en español y en inglés)
+EN = {
+    "ELIGE TU PACK": "Choose your pack. Pay only for what you need, or get all 3 with the Complete Pack and save €2.98 a month 👉",
+    "TODAS LAS RUTINAS + TU SESIÓN DIARIA": "Every routine + your daily session. Your coach on Telegram for €2.99/month. Try it free for 7 days 👉",
+    "TU MENÚ EN GRAMOS CADA DÍA": "Your meal plan in grams, every day. Stop guessing what to eat: your menu and macros for €2.99/month 👉",
+    "SOLO LO QUE FUNCIONA, BIEN DOSIFICADO": "Only what works, properly dosed. Your supplement stack with doses and timing for €1.99/month 👉",
+    "LOS 3 PACKS POR MENOS": "All 3 packs for less. Training, nutrition and supplements for €4.99/month 👉",
+    "TU ENTRENADOR PERSONAL EN TELEGRAM": "Your personal coach on Telegram. Set up your profile in 1 minute and get your session every morning 👉",
+    "TU SESIÓN EXACTA, SIN PENSAR": "Your exact session, no guesswork. Open Telegram and train, we plan it for you 💪",
+    "TU MENÚ EN GRAMOS PARA TU OBJETIVO": "Your menu in grams for your goal. Stop guessing what to eat 🍽️",
+    "CREATINA: 3–5 g AL DÍA": "Creatine: 3–5 g a day, every day. No loading phase and no huge doses, just consistency.",
+    "GRATIS VS PREMIUM": "Free vs Premium. Start for free and upgrade to Premium when you are ready to go all in ⭐",
+    "MENOS QUE UN BATIDO AL MES": "Less than a shake a month. A complete daily plan for training, nutrition and supplements.",
+    "1,6–2,2 g POR KILO AL DÍA": "1.6–2.2 g of protein per kilo a day. We calculate it with your exact weight.",
+    "10–20 SERIES POR MÚSCULO A LA SEMANA": "10–20 sets per muscle a week. More is not always better: our routines stay in the optimal range.",
+    "EL MÚSCULO CRECE CUANDO DESCANSAS": "Muscle grows when you rest. Your recovery plan also arrives every morning on Telegram 😴",
+    "PIERDE GRASA SIN PERDER MÚSCULO": "Lose fat, keep your muscle. A good cut means keeping your strength, and we give you the exact numbers.",
+    "GANA MÚSCULO, NO GRASA": "Build muscle, not fat. A lean bulk is planned with real numbers.",
+    "ELIGE TU PROGRAMA": "Choose your program. Pick the days you can train and get the routine for each day.",
+    "LO QUE SÍ FUNCIONA": "What actually works. No hype and no empty promises: only supplements backed by science.",
+    "SOBRECARGA PROGRESIVA": "Progressive overload. Log it, progress, repeat: your daily session tells you what to do.",
+}
+EN_CTA = "⭐ Packs from €1.99/month · 7 days free"
 HASHTAGS = "#DAZPerformance #fitness #gym #entrenamiento #nutricion #hipertrofia #culturismo #suplementos #gymmotivation #vidasana"
 
 
@@ -267,7 +290,9 @@ def run():
     vid = f"{OUT}/video/{day}.mp4"
     has_video = render_video(vid, kicker, title, body, bullets)
     link = f"{PREMIUM}?utm_source=social&utm_medium=post&utm_campaign={day}"
-    caption = f"{title.capitalize()}\n\n{lead}\n\n⭐ Packs desde 1,99 €/mes · 7 días gratis · {PREMIUM}\n\n{HASHTAGS}"
+    en = EN.get(title, "Training, nutrition and supplements backed by science, every day on your phone.")
+    caption = (f"{title.capitalize()}\n\n{lead}\n\n⭐ Packs desde 1,99 €/mes · 7 días gratis · {PREMIUM}\n\n"
+               f"🇬🇧 {en}\n{EN_CTA}\n\n{HASHTAGS}")
 
     path = f"{OUT}/posts.json"
     posts = []

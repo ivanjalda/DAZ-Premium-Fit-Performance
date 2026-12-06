@@ -32,9 +32,14 @@ jobs:
           git add -A social
           git diff --staged --quiet || bash scripts/guardar.sh "Publicación diaria para redes"
 
-      - name: Pedir el sí del dueño por Telegram
+      # Revisión automática. Si está bien, llega la vista previa con el botón "🚫 No publicar"
+      # y sale sola a las 2 horas. Si algo falla, no se publica y llega el motivo.
+      - name: Revisar la publicación y mandar la vista previa por Telegram
         env:
-          CF_WORKER_URL: ${{ secrets.CF_WORKER_URL }}
-          ADMIN_SECRET: ${{ secrets.ADMIN_SECRET }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python scripts/pedir_aprobacion.py || true
+      - name: Guardar el resultado de la revisión
+        run: |
+          git add -A social
+          git diff --staged --quiet || bash scripts/guardar.sh "Revisión de la publicación de redes"
