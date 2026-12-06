@@ -186,8 +186,8 @@ async function ownerStatus(env) {
   const pub = (await env.DAZ_USERS.get(`pub_${d}`, "json")) || {};
   const s = await countSubs(env);
   const packs = Object.entries(s.packs).map(([k, v]) => `   • ${PACK_NAMES[k] ? PACK_NAMES[k].es : k}: ${v}`).join("\n");
-  const est = { yes: "✅ aprobada", no: "❌ cancelada", pending: "⏳ esperando tu respuesta" }[pub.status] || "— aún no creada";
-  return `📊 DAZ PERFORMANCE · ESTADO\n\n👥 Usuarios activos: ${s.total}\n💳 De pago: ${s.pago}${packs ? "\n" + packs : ""}\n📲 Publicación de hoy: ${est}\n\nPuedes escribirme normal: "¿cuántos suscriptores tengo?", "no publiques hoy", "publica", "estado".`;
+  const est = { yes: "✅ sale ya", no: "🚫 cancelada" }[pub.status] || "⏳ sale sola 2 horas después de la vista previa (si no pulsas 🚫 No publicar)";
+  return `📊 DAZ PERFORMANCE · ESTADO\n\n👥 Usuarios activos: ${s.total}\n💳 De pago: ${s.pago}${packs ? "\n" + packs : ""}\n📲 Publicación de hoy: ${est}\n\nPuedes escribirme normal: "¿cuántos suscriptores tengo?", "no publiques hoy", "publica ya", "estado".`;
 }
 
 async function setPub(env, date, status) {
@@ -214,11 +214,11 @@ async function ownerChat(env, text) {
   if (/estado|como va|resumen|motor|funciona|panel/.test(t)) return ownerStatus(env);
   if (/no (publiques|publicar|subas)|cancela|para (la )?publicacion|hoy no/.test(t)) {
     await setPub(env, d, "no");
-    return "❌ Entendido: hoy no se publica nada en redes.";
+    return "🚫 Cancelada: la publicación de hoy no saldrá.";
   }
   if (/^(si|vale|ok|dale)\b|publica|aprueb|adelante/.test(t)) {
     await setPub(env, d, "yes");
-    return "✅ Perfecto: la publicación de hoy queda aprobada. Sale en la próxima hora en Facebook e Instagram.";
+    return "✅ Perfecto: la publicación de hoy sale en la próxima hora en Facebook e Instagram, sin esperar las 2 horas.";
   }
   if (/suscri|cliente|usuario|ventas|cuant/.test(t)) {
     const s = await countSubs(env);
@@ -227,7 +227,7 @@ async function ownerChat(env, text) {
   }
   const g = await askGemini(env, text, await ownerStatus(env));
   if (g) return g;
-  return `🤖 Te entiendo con frases como:\n• "estado" o "¿cómo va?"\n• "¿cuántos suscriptores tengo?"\n• "no publiques hoy" / "publica"\n• /r ID mensaje → responder a un cliente\n\nCada mañana te mando lo que se va a publicar con botones ✅ Sí / ❌ No, y te aviso de cada nueva suscripción y de cualquier fallo.`;
+  return `🤖 Te entiendo con frases como:\n• "estado" o "¿cómo va?"\n• "¿cuántos suscriptores tengo?"\n• "no publiques hoy" / "publica ya"\n• /r ID mensaje → responder a un cliente\n\nCada día reviso la publicación sola y te mando la vista previa con el botón 🚫 No publicar. Si no lo pulsas, sale sola a las 2 horas. Te aviso de lo publicado, de cada nueva suscripción y de cualquier fallo.`;
 }
 
 async function handleOwnerApi(request, env, url) {
@@ -242,8 +242,8 @@ async function handleOwnerApi(request, env, url) {
     const d = body.date || hoyES();
     const cur = (await env.DAZ_USERS.get(`pub_${d}`, "json")) || {};
     if (cur.status && cur.status !== "pending") return new Response(JSON.stringify(cur));
-    const caption = `📲 PUBLICACIÓN DE HOY (${d})\nFacebook + Instagram: foto, historia y vídeo\n\n${(body.caption || "").slice(0, 700)}\n\n¿La publico? Si no respondes, sale sola a las 21:00.`;
-    const kb = { inline_keyboard: [[{ text: "✅ Sí, publicar", callback_data: `pub_yes_${d}` }, { text: "❌ No", callback_data: `pub_no_${d}` }]] };
+    const caption = `📲 Publicación del ${d} · DAZ Performance\nFacebook + Instagram\n\n${(body.caption || "").slice(0, 650)}\n\n✅ Revisada. Sale sola en 2 horas.\nSi no la quieres, pulsa 🚫 No publicar.`;
+    const kb = { inline_keyboard: [[{ text: "🚫 No publicar", callback_data: `pub_no_${d}` }]] };
     if (body.video) await tg(env, "sendVideo", { chat_id: OWNER_ID, video: body.video, caption: "🎬 Vídeo de hoy" });
     const r = await tg(env, "sendPhoto", { chat_id: OWNER_ID, photo: body.image, caption, reply_markup: kb });
     if (!r.ok) await tg(env, "sendMessage", { chat_id: OWNER_ID, text: caption, reply_markup: kb });
@@ -257,17 +257,30 @@ async function handleOwnerApi(request, env, url) {
   return new Response("Not found", { status: 404 });
 }
 
+// Botón "🚫 No publicar" de la vista previa (pub_no_FECHA o veto_FECHA): la cancela para siempre.
+// pub_yes_FECHA solo llega de mensajes antiguos con el botón ✅ Sí.
 async function handleCallback(env, cq) {
   const data = cq.data || "";
-  const m = data.match(/^pub_(yes|no)_(\d{4}-\d{2}-\d{2})$/);
+  const m = data.match(/^(pub_yes|pub_no|veto)_(\d{4}-\d{2}-\d{2})$/);
   if (!m || String(cq.from.id) !== OWNER_ID) {
     await tg(env, "answerCallbackQuery", { callback_query_id: cq.id });
     return;
   }
-  await setPub(env, m[2], m[1]);
-  const txt = m[1] === "yes" ? "✅ Aprobada: se publica en la próxima hora" : "❌ Cancelada: hoy no se publica";
-  await tg(env, "answerCallbackQuery", { callback_query_id: cq.id, text: txt });
-  await tg(env, "editMessageReplyMarkup", { chat_id: cq.message.chat.id, message_id: cq.message.message_id, reply_markup: { inline_keyboard: [[{ text: txt, callback_data: "ok" }]] } });
+  const d = m[2];
+  const chat_id = cq.message.chat.id, message_id = cq.message.message_id;
+  if (m[1] === "pub_yes") {
+    await setPub(env, d, "yes");
+    await tg(env, "answerCallbackQuery", { callback_query_id: cq.id, text: "✅ Sale en la próxima hora" });
+    await tg(env, "editMessageReplyMarkup", { chat_id, message_id, reply_markup: { inline_keyboard: [] } });
+    return;
+  }
+  await setPub(env, d, "no");
+  const txt = `🚫 Cancelada · la publicación del ${d} no saldrá.`;
+  await tg(env, "answerCallbackQuery", { callback_query_id: cq.id, text: "🚫 Cancelada" });
+  const r = cq.message.photo || cq.message.video
+    ? await tg(env, "editMessageCaption", { chat_id, message_id, caption: txt, reply_markup: { inline_keyboard: [] } })
+    : await tg(env, "editMessageText", { chat_id, message_id, text: txt, reply_markup: { inline_keyboard: [] } });
+  if (!r.ok) await tg(env, "editMessageReplyMarkup", { chat_id, message_id, reply_markup: { inline_keyboard: [[{ text: "🚫 Cancelada", callback_data: "ok" }]] } });
 }
 
 const DAYS_BY_SPLIT = { ppl6: 6, ul4: 4, fb3: 3, spec_arms: 5, spec_legs: 5 };
