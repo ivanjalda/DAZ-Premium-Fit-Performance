@@ -19,7 +19,9 @@ import urllib.request
 from revision_redes import revisar
 
 TOKEN = os.environ.get("TELEGRAM_TOKEN", "").strip()
-OWNER = "5568511513"  # chat privado del dueño (el mismo que el bot reconoce para el botón)
+# Chat del dueño: se toma del secreto TELEGRAM_CHAT_ID (como antes en meta_publisher.py).
+# Solo si el secreto no llega se usa el chat privado conocido, para no perder el aviso.
+OWNER = os.environ.get("TELEGRAM_CHAT_ID", "").strip() or "5568511513"
 RAW = "https://raw.githubusercontent.com/ivanjalda/DAZ-Premium-Fit-Performance/main/"
 SITE = "https://dazperformance.com/"
 POSTS = "social/posts.json"
