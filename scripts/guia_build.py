@@ -71,7 +71,7 @@ def cell(c) -> tuple[str, str]:
     return c, c
 
 
-LANG_HEAD = """<script>(function(){var l='es';try{l=localStorage.getItem('daz_lang')||'es'}catch(x){}document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l;})();</script>
+LANG_HEAD = """<script>(function(){var l='es';try{var q=new URLSearchParams(location.search).get('lang');l=(q==='en'||q==='es')?q:(localStorage.getItem('daz_lang')||((navigator.language||'').toLowerCase().indexOf('es')===0?'es':'en'));l=l==='en'?'en':'es';localStorage.setItem('daz_lang',l)}catch(x){}document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l;})();</script>
 <style>
 html[data-lang="en"] [data-l="es"],html:not([data-lang="en"]) [data-l="en"]{display:none!important}
 .g-wrap{width:100%;padding:30px 2.5% 60px}
@@ -91,7 +91,8 @@ html[data-lang="en"] [data-l="es"],html:not([data-lang="en"]) [data-l="en"]{disp
 .g-card p{color:#9ca3af;font-size:.93rem;line-height:1.5;flex:1}
 .g-card .go{color:#f3d266;font-weight:800;margin-top:10px}
 .t-layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:24px;align-items:start}
-@media(max-width:980px){.t-layout{grid-template-columns:1fr}}
+@media(max-width:980px){.t-layout{grid-template-columns:minmax(0,1fr)}}
+.t-layout>*{min-width:0}
 .t-block{background:var(--bg-card,#101319);border:1px solid var(--border,#222733);border-radius:14px;padding:22px;margin-bottom:16px}
 .t-block h2{font-size:1.25rem;margin:0 0 10px;color:#fff}
 .t-block p{color:#d1d5db;line-height:1.75;font-size:1.02rem}
@@ -292,7 +293,7 @@ def section_block(topics: list[dict], cats: list[str]) -> str:
             '.g-card{display:flex;flex-direction:column;background:var(--bg-card,#101319);border:1px solid var(--border,#222733);border-radius:14px;padding:18px;text-decoration:none;color:#fff}'
             '.g-card:hover{border-color:var(--gold,#d4af37)}.g-card .k{color:var(--gold,#d4af37);font-size:.72rem;font-weight:900;text-transform:uppercase}'
             '.g-card h3{margin:8px 0;font-size:1.05rem}.g-card p{color:#9ca3af;font-size:.9rem;line-height:1.5}</style>'
-            '<script>(function(){var l="es";try{l=localStorage.getItem("daz_lang")||"es"}catch(x){}document.documentElement.setAttribute("data-lang",l);})();</script>'
+            '<script>(function(){var l=document.documentElement.getAttribute("data-lang");if(l!=="en"&&l!=="es"){l="es";try{l=localStorage.getItem("daz_lang")||"es"}catch(x){}}document.documentElement.setAttribute("data-lang",l);})();</script>'
             f'<span class="kicker" style="color:#f3d266;font-weight:900;letter-spacing:1px;font-size:.8rem">{bi("GUÍA DAZ", "DAZ GUIDE")}</span>'
             f'<h2 style="margin:6px 0 6px">{bi("Aprende con la Guía DAZ", "Learn with the DAZ Guide")}</h2>'
             f'<p style="color:#9ca3af;margin-bottom:16px">{bi(f"{len(sel)} guías prácticas de esta sección, creadas por entrenadores certificados.", f"{len(sel)} practical guides for this section, by certified coaches.")}</p>'

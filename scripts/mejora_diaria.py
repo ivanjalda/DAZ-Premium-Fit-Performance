@@ -81,7 +81,8 @@ def article_page(a: dict) -> str:
 <style>
 .daz-article{{width:100%;max-width:none;padding:32px clamp(16px,4vw,64px) 56px;box-sizing:border-box}}
 .daz-article .grid{{display:grid;grid-template-columns:minmax(0,2fr) minmax(260px,1fr);gap:28px}}
-@media(max-width:900px){{.daz-article .grid{{grid-template-columns:1fr}}}}
+@media(max-width:900px){{.daz-article .grid{{grid-template-columns:minmax(0,1fr)}}}}
+.daz-article .grid>*{{min-width:0}}
 .daz-article ul{{line-height:1.9;padding-left:20px}}
 .daz-article .cta a{{display:inline-block;margin:6px 8px 0 0;padding:12px 18px;border-radius:10px;font-weight:700;text-decoration:none}}
 .daz-article .cta a.p{{background:#d4111e;color:#fff}} .daz-article .cta a.s{{border:1px solid #c9a227;color:#c9a227}}
@@ -181,7 +182,8 @@ LIB = "data/biblioteca.json"
 PAGE_CSS = """<style>
 .daz-article{width:100%;max-width:none;padding:32px clamp(16px,4vw,64px) 56px;box-sizing:border-box}
 .daz-article .grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(260px,1fr);gap:28px}
-@media(max-width:900px){.daz-article .grid{grid-template-columns:1fr}}
+@media(max-width:900px){.daz-article .grid{grid-template-columns:minmax(0,1fr)}}
+.daz-article .grid>*{min-width:0}
 .daz-article ol,.daz-article ul{line-height:1.9;padding-left:22px}
 .macro{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}
 .macro div{background:var(--gold-soft,#221c08);border:1px solid var(--border-gold,#6b5a1e);border-radius:8px;padding:10px;text-align:center}
