@@ -3,7 +3,7 @@
  "repo": "DAZ-Premium-Fit-Performance",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-06T20:16:13+00:00",
+ "actualizado": "2026-12-07T02:30:13+00:00",
  "dominio": "dazperformance.com",
  "web": {
   "responde": true,
@@ -56,13 +56,33 @@
    "0 19 * * *"
   ],
   "social-publish.yml": [
-   "17 8-20 * * *"
+   "17 6-22 * * *"
   ],
   "social.yml": [
    "23 6 * * *"
   ]
  },
  "ejecuciones": {
+  "revision.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-07T01:05:04Z",
+   "fallos_recientes": 0
+  },
+  "auto-audit-repair.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T21:57:01Z",
+   "fallos_recientes": 0
+  },
+  "conectar-bot.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T20:55:37Z",
+   "fallos_recientes": 2
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T20:16:20Z",
+   "fallos_recientes": 0
+  },
   "social-publish.yml": {
    "resultado": "success",
    "fecha": "2026-12-06T17:04:10Z",
@@ -87,30 +107,9 @@
    "resultado": "success",
    "fecha": "2026-12-06T15:24:43Z",
    "fallos_recientes": 0
-  },
-  "auto-audit-repair.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-06T13:46:54Z",
-   "fallos_recientes": 0
-  },
-  "revision.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-06T10:03:10Z",
-   "fallos_recientes": 0
-  },
-  "conectar-bot.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-06T08:11:43Z",
-   "fallos_recientes": 3
   }
  },
- "problemas": [
-  {
-   "gravedad": "medio",
-   "codigo": "inestable_conectar-bot.yml",
-   "texto": "conectar-bot.yml falló 3 de sus 10 últimas ejecuciones"
-  }
- ],
+ "problemas": [],
  "pendientes": [
   {
    "codigo": "tiktok",
