@@ -1,8 +1,10 @@
 /* DAZ Performance · Atención al cliente automática + guía personal (ES/EN) */
 (function () {
   if (window.__dazSupport) return; window.__dazSupport = 1;
-  var EN = (document.documentElement.lang || navigator.language || "es").toLowerCase().indexOf("en") === 0 || location.pathname.indexOf("/en") === 0;
+  var EN = (document.documentElement.getAttribute("data-lang") || document.documentElement.lang || navigator.language || "es").toLowerCase().indexOf("en") === 0 || location.pathname.indexOf("/en") === 0;
   var BOT = "https://t.me/DPFPerformance_bot";
+  var START = "/start.html?lang=" + (EN ? "en" : "es");
+  var PAY = { sup: "https://buy.stripe.com/9B614oafibGQbmKgX41gZ0Z", train: "https://buy.stripe.com/cNi3cw87acKU8ay22a1gZ0X", nutri: "https://buy.stripe.com/4gM8wQ7365is9eC5em1gZ0Y", full: "https://buy.stripe.com/fZueVefzC9yI0I66iq1gY2W" };
   var MAIL = "social@dazperformance.com";
   var T = EN ? {
     btn: "Help", title: "DAZ Support · 24/7", hi: "Hi! Ask me anything about plans, packs, payments or training.",
@@ -17,26 +19,31 @@
   };
   var FAQ = [
     { k: ["precio", "cuesta", "price", "cost", "pack", "plan"], es: "Packs: Entrenamiento 2,99 €/mes · Nutrición 2,99 €/mes · Suplementos 1,99 €/mes · Completo 4,99 €/mes (todo incluido). Mira /premium.html.", en: "Packs: Training €2.99/mo · Nutrition €2.99/mo · Supplements €1.99/mo · Complete €4.99/mo (everything). See /premium.html." },
-    { k: ["prueba", "gratis", "trial", "free"], es: "Tienes 7 días gratis con todo incluido al empezar en el bot de Telegram con /start. Sin tarjeta.", en: "You get 7 free days with everything when you start the Telegram bot with /start. No card needed." },
-    { k: ["cancel", "baja", "anular"], es: "Puedes cancelar cuando quieras desde el enlace del recibo de Stripe que te llega por correo. Sigues teniendo acceso hasta el final del mes pagado.", en: "Cancel anytime from the Stripe receipt link in your email. You keep access until the end of the paid month." },
+    { k: ["prueba", "gratis", "trial", "free"], es: "Tienes 7 días gratis con todo incluido, sin tarjeta. Rellena 4 datos aquí y pulsa el botón de Telegram: <a href=\"/start.html?lang=es\">empezar gratis</a>", en: "You get 7 free days with everything, no card needed. Fill in 4 details here and tap the Telegram button: <a href=\"/start.html?lang=en\">start free</a>" },
+    { k: ["cancel", "baja", "anular"], es: "Puedes cancelar cuando quieras, sin permanencia: escríbenos a community16jalda@gmail.com o por Telegram y lo cancelamos ese mismo día. Sigues teniendo acceso hasta el final del mes pagado.", en: "Cancel anytime, no commitment: email community16jalda@gmail.com or message us on Telegram and we cancel it the same day. You keep access until the end of the paid month." },
     { k: ["pago", "pagar", "tarjeta", "pay", "card", "stripe", "factura", "invoice"], es: "Los pagos son seguros con Stripe (tarjeta, Apple Pay, Google Pay). El recibo te llega por correo al momento.", en: "Payments are secure via Stripe (card, Apple Pay, Google Pay). Your receipt arrives by email instantly." },
     { k: ["revis", "review", "check", "progreso", "progress", "peso", "weight"], es: "Cada domingo el bot te hace la revisión semanal (/revision): peso, sueño, agua, entrenos y energía. Con eso ajusta tus calorías y tu entrenamiento de la semana siguiente.", en: "Every Sunday the bot runs your weekly review (/revision): weight, sleep, water, workouts and energy. It then adjusts your calories and training for next week." },
     { k: ["dieta", "menu", "menú", "comida", "diet", "meal", "macro", "caloria", "calorie"], es: "Con el Pack Nutrición recibes cada día tu menú en gramos (desayuno, comida, merienda y cena) ajustado a tu peso y objetivo.", en: "With the Nutrition Pack you get a daily menu in grams (4 meals) adjusted to your weight and goal." },
     { k: ["entren", "rutina", "sesion", "sesión", "train", "workout", "routine"], es: "Con el Pack Entrenamiento recibes cada mañana tu sesión del día con series, repeticiones, descansos y técnica, y la fase de la semana.", en: "With the Training Pack you get your daily session every morning: sets, reps, rest, technique and the weekly phase." },
     { k: ["suplement", "creatina", "proteina", "proteína", "supplement", "creatine", "whey"], es: "El Pack Suplementos te da tu pauta diaria (creatina, proteína, vitamina D…) con dosis según tu peso.", en: "The Supplements Pack gives you a daily protocol (creatine, protein, vitamin D…) dosed to your weight." },
     { k: ["telegram", "bot", "empezar", "start", "registr", "sign"], es: "Empieza en el bot: abre Telegram, pulsa /start y responde 4 preguntas (idioma, objetivo, peso y días). En 1 minuto tienes tu plan.", en: "Start in the bot: open Telegram, tap /start and answer 4 questions (language, goal, weight, days). Your plan is ready in 1 minute." },
+    { k: ["dolar", "dollar", "usd", "euro", "eur", "currency", "moneda", "usa", "estados unidos"], es: "Se cobra en euros con Stripe. Si pagas desde EE. UU., tu banco lo convierte a dólares automáticamente (1,99 € son unos 2 dólares).", en: "You're billed in euros by Stripe. If you pay from the U.S., your bank converts it to dollars automatically (€1.99 is about $2)." },
+    { k: ["libra", "lb", "pound", "kg", "kilo", "unidad", "unit"], es: "Puedes poner tu peso en libras o en kilos en la página de inicio de la prueba; nosotros lo convertimos.", en: "You can enter your weight in pounds or kilos on the free-trial page; we convert it for you." },
+    { k: ["casa", "home", "gimnasio", "gym", "sin material", "equipment"], es: "El plan está pensado para gimnasio. Si entrenas en casa, díselo a tu coach por Telegram y adaptamos los ejercicios.", en: "The plan is designed for the gym. If you train at home, tell your coach on Telegram and we adapt the exercises." },
+    { k: ["no tengo telegram", "instalar", "descargar", "download", "install", "whatsapp", "app"], es: "Solo necesitas Telegram, que es gratis: <a href=\"https://telegram.org/apps\" target=\"_blank\" rel=\"noopener\">descárgalo aquí</a> y vuelve a la página de la prueba.", en: "You only need Telegram, which is free: <a href=\"https://telegram.org/apps\" target=\"_blank\" rel=\"noopener\">get it here</a> and come back to the trial page." },
+    { k: ["medico", "doctor", "lesion", "injury", "embaraz", "pregnan", "enfermedad", "medical", "dolor", "pain"], es: "Es asesoría para adultos sanos y no sustituye al médico. Si tienes una lesión, una enfermedad o estás embarazada, consulta antes con tu médico.", en: "This is coaching for healthy adults and does not replace a doctor. If you have an injury or a medical condition, or are pregnant, check with your doctor first." },
     { k: ["hola", "buenas", "hello", "hi", "hey"], es: "¡Hola! ¿En qué te ayudo? Puedes preguntarme por packs, pagos, dieta o entrenamiento.", en: "Hi! How can I help? Ask about packs, payments, diet or training." },
     { k: ["gracias", "thanks", "thank"], es: "¡A ti! Aquí estoy para lo que necesites. 💪", en: "You're welcome! I'm here whenever you need. 💪" }
   ];
   var GUIDE = EN ? [
-    "1. Open the Telegram bot and tap /start (7 days free).",
+    "1. Open dazperformance.com/start.html, fill in 4 details and tap the Telegram button (7 days free).",
     "2. Answer: language, goal, weight and training days.",
     "3. Every morning at 07:00 you get your session, menu and habits.",
     "4. Sunday: weekly review with /revision — we adjust your plan.",
     "5. Choose your pack in /premium to keep going after the trial.",
     "6. Type /guia in the bot anytime to see your next step."
   ] : [
-    "1. Abre el bot de Telegram y pulsa /start (7 días gratis).",
+    "1. Abre dazperformance.com/start.html, rellena 4 datos y pulsa el botón de Telegram (7 días gratis).",
     "2. Responde: idioma, objetivo, peso y días de entreno.",
     "3. Cada mañana a las 07:00 recibes tu sesión, tu menú y tus hábitos.",
     "4. Domingo: revisión semanal con /revision y ajustamos tu plan.",
@@ -66,9 +73,30 @@
       FAQ.forEach(function (f) { var n = 0; f.k.forEach(function (k) { if (s.indexOf(k.normalize("NFD").replace(/[̀-ͯ]/g, "")) >= 0) n++; }); if (n > sc) { sc = n; best = f; } });
       say(best ? (EN ? best.en : best.es) + (best.k[0] === "hola" || best.k[0] === "gracias" ? "" : '\n<a href="' + BOT + '" target="_blank" rel="noopener">' + T.tg + "</a>") : contact());
     }
-    [T.guide, EN ? "Prices" : "Precios", EN ? "Free trial" : "Prueba gratis", EN ? "Weekly review" : "Revisión semanal", EN ? "Cancel" : "Cancelar", EN ? "Talk to a person" : "Hablar con una persona"].forEach(function (lab, i) {
+    function picker(question, options) {
+      say(question);
+      var row = el("div", { "class": "dz-m dz-a" });
+      options.forEach(function (o) { var b = el("button", { type: "button", style: "margin:3px;background:#1c1c1c;color:#fff;border:1px solid #d4af37;border-radius:16px;padding:6px 10px;cursor:pointer" }); b.textContent = o[0]; b.onclick = function () { row.remove(); say(o[0], "dz-u"); o[1](); }; row.appendChild(b); });
+      log.appendChild(row); log.scrollTop = log.scrollHeight;
+    }
+    function recommend(pack) {
+      var N = { full: EN ? "Complete Pack · €4.99/mo" : "Pack Completo · 4,99 €/mes", train: EN ? "Training Pack · €2.99/mo" : "Pack Entrenamiento · 2,99 €/mes", nutri: EN ? "Nutrition Pack · €2.99/mo" : "Pack Nutrición · 2,99 €/mes", sup: EN ? "Supplements Pack · €1.99/mo" : "Pack Suplementos · 1,99 €/mes" };
+      say((EN ? "My recommendation: <b>" : "Mi recomendación: <b>") + N[pack] + "</b>\n" +
+        (EN ? "Try it free for 7 days first: " : "Pruébalo antes 7 días gratis: ") + '<a href="' + START + '">' + (EN ? "start free" : "empezar gratis") + "</a>\n" +
+        (EN ? "Or subscribe now: " : "O suscríbete ya: ") + '<a href="' + PAY[pack] + '" target="_blank" rel="noopener">' + N[pack] + "</a>");
+    }
+    function planQuiz() {
+      picker(EN ? "What do you need most?" : "¿Qué necesitas más?", [
+        [EN ? "Everything: training + diet" : "Todo: entreno + dieta", function () { recommend("full"); }],
+        [EN ? "Only a workout plan" : "Solo rutina de entreno", function () { recommend("train"); }],
+        [EN ? "Only a diet / macros" : "Solo dieta y macros", function () { recommend("nutri"); }],
+        [EN ? "Only supplements" : "Solo suplementos", function () { recommend("sup"); }]
+      ]);
+    }
+    [EN ? "Which plan is for me?" : "¿Qué plan me conviene?", T.guide, EN ? "Prices" : "Precios", EN ? "Free trial" : "Prueba gratis", EN ? "Weekly review" : "Revisión semanal", EN ? "Cancel" : "Cancelar", EN ? "Talk to a person" : "Hablar con una persona"].forEach(function (lab, i) {
       var c = el("button", { type: "button" }); c.textContent = lab;
-      c.onclick = function () { say(lab, "dz-u"); if (i === 0) say(GUIDE.join("\n") + '\n<a href="' + BOT + '" target="_blank" rel="noopener">' + T.tg + "</a>"); else if (i === 5) say(contact()); else answer(["", "precio", "prueba", "revision", "cancelar"][i]); };
+      if (i === 0) c.style.borderColor = "#d4af37";
+      c.onclick = function () { say(lab, "dz-u"); if (i === 0) planQuiz(); else if (i === 1) say(GUIDE.join("\n") + '\n<a href="' + START + '">' + (EN ? "Start free (7 days)" : "Empezar gratis (7 días)") + "</a>"); else if (i === 6) say(contact()); else answer(["", "", "precio", "prueba", "revision", "cancelar"][i]); };
       q.appendChild(c);
     });
     say(T.hi);
