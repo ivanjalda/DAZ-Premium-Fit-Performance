@@ -81,6 +81,7 @@
     <a class="go" id="go" href="https://t.me/DPFPerformance_bot" target="_blank" rel="noopener">✈️ <span data-l="es">Recibir mi plan gratis en Telegram</span><span data-l="en">Get my free plan on Telegram</span></a>
     <p class="err" id="err"><span data-l="es">Escribe tu peso para continuar.</span><span data-l="en">Enter your weight to continue.</span></p>
     <p class="small"><span data-l="es">¿No tienes Telegram? Es gratis: <a href="https://telegram.org/apps" target="_blank" rel="noopener">descárgalo aquí</a> y vuelve a esta página.</span><span data-l="en">No Telegram yet? It's free: <a href="https://telegram.org/apps" target="_blank" rel="noopener">get it here</a> and come back to this page.</span></p>
+    <p class="small" id="mailbox"><span data-l="es">¿Prefieres correo en vez de Telegram? <a id="mail" href="mailto:social@dazperformance.com">Pide tu prueba por correo</a>: se abre un mensaje ya escrito con tus datos y tu coach te responde por correo.</span><span data-l="en">Prefer email instead of Telegram? <a id="mail2" href="mailto:social@dazperformance.com">Request your trial by email</a>: a message opens with your details already filled in and your coach replies by email.</span></p>
     <p class="small"><span data-l="es">Tus datos se usan solo para tu plan. <a href="legal.html#privacidad">Privacidad</a></span><span data-l="en">Your data is only used for your plan. <a href="legal.html#privacidad">Privacy</a></span></p>
   </section>
 </main>
@@ -109,10 +110,23 @@
     var k = st.units === "lb" ? v * 0.45359237 : v;
     return Math.max(40, Math.min(220, Math.round(k)));
   }
+  function mail(k) {
+    var g = document.getElementById("goal"), sp = document.getElementById("split");
+    var en = st.lang === "en", w = document.getElementById("w").value;
+    var subj = en ? "7-day free trial - plan by email" : "Prueba gratis 7 días - plan por correo";
+    var body = (en ? "Hi! I'd like my 7-day free trial plan by email.\n\n" : "¡Hola! Quiero mi plan de prueba gratis de 7 días por correo.\n\n")
+      + (en ? "Plan language: English" : "Idioma del plan: español") + "\n"
+      + (en ? "Weight: " : "Peso: ") + (w ? w + " " + st.units : (en ? "(write it here)" : "(escríbelo aquí)")) + "\n"
+      + (en ? "Goal: " : "Objetivo: ") + g.options[g.selectedIndex].getAttribute(en ? "data-en" : "data-es") + "\n"
+      + (en ? "Training days: " : "Días de entreno: ") + sp.options[sp.selectedIndex].getAttribute(en ? "data-en" : "data-es") + "\n";
+    var href = "mailto:social@dazperformance.com?subject=" + encodeURIComponent(subj) + "&body=" + encodeURIComponent(body);
+    document.getElementById("mail").href = href; document.getElementById("mail2").href = href;
+  }
   function link() {
     var k = kg(), a = document.getElementById("go");
     var payload = st.lang + "_" + document.getElementById("split").value + "_" + (k || 0) + "_" + document.getElementById("goal").value;
     a.href = "https://t.me/DPFPerformance_bot?start=" + payload;
+    mail(k);
     return k;
   }
   document.getElementById("go").addEventListener("click", function (e) {
