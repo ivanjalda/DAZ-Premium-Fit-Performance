@@ -36,7 +36,15 @@
     }
   };
 
-  let currentLang = localStorage.getItem("daz_lang") || "es";
+  // Idioma: el que la página ya decidió (data-lang), si no el guardado, si no el de la página.
+  let currentLang = (function () {
+    let l = document.documentElement.getAttribute("data-lang");
+    if (l !== "en" && l !== "es") {
+      try { l = localStorage.getItem("daz_lang"); } catch (x) { l = null; }
+    }
+    if (l !== "en" && l !== "es") l = (document.documentElement.lang || "es").slice(0, 2);
+    return l === "en" ? "en" : "es";
+  })();
 
   const sharedStyles = `
     :root {
@@ -379,7 +387,12 @@
 
   window.toggleDazLang = function () {
     const next = currentLang === "es" ? "en" : "es";
-    localStorage.setItem("daz_lang", next);
+    try { localStorage.setItem("daz_lang", next); } catch (x) {}
+    // Si la página tiene su versión en el otro idioma (hreflang), ir a ella.
+    const alt = document.querySelector('link[rel="alternate"][hreflang="' + next + '"]');
+    if (alt && alt.href && alt.href.split("#")[0] !== location.href.split("#")[0]) {
+      try { location.href = new URL(alt.getAttribute("href"), location.href).pathname.split("/").pop() || "index.html"; return; } catch (x) {}
+    }
     location.reload();
   };
 if (path === "index.html") { const s = document.createElement("script"); s.src = "novedades.js"; document.body.appendChild(s); }

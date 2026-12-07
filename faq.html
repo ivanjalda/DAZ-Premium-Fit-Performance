@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<script>(function(){var l='es';try{l=localStorage.getItem('daz_lang')||'es'}catch(x){}document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l;})();</script>
+<script>(function(){var l='es';try{var q=new URLSearchParams(location.search).get('lang');l=(q==='en'||q==='es')?q:(localStorage.getItem('daz_lang')||((navigator.language||'').toLowerCase().indexOf('es')===0?'es':'en'));l=l==='en'?'en':'es';localStorage.setItem('daz_lang',l)}catch(x){}document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l;})();</script>
 <style>html[data-lang="en"] [data-l="es"],html:not([data-lang="en"]) [data-l="en"]{display:none!important}</style>
 <title>Preguntas frecuentes | DAZ Performance</title>
 <meta name="description" content="Todo sobre DAZ Performance: precios de los packs, prueba gratis de 7 días, revisión semanal, pagos, cancelación y cómo empezar en Telegram." />

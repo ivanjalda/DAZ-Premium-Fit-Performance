@@ -7,7 +7,7 @@
 <meta name="description" content="Cuando la carga supera de forma continuada tu capacidad de recuperación, el rendimiento se estanca o cae durante semanas. Detectar las señales a tiempo y a" />
 <link rel="alternate" hreflang="es" href="https://dazperformance.com/guia-sobreentrenamiento-como-evitarlo.html" />
 <link rel="alternate" hreflang="en" href="https://dazperformance.com/guia-sobreentrenamiento-como-evitarlo.html" />
-<script>(function(){var l='es';try{l=localStorage.getItem('daz_lang')||'es'}catch(x){}document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l;})();</script>
+<script>(function(){var l='es';try{var q=new URLSearchParams(location.search).get('lang');l=(q==='en'||q==='es')?q:(localStorage.getItem('daz_lang')||((navigator.language||'').toLowerCase().indexOf('es')===0?'es':'en'));l=l==='en'?'en':'es';localStorage.setItem('daz_lang',l)}catch(x){}document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l;})();</script>
 <style>
 html[data-lang="en"] [data-l="es"],html:not([data-lang="en"]) [data-l="en"]{display:none!important}
 .g-wrap{width:100%;padding:30px 2.5% 60px}
@@ -27,7 +27,8 @@ html[data-lang="en"] [data-l="es"],html:not([data-lang="en"]) [data-l="en"]{disp
 .g-card p{color:#9ca3af;font-size:.93rem;line-height:1.5;flex:1}
 .g-card .go{color:#f3d266;font-weight:800;margin-top:10px}
 .t-layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:24px;align-items:start}
-@media(max-width:980px){.t-layout{grid-template-columns:1fr}}
+@media(max-width:980px){.t-layout{grid-template-columns:minmax(0,1fr)}}
+.t-layout>*{min-width:0}
 .t-block{background:var(--bg-card,#101319);border:1px solid var(--border,#222733);border-radius:14px;padding:22px;margin-bottom:16px}
 .t-block h2{font-size:1.25rem;margin:0 0 10px;color:#fff}
 .t-block p{color:#d1d5db;line-height:1.75;font-size:1.02rem}
