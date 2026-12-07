@@ -1,6 +1,14 @@
 {
   "ejercicios": [
     {
+      "id": "curl-biceps",
+      "name": "Curl de bíceps con mancuernas",
+      "musc": "Bíceps",
+      "page": "ejercicio-curl-biceps.html",
+      "iso": "2026-12-07",
+      "date": "07/12/2026"
+    },
+    {
       "id": "zancadas",
       "name": "Zancadas con mancuernas",
       "musc": "Cuádriceps y glúteo",
@@ -66,6 +74,16 @@
     }
   ],
   "recetas": [
+    {
+      "id": "batido-recuperacion",
+      "name": "Batido post-entreno casero",
+      "obj": "Recuperación",
+      "kcal": 430,
+      "prot": 35,
+      "page": "receta-batido-recuperacion.html",
+      "iso": "2026-12-07",
+      "date": "07/12/2026"
+    },
     {
       "id": "merluza-quinoa",
       "name": "Merluza con quinoa y verduras",

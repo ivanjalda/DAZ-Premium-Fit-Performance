@@ -1,25 +1,25 @@
 {
-  "fecha": "06/12/2026",
+  "fecha": "07/12/2026",
   "items": [
     {
       "t": "Guía",
-      "n": "Test aeróbicos y zonas de frecuencia cardiaca",
-      "u": "guia-test-aerobicos-y-frecuencia-cardiaca.html"
+      "n": "Test de movimiento y movilidad articular",
+      "u": "guia-test-de-movimiento-y-movilidad.html"
     },
     {
       "t": "Artículo",
-      "n": "Dormir para crecer: el sueño también es entrenamiento",
-      "u": "blog-sueno-y-musculo.html"
+      "n": "Hidratación: cuánta agua beber si entrenas",
+      "u": "blog-hidratacion-rendimiento.html"
     },
     {
       "t": "Ejercicio",
-      "n": "Zancadas con mancuernas",
-      "u": "ejercicio-zancadas.html"
+      "n": "Curl de bíceps con mancuernas",
+      "u": "ejercicio-curl-biceps.html"
     },
     {
       "t": "Receta",
-      "n": "Merluza con quinoa y verduras",
-      "u": "receta-merluza-quinoa.html"
+      "n": "Batido post-entreno casero",
+      "u": "receta-batido-recuperacion.html"
     }
   ]
 }

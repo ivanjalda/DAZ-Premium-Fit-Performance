@@ -1,5 +1,22 @@
 [
   {
+    "id": "hidratacion-rendimiento",
+    "category": "RENDIMIENTO",
+    "title": "Hidratación: cuánta agua beber si entrenas",
+    "summary": "Una deshidratación leve ya reduce el rendimiento y la concentración.",
+    "points": [
+      "Referencia práctica: unos 35 ml por kilo de peso al día, más lo que pierdas sudando.",
+      "Orina de color amarillo claro = buena hidratación.",
+      "En entrenamientos largos o con calor, añade sal o una bebida con electrolitos.",
+      "El café y el té también cuentan para la hidratación diaria."
+    ],
+    "tip": "Ten una botella siempre a la vista: si la ves, la bebes.",
+    "date": "07/12/2026",
+    "iso": "2026-12-07",
+    "read_time": "2 min",
+    "page": "blog-hidratacion-rendimiento.html"
+  },
+  {
     "id": "sueno-y-musculo",
     "category": "RECUPERACIÓN",
     "title": "Dormir para crecer: el sueño también es entrenamiento",
