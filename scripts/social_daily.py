@@ -276,11 +276,28 @@ def build_feed(posts):
     )
 
 
+def _elegir_post(today):
+    """Elige la publicacion del dia. Si el motor de viralidad ya sabe que gancho funciona,
+    rota por fecha entre las que encajan; sin datos suficientes, igual que siempre."""
+    base = POSTS[today.toordinal() % len(POSTS)]
+    try:
+        import sys
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from viralidad import preferencia, gancho
+        pref = preferencia()
+        if not pref or not pref.get("gancho"):
+            return base
+        ok = [p for p in POSTS if gancho(p[1]) == pref["gancho"]]
+        return ok[today.toordinal() % len(ok)] if ok else base
+    except Exception:
+        return base
+
+
 def run():
     today = datetime.datetime.now(datetime.timezone.utc).date()
     day = today.isoformat()
     os.makedirs(f"{OUT}/img", exist_ok=True)
-    kicker, title, body, bullets, lead = POSTS[today.toordinal() % len(POSTS)]
+    kicker, title, body, bullets, lead = _elegir_post(today)
     sq, pin = f"{OUT}/img/{day}.jpg", f"{OUT}/img/{day}-pin.jpg"
     render(sq, kicker, title, body, bullets, 1080, 1080)
     render(pin, kicker, title, body, bullets, 1000, 1500)
