@@ -1,6 +1,14 @@
 {
   "ejercicios": [
     {
+      "id": "fondos-triceps",
+      "name": "Fondos en paralelas",
+      "musc": "Tríceps y pectoral",
+      "page": "ejercicio-fondos-triceps.html",
+      "iso": "2026-12-08",
+      "date": "08/12/2026"
+    },
+    {
       "id": "curl-biceps",
       "name": "Curl de bíceps con mancuernas",
       "musc": "Bíceps",
@@ -74,6 +82,16 @@
     }
   ],
   "recetas": [
+    {
+      "id": "wrap-pollo",
+      "name": "Wrap integral de pollo",
+      "obj": "Comida rápida",
+      "kcal": 520,
+      "prot": 42,
+      "page": "receta-wrap-pollo.html",
+      "iso": "2026-12-08",
+      "date": "08/12/2026"
+    },
     {
       "id": "batido-recuperacion",
       "name": "Batido post-entreno casero",

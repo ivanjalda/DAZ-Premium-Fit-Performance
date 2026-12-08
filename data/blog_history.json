@@ -1,5 +1,22 @@
 [
   {
+    "id": "cafeina-preentreno",
+    "category": "SUPLEMENTACIÓN",
+    "title": "Cafeína antes de entrenar: dosis y momento",
+    "summary": "La cafeína mejora la fuerza, la resistencia y la concentración. Es uno de los pocos suplementos con evidencia sólida.",
+    "points": [
+      "Dosis eficaz: 3–6 mg por kilo de peso, 30–60 minutos antes.",
+      "Empieza por la parte baja para ver tu tolerancia.",
+      "No la tomes tarde si entrenas por la noche: el sueño perdido cuesta más que lo que ganas.",
+      "Un café cargado aporta unos 80–120 mg."
+    ],
+    "tip": "Si tu pre-entreno te quita el sueño, pásalo a un café temprano o elimínalo esa sesión.",
+    "date": "08/12/2026",
+    "iso": "2026-12-08",
+    "read_time": "2 min",
+    "page": "blog-cafeina-preentreno.html"
+  },
+  {
     "id": "hidratacion-rendimiento",
     "category": "RENDIMIENTO",
     "title": "Hidratación: cuánta agua beber si entrenas",

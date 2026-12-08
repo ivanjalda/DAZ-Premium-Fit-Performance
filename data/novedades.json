@@ -1,25 +1,25 @@
 {
-  "fecha": "07/12/2026",
+  "fecha": "08/12/2026",
   "items": [
     {
       "t": "Guía",
-      "n": "Test de movimiento y movilidad articular",
-      "u": "guia-test-de-movimiento-y-movilidad.html"
+      "n": "Calentamiento y series de aproximación",
+      "u": "guia-calentamiento-y-series-de-aproximacion.html"
     },
     {
       "t": "Artículo",
-      "n": "Hidratación: cuánta agua beber si entrenas",
-      "u": "blog-hidratacion-rendimiento.html"
+      "n": "Cafeína antes de entrenar: dosis y momento",
+      "u": "blog-cafeina-preentreno.html"
     },
     {
       "t": "Ejercicio",
-      "n": "Curl de bíceps con mancuernas",
-      "u": "ejercicio-curl-biceps.html"
+      "n": "Fondos en paralelas",
+      "u": "ejercicio-fondos-triceps.html"
     },
     {
       "t": "Receta",
-      "n": "Batido post-entreno casero",
-      "u": "receta-batido-recuperacion.html"
+      "n": "Wrap integral de pollo",
+      "u": "receta-wrap-pollo.html"
     }
   ]
 }
