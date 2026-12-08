@@ -3,14 +3,14 @@
  "repo": "DAZ-Premium-Fit-Performance",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-07T13:09:52+00:00",
+ "actualizado": "2026-12-08T04:19:22+00:00",
  "dominio": "dazperformance.com",
  "web": {
   "responde": true,
   "codigo": 200,
   "boton_cobro_en_portada": true,
   "redes_enlazadas": {
-   "instagram": false,
+   "instagram": true,
    "facebook": false,
    "tiktok": false,
    "youtube": false,
@@ -52,6 +52,9 @@
   "mejora.yml": [
    "43 7 * * *"
   ],
+  "prediccion-semanal.yml": [
+   "11 8 * * 1"
+  ],
   "revision.yml": [
    "0 19 * * *"
   ],
@@ -60,52 +63,55 @@
   ],
   "social.yml": [
    "23 6 * * *"
+  ],
+  "viralidad.yml": [
+   "23 5 * * *"
   ]
  },
  "ejecuciones": {
-  "revision.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-07T11:20:19Z",
-   "fallos_recientes": 0
-  },
   "conectar-bot.yml": {
    "resultado": "success",
-   "fecha": "2026-12-07T08:56:59Z",
-   "fallos_recientes": 1
-  },
-  "auto-audit-repair.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-07T03:36:25Z",
-   "fallos_recientes": 0
-  },
-  "social-publish.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-07T02:41:51Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-07T02:30:20Z",
+   "fecha": "2026-12-08T02:35:01Z",
    "fallos_recientes": 0
   },
   "mejora.yml": {
    "resultado": "success",
-   "fecha": "2026-12-06T16:37:27Z",
+   "fecha": "2026-12-07T21:01:45Z",
    "fallos_recientes": 0
   },
   "daz_update.yml": {
    "resultado": "success",
-   "fecha": "2026-12-06T16:13:04Z",
+   "fecha": "2026-12-07T20:36:08Z",
    "fallos_recientes": 0
   },
   "social.yml": {
    "resultado": "success",
-   "fecha": "2026-12-06T15:50:16Z",
+   "fecha": "2026-12-07T19:57:26Z",
+   "fallos_recientes": 0
+  },
+  "social-publish.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-07T19:50:25Z",
+   "fallos_recientes": 0
+  },
+  "revision.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-07T18:59:16Z",
    "fallos_recientes": 0
   },
   "engine.yml": {
    "resultado": "success",
-   "fecha": "2026-12-06T15:24:43Z",
+   "fecha": "2026-12-07T18:46:31Z",
+   "fallos_recientes": 0
+  },
+  "auto-audit-repair.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-07T15:47:00Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-07T13:10:01Z",
    "fallos_recientes": 0
   }
  },
