@@ -206,7 +206,8 @@ def topic_page(t: dict, related: list[dict]) -> str:
     out += '</div><aside class="t-side">'
     out += ('<div class="t-block t-cta">'
             f'<h2>{bi("Llévalo a la práctica", "Put it into practice")}</h2>'
-            f'<a class="btn-primary" href="rutina.html">{bi("Crear mi rutina", "Build my routine")}</a>'
+            f'<a class="btn-primary" href="start.html">{bi("🎁 Empieza gratis 7 días", "🎁 Start your 7-day free trial")}</a>'
+            f'<a class="btn-outline" href="rutina.html">{bi("Crear mi rutina", "Build my routine")}</a>'
             f'<a class="btn-outline" href="calculadoras.html">{bi("Calcular mis calorías y macros", "Calculate my calories & macros")}</a>'
             f'<a class="btn-outline" href="premium.html">{bi("Plan diario en Telegram", "Daily plan on Telegram")}</a></div>')
     if related:
