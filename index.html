@@ -35,6 +35,16 @@
     .coach ul { list-style:none; margin:14px 0 4px; }
     .coach li { display:flex; gap:10px; align-items:flex-start; padding:9px 0; border-bottom:1px solid rgba(255,255,255,.06); color:#e5e7eb; }
     .coach li:last-child { border-bottom:0; }
+    .tgc { margin-top:16px; background:#0e1621; border:1px solid #1f3a56; border-radius:16px; overflow:hidden; }
+    .tgc-h { display:flex; gap:10px; align-items:center; padding:10px 14px; background:#17212b; border-bottom:1px solid #1f3a56; }
+    .tgc-h img { width:34px; height:34px; border-radius:50%; object-fit:cover; }
+    .tgc-h b { display:block; color:#fff; font-size:.92rem; } .tgc-h small { color:#7f9bb8; font-size:.75rem; }
+    .tgc-b { padding:12px; display:flex; flex-direction:column; gap:8px; background:linear-gradient(180deg,#0e1621,#0b131c); }
+    .bub { position:relative; background:#182533; color:#dbeafe; border-radius:4px 14px 14px 14px; padding:9px 12px 18px; font-size:.84rem; line-height:1.5; max-width:96%; }
+    .bub b { display:block; color:#fff; margin-bottom:3px; } .bub u { text-decoration:none; color:var(--gold); font-weight:800; }
+    .bub i { position:absolute; right:10px; bottom:4px; font-style:normal; font-size:.68rem; color:#6d8aa8; }
+    .tgc-k { display:grid; grid-template-columns:1fr 1fr; gap:6px; } .tgc-k span { text-align:center; background:#22364a; color:#e5f0ff; border-radius:10px; padding:7px; font-size:.8rem; font-weight:700; }
+    .tgc-n { margin:0; padding:8px 14px 12px; font-size:.75rem; color:#94a3b8; }
     .tg { margin-top:16px; background:#0e1621; border:1px solid #1f3a56; border-radius:14px; padding:14px; font-size:.9rem; color:#dbeafe; line-height:1.55; white-space:pre-line; }
     .tg b { color:#fff; }
 
@@ -152,15 +162,16 @@
         <li>🧠 <span><span data-l="es">Coaching Deportivo</span><span data-l="en">Sports Coaching</span></span></li>
         <li>💊 <span><span data-l="es">Suplementación Deportiva</span><span data-l="en">Sports Supplementation</span></span></li>
       </ul>
-      <div class="tg"><span data-l="es"><b>📲 Así llega cada mañana (ejemplo)</b>
-🏋️ Hoy: Empuje · Pecho, hombro y tríceps
-🍽️ 2.450 kcal · 180 g proteína · menú en gramos
-💊 Creatina 5 g con el desayuno
-📋 El domingo: revisión semanal con tu coach</span><span data-l="en"><b>📲 What you get every morning (example)</b>
-🏋️ Today: Push · Chest, shoulders and triceps
-🍽️ 2,450 kcal · 180 g protein · meal plan in grams
-💊 Creatine 5 g with breakfast
-📋 Sunday: weekly check-in with your coach</span></div>
+      <div class="tgc" role="img" aria-label="Ejemplo del plan diario en Telegram · Example of the daily plan on Telegram">
+        <div class="tgc-h"><img src="apple-touch-icon.png" alt="DAZ Performance" width="34" height="34" loading="lazy" /><div><b>DAZ Performance Bot</b><small><span data-l="es">bot · así llega cada mañana</span><span data-l="en">bot · what arrives every morning</span></small></div></div>
+        <div class="tgc-b">
+          <div class="bub"><b><span data-l="es">☀️ Buenos días · Día 12 de tu plan</span><span data-l="en">☀️ Good morning · Day 12 of your plan</span></b><span data-l="es">🏋️ <u>Empuje</u> · 55 min<br>Press banca 4×8 · 70 kg · RIR 2<br>Press militar 3×10 · 35 kg<br>Fondos 3×12 · Elevaciones laterales 3×15</span><span data-l="en">🏋️ <u>Push</u> · 55 min<br>Bench press 4×8 · 155 lb · RIR 2<br>Overhead press 3×10 · 75 lb<br>Dips 3×12 · Lateral raises 3×15</span><i>07:00</i></div>
+          <div class="bub"><span data-l="es">🍽️ <u>Menú de hoy</u> · 2.450 kcal · 180 g proteína<br>Desayuno: avena 80 g + 3 huevos + plátano<br>Comida: arroz 100 g + pollo 200 g + verdura<br>Cena: salmón 180 g + patata 250 g</span><span data-l="en">🍽️ <u>Today's meals</u> · 2,450 kcal · 180 g protein<br>Breakfast: oats 80 g + 3 eggs + banana<br>Lunch: rice 100 g + chicken 200 g + veggies<br>Dinner: salmon 180 g + potatoes 250 g</span><i>07:00</i></div>
+          <div class="bub"><span data-l="es">💊 Creatina 5 g con el desayuno<br>📋 Domingo: revisión semanal y ajuste del plan</span><span data-l="en">💊 Creatine 5 g with breakfast<br>📋 Sunday: weekly check-in and plan update</span><i>07:01</i></div>
+          <div class="tgc-k"><span><span data-l="es">✅ Entreno hecho</span><span data-l="en">✅ Workout done</span></span><span><span data-l="es">📊 Mi progreso</span><span data-l="en">📊 My progress</span></span></div>
+        </div>
+        <p class="tgc-n"><span data-l="es">Ejemplo del formato: tu plan se calcula con tu peso, tu objetivo y tus días de entreno.</span><span data-l="en">Format example: your plan is built from your weight, goal and training days.</span></p>
+      </div>
     </aside>
   </div>
 </section>
