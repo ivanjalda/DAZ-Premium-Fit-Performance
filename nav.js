@@ -379,11 +379,13 @@
 
     <footer class="daz-footer">
       <p><strong>DAZ PERFORMANCE</strong> • ${currentLang === "en" ? "Online fitness coaching" : "Asesoría deportiva online"} • Community16 LLC • <a href="legal.html#aviso" style="color:var(--gold); text-decoration:none;">${currentLang === "en" ? "Legal" : "Aviso legal"}</a> • <a href="legal.html#privacidad" style="color:var(--gold); text-decoration:none;">${currentLang === "en" ? "Privacy" : "Privacidad"}</a> • <a href="legal.html#terminos" style="color:var(--gold); text-decoration:none;">${currentLang === "en" ? "Terms" : "Términos"}</a></p>
+      <p style="margin-top:8px">${currentLang === "en" ? "Information for guidance only; it does not replace medical advice. Talk to your doctor before starting an exercise program, diet or supplement." : "Información orientativa; no sustituye el consejo médico. Consulta a tu médico antes de empezar un programa de ejercicio, una dieta o un suplemento."}</p>
     </footer>
   `;
 
   document.body.insertAdjacentHTML("afterbegin", topHTML);
-  document.body.insertAdjacentHTML("beforeend", bottomHTML);
+  const addFoot = function () { if (!document.querySelector(".daz-legal, .site-foot, footer.f, footer.daz-footer")) document.body.insertAdjacentHTML("beforeend", bottomHTML); };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", addFoot); else addFoot();
 
   window.toggleDazLang = function () {
     const next = currentLang === "es" ? "en" : "es";
