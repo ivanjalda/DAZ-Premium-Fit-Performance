@@ -3,7 +3,7 @@
  "repo": "DAZ-Premium-Fit-Performance",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-09T05:40:39+00:00",
+ "actualizado": "2026-12-09T20:45:13+00:00",
  "dominio": "dazperformance.com",
  "web": {
   "responde": true,
@@ -52,6 +52,9 @@
   "mejora.yml": [
    "43 7 * * *"
   ],
+  "motores80.yml": [
+   "23 10 * * *"
+  ],
   "prediccion-semanal.yml": [
    "11 8 * * 1"
   ],
@@ -69,6 +72,41 @@
   ]
  },
  "ejecuciones": {
+  "engine.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T20:13:54Z",
+   "fallos_recientes": 0
+  },
+  "motores80.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T19:47:47Z",
+   "fallos_recientes": 0
+  },
+  "revision.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T19:47:34Z",
+   "fallos_recientes": 0
+  },
+  "viralidad.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T19:06:43Z",
+   "fallos_recientes": 0
+  },
+  "conectar-bot.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T11:59:20Z",
+   "fallos_recientes": 0
+  },
+  "social.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T09:47:56Z",
+   "fallos_recientes": 2
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T05:40:47Z",
+   "fallos_recientes": 0
+  },
   "auto-audit-repair.yml": {
    "resultado": "success",
    "fecha": "2026-12-09T04:52:49Z",
@@ -84,11 +122,6 @@
    "fecha": "2026-12-09T04:17:18Z",
    "fallos_recientes": 0
   },
-  "revision.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T04:16:51Z",
-   "fallos_recientes": 0
-  },
   "mejora.yml": {
    "resultado": "success",
    "fecha": "2026-12-08T19:47:43Z",
@@ -98,40 +131,9 @@
    "resultado": "success",
    "fecha": "2026-12-08T19:23:10Z",
    "fallos_recientes": 0
-  },
-  "conectar-bot.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T19:04:50Z",
-   "fallos_recientes": 0
-  },
-  "social.yml": {
-   "resultado": "failure",
-   "fecha": "2026-12-08T18:55:45Z",
-   "fallos_recientes": 1
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T18:12:20Z",
-   "fallos_recientes": 0
-  },
-  "engine.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T17:52:26Z",
-   "fallos_recientes": 0
-  },
-  "viralidad.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T16:52:52Z",
-   "fallos_recientes": 0
   }
  },
- "problemas": [
-  {
-   "gravedad": "alto",
-   "codigo": "fallo_social.yml",
-   "texto": "La última ejecución de social.yml falló"
-  }
- ],
+ "problemas": [],
  "pendientes": [
   {
    "codigo": "tiktok",
