@@ -78,7 +78,7 @@ def build_images() -> None:
         json.dump(manifest, f, ensure_ascii=False, indent=2)
 
 
-def head_block(page: str, title: str, description: str) -> str:
+def head_block(page: str, title: str, description: str, needs_ld: bool = False) -> str:
     url = f"{SITE}/" if page == "index.html" else f"{SITE}/{page}"
     t = html.escape(title, quote=True)
     d = html.escape(description, quote=True)
@@ -132,6 +132,31 @@ def head_block(page: str, title: str, description: str) -> str:
             ],
         }
         lines.append('  <script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + "</script>")
+    elif needs_ld:
+        # Páginas sin datos estructurados propios: WebPage + migas para Google/Bing.
+        data = {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebPage",
+                    "@id": f"{url}#webpage",
+                    "url": url,
+                    "name": title,
+                    "description": description,
+                    "inLanguage": ["es", "en"],
+                    "isPartOf": {"@type": "WebSite", "@id": f"{SITE}/#website", "name": NAME, "url": f"{SITE}/"},
+                    "publisher": {"@type": "Organization", "@id": f"{SITE}/#organization", "name": NAME},
+                },
+                {
+                    "@type": "BreadcrumbList",
+                    "itemListElement": [
+                        {"@type": "ListItem", "position": 1, "name": NAME, "item": f"{SITE}/"},
+                        {"@type": "ListItem", "position": 2, "name": title, "item": url},
+                    ],
+                },
+            ],
+        }
+        lines.append('  <script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + "</script>")
     lines.append(MARK_END)
     return "\n".join(lines) + "\n"
 
@@ -158,7 +183,8 @@ def patch_pages() -> list[str]:
                 f'  <meta name="description" content="{html.escape(description, quote=True)}" />\n\\1',
                 content, count=1, flags=re.I,
             )
-        content = re.sub(r"(</head>)", head_block(page, title, description).replace("\\", "\\\\") + r"\1",
+        needs_ld = "application/ld+json" not in content
+        content = re.sub(r"(</head>)", head_block(page, title, description, needs_ld).replace("\\", "\\\\") + r"\1",
                          content, count=1, flags=re.I)
         with open(page, "w", encoding="utf-8") as f:
             f.write(content)
