@@ -134,12 +134,14 @@ def head(title: str, desc: str, canonical: str, ld: dict | None = None) -> str:
 """
 
 
+PIE_LEGAL = '<footer class="daz-footer daz-legal">\n<p><strong>DAZ PERFORMANCE</strong> • <span data-l="es">Asesoría deportiva online</span><span data-l="en">Online fitness coaching</span> • Community16 LLC • <a href="legal.html#aviso" style="color:var(--gold,#d4af37);text-decoration:none"><span data-l="es">Aviso legal</span><span data-l="en">Legal notice</span></a> • <a href="legal.html#privacidad" style="color:var(--gold,#d4af37);text-decoration:none"><span data-l="es">Privacidad</span><span data-l="en">Privacy</span></a> • <a href="legal.html#terminos" style="color:var(--gold,#d4af37);text-decoration:none"><span data-l="es">Términos y cancelación</span><span data-l="en">Terms &amp; cancellation</span></a> • <a href="legal.html#cookies" style="color:var(--gold,#d4af37);text-decoration:none"><span data-l="es">Cookies</span><span data-l="en">Cookies</span></a></p>\n<p style="margin-top:8px;max-width:900px;margin-left:auto;margin-right:auto"><span data-l="es">La información de DAZ Performance es orientativa y no sustituye el consejo médico. Consulta a tu médico antes de empezar un programa de ejercicio, una dieta o un suplemento, sobre todo si tienes alguna enfermedad, lesión o estás embarazada.</span><span data-l="en">DAZ Performance information is for guidance only and does not replace medical advice. Talk to your doctor before starting an exercise program, diet or supplement, especially if you have a medical condition, an injury or are pregnant.</span></p>\n</footer>\n'
+
 FOOT = """<script src="nav.js"></script>
 <script src="self-heal.js"></script>
 <script>document.addEventListener('click',function(ev){var b=ev.target.closest('.lang-switch');if(b){setTimeout(function(){var l='es';try{l=localStorage.getItem('daz_lang')||'es'}catch(x){}document.documentElement.setAttribute('data-lang',l);},50);}});</script>
 </body>
 </html>
-"""
+""".replace("</body>", PIE_LEGAL + "</body>", 1)
 
 
 def load_topics() -> list[dict]:
