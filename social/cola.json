@@ -12,13 +12,15 @@
   "publicada": "2026-12-07T19:50:05.833191+00:00"
  },
  "2026-12-08": {
-  "estado": "en_espera",
+  "estado": "publicada",
   "revisada": "2026-12-08T18:45:51.076087+00:00",
   "publicar_desde": "2026-12-08T20:45:51.076087+00:00",
   "mensaje": {
    "chat_id": 5568511513,
    "message_id": 1064,
    "foto": true
-  }
+  },
+  "intentos": 1,
+  "publicada": "2026-12-09T04:51:40.357918+00:00"
  }
 }
