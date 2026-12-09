@@ -1,0 +1,1 @@
+Contenido de la rama productos/packs-2: lean-cut-8, home-built-8, supplement-guide, bundle, INVESTIGACION_MERCADO.md y BUNDLE_COMPLETE_PERFORMANCE_LIBRARY.md. NO fusionar en main (main es la web pública).
