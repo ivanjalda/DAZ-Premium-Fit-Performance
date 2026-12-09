@@ -1,25 +1,25 @@
 {
-  "fecha": "08/12/2026",
+  "fecha": "09/12/2026",
   "items": [
     {
       "t": "Guía",
-      "n": "Calentamiento y series de aproximación",
-      "u": "guia-calentamiento-y-series-de-aproximacion.html"
+      "n": "Fatiga y recuperación: el modelo forma-fatiga y cómo escuchar al cuerpo",
+      "u": "guia-fatiga-recuperacion-y-carga-percibida.html"
     },
     {
       "t": "Artículo",
-      "n": "Cafeína antes de entrenar: dosis y momento",
-      "u": "blog-cafeina-preentreno.html"
+      "n": "Vitamina D en deportistas",
+      "u": "blog-vitamina-d-deportistas.html"
     },
     {
       "t": "Ejercicio",
-      "n": "Fondos en paralelas",
-      "u": "ejercicio-fondos-triceps.html"
+      "n": "Elevaciones laterales",
+      "u": "ejercicio-elevaciones-laterales.html"
     },
     {
       "t": "Receta",
-      "n": "Wrap integral de pollo",
-      "u": "receta-wrap-pollo.html"
+      "n": "Lentejas con verduras",
+      "u": "receta-lentejas-verduras.html"
     }
   ]
 }

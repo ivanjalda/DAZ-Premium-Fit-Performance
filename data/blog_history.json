@@ -1,5 +1,22 @@
 [
   {
+    "id": "vitamina-d-deportistas",
+    "category": "SALUD",
+    "title": "Vitamina D en deportistas",
+    "summary": "Los niveles bajos de vitamina D son frecuentes en invierno y en personas que entrenan en interior.",
+    "points": [
+      "Exposición al sol de brazos y cara 10–20 minutos varios días por semana ayuda en primavera y verano.",
+      "En invierno, 1.000–2.000 UI al día es una dosis habitual y segura para la mayoría de adultos.",
+      "Una analítica permite ajustar la dosis a tu caso.",
+      "Se absorbe mejor con una comida que tenga algo de grasa."
+    ],
+    "tip": "Si vas a suplementar de forma continua, coméntalo en tu próxima analítica con tu médico.",
+    "date": "09/12/2026",
+    "iso": "2026-12-09",
+    "read_time": "2 min",
+    "page": "blog-vitamina-d-deportistas.html"
+  },
+  {
     "id": "cafeina-preentreno",
     "category": "SUPLEMENTACIÓN",
     "title": "Cafeína antes de entrenar: dosis y momento",

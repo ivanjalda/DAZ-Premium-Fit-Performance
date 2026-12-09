@@ -1,6 +1,14 @@
 {
   "ejercicios": [
     {
+      "id": "elevaciones-laterales",
+      "name": "Elevaciones laterales",
+      "musc": "Deltoides lateral",
+      "page": "ejercicio-elevaciones-laterales.html",
+      "iso": "2026-12-09",
+      "date": "09/12/2026"
+    },
+    {
       "id": "fondos-triceps",
       "name": "Fondos en paralelas",
       "musc": "Tríceps y pectoral",
@@ -82,6 +90,16 @@
     }
   ],
   "recetas": [
+    {
+      "id": "lentejas-verduras",
+      "name": "Lentejas con verduras",
+      "obj": "Vegetariana",
+      "kcal": 520,
+      "prot": 30,
+      "page": "receta-lentejas-verduras.html",
+      "iso": "2026-12-09",
+      "date": "09/12/2026"
+    },
     {
       "id": "wrap-pollo",
       "name": "Wrap integral de pollo",
