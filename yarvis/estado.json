@@ -3,7 +3,7 @@
  "repo": "DAZ-Premium-Fit-Performance",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-08T18:12:12+00:00",
+ "actualizado": "2026-12-09T05:40:39+00:00",
  "dominio": "dazperformance.com",
  "web": {
   "responde": true,
@@ -69,6 +69,51 @@
   ]
  },
  "ejecuciones": {
+  "auto-audit-repair.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T04:52:49Z",
+   "fallos_recientes": 0
+  },
+  "social-publish.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T04:51:55Z",
+   "fallos_recientes": 0
+  },
+  "brand.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T04:17:18Z",
+   "fallos_recientes": 0
+  },
+  "revision.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T04:16:51Z",
+   "fallos_recientes": 0
+  },
+  "mejora.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-08T19:47:43Z",
+   "fallos_recientes": 0
+  },
+  "daz_update.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-08T19:23:10Z",
+   "fallos_recientes": 0
+  },
+  "conectar-bot.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-08T19:04:50Z",
+   "fallos_recientes": 0
+  },
+  "social.yml": {
+   "resultado": "failure",
+   "fecha": "2026-12-08T18:55:45Z",
+   "fallos_recientes": 1
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-08T18:12:20Z",
+   "fallos_recientes": 0
+  },
   "engine.yml": {
    "resultado": "success",
    "fecha": "2026-12-08T17:52:26Z",
@@ -78,49 +123,15 @@
    "resultado": "success",
    "fecha": "2026-12-08T16:52:52Z",
    "fallos_recientes": 0
-  },
-  "revision.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T15:47:40Z",
-   "fallos_recientes": 0
-  },
-  "social-publish.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T06:46:56Z",
-   "fallos_recientes": 0
-  },
-  "auto-audit-repair.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T05:09:41Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T04:19:30Z",
-   "fallos_recientes": 0
-  },
-  "conectar-bot.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T02:35:01Z",
-   "fallos_recientes": 0
-  },
-  "mejora.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-07T21:01:45Z",
-   "fallos_recientes": 0
-  },
-  "daz_update.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-07T20:36:08Z",
-   "fallos_recientes": 0
-  },
-  "social.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-07T19:57:26Z",
-   "fallos_recientes": 0
   }
  },
- "problemas": [],
+ "problemas": [
+  {
+   "gravedad": "alto",
+   "codigo": "fallo_social.yml",
+   "texto": "La última ejecución de social.yml falló"
+  }
+ ],
  "pendientes": [
   {
    "codigo": "tiktok",
