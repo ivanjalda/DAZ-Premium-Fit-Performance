@@ -4,7 +4,7 @@
 set -u
 git commit -m "$1" || exit 0
 for i in 1 2 3 4 5 6 7 8; do
-  if git pull --rebase -X theirs origin main && git push origin HEAD:main; then
+  if git pull --rebase --autostash -X theirs origin main && git push origin HEAD:main; then
     echo "Guardado al intento $i"; exit 0
   fi
   git rebase --abort 2>/dev/null || true
