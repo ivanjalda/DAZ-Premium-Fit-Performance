@@ -1,0 +1,322 @@
+{
+ "aprendizaje_min_ejecuciones": 5,
+ "areas_minimo": {
+  "seo": 5,
+  "social": 4,
+  "email": 3,
+  "cro": 3,
+  "alianzas": 3,
+  "contenido": 3,
+  "fiabilidad": 4,
+  "seguridad": 2,
+  "rendimiento": 3
+ },
+ "excluir_dirs": [
+  "productos",
+  "cloudflare"
+ ],
+ "desactivar": [
+  "q40_ping_indexnow"
+ ],
+ "widgets": [
+  "support.js"
+ ],
+ "redes": [
+  "instagram",
+  "tiktok",
+  "pinterest",
+  "facebook",
+  "youtube",
+  "email"
+ ],
+ "repo": "DAZ-Premium-Fit-Performance",
+ "marca": "DAZ Performance",
+ "equipo": "Forja",
+ "director": "ALTAIR",
+ "dominio": "dazperformance.com",
+ "idiomas": [
+  "es",
+  "en"
+ ],
+ "descripcion": "Coaching online de entrenamiento, nutrición y suplementación por Telegram (ES/EN), con 7 días gratis.",
+ "cta_url": "/perfil.html",
+ "cta_urls": [
+  "perfil.html",
+  "premium.html",
+  "#planes",
+  "buy.stripe.com"
+ ],
+ "correo_marca": "contacto@dazperformance.com",
+ "correos_prohibidos": [
+  [
+   "community16jalda",
+   "gmail.com"
+  ]
+ ],
+ "tablero": "Entrenamiento y nutrición",
+ "avisos_obligatorios": [
+  "médic",
+  "no sustituye"
+ ],
+ "keywords_es": [
+  "entrenador personal online",
+  "plan de entrenamiento y dieta",
+  "rutina push pull legs",
+  "cuánta proteína al día",
+  "dosis correcta de creatina",
+  "déficit calórico para perder grasa",
+  "sobrecarga progresiva",
+  "cuántas series por músculo a la semana",
+  "cómo ganar masa muscular",
+  "suplementos con evidencia",
+  "nutricionista deportivo online",
+  "rutina de gimnasio para principiantes"
+ ],
+ "keywords_en": [
+  "online personal trainer",
+  "workout and meal plan",
+  "push pull legs routine",
+  "how much protein per day",
+  "creatine dosage",
+  "calorie deficit to lose fat",
+  "progressive overload",
+  "how many sets per muscle per week",
+  "how to build muscle",
+  "evidence based supplements",
+  "online nutrition coach",
+  "beginner gym routine"
+ ],
+ "competidores": [
+  {
+   "nombre": "Trainerize",
+   "url": "https://www.trainerize.com"
+  },
+  {
+   "nombre": "Future",
+   "url": "https://www.future.co"
+  },
+  {
+   "nombre": "MyFitnessPal",
+   "url": "https://www.myfitnesspal.com"
+  }
+ ],
+ "marketplaces": [
+  "Gumroad",
+  "Hotmart",
+  "Amazon KDP",
+  "Etsy"
+ ],
+ "foros": [
+  "r/fitness (normas de autopromoción)",
+  "r/naturalbodybuilding",
+  "r/nutrition",
+  "Quora (fitness)"
+ ],
+ "alianzas": [
+  {
+   "tipo": "Gimnasios independientes",
+   "busqueda": "«gimnasio» + tu ciudad + «entrenadores»",
+   "oferta": "Ofrecemos planes y guías gratuitas para sus socios."
+  },
+  {
+   "tipo": "Blogs y canales de fitness",
+   "busqueda": "«blog fitness» «colaboración» «afiliados»",
+   "oferta": "Colaboración con contenido propio y enlace de recomendación (indicando la relación comercial)."
+  },
+  {
+   "tipo": "Tiendas de ropa deportiva y accesorios",
+   "busqueda": "«tienda deporte» «programa de afiliados»",
+   "oferta": "Intercambio de menciones; cada marca mantiene su identidad."
+  }
+ ],
+ "b2b": [
+  {
+   "tipo": "Gimnasios y estudios",
+   "busqueda": "gimnasios boutique de tu ciudad",
+   "propuesta": "Plan de nutrición y entrenamiento para sus socios con precio especial de grupo."
+  },
+  {
+   "tipo": "Empresas con programa de bienestar",
+   "busqueda": "empresas medianas + «programa de bienestar»",
+   "propuesta": "Retos de actividad y guías para sus empleados."
+  }
+ ],
+ "directorios": [
+  "Google Business Profile (si aplica)",
+  "Bing Webmaster Tools",
+  "Pinterest (cuenta de empresa)",
+  "Product Hunt",
+  "Alternativeto.net",
+  "Foros de culturismo en español (con normas leídas)",
+  "Medium (artículos con enlace canónico)",
+  "Dev.to / Hashnode no aplica; usar Substack"
+ ],
+ "eventos": [
+  [
+   "01-01",
+   "Propósitos de año nuevo: planes para empezar"
+  ],
+  [
+   "01-15",
+   "Semana 3: cómo no abandonar el gimnasio"
+  ],
+  [
+   "02-14",
+   "San Valentín: entrenar en pareja"
+  ],
+  [
+   "03-01",
+   "Operación bikini: déficit sin perder músculo"
+  ],
+  [
+   "05-01",
+   "Preparación del verano"
+  ],
+  [
+   "09-01",
+   "Vuelta a la rutina"
+  ],
+  [
+   "11-25",
+   "Viernes negro: planes anuales (solo propuesta)"
+  ],
+  [
+   "12-26",
+   "Preparar el año nuevo"
+  ]
+ ],
+ "existentes": [
+  {
+   "nombre": "Guardián",
+   "que": "Revisa y repara la web y Telegram",
+   "archivo": "scripts/guardian.py",
+   "cuando": "cada 2 h"
+  },
+  {
+   "nombre": "Motor diario de la web",
+   "que": "Genera páginas y datos del hub",
+   "archivo": "scripts/daz_hub_engine.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Engine y coach de la mañana",
+   "que": "Plan diario por Telegram",
+   "archivo": "scripts/engine.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Mejora diaria",
+   "que": "Blog, calidad de la web e informe",
+   "archivo": "scripts/mejora_diaria.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Artículos científicos",
+   "que": "Biblioteca de artículos del blog",
+   "archivo": "scripts/articulos.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Biblioteca de ejercicios y recetas",
+   "que": "Una de cada al día",
+   "archivo": "scripts/biblioteca.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Enciclopedia de ejercicios",
+   "que": "Construye las fichas de ejercicios",
+   "archivo": "scripts/ejercicios_build.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Imágenes de técnica",
+   "que": "Demostraciones de ejercicios",
+   "archivo": "scripts/ejercicio_imgs.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Guía DAZ",
+   "que": "Temario del entrenador en páginas",
+   "archivo": "scripts/guia_build.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Páginas de búsqueda EE. UU.",
+   "que": "Landings ES/EN",
+   "archivo": "scripts/landings_build.py",
+   "cuando": "bajo demanda"
+  },
+  {
+   "nombre": "IndexNow",
+   "que": "Avisa a Bing de páginas nuevas",
+   "archivo": "scripts/indexnow.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Identidad de marca",
+   "que": "Iconos y logo en todas las páginas",
+   "archivo": "scripts/brand_assets.py",
+   "cuando": "bajo demanda"
+  },
+  {
+   "nombre": "Publicación diaria en redes",
+   "que": "Prepara la publicación del día",
+   "archivo": "scripts/social_daily.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Publicador Meta",
+   "que": "Facebook e Instagram con veto",
+   "archivo": "scripts/meta_publisher.py",
+   "cuando": "cada hora"
+  },
+  {
+   "nombre": "Aprobación por Telegram",
+   "que": "Aviso con botón de no publicar",
+   "archivo": "scripts/pedir_aprobacion.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Revisión de redes",
+   "que": "Revisa cada publicación antes de salir",
+   "archivo": "scripts/revision_redes.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Revisor y huellas SHA-256",
+   "que": "Auditoría de integridad",
+   "archivo": "scripts/revisor.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Viralidad",
+   "que": "Mide qué publicaciones funcionan",
+   "archivo": "scripts/viralidad.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Predicción semanal",
+   "que": "Resumen y previsión de la semana",
+   "archivo": "scripts/prediccion_semanal.py",
+   "cuando": "lunes"
+  },
+  {
+   "nombre": "Relanzar motores",
+   "que": "Relanza los que no arrancaron",
+   "archivo": "scripts/relanzar_motores.py",
+   "cuando": "cada 2 h"
+  },
+  {
+   "nombre": "Coach de Telegram",
+   "que": "Asistente de asesorías",
+   "archivo": "scripts/telegram_coach.py",
+   "cuando": "cada 6 h"
+  },
+  {
+   "nombre": "Director para YARVIS",
+   "que": "Informa del estado a YARVIS",
+   "archivo": "yarvis/director.py",
+   "cuando": "cada 3 h"
+  }
+ ]
+}

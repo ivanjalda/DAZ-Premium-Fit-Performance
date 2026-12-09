@@ -1,0 +1,150 @@
+{
+ "cubiertas": [
+  {
+   "idioma": "es",
+   "k": "entrenador personal online",
+   "mejor": 1.0,
+   "pagina": "entrenador-personal-online.html"
+  },
+  {
+   "idioma": "es",
+   "k": "plan de entrenamiento y dieta",
+   "mejor": 1.0,
+   "pagina": "plan-de-entrenamiento-y-dieta.html"
+  },
+  {
+   "idioma": "es",
+   "k": "cuánta proteína al día",
+   "mejor": 1.0,
+   "pagina": "guia-nutricion-para-futbolistas.html"
+  },
+  {
+   "idioma": "es",
+   "k": "dosis correcta de creatina",
+   "mejor": 1.0,
+   "pagina": "blog-creatina-dosis-correcta.html"
+  },
+  {
+   "idioma": "es",
+   "k": "déficit calórico para perder grasa",
+   "mejor": 0.75,
+   "pagina": "guia-perder-grasa-sin-perder-musculo.html"
+  },
+  {
+   "idioma": "es",
+   "k": "sobrecarga progresiva",
+   "mejor": 1.0,
+   "pagina": "guia-umbral-de-carga-y-sobrecarga-progresiva.html"
+  },
+  {
+   "idioma": "es",
+   "k": "cuántas series por músculo a la semana",
+   "mejor": 1.0,
+   "pagina": "blog-series-por-musculo-semana.html"
+  },
+  {
+   "idioma": "es",
+   "k": "cómo ganar masa muscular",
+   "mejor": 1.0,
+   "pagina": "guia-ganar-masa-muscular-superavit-limpio.html"
+  },
+  {
+   "idioma": "es",
+   "k": "suplementos con evidencia",
+   "mejor": 1.0,
+   "pagina": "guia-ayudas-ergogenicas-suplementos-con-evidencia.html"
+  },
+  {
+   "idioma": "es",
+   "k": "nutricionista deportivo online",
+   "mejor": 1.0,
+   "pagina": "nutricionista-deportivo-online.html"
+  },
+  {
+   "idioma": "en",
+   "k": "online personal trainer",
+   "mejor": 1.0,
+   "pagina": "online-personal-trainer.html"
+  },
+  {
+   "idioma": "en",
+   "k": "workout and meal plan",
+   "mejor": 1.0,
+   "pagina": "workout-and-meal-plan.html"
+  },
+  {
+   "idioma": "en",
+   "k": "online nutrition coach",
+   "mejor": 1.0,
+   "pagina": "online-nutrition-coach.html"
+  }
+ ],
+ "gaps": [
+  {
+   "idioma": "es",
+   "k": "rutina push pull legs",
+   "mejor": 0.25,
+   "pagina": "rutina.html"
+  },
+  {
+   "idioma": "es",
+   "k": "rutina de gimnasio para principiantes",
+   "mejor": 0.6666666666666666,
+   "pagina": "rutina.html"
+  },
+  {
+   "idioma": "en",
+   "k": "push pull legs routine",
+   "mejor": 0.0,
+   "pagina": "workout-and-meal-plan.html"
+  },
+  {
+   "idioma": "en",
+   "k": "how much protein per day",
+   "mejor": 0.25,
+   "pagina": "start.html"
+  },
+  {
+   "idioma": "en",
+   "k": "creatine dosage",
+   "mejor": 0.0,
+   "pagina": "workout-and-meal-plan.html"
+  },
+  {
+   "idioma": "en",
+   "k": "calorie deficit to lose fat",
+   "mejor": 0.25,
+   "pagina": "blog-deficit-calorico-perder-grasa.html"
+  },
+  {
+   "idioma": "en",
+   "k": "progressive overload",
+   "mejor": 0.0,
+   "pagina": "workout-and-meal-plan.html"
+  },
+  {
+   "idioma": "en",
+   "k": "how many sets per muscle per week",
+   "mejor": 0.2,
+   "pagina": "guia-tecnicas-avanzadas-de-musculacion.html"
+  },
+  {
+   "idioma": "en",
+   "k": "how to build muscle",
+   "mejor": 0.0,
+   "pagina": "workout-and-meal-plan.html"
+  },
+  {
+   "idioma": "en",
+   "k": "evidence based supplements",
+   "mejor": 0.0,
+   "pagina": "workout-and-meal-plan.html"
+  },
+  {
+   "idioma": "en",
+   "k": "beginner gym routine",
+   "mejor": 0.0,
+   "pagina": "workout-and-meal-plan.html"
+  }
+ ]
+}

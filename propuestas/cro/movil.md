@@ -1,0 +1,14 @@
+# Conversión en móvil
+
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-09
+
+> PROPUESTA: nada de esto se publica ni se envía solo. 
+
+- biblioteca.html: sin botón de conversión entre los primeros enlaces
+- entrenamiento.html: sin botón de conversión entre los primeros enlaces
+- guia.html: sin botón de conversión entre los primeros enlaces
+- legal.html: sin botón de conversión entre los primeros enlaces
+- nutricion.html: sin botón de conversión entre los primeros enlaces
+- perfil.html: sin botón de conversión entre los primeros enlaces
+- rutina.html: sin botón de conversión entre los primeros enlaces
+- suplementacion.html: sin botón de conversión entre los primeros enlaces
