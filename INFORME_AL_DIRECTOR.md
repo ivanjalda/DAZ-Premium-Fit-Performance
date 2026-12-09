@@ -22,8 +22,8 @@ Fecha: 2026-12-09 · Para: ALTAIR
 
 ## 4. Estado de los motores nuevos
 
-- Ejecutados hoy: 76 · bien: 74 · con aviso: 2 · con error: 0
-- Con aviso: q34_enlaces_externos, q36_cadena_ia
+- Ejecutados hoy: 76 · bien: 75 · con aviso: 1 · con error: 0
+- Con aviso: q36_cadena_ia
 - Cambios aplicados hoy en la web (seguros, sin tocar precios ni pagos): 0
 
 ## 5. Autoaprendizaje
