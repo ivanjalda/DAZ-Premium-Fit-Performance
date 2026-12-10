@@ -1,0 +1,16 @@
+{
+ "paginas": [
+  {
+   "motivos": [
+    "sin botón de conversión"
+   ],
+   "nota": 75,
+   "ruta": "perfil.html"
+  },
+  {
+   "motivos": [],
+   "nota": 100,
+   "ruta": "premium.html"
+  }
+ ]
+}

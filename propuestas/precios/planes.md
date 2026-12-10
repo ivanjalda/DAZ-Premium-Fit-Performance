@@ -1,6 +1,6 @@
 # Planes y precios (propuesta, no se aplica)
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-09
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-10
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Cambiar precios o crear productos en Stripe necesita permiso expreso del dueño.
 

@@ -10,7 +10,7 @@
    0
   ],
   "DAZ Guardián (revisa, repara y relanza motores cada 2 horas)": [
-   3,
+   4,
    0
   ],
   "DAZ Logo, Iconos y Google": [
@@ -18,31 +18,35 @@
    0
   ],
   "DAZ Mejora diaria (blog, calidad web e informe)": [
-   4,
+   5,
    0
   ],
   "DAZ Performance · Motor diario de la web": [
-   3,
+   5,
    0
   ],
   "DAZ Redes · Publicación diaria": [
-   5,
+   6,
    2
   ],
   "DAZ Redes · Publicar en Facebook e Instagram": [
-   6,
+   4,
    0
   ],
   "DAZ Revisor & Huellas SHA-256": [
-   14,
+   10,
    0
   ],
   "Director (informa a YARVIS)": [
-   3,
+   4,
    0
   ],
   "Motor de viralidad (diario)": [
-   2,
+   1,
+   0
+  ],
+  "Motores80 (DAZ Performance) · 80 motores diarios con autoaprendizaje": [
+   1,
    0
   ],
   "pages build and deployment": [

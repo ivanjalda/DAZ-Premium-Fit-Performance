@@ -1,0 +1,19 @@
+{
+ "fecha": "2026-12-10",
+ "revisar": [
+  {
+   "archivo": "comunidad/foros.md",
+   "nota": 69,
+   "promesas": 0,
+   "repeticion": 0.53,
+   "restos": []
+  },
+  {
+   "archivo": "marketplace/fichas.md",
+   "nota": 74,
+   "promesas": 0,
+   "repeticion": 0.44,
+   "restos": []
+  }
+ ]
+}

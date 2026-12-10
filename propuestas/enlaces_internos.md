@@ -1,6 +1,6 @@
 # Enlaces internos sugeridos
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-09
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-10
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -10,6 +10,8 @@
 | biblioteca.html | guia-progresion-del-entrenamiento-de-core.html | Progresión del entrenamiento de core: ejercicios anti-movimiento |
 | blog-cafeina-preentreno.html | guia-que-comer-antes-durante-y-despues-de-entrenar.html | Qué comer antes, durante y después de entrenar |
 | blog-cafeina-preentreno.html | guia-carbohidratos-antes-y-despues-de-entrenar.html | Carbohidratos antes y después de entrenar |
+| blog-calentamiento-eficaz.html | guia-calentamiento-y-series-de-aproximacion.html | Calentamiento y series de aproximación |
+| blog-calentamiento-eficaz.html | guia-beta-alanina.html | Beta-alanina: más aguante en esfuerzos de 1 a 4 minutos |
 | blog-creatina-dosis-correcta.html | guia-creatina-que-es-y-formas.html | Creatina: qué es, cómo funciona y qué forma elegir |
 | blog-creatina-dosis-correcta.html | guia-creatina-carga-mantenimiento-y-mitos.html | Creatina: carga o mantenimiento, cuándo tomarla y mitos |
 | blog-deficit-calorico-perder-grasa.html | guia-perder-grasa-sin-perder-musculo.html | Perder grasa sin perder músculo |
@@ -26,6 +28,7 @@
 | blog-sobrecarga-progresiva-guia.html | guia-sobrecarga-progresiva-y-doble-progresion.html | Sobrecarga progresiva y doble progresión |
 | blog-sueno-y-musculo.html | plan-de-entrenamiento-y-dieta.html | Un plan de entrenamiento y dieta hecho para ti, no una plantilla |
 | blog-sueno-y-musculo.html | perfil.html | Mi Perfil & Entrenamiento Diario en Telegram |
+| blog-vitamina-d-deportistas.html | guia-vitamina-d.html | Vitamina D: la vitamina del sol |
 | blog-volumen-limpio-superavit.html | guia-ganar-masa-muscular-superavit-limpio.html | Ganar masa muscular con un superávit limpio |
 | blog-volumen-limpio-superavit.html | guia-volumen-para-hipertrofia-mev-mav-mrv.html | Cuántas series hacer para ganar músculo: MEV, MAV y MRV |
 | calculadoras.html | start.html | Tu plan personal mañana por la mañana en tu móvil |
@@ -36,10 +39,14 @@
 | ejercicio-curl-biceps.html | ejercicio-sentadilla-barra.html | Sentadilla con barra: técnica correcta paso a paso |
 | ejercicio-dominadas.html | ejercicio-zancadas.html | Zancadas con mancuernas: técnica correcta paso a paso |
 | ejercicio-dominadas.html | ejercicio-sentadilla-barra.html | Sentadilla con barra: técnica correcta paso a paso |
+| ejercicio-elevaciones-laterales.html | ejercicio-zancadas.html | Zancadas con mancuernas: técnica correcta paso a paso |
+| ejercicio-elevaciones-laterales.html | ejercicio-sentadilla-barra.html | Sentadilla con barra: técnica correcta paso a paso |
 | ejercicio-fondos-triceps.html | ejercicio-zancadas.html | Zancadas con mancuernas: técnica correcta paso a paso |
 | ejercicio-fondos-triceps.html | ejercicio-sentadilla-barra.html | Sentadilla con barra: técnica correcta paso a paso |
 | ejercicio-hip-thrust.html | ejercicio-zancadas.html | Zancadas con mancuernas: técnica correcta paso a paso |
 | ejercicio-hip-thrust.html | ejercicio-sentadilla-barra.html | Sentadilla con barra: técnica correcta paso a paso |
+| ejercicio-jalon-pecho.html | ejercicio-zancadas.html | Zancadas con mancuernas: técnica correcta paso a paso |
+| ejercicio-jalon-pecho.html | ejercicio-sentadilla-barra.html | Sentadilla con barra: técnica correcta paso a paso |
 | ejercicio-peso-muerto.html | ejercicio-zancadas.html | Zancadas con mancuernas: técnica correcta paso a paso |
 | ejercicio-peso-muerto.html | ejercicio-sentadilla-barra.html | Sentadilla con barra: técnica correcta paso a paso |
 | ejercicio-press-banca.html | ejercicio-press-militar.html | Press militar de pie: técnica correcta paso a paso |
@@ -149,10 +156,3 @@
 | guia-entrenar-en-equipo-o-en-pareja.html | guia-frecuencia-de-entrenamiento-por-musculo.html | Frecuencia: cuántas veces por semana entrenar cada músculo |
 | guia-estimar-tu-1rm.html | guia-como-estimar-tu-1rm.html | Cómo estimar tu 1RM sin arriesgarte |
 | guia-estimar-tu-1rm.html | guia-zonas-de-intensidad-en-cardio.html | Zonas de intensidad en el cardio: umbrales y cómo entrenarlas |
-| guia-estructura-de-la-planificacion.html | guia-zonas-de-intensidad-en-cardio.html | Zonas de intensidad en el cardio: umbrales y cómo entrenarlas |
-| guia-estructura-de-la-planificacion.html | guia-superar-el-estancamiento-mental.html | Cómo superar un estancamiento con la mente |
-| guia-estructura-y-contraccion-muscular.html | guia-como-crece-el-musculo-hipertrofia.html | Cómo crece el músculo: la hipertrofia explicada |
-| guia-estructura-y-contraccion-muscular.html | guia-zonas-de-intensidad-en-cardio.html | Zonas de intensidad en el cardio: umbrales y cómo entrenarlas |
-| guia-fatiga-central-y-periferica.html | guia-zonas-de-intensidad-en-cardio.html | Zonas de intensidad en el cardio: umbrales y cómo entrenarlas |
-| guia-fatiga-central-y-periferica.html | guia-volumen-para-hipertrofia-mev-mav-mrv.html | Cuántas series hacer para ganar músculo: MEV, MAV y MRV |
-| guia-fatiga-recuperacion-y-carga-percibida.html | guia-creatina-que-es-y-formas.html | Creatina: qué es, cómo funciona y qué forma elegir |

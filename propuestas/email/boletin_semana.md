@@ -1,13 +1,13 @@
 # Boletín de la semana
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-09
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-10
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 Asunto: Lo nuevo en DAZ Performance esta semana
 
-- **Biblioteca DAZ Performance** (2026-12-09) — Biblioteca que crece cada día: técnica de ejercicios paso a paso, recetas fitness con macros y artículos con base científica. → https://dazperformance.com/biblioteca.html?utm_source=email&utm_medium=social&utm_campaign=boletin
-- **Cafeína antes de entrenar: dosis y momento** (2026-12-09) — La cafeína mejora la fuerza, la resistencia y la concentración. Es uno de los pocos suplementos con evidencia sólida. → https://dazperformance.com/blog-cafeina-preentreno.html?utm_source=email&utm_medium=social&utm_campaign=boletin
-- **Creatina: por qué 3–5 g al día es la dosis correcta** (2026-12-09) — La creatina monohidrato es el suplemento con más evidencia para fuerza y masa muscular. No hace falta fase de carga ni dosis gigantes. → https://dazperformance.com/blog-creatina-dosis-correcta.html?utm_source=email&utm_medium=social&utm_campaign=boletin
-- **Cómo perder grasa sin perder músculo** (2026-12-09) — Un déficit moderado, proteína alta y entrenamiento de fuerza son los tres pilares de una buena definición. → https://dazperformance.com/blog-deficit-calorico-perder-grasa.html?utm_source=email&utm_medium=social&utm_campaign=boletin
-- **¿Cuánto descansar entre series?** (2026-12-09) — Descansar más en los ejercicios pesados permite mover más carga y acumular más trabajo útil. → https://dazperformance.com/blog-descanso-entre-series.html?utm_source=email&utm_medium=social&utm_campaign=boletin
+- **Biblioteca DAZ Performance** (2026-12-10) — Biblioteca que crece cada día: técnica de ejercicios paso a paso, recetas fitness con macros y artículos con base científica. → https://dazperformance.com/biblioteca.html?utm_source=email&utm_medium=social&utm_campaign=boletin
+- **Calentamiento eficaz en 10 minutos** (2026-12-10) — Un buen calentamiento prepara articulaciones y sistema nervioso y te deja levantar más desde la primera serie. → https://dazperformance.com/blog-calentamiento-eficaz.html?utm_source=email&utm_medium=social&utm_campaign=boletin
+- **Jalón al pecho: técnica correcta paso a paso** (2026-12-10) — Guía de jalón al pecho para dorsal: pasos, errores comunes y series recomendadas. → https://dazperformance.com/ejercicio-jalon-pecho.html?utm_source=email&utm_medium=social&utm_campaign=boletin
+- **Por qué ganas fuerza antes que músculo** (2026-12-10) — En los primeros meses de entrenamiento, la mayor parte de la fuerza que ganas viene del sistema nervioso, que aprende a activar mejor tus músculos. Más tar → https://dazperformance.com/guia-adaptaciones-neurales-y-fuerza.html?utm_source=email&utm_medium=social&utm_campaign=boletin
+- **Alcohol: sus calorías y cómo afecta a tus resultados** (2026-12-10) — El alcohol aporta unas 7 kcal por gramo sin nutrientes útiles y frena la recuperación. Conocer las calorías de cada bebida te ayuda a decidir con cabeza y  → https://dazperformance.com/guia-alcohol-calorias-y-rendimiento.html?utm_source=email&utm_medium=social&utm_campaign=boletin

@@ -1,6 +1,6 @@
 # Preguntas sin respuesta directa
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-09
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-10
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -13,8 +13,10 @@
 | calculadoras.html | ¿Quieres que lo calculemos y ajustemos cada semana por ti? | 0 |
 | ejercicio-curl-biceps.html | Cómo se hace | 0 |
 | ejercicio-dominadas.html | Cómo se hace | 0 |
+| ejercicio-elevaciones-laterales.html | Cómo se hace | 0 |
 | ejercicio-fondos-triceps.html | Cómo se hace | 0 |
 | ejercicio-hip-thrust.html | Cómo se hace | 0 |
+| ejercicio-jalon-pecho.html | Cómo se hace | 0 |
 | ejercicio-peso-muerto.html | Cómo se hace | 0 |
 | ejercicio-press-banca.html | Cómo se hace | 0 |
 | ejercicio-press-militar.html | Cómo se hace | 0 |

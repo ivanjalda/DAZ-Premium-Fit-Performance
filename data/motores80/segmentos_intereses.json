@@ -1,0 +1,54 @@
+{
+ "cafeína": [
+  "blog-cafeina-preentreno.html",
+  "guia-cafeina.html"
+ ],
+ "calentamiento": [
+  "blog-calentamiento-eficaz.html",
+  "guia-calentamiento-y-series-de-aproximacion.html"
+ ],
+ "creatina": [
+  "blog-creatina-dosis-correcta.html",
+  "guia-creatina-carga-mantenimiento-y-mitos.html",
+  "guia-creatina-que-es-y-formas.html"
+ ],
+ "ejercicio": [
+  "guia-ejercicio-durante-el-embarazo.html",
+  "guia-ejercicio-e-hipertension.html",
+  "guia-ejercicio-y-diabetes.html"
+ ],
+ "entrenador": [
+  "entrenador-personal-online.html",
+  "index.html",
+  "premium.html"
+ ],
+ "entrenamiento": [
+  "guia-entrenamiento-basado-en-velocidad.html",
+  "guia-entrenamiento-con-sobrepeso.html",
+  "guia-entrenamiento-de-fuerza-en-adolescentes.html",
+  "guia-entrenamiento-personas-mayores.html",
+  "plan-de-entrenamiento-y-dieta.html"
+ ],
+ "hidratación": [
+  "blog-hidratacion-rendimiento.html",
+  "guia-hidratacion-y-electrolitos.html"
+ ],
+ "nutrición": [
+  "guia-nutricion-deportes-de-combate.html",
+  "guia-nutricion-deportes-de-resistencia.html",
+  "guia-nutricion-natacion-y-deportes-acuaticos.html",
+  "guia-nutricion-para-futbolistas.html",
+  "guia-nutricion-para-tenistas.html",
+  "guia-nutricion-y-ciclo-menstrual.html",
+  "nutricion.html"
+ ],
+ "perder": [
+  "blog-deficit-calorico-perder-grasa.html",
+  "guia-perder-grasa-sin-perder-musculo.html"
+ ],
+ "proteína": [
+  "guia-proteina-por-kilo-segun-objetivo.html",
+  "guia-proteina-vegetal.html",
+  "guia-proteina-whey-concentrado-y-aislado.html"
+ ]
+}

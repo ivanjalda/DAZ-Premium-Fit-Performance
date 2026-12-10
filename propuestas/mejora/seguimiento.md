@@ -1,0 +1,16 @@
+# Seguimiento de propuestas de páginas
+
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-10
+
+> PROPUESTA: nada de esto se publica ni se envía solo. No se borra nada solo; el director decide.
+
+- 404.html: pendiente (cobertura 0 %)
+- calorie-deficit-to-lose-fat.html: pendiente (cobertura 25 %)
+- creatine-dosage.html: pendiente (cobertura 0 %)
+- glosario-en.html: pendiente (cobertura 0 %)
+- glosario-es.html: pendiente (cobertura 0 %)
+- gracias.html: pendiente (cobertura 0 %)
+- how-much-protein-per-day.html: pendiente (cobertura 25 %)
+- push-pull-legs-routine.html: pendiente (cobertura 0 %)
+- rutina-de-gimnasio-para-principiantes.html: pendiente (cobertura 67 %)
+- rutina-push-pull-legs.html: pendiente (cobertura 25 %)

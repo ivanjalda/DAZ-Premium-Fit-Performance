@@ -1,0 +1,7 @@
+# Formularios con demasiados campos
+
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-10
+
+> PROPUESTA: nada de esto se publica ni se envía solo. Cada campo extra baja el porcentaje de altas.
+
+Ningún formulario supera 4 campos visibles.

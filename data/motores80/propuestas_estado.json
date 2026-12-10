@@ -1,0 +1,55 @@
+{
+ "fecha": "2026-12-10",
+ "landings": [
+  {
+   "borrador": "404.html",
+   "cobertura": 0.0,
+   "estado": "pendiente"
+  },
+  {
+   "borrador": "calorie-deficit-to-lose-fat.html",
+   "cobertura": 0.25,
+   "estado": "pendiente"
+  },
+  {
+   "borrador": "creatine-dosage.html",
+   "cobertura": 0.0,
+   "estado": "pendiente"
+  },
+  {
+   "borrador": "glosario-en.html",
+   "cobertura": 0.0,
+   "estado": "pendiente"
+  },
+  {
+   "borrador": "glosario-es.html",
+   "cobertura": 0.0,
+   "estado": "pendiente"
+  },
+  {
+   "borrador": "gracias.html",
+   "cobertura": 0.0,
+   "estado": "pendiente"
+  },
+  {
+   "borrador": "how-much-protein-per-day.html",
+   "cobertura": 0.25,
+   "estado": "pendiente"
+  },
+  {
+   "borrador": "push-pull-legs-routine.html",
+   "cobertura": 0.0,
+   "estado": "pendiente"
+  },
+  {
+   "borrador": "rutina-de-gimnasio-para-principiantes.html",
+   "cobertura": 0.67,
+   "estado": "pendiente"
+  },
+  {
+   "borrador": "rutina-push-pull-legs.html",
+   "cobertura": 0.25,
+   "estado": "pendiente"
+  }
+ ]
+}

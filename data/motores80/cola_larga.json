@@ -1,0 +1,634 @@
+{
+ "huecos": [
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "push pull legs routine price"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "creatine dosage price"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "calorie deficit to lose fat price"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "progressive overload price"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "how many sets per muscle per week price"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "how to build muscle price"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "evidence based supplements price"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "beginner gym routine price"
+  },
+  {
+   "cobertura": 0.2,
+   "idioma": "es",
+   "q": "rutina push pull legs precio"
+  },
+  {
+   "cobertura": 0.2,
+   "idioma": "en",
+   "q": "how much protein per day price"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "es",
+   "q": "rutina de gimnasio para principiantes precio"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "es",
+   "q": "déficit calórico para perder grasa precio"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "es",
+   "q": "sobrecarga progresiva precio"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "es",
+   "q": "suplementos con evidencia precio"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "push pull legs routine for beginners"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "creatine dosage for beginners"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "calorie deficit to lose fat for beginners"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "progressive overload for beginners"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "how many sets per muscle per week for beginners"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "how to build muscle for beginners"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "evidence based supplements for beginners"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "beginner gym routine for beginners"
+  },
+  {
+   "cobertura": 0.2,
+   "idioma": "es",
+   "q": "rutina push pull legs para principiantes"
+  },
+  {
+   "cobertura": 0.2,
+   "idioma": "en",
+   "q": "how much protein per day for beginners"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "es",
+   "q": "déficit calórico para perder grasa para principiantes"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "es",
+   "q": "sobrecarga progresiva para principiantes"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "es",
+   "q": "suplementos con evidencia para principiantes"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "es",
+   "q": "rutina de gimnasio para principiantes para principiantes"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "push pull legs routine step by step"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "creatine dosage step by step"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "calorie deficit to lose fat step by step"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "progressive overload step by step"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "how many sets per muscle per week step by step"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "how to build muscle step by step"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "evidence based supplements step by step"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "beginner gym routine step by step"
+  },
+  {
+   "cobertura": 0.2,
+   "idioma": "es",
+   "q": "rutina push pull legs paso a paso"
+  },
+  {
+   "cobertura": 0.2,
+   "idioma": "en",
+   "q": "how much protein per day step by step"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "es",
+   "q": "rutina de gimnasio para principiantes paso a paso"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "es",
+   "q": "déficit calórico para perder grasa paso a paso"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "es",
+   "q": "sobrecarga progresiva paso a paso"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "es",
+   "q": "suplementos con evidencia paso a paso"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "push pull legs routine free"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "creatine dosage free"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "calorie deficit to lose fat free"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "progressive overload free"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "how many sets per muscle per week free"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "how to build muscle free"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "evidence based supplements free"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "beginner gym routine free"
+  },
+  {
+   "cobertura": 0.2,
+   "idioma": "en",
+   "q": "how much protein per day free"
+  },
+  {
+   "cobertura": 0.4,
+   "idioma": "es",
+   "q": "rutina push pull legs gratis"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "es",
+   "q": "déficit calórico para perder grasa gratis"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "es",
+   "q": "sobrecarga progresiva gratis"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "es",
+   "q": "suplementos con evidencia gratis"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "push pull legs routine example"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "creatine dosage example"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "calorie deficit to lose fat example"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "progressive overload example"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "how many sets per muscle per week example"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "how to build muscle example"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "evidence based supplements example"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "beginner gym routine example"
+  },
+  {
+   "cobertura": 0.2,
+   "idioma": "es",
+   "q": "rutina push pull legs ejemplo"
+  },
+  {
+   "cobertura": 0.2,
+   "idioma": "en",
+   "q": "how much protein per day example"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "es",
+   "q": "rutina de gimnasio para principiantes ejemplo"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "es",
+   "q": "déficit calórico para perder grasa ejemplo"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "es",
+   "q": "suplementos con evidencia ejemplo"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "push pull legs routine calculator"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "creatine dosage calculator"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "calorie deficit to lose fat calculator"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "progressive overload calculator"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "how many sets per muscle per week calculator"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "how to build muscle calculator"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "evidence based supplements calculator"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "beginner gym routine calculator"
+  },
+  {
+   "cobertura": 0.2,
+   "idioma": "es",
+   "q": "rutina push pull legs calculadora"
+  },
+  {
+   "cobertura": 0.2,
+   "idioma": "en",
+   "q": "how much protein per day calculator"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "es",
+   "q": "rutina de gimnasio para principiantes calculadora"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "es",
+   "q": "déficit calórico para perder grasa calculadora"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "es",
+   "q": "sobrecarga progresiva calculadora"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "es",
+   "q": "suplementos con evidencia calculadora"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "push pull legs routine common mistakes"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "creatine dosage common mistakes"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "calorie deficit to lose fat common mistakes"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "progressive overload common mistakes"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "how many sets per muscle per week common mistakes"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "how to build muscle common mistakes"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "evidence based supplements common mistakes"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "beginner gym routine common mistakes"
+  },
+  {
+   "cobertura": 0.17,
+   "idioma": "en",
+   "q": "how much protein per day common mistakes"
+  },
+  {
+   "cobertura": 0.33,
+   "idioma": "es",
+   "q": "rutina push pull legs errores comunes"
+  },
+  {
+   "cobertura": 0.4,
+   "idioma": "es",
+   "q": "rutina de gimnasio para principiantes errores comunes"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "es",
+   "q": "déficit calórico para perder grasa errores comunes"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "es",
+   "q": "sobrecarga progresiva errores comunes"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "es",
+   "q": "suplementos con evidencia errores comunes"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "es",
+   "q": "entrenador personal online errores comunes"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "es",
+   "q": "plan de entrenamiento y dieta errores comunes"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "es",
+   "q": "cuánta proteína al día errores comunes"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "es",
+   "q": "dosis correcta de creatina errores comunes"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "es",
+   "q": "nutricionista deportivo online errores comunes"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "en",
+   "q": "online personal trainer common mistakes"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "en",
+   "q": "workout and meal plan common mistakes"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "en",
+   "q": "online nutrition coach common mistakes"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "es",
+   "q": "cuántas series por músculo a la semana errores comunes"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "es",
+   "q": "cómo ganar masa muscular errores comunes"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "push pull legs routine complete guide"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "creatine dosage complete guide"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "calorie deficit to lose fat complete guide"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "progressive overload complete guide"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "how many sets per muscle per week complete guide"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "how to build muscle complete guide"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "evidence based supplements complete guide"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "beginner gym routine complete guide"
+  },
+  {
+   "cobertura": 0.17,
+   "idioma": "en",
+   "q": "how much protein per day complete guide"
+  },
+  {
+   "cobertura": 0.33,
+   "idioma": "es",
+   "q": "rutina push pull legs guía completa"
+  },
+  {
+   "cobertura": 0.4,
+   "idioma": "es",
+   "q": "rutina de gimnasio para principiantes guía completa"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "es",
+   "q": "entrenador personal online guía completa"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "es",
+   "q": "plan de entrenamiento y dieta guía completa"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "es",
+   "q": "dosis correcta de creatina guía completa"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "es",
+   "q": "nutricionista deportivo online guía completa"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "en",
+   "q": "online personal trainer complete guide"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "en",
+   "q": "workout and meal plan complete guide"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "en",
+   "q": "online nutrition coach complete guide"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "es",
+   "q": "déficit calórico para perder grasa guía completa"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "es",
+   "q": "cuántas series por músculo a la semana guía completa"
+  }
+ ]
+}

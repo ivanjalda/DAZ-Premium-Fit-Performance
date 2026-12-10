@@ -1,6 +1,6 @@
 # Títulos propuestos
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-09
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-10
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Revisar y aplicar a mano o con el revisor.
 
@@ -14,6 +14,7 @@
 | blog-volumen-limpio-superavit.html | largo (71) | Volumen limpio: el superávit justo para ganar músculo | | DAZ Per |
 | calculadoras.html | largo (84) | Calculadoras Fitness Gratis: Calorías, Macros, 1RM, Grasa | DAZ P |
 | ejercicio-curl-biceps.html | largo (77) | Curl de bíceps con mancuernas: técnica correcta paso a | DAZ Perf |
+| ejercicio-elevaciones-laterales.html | largo (69) | Elevaciones laterales: técnica correcta paso a paso | DAZ | DAZ P |
 | ejercicio-fondos-triceps.html | largo (67) | Fondos en paralelas: técnica correcta paso a paso | DAZ | DAZ Per |
 | ejercicio-peso-muerto.html | largo (72) | Peso muerto convencional: técnica correcta paso a paso | | DAZ Pe |
 | ejercicio-press-militar.html | largo (68) | Press militar de pie: técnica correcta paso a paso | DAZ | DAZ Pe |

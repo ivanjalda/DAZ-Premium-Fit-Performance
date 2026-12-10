@@ -1,0 +1,40 @@
+{
+ "dias": {
+  "7": [
+   "blog-cafeina-preentreno.html",
+   "blog-calentamiento-eficaz.html",
+   "blog-creatina-dosis-correcta.html",
+   "blog-deficit-calorico-perder-grasa.html",
+   "blog-descanso-entre-series.html"
+  ]
+ },
+ "oficiales": [
+  0.0,
+  1.99,
+  2.99,
+  4.99
+ ],
+ "precios": {
+  "1.99": [
+   "blog-cafeina-preentreno.html",
+   "blog-calentamiento-eficaz.html",
+   "blog-creatina-dosis-correcta.html",
+   "blog-deficit-calorico-perder-grasa.html",
+   "blog-descanso-entre-series.html"
+  ],
+  "2.99": [
+   "entrenador-personal-online.html",
+   "faq.html",
+   "index.html",
+   "nutricionista-deportivo-online.html",
+   "plan-de-entrenamiento-y-dieta.html"
+  ],
+  "4.99": [
+   "entrenador-personal-online.html",
+   "faq.html",
+   "index.html",
+   "nutricionista-deportivo-online.html",
+   "plan-de-entrenamiento-y-dieta.html"
+  ]
+ }
+}

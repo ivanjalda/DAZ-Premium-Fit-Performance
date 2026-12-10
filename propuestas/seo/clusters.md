@@ -1,6 +1,6 @@
 # Grupos de contenido
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-09
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-10
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -10,10 +10,10 @@ Eje sugerido: guia-como-crece-el-musculo-hipertrofia.html
 ## entrenamiento (14 páginas)
 Eje sugerido: guia-entrenamiento-basado-en-velocidad.html
 
-## correcta (11 páginas)
+## correcta (13 páginas)
 Eje sugerido: blog-creatina-dosis-correcta.html
 
-## técnica (10 páginas)
+## técnica (12 páginas)
 Eje sugerido: ejercicio-curl-biceps.html
 
 ## entrenar (7 páginas)
