@@ -384,6 +384,23 @@
   `;
 
   document.body.insertAdjacentHTML("afterbegin", topHTML);
+  // Visitante en inglés en una página que solo existe en español (biblioteca, blog, fichas de ejercicios):
+  // se lo decimos claro y le dejamos a mano las guías en inglés y la prueba gratis, para que no se vaya.
+  try {
+    const de = document.documentElement;
+    const soloEs = (de.lang || "").slice(0, 2) === "es" && !de.getAttribute("data-lang")
+      && !document.querySelector('link[rel="alternate"][hreflang="en"]') && !document.querySelector('[data-l="en"]');
+    let quiereEn = currentLang === "en";
+    if (!quiereEn) { let g = null; try { g = localStorage.getItem("daz_lang"); } catch (x) {} quiereEn = !g && /^en/i.test(navigator.language || ""); }
+    if (quiereEn && soloEs) {
+      const hdr = document.querySelector(".daz-header");
+      const box = '<div class="daz-es-only" lang="en" style="max-width:1100px;margin:14px auto 0;padding:12px 16px;border:1px solid var(--border-gold);border-radius:12px;background:var(--gold-soft);color:var(--text-main);font-size:.92rem;line-height:1.5">'
+        + '🇪🇸 This page is only available in Spanish for now. '
+        + '<a href="guia.html" style="color:var(--gold-light);font-weight:600">Read our guides in English →</a> · '
+        + '<a href="start.html" style="color:var(--gold-light);font-weight:600">🎁 Start your 7-day free trial</a></div>';
+      if (hdr) hdr.insertAdjacentHTML("afterend", box);
+    }
+  } catch (x) {}
   const addFoot = function () { if (!document.querySelector(".daz-legal, .site-foot, footer.f, footer.daz-footer")) document.body.insertAdjacentHTML("beforeend", bottomHTML); };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", addFoot); else addFoot();
 
