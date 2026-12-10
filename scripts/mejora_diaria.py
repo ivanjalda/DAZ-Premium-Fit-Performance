@@ -335,7 +335,7 @@ def build_biblioteca(lib) -> None:
     guia = load("data/guia_index.json", [])
     if guia:
         g = guia[hoy().toordinal() % len(guia)]
-        nov.insert(0, {"t": "Guía", "n": g["es"], "u": f"guia-{g['id']}.html"})
+        nov.insert(0, {"t": "Guía", "n": g["es"], "n_en": g.get("en") or "", "u": f"guia-{g['id']}.html"})
     save("data/novedades.json", {"fecha": hoy().strftime("%d/%m/%Y"), "items": nov})
 
 

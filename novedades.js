@@ -10,8 +10,16 @@
     document.head.appendChild(css);
     const bar = document.createElement("section");
     bar.className = "daz-nov";
-    bar.innerHTML = "<b>Novedades de hoy · " + d.fecha + "</b>" +
-      d.items.map(i => '<a href="' + i.u + '"><span>' + i.t + "</span>" + i.n + " →</a>").join("");
+    // Bilingue: el cliente de EE. UU. veia «Novedades de hoy» y titulos en espanol que llevan a paginas solo en espanol.
+    // En ingles se muestran solo los contenidos que existen en ingles (la guia del dia) y la prueba gratis.
+    const EN = { "Guía": "Guide", "Artículo": "Article", "Ejercicio": "Exercise", "Receta": "Recipe" };
+    const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+    bar.innerHTML = '<b><span data-l="es">Novedades de hoy · ' + esc(d.fecha) + '</span><span data-l="en">Today on DAZ Performance</span></b>' +
+      d.items.map(i => {
+        const es = '<a data-l="es" href="' + esc(i.u) + '"><span>' + esc(i.t) + "</span>" + esc(i.n) + " →</a>";
+        return i.n_en ? es + '<a data-l="en" href="' + esc(i.u) + '"><span>' + (EN[i.t] || "Guide") + "</span>" + esc(i.n_en) + " →</a>" : es;
+      }).join("") +
+      '<a data-l="en" href="start.html"><span>Free trial</span>Start your 7-day free trial · no card needed →</a>';
     const trust = document.querySelector(".trust");
     const header = document.querySelector(".daz-header");
     if (trust && trust.nextSibling) trust.parentNode.insertBefore(bar, trust.nextSibling);
