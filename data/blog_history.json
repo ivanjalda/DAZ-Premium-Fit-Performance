@@ -1,5 +1,22 @@
 [
   {
+    "id": "calentamiento-eficaz",
+    "category": "ENTRENAMIENTO",
+    "title": "Calentamiento eficaz en 10 minutos",
+    "summary": "Un buen calentamiento prepara articulaciones y sistema nervioso y te deja levantar más desde la primera serie.",
+    "points": [
+      "3–5 minutos de actividad suave para subir la temperatura.",
+      "Movilidad de las articulaciones que vas a usar ese día.",
+      "Series de aproximación del primer ejercicio: 50 %, 70 % y 85 % del peso de trabajo.",
+      "No hace falta estirar estáticamente mucho tiempo antes de levantar pesado."
+    ],
+    "tip": "Las series de aproximación son el mejor calentamiento: hazlas siempre en el primer básico.",
+    "date": "10/12/2026",
+    "iso": "2026-12-10",
+    "read_time": "2 min",
+    "page": "blog-calentamiento-eficaz.html"
+  },
+  {
     "id": "vitamina-d-deportistas",
     "category": "SALUD",
     "title": "Vitamina D en deportistas",

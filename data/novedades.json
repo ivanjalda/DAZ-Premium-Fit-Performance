@@ -1,26 +1,26 @@
 {
-  "fecha": "09/12/2026",
+  "fecha": "10/12/2026",
   "items": [
     {
       "t": "Guía",
-      "n": "Fatiga y recuperación: el modelo forma-fatiga y cómo escuchar al cuerpo",
-      "u": "guia-fatiga-recuperacion-y-carga-percibida.html",
-      "n_en": "Fatigue and Recovery: the Fitness-Fatigue Model and Listening to Your Body"
+      "n": "Foam roller y autoliberación miofascial: cómo usarlo bien",
+      "n_en": "Foam Rolling and Self-Myofascial Release: How to Do It Right",
+      "u": "guia-foam-roller-protocolo.html"
     },
     {
       "t": "Artículo",
-      "n": "Vitamina D en deportistas",
-      "u": "blog-vitamina-d-deportistas.html"
+      "n": "Calentamiento eficaz en 10 minutos",
+      "u": "blog-calentamiento-eficaz.html"
     },
     {
       "t": "Ejercicio",
-      "n": "Elevaciones laterales",
-      "u": "ejercicio-elevaciones-laterales.html"
+      "n": "Jalón al pecho",
+      "u": "ejercicio-jalon-pecho.html"
     },
     {
       "t": "Receta",
-      "n": "Lentejas con verduras",
-      "u": "receta-lentejas-verduras.html"
+      "n": "Tofu salteado con arroz",
+      "u": "receta-tofu-salteado.html"
     }
   ]
 }

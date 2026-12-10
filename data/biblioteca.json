@@ -1,6 +1,14 @@
 {
   "ejercicios": [
     {
+      "id": "jalon-pecho",
+      "name": "Jalón al pecho",
+      "musc": "Dorsal",
+      "page": "ejercicio-jalon-pecho.html",
+      "iso": "2026-12-10",
+      "date": "10/12/2026"
+    },
+    {
       "id": "elevaciones-laterales",
       "name": "Elevaciones laterales",
       "musc": "Deltoides lateral",
@@ -90,6 +98,16 @@
     }
   ],
   "recetas": [
+    {
+      "id": "tofu-salteado",
+      "name": "Tofu salteado con arroz",
+      "obj": "Vegetariana alta en proteína",
+      "kcal": 560,
+      "prot": 32,
+      "page": "receta-tofu-salteado.html",
+      "iso": "2026-12-10",
+      "date": "10/12/2026"
+    },
     {
       "id": "lentejas-verduras",
       "name": "Lentejas con verduras",
