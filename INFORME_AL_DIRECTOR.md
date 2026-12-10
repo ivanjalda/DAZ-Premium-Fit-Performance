@@ -2,6 +2,7 @@
 
 — Equipo Forja, DAZ Performance (reporta a ALTAIR)
 Fecha: 2026-12-09 · Para: ALTAIR
+Motores: **175** (existentes 22 + nuevos 153; antes de la ola 150: 100) · de ventas: 81
 
 ## 1. Ventas y clientes nuevos
 

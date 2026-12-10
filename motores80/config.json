@@ -318,5 +318,129 @@
    "archivo": "yarvis/director.py",
    "cuando": "cada 3 h"
   }
+ ],
+ "generadas": [],
+ "paises": [
+  {
+   "nombre": "Estados Unidos",
+   "idioma": "en"
+  },
+  {
+   "nombre": "Canada",
+   "idioma": "en"
+  },
+  {
+   "nombre": "Reino Unido",
+   "idioma": "en"
+  },
+  {
+   "nombre": "Mexico",
+   "idioma": "es"
+  },
+  {
+   "nombre": "España",
+   "idioma": "es"
+  },
+  {
+   "nombre": "Argentina",
+   "idioma": "es"
+  }
+ ],
+ "oferta_gratis_es": "Empieza gratis (7 días)",
+ "oferta_gratis_en": "Start free (7 days)",
+ "descargo_es": "Contenido informativo; no sustituye el consejo de un médico ni de un profesional sanitario.",
+ "descargo_en": "Informational content; it does not replace advice from a doctor or healthcare professional.",
+ "frases_promesa": [
+  "garantizad[oa]s?",
+  "guaranteed",
+  "resultados? asegurad",
+  "sin esfuerzo",
+  "effortless",
+  "pierde \\d+\\s?kg en",
+  "lose \\d+\\s?(?:lbs?|pounds|kg) in",
+  "milagro",
+  "miracle",
+  "\\bcura\\b",
+  "\\bcures\\b",
+  "100 ?% efectiv",
+  "100 ?% effective"
+ ],
+ "paginas_con_aviso": "\\b\\d+\\s?(?:mg|g)\\b|dosis|dose|suplement|supplement|ayuno|fasting|dieta|diet\\b|embarazo|pregnan",
+ "objeciones": [
+  {
+   "q": "¿Puedo cancelar cuando quiera?",
+   "palabras": [
+    "cancel"
+   ]
+  },
+  {
+   "q": "¿Cuánto cuesta y qué incluye cada pack?",
+   "palabras": [
+    "€",
+    "pack"
+   ]
+  },
+  {
+   "q": "¿Sirve si entreno en casa o con poco material?",
+   "palabras": [
+    "en casa",
+    "at home",
+    "home workout"
+   ]
+  },
+  {
+   "q": "¿Necesito experiencia previa?",
+   "palabras": [
+    "principiante",
+    "beginner",
+    "empez",
+    "start"
+   ]
+  },
+  {
+   "q": "¿Es seguro si tengo lesiones o una condición médica?",
+   "palabras": [
+    "lesion",
+    "injur",
+    "médic",
+    "doctor"
+   ]
+  },
+  {
+   "q": "¿Cómo recibo el plan y quién lo revisa?",
+   "palabras": [
+    "telegram",
+    "revisión semanal",
+    "weekly review"
+   ]
+  },
+  {
+   "q": "¿Qué pasa con mis datos personales?",
+   "palabras": [
+    "privacidad",
+    "privacy"
+   ]
+  }
+ ],
+ "unidades_dual": true,
+ "pdf_permitidos": [],
+ "suscripcion_patrones": [
+  "suscrib",
+  "subscribe",
+  "newsletter",
+  "telegram",
+  "perfil.html",
+  "premium.html",
+  "type=\"email\""
+ ],
+ "avisos_pagina": [
+  "médic",
+  "no sustituye",
+  "doctor",
+  "medical",
+  "not replace",
+  "does not replace",
+  "healthcare",
+  "sanitario"
  ]
 }
