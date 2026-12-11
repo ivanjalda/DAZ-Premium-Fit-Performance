@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "landings": [
   {
    "borrador": "404.html",
@@ -32,8 +32,23 @@
    "estado": "pendiente"
   },
   {
+   "borrador": "how-many-sets-per-muscle-per-week.html",
+   "cobertura": 0.2,
+   "estado": "pendiente"
+  },
+  {
    "borrador": "how-much-protein-per-day.html",
    "cobertura": 0.25,
+   "estado": "pendiente"
+  },
+  {
+   "borrador": "how-to-build-muscle.html",
+   "cobertura": 0.0,
+   "estado": "pendiente"
+  },
+  {
+   "borrador": "progressive-overload.html",
+   "cobertura": 0.0,
    "estado": "pendiente"
   },
   {

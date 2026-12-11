@@ -1,21 +1,11 @@
 # Búsquedas de cola larga sin página
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-10
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-11
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Cada día rota 40 combinaciones; crear solo las que tengan algo útil propio que decir.
 
 | Búsqueda | Idioma | Cobertura |
 |---|---|---|
-| push pull legs routine price | en | 0 % |
-| creatine dosage price | en | 0 % |
-| calorie deficit to lose fat price | en | 0 % |
-| progressive overload price | en | 0 % |
-| how many sets per muscle per week price | en | 0 % |
-| how to build muscle price | en | 0 % |
-| evidence based supplements price | en | 0 % |
-| beginner gym routine price | en | 0 % |
-| rutina push pull legs precio | es | 20 % |
-| how much protein per day price | en | 20 % |
 | rutina de gimnasio para principiantes precio | es | 50 % |
 | déficit calórico para perder grasa precio | es | 60 % |
 | sobrecarga progresiva precio | es | 66 % |
@@ -46,3 +36,13 @@
 | how much protein per day step by step | en | 20 % |
 | rutina de gimnasio para principiantes paso a paso | es | 50 % |
 | déficit calórico para perder grasa paso a paso | es | 60 % |
+| sobrecarga progresiva paso a paso | es | 66 % |
+| suplementos con evidencia paso a paso | es | 66 % |
+| push pull legs routine free | en | 0 % |
+| creatine dosage free | en | 0 % |
+| calorie deficit to lose fat free | en | 0 % |
+| progressive overload free | en | 0 % |
+| how many sets per muscle per week free | en | 0 % |
+| how to build muscle free | en | 0 % |
+| evidence based supplements free | en | 0 % |
+| beginner gym routine free | en | 0 % |

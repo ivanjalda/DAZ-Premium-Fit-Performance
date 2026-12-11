@@ -1,11 +1,12 @@
 # Preguntas sin respuesta directa
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-10
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-11
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 | Página | Pregunta | Palabras |
 |---|---|---|
+| biblioteca.html | ¿Hay que llegar al fallo muscular? | 1 |
 | biblioteca.html | ¿Cuánto descansar entre series? | 1 |
 | biblioteca.html | ¿Cuántas series por músculo a la semana? | 1 |
 | biblioteca.html | Cómo perder grasa sin perder músculo | 1 |
@@ -18,6 +19,7 @@
 | ejercicio-hip-thrust.html | Cómo se hace | 0 |
 | ejercicio-jalon-pecho.html | Cómo se hace | 0 |
 | ejercicio-peso-muerto.html | Cómo se hace | 0 |
+| ejercicio-prensa-piernas.html | Cómo se hace | 0 |
 | ejercicio-press-banca.html | Cómo se hace | 0 |
 | ejercicio-press-militar.html | Cómo se hace | 0 |
 | ejercicio-remo-barra.html | Cómo se hace | 0 |

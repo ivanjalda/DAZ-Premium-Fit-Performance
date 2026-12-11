@@ -1,19 +1,19 @@
 # Secuencia de 4 correos hacia Premium
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-10
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-11
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo borrador para Brevo; no se envía.
 
 Oferta gratuita de partida: Empieza gratis (7 días).
 
 ## Día 3: Un recurso que te falta
-Resumen útil de «BCAA y EAA: aminoácidos ramificados y esenciales» y enlace: https://dazperformance.com/guia-bcaa-y-eaa.html?utm_source=email&utm_medium=social&utm_campaign=premium1
+Resumen útil de «Curl de bíceps con mancuernas: técnica correcta paso a paso» y enlace: https://dazperformance.com/ejercicio-curl-biceps.html?utm_source=email&utm_medium=social&utm_campaign=premium1
 
 ## Día 7: Lo que hace Premium (y lo que no)
 Qué incluye Premium, explicado sin letra pequeña, y qué sigue siendo gratis. Enlace: https://dazperformance.com/perfil.html?utm_source=email&utm_medium=social&utm_campaign=premium2
 
 ## Día 10: Una pregunta frecuente
-Respuesta honesta y enlace a la página que lo explica: https://dazperformance.com/guia-bicarbonato-sodico.html?utm_source=email&utm_medium=social&utm_campaign=premium3
+Respuesta honesta y enlace a la página que lo explica: https://dazperformance.com/receta-pasta-ternera.html?utm_source=email&utm_medium=social&utm_campaign=premium3
 
 ## Día 14: ¿Te lo explicamos en directo?
 Último recordatorio amable, sin presión ni urgencia falsa: https://dazperformance.com/perfil.html?utm_source=email&utm_medium=social&utm_campaign=premium4. Darse de baja siempre visible.

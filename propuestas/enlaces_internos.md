@@ -1,6 +1,6 @@
 # Enlaces internos sugeridos
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-10
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-11
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -18,6 +18,7 @@
 | blog-deficit-calorico-perder-grasa.html | guia-estructura-y-contraccion-muscular.html | Cómo está hecho un músculo y cómo se contrae |
 | blog-descanso-entre-series.html | guia-volumen-para-hipertrofia-mev-mav-mrv.html | Cuántas series hacer para ganar músculo: MEV, MAV y MRV |
 | blog-descanso-entre-series.html | guia-tecnicas-avanzadas-de-musculacion.html | Técnicas avanzadas: series descendentes, rest-pause, superseries, clusters y pirámides |
+| blog-fallo-muscular-cuando.html | guia-ganar-masa-muscular-superavit-limpio.html | Ganar masa muscular con un superávit limpio |
 | blog-hidratacion-rendimiento.html | guia-hidratacion-y-electrolitos.html | Hidratación y electrolitos: cuánto beber y por qué |
 | blog-hidratacion-rendimiento.html | guia-rir-y-rpe-medir-el-esfuerzo.html | RIR y RPE: cómo medir lo duro que entrenas |
 | blog-proteina-diaria-cuanta.html | guia-cuanta-proteina-y-cuando-tomarla.html | Cuánta proteína necesitas y cuándo tomarla |
@@ -49,6 +50,8 @@
 | ejercicio-jalon-pecho.html | ejercicio-sentadilla-barra.html | Sentadilla con barra: técnica correcta paso a paso |
 | ejercicio-peso-muerto.html | ejercicio-zancadas.html | Zancadas con mancuernas: técnica correcta paso a paso |
 | ejercicio-peso-muerto.html | ejercicio-sentadilla-barra.html | Sentadilla con barra: técnica correcta paso a paso |
+| ejercicio-prensa-piernas.html | ejercicio-zancadas.html | Zancadas con mancuernas: técnica correcta paso a paso |
+| ejercicio-prensa-piernas.html | ejercicio-sentadilla-barra.html | Sentadilla con barra: técnica correcta paso a paso |
 | ejercicio-press-banca.html | ejercicio-press-militar.html | Press militar de pie: técnica correcta paso a paso |
 | ejercicio-press-banca.html | ejercicio-zancadas.html | Zancadas con mancuernas: técnica correcta paso a paso |
 | ejercicio-press-militar.html | ejercicio-press-banca.html | Press de banca: técnica correcta paso a paso |
@@ -153,6 +156,3 @@
 | guia-entrenar-en-ayunas-o-comido.html | guia-quemagrasas-evidencia-real.html | Quemagrasas: lo que dice realmente la evidencia |
 | guia-entrenar-en-ayunas-o-comido.html | guia-que-comer-antes-durante-y-despues-de-entrenar.html | Qué comer antes, durante y después de entrenar |
 | guia-entrenar-en-equipo-o-en-pareja.html | guia-que-comer-antes-durante-y-despues-de-entrenar.html | Qué comer antes, durante y después de entrenar |
-| guia-entrenar-en-equipo-o-en-pareja.html | guia-frecuencia-de-entrenamiento-por-musculo.html | Frecuencia: cuántas veces por semana entrenar cada músculo |
-| guia-estimar-tu-1rm.html | guia-como-estimar-tu-1rm.html | Cómo estimar tu 1RM sin arriesgarte |
-| guia-estimar-tu-1rm.html | guia-zonas-de-intensidad-en-cardio.html | Zonas de intensidad en el cardio: umbrales y cómo entrenarlas |

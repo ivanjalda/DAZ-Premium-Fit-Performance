@@ -1,34 +1,34 @@
 # Fichas para plataformas externas
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-10
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-11
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Crear la ficha solo con autorización del dueño y sin gastar nada.
 
-## Gumroad · Ensalada de atún y garbanzos
-- Título: Ensalada de atún y garbanzos — por DAZ Performance
-- Descripción: Receta fitness: ensalada de atún y garbanzos. 480 kcal y 40 g de proteína por ración. Ideal para definición.
-- Capítulos: Ingredientes (1 ración)
+## Gumroad · Objetivos SMART: metas claras que sí se cumplen
+- Título: Objetivos SMART: metas claras que sí se cumplen — por DAZ Performance
+- Descripción: Un objetivo bien definido dirige tu atención, moviliza tu esfuerzo y te mantiene constante. El método SMART convierte un deseo vago en una meta concreta, m
+- Capítulos: Por qué funcionan los objetivos; Las cinco letras; De vago a SMART; Objetivos de resultado, rendimiento y proceso; Ejemplo de objetivo SMART; Claves para aplicarlo; Llévalo a la práctica; Sigue aprendiendo
 - Portada: imagen real con el logo de DAZ Performance.
-- Enlace de vuelta a la web: https://dazperformance.com/receta-ensalada-atun-garbanzos.html?utm_source=gumroad&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://dazperformance.com/guia-objetivos-smart.html?utm_source=gumroad&utm_medium=social&utm_campaign=ficha
 
-## Hotmart · Ensalada de atún y garbanzos
-- Título: Ensalada de atún y garbanzos — por DAZ Performance
-- Descripción: Receta fitness: ensalada de atún y garbanzos. 480 kcal y 40 g de proteína por ración. Ideal para definición.
-- Capítulos: Ingredientes (1 ración)
+## Hotmart · Objetivos SMART: metas claras que sí se cumplen
+- Título: Objetivos SMART: metas claras que sí se cumplen — por DAZ Performance
+- Descripción: Un objetivo bien definido dirige tu atención, moviliza tu esfuerzo y te mantiene constante. El método SMART convierte un deseo vago en una meta concreta, m
+- Capítulos: Por qué funcionan los objetivos; Las cinco letras; De vago a SMART; Objetivos de resultado, rendimiento y proceso; Ejemplo de objetivo SMART; Claves para aplicarlo; Llévalo a la práctica; Sigue aprendiendo
 - Portada: imagen real con el logo de DAZ Performance.
-- Enlace de vuelta a la web: https://dazperformance.com/receta-ensalada-atun-garbanzos.html?utm_source=hotmart&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://dazperformance.com/guia-objetivos-smart.html?utm_source=hotmart&utm_medium=social&utm_campaign=ficha
 
-## Amazon KDP · Ensalada de atún y garbanzos
-- Título: Ensalada de atún y garbanzos — por DAZ Performance
-- Descripción: Receta fitness: ensalada de atún y garbanzos. 480 kcal y 40 g de proteína por ración. Ideal para definición.
-- Capítulos: Ingredientes (1 ración)
+## Amazon KDP · Objetivos SMART: metas claras que sí se cumplen
+- Título: Objetivos SMART: metas claras que sí se cumplen — por DAZ Performance
+- Descripción: Un objetivo bien definido dirige tu atención, moviliza tu esfuerzo y te mantiene constante. El método SMART convierte un deseo vago en una meta concreta, m
+- Capítulos: Por qué funcionan los objetivos; Las cinco letras; De vago a SMART; Objetivos de resultado, rendimiento y proceso; Ejemplo de objetivo SMART; Claves para aplicarlo; Llévalo a la práctica; Sigue aprendiendo
 - Portada: imagen real con el logo de DAZ Performance.
-- Enlace de vuelta a la web: https://dazperformance.com/receta-ensalada-atun-garbanzos.html?utm_source=amazon kdp&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://dazperformance.com/guia-objetivos-smart.html?utm_source=amazon kdp&utm_medium=social&utm_campaign=ficha
 
-## Etsy · Ensalada de atún y garbanzos
-- Título: Ensalada de atún y garbanzos — por DAZ Performance
-- Descripción: Receta fitness: ensalada de atún y garbanzos. 480 kcal y 40 g de proteína por ración. Ideal para definición.
-- Capítulos: Ingredientes (1 ración)
+## Etsy · Objetivos SMART: metas claras que sí se cumplen
+- Título: Objetivos SMART: metas claras que sí se cumplen — por DAZ Performance
+- Descripción: Un objetivo bien definido dirige tu atención, moviliza tu esfuerzo y te mantiene constante. El método SMART convierte un deseo vago en una meta concreta, m
+- Capítulos: Por qué funcionan los objetivos; Las cinco letras; De vago a SMART; Objetivos de resultado, rendimiento y proceso; Ejemplo de objetivo SMART; Claves para aplicarlo; Llévalo a la práctica; Sigue aprendiendo
 - Portada: imagen real con el logo de DAZ Performance.
-- Enlace de vuelta a la web: https://dazperformance.com/receta-ensalada-atun-garbanzos.html?utm_source=etsy&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://dazperformance.com/guia-objetivos-smart.html?utm_source=etsy&utm_medium=social&utm_campaign=ficha
 

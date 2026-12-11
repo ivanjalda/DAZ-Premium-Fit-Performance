@@ -1,6 +1,6 @@
 # Seguimiento sin consentimiento
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-10
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-11
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Cargar estos scripts solo tras aceptar las cookies.
 
