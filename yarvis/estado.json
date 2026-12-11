@@ -3,7 +3,7 @@
  "repo": "DAZ-Premium-Fit-Performance",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-11T05:49:39+00:00",
+ "actualizado": "2026-12-11T23:20:37+00:00",
  "dominio": "dazperformance.com",
  "web": {
   "responde": true,
@@ -72,6 +72,36 @@
   ]
  },
  "ejecuciones": {
+  "engine.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-11T23:00:44Z",
+   "fallos_recientes": 0
+  },
+  "viralidad.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-11T22:07:06Z",
+   "fallos_recientes": 0
+  },
+  "conectar-bot.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-11T15:47:43Z",
+   "fallos_recientes": 0
+  },
+  "revision.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-11T09:38:38Z",
+   "fallos_recientes": 0
+  },
+  "auto-audit-repair.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-11T05:58:24Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-11T05:49:46Z",
+   "fallos_recientes": 0
+  },
   "motores80.yml": {
    "resultado": "success",
    "fecha": "2026-12-11T03:39:37Z",
@@ -92,45 +122,10 @@
    "fecha": "2026-12-10T23:50:09Z",
    "fallos_recientes": 0
   },
-  "conectar-bot.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-10T23:33:09Z",
-   "fallos_recientes": 0
-  },
   "social.yml": {
    "resultado": "success",
    "fecha": "2026-12-10T23:09:56Z",
    "fallos_recientes": 1
-  },
-  "engine.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-10T22:09:27Z",
-   "fallos_recientes": 0
-  },
-  "viralidad.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-10T21:00:09Z",
-   "fallos_recientes": 0
-  },
-  "auto-audit-repair.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-10T10:35:30Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-10T09:31:57Z",
-   "fallos_recientes": 0
-  },
-  "revision.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-10T08:09:34Z",
-   "fallos_recientes": 0
-  },
-  "brand.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T04:17:18Z",
-   "fallos_recientes": 0
   }
  },
  "problemas": [],
