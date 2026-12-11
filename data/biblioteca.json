@@ -1,6 +1,14 @@
 {
   "ejercicios": [
     {
+      "id": "prensa-piernas",
+      "name": "Prensa de piernas",
+      "musc": "Cuádriceps y glúteo",
+      "page": "ejercicio-prensa-piernas.html",
+      "iso": "2026-12-11",
+      "date": "11/12/2026"
+    },
+    {
       "id": "jalon-pecho",
       "name": "Jalón al pecho",
       "musc": "Dorsal",
@@ -98,6 +106,16 @@
     }
   ],
   "recetas": [
+    {
+      "id": "avena-nocturna",
+      "name": "Avena nocturna con proteína",
+      "obj": "Desayuno sin cocinar",
+      "kcal": 450,
+      "prot": 32,
+      "page": "receta-avena-nocturna.html",
+      "iso": "2026-12-11",
+      "date": "11/12/2026"
+    },
     {
       "id": "tofu-salteado",
       "name": "Tofu salteado con arroz",

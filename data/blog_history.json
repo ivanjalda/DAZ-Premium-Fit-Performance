@@ -1,5 +1,22 @@
 [
   {
+    "id": "fallo-muscular-cuando",
+    "category": "INTENSIDAD",
+    "title": "¿Hay que llegar al fallo muscular?",
+    "summary": "Entrenar cerca del fallo es necesario, pero llegar al fallo total en todo genera más fatiga que beneficio.",
+    "points": [
+      "La mayoría de series deberían terminar a 1–3 repeticiones del fallo.",
+      "El fallo real tiene más sentido en la última serie de ejercicios de aislamiento o máquinas.",
+      "Evita el fallo en básicos pesados con barra: el riesgo técnico sube.",
+      "Si siempre vas al fallo y no progresas, prueba dejar 1–2 repeticiones en reserva."
+    ],
+    "tip": "Graba una serie de vez en cuando: verás si de verdad estás cerca del fallo.",
+    "date": "11/12/2026",
+    "iso": "2026-12-11",
+    "read_time": "2 min",
+    "page": "blog-fallo-muscular-cuando.html"
+  },
+  {
     "id": "calentamiento-eficaz",
     "category": "ENTRENAMIENTO",
     "title": "Calentamiento eficaz en 10 minutos",

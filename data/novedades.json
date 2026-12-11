@@ -1,26 +1,26 @@
 {
-  "fecha": "10/12/2026",
+  "fecha": "11/12/2026",
   "items": [
     {
       "t": "Guía",
-      "n": "Foam roller y autoliberación miofascial: cómo usarlo bien",
-      "n_en": "Foam Rolling and Self-Myofascial Release: How to Do It Right",
-      "u": "guia-foam-roller-protocolo.html"
+      "n": "La fatiga: central y periférica",
+      "n_en": "Fatigue: Central and Peripheral",
+      "u": "guia-fatiga-central-y-periferica.html"
     },
     {
       "t": "Artículo",
-      "n": "Calentamiento eficaz en 10 minutos",
-      "u": "blog-calentamiento-eficaz.html"
+      "n": "¿Hay que llegar al fallo muscular?",
+      "u": "blog-fallo-muscular-cuando.html"
     },
     {
       "t": "Ejercicio",
-      "n": "Jalón al pecho",
-      "u": "ejercicio-jalon-pecho.html"
+      "n": "Prensa de piernas",
+      "u": "ejercicio-prensa-piernas.html"
     },
     {
       "t": "Receta",
-      "n": "Tofu salteado con arroz",
-      "u": "receta-tofu-salteado.html"
+      "n": "Avena nocturna con proteína",
+      "u": "receta-avena-nocturna.html"
     }
   ]
 }
