@@ -1,6 +1,6 @@
 # Páginas de recursos para pedir enlace
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-10
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-12
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo propuesta: pedir con educación y una sola vez.
 
@@ -19,9 +19,9 @@ Consultas:
 - site:.edu "how much protein per day" recursos
 
 Activos enlazables (gratuitos y útiles):
-- Ensalada de atún y garbanzos → https://dazperformance.com/receta-ensalada-atun-garbanzos.html
-- Elevaciones laterales: técnica correcta paso a paso → https://dazperformance.com/ejercicio-elevaciones-laterales.html
-- Skyr con frutos rojos y nueces → https://dazperformance.com/receta-skyr-frutos-rojos.html
+- RIR y RPE: cómo medir lo duro que entrenas → https://dazperformance.com/guia-rir-y-rpe-medir-el-esfuerzo.html
+- Proteína: cuántos gramos por kilo según tu objetivo → https://dazperformance.com/guia-proteina-por-kilo-segun-objetivo.html
+- Nutrición en deportes de combate: boxeo, judo, MMA y lucha → https://dazperformance.com/guia-nutricion-deportes-de-combate.html
 
 Mensaje:
 > Hola, soy del equipo de DAZ Performance (dazperformance.com). Preparamos contenido útil sobre online personal trainer. Creemos que esta guía gratuita encaja en vuestra página de recursos. Si te encaja, te enviamos datos y ejemplos para tu audiencia. Sin compromiso.

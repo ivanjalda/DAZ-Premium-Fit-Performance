@@ -1,12 +1,14 @@
 # Seguimiento de propuestas de páginas
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-11
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-12
 
 > PROPUESTA: nada de esto se publica ni se envía solo. No se borra nada solo; el director decide.
 
 - 404.html: pendiente (cobertura 0 %)
+- beginner-gym-routine.html: pendiente (cobertura 0 %)
 - calorie-deficit-to-lose-fat.html: pendiente (cobertura 25 %)
 - creatine-dosage.html: pendiente (cobertura 0 %)
+- evidence-based-supplements.html: pendiente (cobertura 0 %)
 - glosario-en.html: pendiente (cobertura 0 %)
 - glosario-es.html: pendiente (cobertura 0 %)
 - gracias.html: pendiente (cobertura 0 %)

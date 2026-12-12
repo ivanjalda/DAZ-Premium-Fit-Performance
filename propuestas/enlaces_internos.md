@@ -1,6 +1,6 @@
 # Enlaces internos sugeridos
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-11
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-12
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -19,6 +19,8 @@
 | blog-descanso-entre-series.html | guia-volumen-para-hipertrofia-mev-mav-mrv.html | Cuántas series hacer para ganar músculo: MEV, MAV y MRV |
 | blog-descanso-entre-series.html | guia-tecnicas-avanzadas-de-musculacion.html | Técnicas avanzadas: series descendentes, rest-pause, superseries, clusters y pirámides |
 | blog-fallo-muscular-cuando.html | guia-ganar-masa-muscular-superavit-limpio.html | Ganar masa muscular con un superávit limpio |
+| blog-frecuencia-dos-veces.html | guia-frecuencia-de-entrenamiento-por-musculo.html | Frecuencia: cuántas veces por semana entrenar cada músculo |
+| blog-frecuencia-dos-veces.html | blog-series-por-musculo-semana.html | ¿Cuántas series por músculo a la semana? |
 | blog-hidratacion-rendimiento.html | guia-hidratacion-y-electrolitos.html | Hidratación y electrolitos: cuánto beber y por qué |
 | blog-hidratacion-rendimiento.html | guia-rir-y-rpe-medir-el-esfuerzo.html | RIR y RPE: cómo medir lo duro que entrenas |
 | blog-proteina-diaria-cuanta.html | guia-cuanta-proteina-y-cuando-tomarla.html | Cuánta proteína necesitas y cuándo tomarla |
@@ -50,6 +52,8 @@
 | ejercicio-jalon-pecho.html | ejercicio-sentadilla-barra.html | Sentadilla con barra: técnica correcta paso a paso |
 | ejercicio-peso-muerto.html | ejercicio-zancadas.html | Zancadas con mancuernas: técnica correcta paso a paso |
 | ejercicio-peso-muerto.html | ejercicio-sentadilla-barra.html | Sentadilla con barra: técnica correcta paso a paso |
+| ejercicio-plancha.html | ejercicio-zancadas.html | Zancadas con mancuernas: técnica correcta paso a paso |
+| ejercicio-plancha.html | ejercicio-sentadilla-barra.html | Sentadilla con barra: técnica correcta paso a paso |
 | ejercicio-prensa-piernas.html | ejercicio-zancadas.html | Zancadas con mancuernas: técnica correcta paso a paso |
 | ejercicio-prensa-piernas.html | ejercicio-sentadilla-barra.html | Sentadilla con barra: técnica correcta paso a paso |
 | ejercicio-press-banca.html | ejercicio-press-militar.html | Press militar de pie: técnica correcta paso a paso |
@@ -152,7 +156,3 @@
 | guia-entrenamiento-de-fuerza-en-adolescentes.html | guia-variables-del-entrenamiento.html | Las variables del entrenamiento: volumen, intensidad, densidad y frecuencia |
 | guia-entrenamiento-de-fuerza-en-adolescentes.html | guia-tabla-de-porcentajes-del-1rm.html | Programar la fuerza: tabla de porcentajes del 1RM |
 | guia-entrenamiento-personas-mayores.html | guia-variables-del-entrenamiento.html | Las variables del entrenamiento: volumen, intensidad, densidad y frecuencia |
-| guia-entrenamiento-personas-mayores.html | guia-progresion-del-entrenamiento-de-core.html | Progresión del entrenamiento de core: ejercicios anti-movimiento |
-| guia-entrenar-en-ayunas-o-comido.html | guia-quemagrasas-evidencia-real.html | Quemagrasas: lo que dice realmente la evidencia |
-| guia-entrenar-en-ayunas-o-comido.html | guia-que-comer-antes-durante-y-despues-de-entrenar.html | Qué comer antes, durante y después de entrenar |
-| guia-entrenar-en-equipo-o-en-pareja.html | guia-que-comer-antes-durante-y-despues-de-entrenar.html | Qué comer antes, durante y después de entrenar |

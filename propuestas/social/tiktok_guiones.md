@@ -1,47 +1,47 @@
 # Guiones cortos (TikTok, Reels, Shorts)
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-11
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-12
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## Día 1 · Objetivos SMART: metas claras que sí se cumplen
-- Gancho (0-3 s): Lo que casi nadie te cuenta sobre Objetivos SMART: metas claras que sí se cumplen
-- Puntos: Por qué funcionan los objetivos; Las cinco letras; De vago a SMART
-- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-objetivos-smart.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 1 · RIR y RPE: cómo medir lo duro que entrenas
+- Gancho (0-3 s): Lo que casi nadie te cuenta sobre RIR y RPE: cómo medir lo duro que entrenas
+- Puntos: Qué son el RIR y el RPE; Por qué son tan útiles; Cómo usarlos en un mesociclo
+- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-rir-y-rpe-medir-el-esfuerzo.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de DAZ Performance.
 
-## Día 2 · Qué es el core de verdad: estabilidad, respiración y presión abdominal
-- Gancho (0-3 s): 3 errores con Qué es el core de verdad: estabilidad, respiración y presión que te cuestan tiempo
-- Puntos: Una caja, no un músculo; Qué significa estabilidad del core; Respiración diafragmática
-- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-core-que-es-y-respiracion.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 2 · Proteína: cuántos gramos por kilo según tu objetivo
+- Gancho (0-3 s): 3 errores con Proteína: cuántos gramos por kilo según tu objetivo que te cuestan tiempo
+- Puntos: Por qué el deportista necesita más; Más proteína cuando estás a dieta; Cómo repartirla durante el día
+- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-proteina-por-kilo-segun-objetivo.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de DAZ Performance.
 
-## Día 3 · Hábitos y adherencia: cómo hacer que dure
-- Gancho (0-3 s): Hábitos y adherencia: cómo hacer que dure: explicado en 30 segundos
-- Puntos: Las cuatro etapas del aprendizaje; Empieza ridículamente pequeño; Señal, rutina y recompensa
-- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-habitos-y-adherencia.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 3 · Nutrición en deportes de combate: boxeo, judo, MMA y lucha
+- Gancho (0-3 s): Nutrición en deportes de combate: boxeo, judo, MMA y lucha: explicado en 30 segundos
+- Puntos: Demandas del deporte; Carbohidratos y proteína; Dar el peso sin arruinar el combate
+- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-nutricion-deportes-de-combate.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de DAZ Performance.
 
-## Día 4 · Preguntas frecuentes
-- Gancho (0-3 s): Si haces esto con Preguntas frecuentes, para ya
-- Puntos: Todo lo que necesitas saber sobre los packs, la prueba gratis, la revisión seman; Un servicio de entrenamiento, nutrición y suplementación con base científica. Re; Hay cuatro packs: Entrenamiento 2,99 €/mes, Nutrición 2,99 €/mes, Suplementos 1,
-- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/faq.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 4 · Nutrición para deportes de resistencia: carrera, ciclismo y triatlón
+- Gancho (0-3 s): Si haces esto con Nutrición para deportes de resistencia: carrera, ciclismo y , para ya
+- Puntos: Carbohidratos según la carga; Comer durante la prueba; Proteína y recuperación
+- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-nutricion-deportes-de-resistencia.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de DAZ Performance.
 
-## Día 5 · Plan de acción: del objetivo a la agenda
-- Gancho (0-3 s): La forma más sencilla de entender Plan de acción: del objetivo a la agenda
-- Puntos: Situación actual y situación deseada; Las preguntas clave; Anticipar obstáculos
-- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-plan-de-accion-paso-a-paso.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 5 · El punto crítico y las variables que puedes modificar
+- Gancho (0-3 s): La forma más sencilla de entender El punto crítico y las variables que puedes modificar
+- Puntos: Qué es el sticking point; Las leyes de Newton en el gimnasio; Variables que puedes cambiar
+- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-punto-critico-y-variables-biomecanicas.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de DAZ Performance.
 
-## Día 6 · Creencias limitantes: cómo cambiarlas
-- Gancho (0-3 s): Lo que casi nadie te cuenta sobre Creencias limitantes: cómo cambiarlas
-- Puntos: Qué es una creencia limitante; Los niveles neurológicos; Ejercicio para cambiar una creencia
-- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-creencias-limitantes.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 6 · Alcohol: sus calorías y cómo afecta a tus resultados
+- Gancho (0-3 s): Lo que casi nadie te cuenta sobre Alcohol: sus calorías y cómo afecta a tus resultados
+- Puntos: Calorías vacías y casi invisibles; Qué hace con tu cuerpo; Si vas a beber, hazlo con estrategia
+- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-alcohol-calorias-y-rendimiento.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de DAZ Performance.
 
-## Día 7 · Preguntas de coaching para hacerte a ti mismo
-- Gancho (0-3 s): 3 errores con Preguntas de coaching para hacerte a ti mismo que te cuestan tiempo
-- Puntos: Preguntas abiertas y poderosas; Para tomar conciencia; Para comprometerte
-- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-preguntas-de-coaching-para-ti.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 7 · Refeeds y diet breaks: pausas estratégicas en la dieta
+- Gancho (0-3 s): 3 errores con Refeeds y diet breaks: pausas estratégicas en la dieta que te cuestan tiempo
+- Puntos: Por qué la dieta se vuelve más difícil con el tiempo; Qué es un refeed; Qué es un diet break
+- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-refeeds-y-diet-breaks.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de DAZ Performance.

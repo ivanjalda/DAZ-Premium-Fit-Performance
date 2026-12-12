@@ -1,37 +1,37 @@
 # Hilos para X/Threads
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-11
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-12
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Publicación siempre con el aviso de Telegram «🚫 No publicar».
 
-## Objetivos SMART: metas claras que sí se cumplen
-- 3 errores con Objetivos SMART: metas claras que sí se cumplen que te cuestan tiempo 🧵
-- 1/ Por qué funcionan los objetivos
-- 2/ Las cinco letras
-- 3/ De vago a SMART
-- 4/ Objetivos de resultado, rendimiento y proceso
-- Todo explicado aquí: https://dazperformance.com/guia-objetivos-smart.html?utm_source=x&utm_medium=social&utm_campaign=hilo · Contenido informativo; no sustituye el consejo de un médico ni de un profesional sanitario.
+## RIR y RPE: cómo medir lo duro que entrenas
+- RIR y RPE: cómo medir lo duro que entrenas: explicado en 30 segundos 🧵
+- 1/ Qué son el RIR y el RPE
+- 2/ Por qué son tan útiles
+- 3/ Cómo usarlos en un mesociclo
+- 4/ Aprender a calibrar
+- Todo explicado aquí: https://dazperformance.com/guia-rir-y-rpe-medir-el-esfuerzo.html?utm_source=x&utm_medium=social&utm_campaign=hilo · Contenido informativo; no sustituye el consejo de un médico ni de un profesional sanitario.
 
-## Qué es el core de verdad: estabilidad, respiración y presión abdominal
-- 3 errores con Qué es el core de verdad: estabilidad, respiración y presión que te cuestan tiempo 🧵
-- 1/ Una caja, no un músculo
-- 2/ Qué significa estabilidad del core
-- 3/ Respiración diafragmática
-- 4/ Cómo usar la presión en el gimnasio
-- Todo explicado aquí: https://dazperformance.com/guia-core-que-es-y-respiracion.html?utm_source=x&utm_medium=social&utm_campaign=hilo · Contenido informativo; no sustituye el consejo de un médico ni de un profesional sanitario.
+## Proteína: cuántos gramos por kilo según tu objetivo
+- Proteína: cuántos gramos por kilo según tu objetivo: explicado en 30 segundos 🧵
+- 1/ Por qué el deportista necesita más
+- 2/ Más proteína cuando estás a dieta
+- 3/ Cómo repartirla durante el día
+- 4/ Personas con sobrepeso y veganos
+- Todo explicado aquí: https://dazperformance.com/guia-proteina-por-kilo-segun-objetivo.html?utm_source=x&utm_medium=social&utm_campaign=hilo · Contenido informativo; no sustituye el consejo de un médico ni de un profesional sanitario.
 
-## Hábitos y adherencia: cómo hacer que dure
-- 3 errores con Hábitos y adherencia: cómo hacer que dure que te cuestan tiempo 🧵
-- 1/ Las cuatro etapas del aprendizaje
-- 2/ Empieza ridículamente pequeño
-- 3/ Señal, rutina y recompensa
-- 4/ Nunca falles dos veces
-- Todo explicado aquí: https://dazperformance.com/guia-habitos-y-adherencia.html?utm_source=x&utm_medium=social&utm_campaign=hilo · Contenido informativo; no sustituye el consejo de un médico ni de un profesional sanitario.
+## Nutrición en deportes de combate: boxeo, judo, MMA y lucha
+- Nutrición en deportes de combate: boxeo, judo, MMA y lucha: explicado en 30 segundos 🧵
+- 1/ Demandas del deporte
+- 2/ Carbohidratos y proteína
+- 3/ Dar el peso sin arruinar el combate
+- 4/ Suplementos útiles
+- Todo explicado aquí: https://dazperformance.com/guia-nutricion-deportes-de-combate.html?utm_source=x&utm_medium=social&utm_campaign=hilo · Contenido informativo; no sustituye el consejo de un médico ni de un profesional sanitario.
 
-## Preguntas frecuentes
-- 3 errores con Preguntas frecuentes que te cuestan tiempo 🧵
-- 1/ Un servicio de entrenamiento, nutrición y suplementación con base científica. Recibes cada mañana en Telegram tu sesión de entrenamiento, tu menú en g
-- 2/ Hay cuatro packs: Entrenamiento 2,99 €/mes, Nutrición 2,99 €/mes, Suplementos 1,99 €/mes y Completo (los tres) 4,99 €/mes. Todos incluyen 7 días de pr
-- 3/ Abre el bot de Telegram @DPFPerformance_bot, pulsa /start y responde 4 preguntas: idioma, objetivo, peso y días de entreno. En un minuto tienes tu pla
-- 4/ Según tu pack: la sesión del día con series, repeticiones, descansos y técnica; el menú del día en gramos para desayuno, comida, merienda y cena; tus 
-- Todo explicado aquí: https://dazperformance.com/faq.html?utm_source=x&utm_medium=social&utm_campaign=hilo · Contenido informativo; no sustituye el consejo de un médico ni de un profesional sanitario.
+## Nutrición para deportes de resistencia: carrera, ciclismo y triatlón
+- Nutrición para deportes de resistencia: carrera, ciclismo y : explicado en 30 segundos 🧵
+- 1/ Carbohidratos según la carga
+- 2/ Comer durante la prueba
+- 3/ Proteína y recuperación
+- 4/ Hidratación y sodio
+- Todo explicado aquí: https://dazperformance.com/guia-nutricion-deportes-de-resistencia.html?utm_source=x&utm_medium=social&utm_campaign=hilo · Contenido informativo; no sustituye el consejo de un médico ni de un profesional sanitario.

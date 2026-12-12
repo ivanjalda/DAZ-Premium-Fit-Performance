@@ -1,6 +1,6 @@
 # Migas de pan (BreadcrumbList)
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-11
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-12
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Los bloques completos están en data/motores80/migas_jsonld.json; pegar como <script type="application/ld+json"> en cada página.
 

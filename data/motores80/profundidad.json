@@ -7,6 +7,7 @@
   "blog-deficit-calorico-perder-grasa.html",
   "blog-descanso-entre-series.html",
   "blog-fallo-muscular-cuando.html",
+  "blog-frecuencia-dos-veces.html",
   "blog-hidratacion-rendimiento.html",
   "blog-proteina-diaria-cuanta.html",
   "blog-series-por-musculo-semana.html",
@@ -22,17 +23,16 @@
   "ejercicio-hip-thrust.html",
   "ejercicio-jalon-pecho.html",
   "ejercicio-peso-muerto.html",
+  "ejercicio-plancha.html",
   "ejercicio-prensa-piernas.html",
   "ejercicio-press-banca.html",
   "ejercicio-press-militar.html",
   "ejercicio-remo-barra.html",
   "ejercicio-sentadilla-barra.html",
-  "ejercicio-zancadas.html",
-  "entrenamiento.html",
-  "receta-avena-nocturna.html"
+  "ejercicio-zancadas.html"
  ],
  "ejemplos_lejos": [],
- "inalcanzables": 42,
+ "inalcanzables": 45,
  "lejos": 0,
  "maximo": 3
 }

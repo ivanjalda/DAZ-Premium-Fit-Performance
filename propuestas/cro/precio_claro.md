@@ -1,6 +1,6 @@
 # Precios sin periodo o condiciones
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-11
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-12
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo texto; los precios no se modifican.
 
