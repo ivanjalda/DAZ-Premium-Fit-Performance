@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: daz-social
@@ -43,3 +44,33 @@ jobs:
         run: |
           git add -A social
           git diff --staged --quiet || bash scripts/guardar.sh "Revisión de la publicación de redes"
+
+      - name: Auditoría de lo publicado fuera (redes, Pinterest, Google y Bing)
+        if: always()
+        continue-on-error: true
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python scripts/auditoria_externa.py
+          git add data/auditoria_externa.json
+          git diff --staged --quiet || bash scripts/guardar.sh "Auditoría de lo publicado fuera"
+
+      # GitHub se salta muchas horas programadas de «Publicar en Facebook e Instagram» (el 06/12 solo
+      # corrió a las 13:45 y 17:03, antes de que acabaran las 2 horas, y ese día no salió nada).
+      # Por eso este paso espera a que terminen las 2 horas del botón «🚫 No publicar» y lanza la
+      # publicación él mismo. Si el dueño pulsó 🚫, el publicador lo respeta igual que siempre.
+      - name: Esperar las 2 horas del veto y lanzar la publicación
+        if: always()
+        timeout-minutes: 150
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git pull -q --rebase origin main || true
+          ESPERA=$(python3 scripts/espera_veto.py)
+          echo "Espera hasta que acabe el veto: ${ESPERA} s"
+          if [ "$ESPERA" = "-1" ]; then echo "Hoy no hay nada en espera de publicar."; exit 0; fi
+          sleep "$ESPERA"
+          gh workflow run social-publish.yml --ref main -R "$GITHUB_REPOSITORY"
+          echo "Publicación lanzada."
+
