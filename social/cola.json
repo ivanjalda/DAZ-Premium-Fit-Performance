@@ -64,7 +64,7 @@
    "message_id": 1086,
    "foto": true
   },
-  "intentos": 1
+  "intentos": 2
  },
  "2026-12-12": {
   "estado": "en_espera",
@@ -74,6 +74,7 @@
    "chat_id": 5568511513,
    "message_id": 1090,
    "foto": true
-  }
+  },
+  "intentos": 1
  }
 }
