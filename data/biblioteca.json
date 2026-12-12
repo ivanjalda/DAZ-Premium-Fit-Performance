@@ -1,6 +1,14 @@
 {
   "ejercicios": [
     {
+      "id": "plancha",
+      "name": "Plancha abdominal",
+      "musc": "Core",
+      "page": "ejercicio-plancha.html",
+      "iso": "2026-12-12",
+      "date": "12/12/2026"
+    },
+    {
       "id": "prensa-piernas",
       "name": "Prensa de piernas",
       "musc": "Cuádriceps y glúteo",
@@ -106,6 +114,16 @@
     }
   ],
   "recetas": [
+    {
+      "id": "pavo-boniato",
+      "name": "Pavo con boniato asado",
+      "obj": "Mantenimiento",
+      "kcal": 540,
+      "prot": 44,
+      "page": "receta-pavo-boniato.html",
+      "iso": "2026-12-12",
+      "date": "12/12/2026"
+    },
     {
       "id": "avena-nocturna",
       "name": "Avena nocturna con proteína",

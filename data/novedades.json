@@ -1,26 +1,26 @@
 {
-  "fecha": "11/12/2026",
+  "fecha": "12/12/2026",
   "items": [
     {
       "t": "Guía",
-      "n": "La fatiga: central y periférica",
-      "n_en": "Fatigue: Central and Peripheral",
-      "u": "guia-fatiga-central-y-periferica.html"
+      "n": "Mesociclos y semanas de descarga",
+      "n_en": "Mesocycles and Deload Weeks",
+      "u": "guia-mesociclos-y-semanas-de-descarga.html"
     },
     {
       "t": "Artículo",
-      "n": "¿Hay que llegar al fallo muscular?",
-      "u": "blog-fallo-muscular-cuando.html"
+      "n": "Entrenar cada músculo 2 veces por semana",
+      "u": "blog-frecuencia-dos-veces.html"
     },
     {
       "t": "Ejercicio",
-      "n": "Prensa de piernas",
-      "u": "ejercicio-prensa-piernas.html"
+      "n": "Plancha abdominal",
+      "u": "ejercicio-plancha.html"
     },
     {
       "t": "Receta",
-      "n": "Avena nocturna con proteína",
-      "u": "receta-avena-nocturna.html"
+      "n": "Pavo con boniato asado",
+      "u": "receta-pavo-boniato.html"
     }
   ]
 }

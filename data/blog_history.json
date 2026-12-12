@@ -1,5 +1,22 @@
 [
   {
+    "id": "frecuencia-dos-veces",
+    "category": "PROGRAMACIÓN",
+    "title": "Entrenar cada músculo 2 veces por semana",
+    "summary": "Repartir el volumen semanal en dos sesiones permite entrenar con más calidad en cada una.",
+    "points": [
+      "Con el mismo volumen total, frecuencia 2 suele igualar o superar a frecuencia 1.",
+      "Las rutinas Torso/Pierna y Push/Pull/Legs facilitan esta frecuencia.",
+      "Menos series por sesión = mejor técnica y más carga en cada serie.",
+      "Si solo puedes 3 días, un Full Body también consigue frecuencia 2–3."
+    ],
+    "tip": "Elige la rutina según los días que puedes entrenar, no al revés.",
+    "date": "12/12/2026",
+    "iso": "2026-12-12",
+    "read_time": "2 min",
+    "page": "blog-frecuencia-dos-veces.html"
+  },
+  {
     "id": "fallo-muscular-cuando",
     "category": "INTENSIDAD",
     "title": "¿Hay que llegar al fallo muscular?",
