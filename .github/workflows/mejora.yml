@@ -46,6 +46,10 @@ jobs:
           ADMIN_SECRET: ${{ secrets.ADMIN_SECRET }}
         run: python scripts/mejora_diaria.py
 
+      - name: Motor SEO técnico y botón de prueba gratis (mide, repara y guarda la nota)
+        continue-on-error: true
+        run: python scripts/seo_tecnico.py
+
       - name: Avisar a Bing de las páginas nuevas (IndexNow, gratis y sin cuenta)
         continue-on-error: true
         run: python scripts/indexnow.py
