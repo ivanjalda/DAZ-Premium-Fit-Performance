@@ -1,26 +1,26 @@
 {
-  "fecha": "12/12/2026",
+  "fecha": "13/12/2026",
   "items": [
     {
       "t": "Guía",
-      "n": "Mesociclos y semanas de descarga",
-      "n_en": "Mesocycles and Deload Weeks",
-      "u": "guia-mesociclos-y-semanas-de-descarga.html"
+      "n": "Recuperación activa, deuda de oxígeno y equilibrio anabólico",
+      "n_en": "Active Recovery, Oxygen Debt and Anabolic Balance",
+      "u": "guia-recuperacion-activa-y-deuda-de-oxigeno.html"
     },
     {
       "t": "Artículo",
-      "n": "Entrenar cada músculo 2 veces por semana",
-      "u": "blog-frecuencia-dos-veces.html"
+      "n": "Cardio sin perder músculo",
+      "u": "blog-cardio-y-musculo.html"
     },
     {
       "t": "Ejercicio",
-      "n": "Plancha abdominal",
-      "u": "ejercicio-plancha.html"
+      "n": "Elevación de gemelos de pie",
+      "u": "ejercicio-gemelos-pie.html"
     },
     {
       "t": "Receta",
-      "n": "Pavo con boniato asado",
-      "u": "receta-pavo-boniato.html"
+      "n": "Pizza proteica casera",
+      "u": "receta-pizza-proteica.html"
     }
   ]
 }

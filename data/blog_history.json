@@ -1,5 +1,22 @@
 [
   {
+    "id": "cardio-y-musculo",
+    "category": "CARDIO",
+    "title": "Cardio sin perder músculo",
+    "summary": "El cardio bien dosificado mejora la salud y ayuda a definir sin interferir en la ganancia muscular.",
+    "points": [
+      "Prioriza cardio de baja intensidad (caminar, bici suave) los días de pierna.",
+      "Separa el cardio intenso de las sesiones de pierna al menos 6 horas si puedes.",
+      "2–3 sesiones de 20–40 minutos por semana es suficiente para la mayoría.",
+      "Los pasos diarios son el cardio más fácil de mantener."
+    ],
+    "tip": "Sal a caminar 20 minutos después de comer: ayuda a la digestión y suma gasto.",
+    "date": "13/12/2026",
+    "iso": "2026-12-13",
+    "read_time": "2 min",
+    "page": "blog-cardio-y-musculo.html"
+  },
+  {
     "id": "frecuencia-dos-veces",
     "category": "PROGRAMACIÓN",
     "title": "Entrenar cada músculo 2 veces por semana",

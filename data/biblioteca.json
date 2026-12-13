@@ -1,6 +1,14 @@
 {
   "ejercicios": [
     {
+      "id": "gemelos-pie",
+      "name": "Elevación de gemelos de pie",
+      "musc": "Gemelos",
+      "page": "ejercicio-gemelos-pie.html",
+      "iso": "2026-12-13",
+      "date": "13/12/2026"
+    },
+    {
       "id": "plancha",
       "name": "Plancha abdominal",
       "musc": "Core",
@@ -114,6 +122,16 @@
     }
   ],
   "recetas": [
+    {
+      "id": "pizza-proteica",
+      "name": "Pizza proteica casera",
+      "obj": "Capricho controlado",
+      "kcal": 600,
+      "prot": 45,
+      "page": "receta-pizza-proteica.html",
+      "iso": "2026-12-13",
+      "date": "13/12/2026"
+    },
     {
       "id": "pavo-boniato",
       "name": "Pavo con boniato asado",
