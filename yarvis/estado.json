@@ -3,7 +3,7 @@
  "repo": "DAZ-Premium-Fit-Performance",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-12T14:44:17+00:00",
+ "actualizado": "2026-12-13T05:56:27+00:00",
  "dominio": "dazperformance.com",
  "web": {
   "responde": true,
@@ -72,59 +72,59 @@
   ]
  },
  "ejecuciones": {
-  "revision.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-12T10:03:54Z",
-   "fallos_recientes": 0
-  },
   "conectar-bot.yml": {
    "resultado": "success",
-   "fecha": "2026-12-12T09:55:20Z",
+   "fecha": "2026-12-13T04:54:21Z",
    "fallos_recientes": 0
   },
   "motores80.yml": {
    "resultado": "success",
-   "fecha": "2026-12-12T03:30:54Z",
+   "fecha": "2026-12-13T02:07:14Z",
    "fallos_recientes": 0
   },
   "mejora.yml": {
    "resultado": "success",
-   "fecha": "2026-12-12T00:51:06Z",
+   "fecha": "2026-12-12T23:23:55Z",
    "fallos_recientes": 0
   },
   "daz_update.yml": {
    "resultado": "success",
-   "fecha": "2026-12-12T00:16:25Z",
+   "fecha": "2026-12-12T22:57:36Z",
    "fallos_recientes": 0
   },
   "social.yml": {
    "resultado": "success",
-   "fecha": "2026-12-11T23:45:32Z",
-   "fallos_recientes": 0
-  },
-  "auto-audit-repair.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-11T23:46:06Z",
+   "fecha": "2026-12-12T22:30:27Z",
    "fallos_recientes": 0
   },
   "social-publish.yml": {
    "resultado": "success",
-   "fecha": "2026-12-11T23:41:37Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-11T23:20:46Z",
+   "fecha": "2026-12-12T22:24:33Z",
    "fallos_recientes": 0
   },
   "engine.yml": {
    "resultado": "success",
-   "fecha": "2026-12-11T23:00:44Z",
+   "fecha": "2026-12-12T21:47:13Z",
    "fallos_recientes": 0
   },
   "viralidad.yml": {
    "resultado": "success",
-   "fecha": "2026-12-11T22:07:06Z",
+   "fecha": "2026-12-12T20:52:48Z",
+   "fallos_recientes": 0
+  },
+  "auto-audit-repair.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-12T14:58:34Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-12T14:44:25Z",
+   "fallos_recientes": 0
+  },
+  "revision.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-12T10:03:54Z",
    "fallos_recientes": 0
   }
  },
