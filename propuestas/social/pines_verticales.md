@@ -1,15 +1,12 @@
 # Imágenes verticales para Pinterest
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-12
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-13
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Crear con foto real y el logo; nada de renders planos ni recortes feos.
 
 0 páginas ya tienen imagen vertical.
 
 Sin versión vertical:
-- guia-rir-y-rpe-medir-el-esfuerzo.html (sin imagen propia)
-- guia-proteina-por-kilo-segun-objetivo.html (sin imagen propia)
-- guia-nutricion-deportes-de-combate.html (sin imagen propia)
 - guia-nutricion-deportes-de-resistencia.html (sin imagen propia)
 - guia-punto-critico-y-variables-biomecanicas.html (sin imagen propia)
 - guia-alcohol-calorias-y-rendimiento.html (sin imagen propia)
@@ -37,3 +34,6 @@ Sin versión vertical:
 - guia-proteina-whey-concentrado-y-aislado.html (sin imagen propia)
 - guia-ejercicio-durante-el-embarazo.html (sin imagen propia)
 - guia-zonas-de-intensidad-en-cardio.html (sin imagen propia)
+- guia-nutricion-natacion-y-deportes-acuaticos.html (sin imagen propia)
+- guia-perder-grasa-sin-perder-musculo.html (sin imagen propia)
+- guia-supercompensacion-y-modelos-de-adaptacion.html (sin imagen propia)

@@ -1,6 +1,6 @@
 # Páginas sensibles sin aviso
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-12
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-13
 
 > PROPUESTA: nada de esto se publica ni se envía solo. El texto legal lo fija el responsable de Legal (SPICA); aquí solo se detecta.
 
