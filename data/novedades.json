@@ -1,16 +1,16 @@
 {
-  "fecha": "13/12/2026",
+  "fecha": "14/12/2026",
   "items": [
     {
       "t": "Guía",
-      "n": "Recuperación activa, deuda de oxígeno y equilibrio anabólico",
-      "n_en": "Active Recovery, Oxygen Debt and Anabolic Balance",
-      "u": "guia-recuperacion-activa-y-deuda-de-oxigeno.html"
+      "n": "Sobreentrenamiento: señales y cómo evitarlo",
+      "n_en": "Overtraining: Warning Signs and Prevention",
+      "u": "guia-sobreentrenamiento-como-evitarlo.html"
     },
     {
       "t": "Artículo",
-      "n": "Cardio sin perder músculo",
-      "u": "blog-cardio-y-musculo.html"
+      "n": "Carbohidratos y entrenamiento de fuerza",
+      "u": "blog-carbohidratos-entreno.html"
     },
     {
       "t": "Ejercicio",

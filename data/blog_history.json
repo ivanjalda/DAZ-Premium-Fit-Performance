@@ -1,5 +1,22 @@
 [
   {
+    "id": "carbohidratos-entreno",
+    "category": "NUTRICIÓN",
+    "title": "Carbohidratos y entrenamiento de fuerza",
+    "summary": "Los carbohidratos son el combustible principal en series intensas y ayudan a rendir y recuperar.",
+    "points": [
+      "En volumen: 4–7 g por kilo al día según tu actividad.",
+      "En definición se pueden bajar, pero mantenlos alrededor del entrenamiento.",
+      "Arroz, avena, patata, fruta y pan integral son opciones sencillas.",
+      "Una comida con hidratos 1–3 horas antes del gimnasio mejora el rendimiento."
+    ],
+    "tip": "Si notas que rindes poco en definición, mueve tus hidratos a la comida previa al entreno.",
+    "date": "14/12/2026",
+    "iso": "2026-12-14",
+    "read_time": "2 min",
+    "page": "blog-carbohidratos-entreno.html"
+  },
+  {
     "id": "cardio-y-musculo",
     "category": "CARDIO",
     "title": "Cardio sin perder músculo",
