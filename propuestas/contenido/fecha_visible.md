@@ -1,6 +1,6 @@
 # Páginas sin fecha visible
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-13
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-14
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Añadir «Actualizado: fecha» y dateModified en el JSON-LD.
 

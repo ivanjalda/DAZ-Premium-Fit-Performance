@@ -1,47 +1,47 @@
 # Guiones cortos (TikTok, Reels, Shorts)
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-13
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-14
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## Día 1 · Nutrición para deportes de resistencia: carrera, ciclismo y triatlón
-- Gancho (0-3 s): Lo que casi nadie te cuenta sobre Nutrición para deportes de resistencia: carrera, ciclismo y 
-- Puntos: Carbohidratos según la carga; Comer durante la prueba; Proteína y recuperación
-- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-nutricion-deportes-de-resistencia.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 1 · Test aeróbicos y zonas de frecuencia cardiaca
+- Gancho (0-3 s): Lo que casi nadie te cuenta sobre Test aeróbicos y zonas de frecuencia cardiaca
+- Puntos: Frecuencia cardiaca máxima y de reserva; Recomendaciones de intensidad; Test de campo
+- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-test-aerobicos-y-frecuencia-cardiaca.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de DAZ Performance.
 
-## Día 2 · El punto crítico y las variables que puedes modificar
-- Gancho (0-3 s): 3 errores con El punto crítico y las variables que puedes modificar que te cuestan tiempo
-- Puntos: Qué es el sticking point; Las leyes de Newton en el gimnasio; Variables que puedes cambiar
-- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-punto-critico-y-variables-biomecanicas.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 2 · Creatina: carga o mantenimiento, cuándo tomarla y mitos
+- Gancho (0-3 s): 3 errores con Creatina: carga o mantenimiento, cuándo tomarla y mitos que te cuestan tiempo
+- Puntos: Carga rápida; Carga lenta; Cuándo tomarla
+- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-creatina-carga-mantenimiento-y-mitos.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de DAZ Performance.
 
-## Día 3 · Alcohol: sus calorías y cómo afecta a tus resultados
-- Gancho (0-3 s): Alcohol: sus calorías y cómo afecta a tus resultados: explicado en 30 segundos
-- Puntos: Calorías vacías y casi invisibles; Qué hace con tu cuerpo; Si vas a beber, hazlo con estrategia
-- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-alcohol-calorias-y-rendimiento.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 3 · Progresión del entrenamiento de core: ejercicios anti-movimiento
+- Gancho (0-3 s): Progresión del entrenamiento de core: ejercicios anti-movimi: explicado en 30 segundos
+- Puntos: Los movimientos del tronco; Las cuatro familias anti; Cómo progresar
+- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-progresion-del-entrenamiento-de-core.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de DAZ Performance.
 
-## Día 4 · Refeeds y diet breaks: pausas estratégicas en la dieta
-- Gancho (0-3 s): Si haces esto con Refeeds y diet breaks: pausas estratégicas en la dieta, para ya
-- Puntos: Por qué la dieta se vuelve más difícil con el tiempo; Qué es un refeed; Qué es un diet break
-- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-refeeds-y-diet-breaks.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 4 · Antes de empezar: PAR-Q, historial y consentimiento
+- Gancho (0-3 s): Si haces esto con Antes de empezar: PAR-Q, historial y consentimiento, para ya
+- Puntos: Para qué sirve la valoración previa; El cuestionario PAR-Q; Consentimiento informado
+- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-valoracion-inicial-parq-y-seguridad.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de DAZ Performance.
 
-## Día 5 · Variabilidad de la frecuencia cardiaca (VFC)
-- Gancho (0-3 s): La forma más sencilla de entender Variabilidad de la frecuencia cardiaca (VFC)
-- Puntos: Qué indica la VFC; Cómo medirla bien; Crear tu línea base
-- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-variabilidad-de-la-frecuencia-cardiaca.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 5 · La fatiga: central y periférica
+- Gancho (0-3 s): La forma más sencilla de entender La fatiga: central y periférica
+- Puntos: Qué es la fatiga; Fatiga central; Fatiga periférica
+- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-fatiga-central-y-periferica.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de DAZ Performance.
 
-## Día 6 · Por qué ganas fuerza antes que músculo
-- Gancho (0-3 s): Lo que casi nadie te cuenta sobre Por qué ganas fuerza antes que músculo
-- Puntos: El cerebro aprende a usar el músculo; Velocidad de desarrollo de la fuerza; La fuerza es muy específica
-- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-adaptaciones-neurales-y-fuerza.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 6 · Entrenamiento con sobrepeso u obesidad
+- Gancho (0-3 s): Lo que casi nadie te cuenta sobre Entrenamiento con sobrepeso u obesidad
+- Puntos: Antes de empezar; Cardio sin castigar las articulaciones; La fuerza es imprescindible
+- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-entrenamiento-con-sobrepeso.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de DAZ Performance.
 
-## Día 7 · Cómo está hecho un músculo y cómo se contrae
-- Gancho (0-3 s): 3 errores con Cómo está hecho un músculo y cómo se contrae que te cuestan tiempo
-- Puntos: De músculo a sarcómero; Actina, miosina y titina; La contracción paso a paso
-- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-estructura-y-contraccion-muscular.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 7 · Recuperación activa, deuda de oxígeno y equilibrio anabólico
+- Gancho (0-3 s): 3 errores con Recuperación activa, deuda de oxígeno y equilibrio anabólico que te cuestan tiempo
+- Puntos: La deuda de oxígeno; Recuperación pasiva y activa; Construir y gastar: mTOR y AMPK
+- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-recuperacion-activa-y-deuda-de-oxigeno.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de DAZ Performance.

@@ -7,6 +7,11 @@
   "blog-calentamiento-eficaz.html",
   "guia-calentamiento-y-series-de-aproximacion.html"
  ],
+ "cardio": [
+  "blog-cardio-y-musculo.html",
+  "guia-cardio-para-perder-grasa.html",
+  "guia-hiit-vs-liss.html"
+ ],
  "creatina": [
   "blog-creatina-dosis-correcta.html",
   "guia-creatina-carga-mantenimiento-y-mitos.html",
@@ -42,10 +47,6 @@
   "guia-nutricion-para-tenistas.html",
   "guia-nutricion-y-ciclo-menstrual.html",
   "nutricion.html"
- ],
- "perder": [
-  "blog-deficit-calorico-perder-grasa.html",
-  "guia-perder-grasa-sin-perder-musculo.html"
  ],
  "proteína": [
   "guia-proteina-por-kilo-segun-objetivo.html",

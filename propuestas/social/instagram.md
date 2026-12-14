@@ -1,61 +1,61 @@
 # Instagram (7 días)
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-13
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-14
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Foto real con logo; sin renders.
 
-## Día 1 · Nutrición para deportes de resistencia: carrera, ciclismo y triatlón
-Lo que casi nadie te cuenta sobre Nutrición para deportes de resistencia: carrera, ciclismo y 
+## Día 1 · Test aeróbicos y zonas de frecuencia cardiaca
+Lo que casi nadie te cuenta sobre Test aeróbicos y zonas de frecuencia cardiaca
 
-Carrusel: portada con logo + Carbohidratos según la carga | Comer durante la prueba | Proteína y recuperación | Hidratación y sodio | Carbohidratos durante el ejercicio según la duración | llamada a la acción.
-Texto: En los deportes de resistencia los carbohidratos son el combustible que más limita el rendimiento a ritmos exigentes. Comer lo suficiente, entrenar la inge
-#nutrición #deportes #resistencia #carrera #ciclismo #triatlón #performance
-Link en bio: https://dazperformance.com/guia-nutricion-deportes-de-resistencia.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Frecuencia cardiaca máxima y de reserva | Recomendaciones de intensidad | Test de campo | Recuperación de la frecuencia cardiaca | Zonas orientativas con Karvonen (40 años, reposo 60) | llamada a la acción.
+Texto: Con un cronómetro, una distancia conocida y un pulsómetro puedes estimar tu VO2máx y calcular tus zonas de entrenamiento. Las fórmulas son aproximadas, per
+#test #aeróbicos #zonas #frecuencia #cardiaca #performance
+Link en bio: https://dazperformance.com/guia-test-aerobicos-y-frecuencia-cardiaca.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 2 · El punto crítico y las variables que puedes modificar
-3 errores con El punto crítico y las variables que puedes modificar que te cuestan tiempo
+## Día 2 · Creatina: carga o mantenimiento, cuándo tomarla y mitos
+3 errores con Creatina: carga o mantenimiento, cuándo tomarla y mitos que te cuestan tiempo
 
-Carrusel: portada con logo + Qué es el sticking point | Las leyes de Newton en el gimnasio | Variables que puedes cambiar | Técnica segura en los grandes básicos | Variables biomecánicas y su efecto | llamada a la acción.
-Texto: El punto crítico es el tramo del recorrido donde la barra casi se para. Aparece con cargas altas y se puede gestionar cambiando planos, palancas o herramie
-#punto #crítico #variables #puedes #modificar #performance
-Link en bio: https://dazperformance.com/guia-punto-critico-y-variables-biomecanicas.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Carga rápida | Carga lenta | Cuándo tomarla | Mitos frecuentes | Protocolos de creatina | llamada a la acción.
+Texto: Hay dos formas válidas de tomar creatina: con fase de carga rápida o directamente con la dosis de mantenimiento. Aquí verás cuál elegir, en qué momento tom
+#creatina #carga #mantenimiento #cuándo #tomarla #mitos #performance
+Link en bio: https://dazperformance.com/guia-creatina-carga-mantenimiento-y-mitos.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 3 · Alcohol: sus calorías y cómo afecta a tus resultados
-Alcohol: sus calorías y cómo afecta a tus resultados: explicado en 30 segundos
+## Día 3 · Progresión del entrenamiento de core: ejercicios anti-movimiento
+Progresión del entrenamiento de core: ejercicios anti-movimi: explicado en 30 segundos
 
-Carrusel: portada con logo + Calorías vacías y casi invisibles | Qué hace con tu cuerpo | Si vas a beber, hazlo con estrategia | Calorías aproximadas de bebidas habituales | Claves para aplicarlo | llamada a la acción.
-Texto: El alcohol aporta unas 7 kcal por gramo sin nutrientes útiles y frena la recuperación. Conocer las calorías de cada bebida te ayuda a decidir con cabeza y 
-#alcohol #calorías #cómo #afecta #resultados #performance
-Link en bio: https://dazperformance.com/guia-alcohol-calorias-y-rendimiento.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Los movimientos del tronco | Las cuatro familias anti | Cómo progresar | Errores frecuentes | Progresión de ejercicios de core por niveles | llamada a la acción.
+Texto: Un core fuerte no se construye solo con encogimientos. La clave está en aprender a resistir el movimiento en todas las direcciones y después integrar esa e
+#progresión #entrenamiento #core #ejercicios #anti #movimiento #performance
+Link en bio: https://dazperformance.com/guia-progresion-del-entrenamiento-de-core.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 4 · Refeeds y diet breaks: pausas estratégicas en la dieta
-Si haces esto con Refeeds y diet breaks: pausas estratégicas en la dieta, para ya
+## Día 4 · Antes de empezar: PAR-Q, historial y consentimiento
+Si haces esto con Antes de empezar: PAR-Q, historial y consentimiento, para ya
 
-Carrusel: portada con logo + Por qué la dieta se vuelve más difícil con el tiempo | Qué es un refeed | Qué es un diet break | Errores comunes y caso de la mujer | Refeed frente a diet break | llamada a la acción.
-Texto: Las recargas de carbohidratos y los descansos de dieta son herramientas para aguantar mejor una definición larga. Ayudan a rellenar glucógeno, rendir en el
-#refeeds #diet #breaks #pausas #estratégicas #dieta #performance
-Link en bio: https://dazperformance.com/guia-refeeds-y-diet-breaks.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Para qué sirve la valoración previa | El cuestionario PAR-Q | Consentimiento informado | Señales para parar y consultar | Qué incluye una valoración inicial completa | llamada a la acción.
+Texto: Una buena valoración previa detecta riesgos, adapta el plan a tu situación y aumenta tu motivación. El cuestionario PAR-Q es la primera puerta: si responde
+#antes #empezar #historial #consentimiento #performance
+Link en bio: https://dazperformance.com/guia-valoracion-inicial-parq-y-seguridad.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 5 · Variabilidad de la frecuencia cardiaca (VFC)
-La forma más sencilla de entender Variabilidad de la frecuencia cardiaca (VFC)
+## Día 5 · La fatiga: central y periférica
+La forma más sencilla de entender La fatiga: central y periférica
 
-Carrusel: portada con logo + Qué indica la VFC | Cómo medirla bien | Crear tu línea base | Cómo actuar según los datos | Qué hacer según tu VFC | llamada a la acción.
-Texto: La VFC mide las pequeñas variaciones de tiempo entre latidos y refleja el equilibrio entre el sistema nervioso de activación y el de descanso. Medida cada 
-#variabilidad #frecuencia #cardiaca #performance
-Link en bio: https://dazperformance.com/guia-variabilidad-de-la-frecuencia-cardiaca.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Qué es la fatiga | Fatiga central | Fatiga periférica | Cómo medirla | Central frente a periférica | llamada a la acción.
+Texto: La fatiga es cualquier pérdida de fuerza o potencia provocada por el ejercicio. Puede originarse en el cerebro y los nervios o en el propio músculo, y reco
+#fatiga #central #periférica #performance
+Link en bio: https://dazperformance.com/guia-fatiga-central-y-periferica.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 6 · Por qué ganas fuerza antes que músculo
-Lo que casi nadie te cuenta sobre Por qué ganas fuerza antes que músculo
+## Día 6 · Entrenamiento con sobrepeso u obesidad
+Lo que casi nadie te cuenta sobre Entrenamiento con sobrepeso u obesidad
 
-Carrusel: portada con logo + El cerebro aprende a usar el músculo | Velocidad de desarrollo de la fuerza | La fuerza es muy específica | Qué significa para ti | Pesas frente a saltos (estudio citado) | llamada a la acción.
-Texto: En los primeros meses de entrenamiento, la mayor parte de la fuerza que ganas viene del sistema nervioso, que aprende a activar mejor tus músculos. Más tar
-#ganas #fuerza #antes #músculo #performance
-Link en bio: https://dazperformance.com/guia-adaptaciones-neurales-y-fuerza.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Antes de empezar | Cardio sin castigar las articulaciones | La fuerza es imprescindible | Constancia por encima de todo | Plan de inicio de 8 semanas | llamada a la acción.
+Texto: Con sobrepeso, el objetivo es empezar a moverse de forma segura, proteger las articulaciones y crear un hábito duradero. La combinación de fuerza, cardio d
+#entrenamiento #sobrepeso #obesidad #performance
+Link en bio: https://dazperformance.com/guia-entrenamiento-con-sobrepeso.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 7 · Cómo está hecho un músculo y cómo se contrae
-3 errores con Cómo está hecho un músculo y cómo se contrae que te cuestan tiempo
+## Día 7 · Recuperación activa, deuda de oxígeno y equilibrio anabólico
+3 errores con Recuperación activa, deuda de oxígeno y equilibrio anabólico que te cuestan tiempo
 
-Carrusel: portada con logo + De músculo a sarcómero | Actina, miosina y titina | La contracción paso a paso | Por qué te importa en el gimnasio | Capas del músculo de fuera hacia dentro | llamada a la acción.
-Texto: El músculo esquelético supone cerca del 40% del peso corporal y está organizado como un cable formado por cables cada vez más finos. Entender esa estructur
-#cómo #está #hecho #músculo #contrae #performance
-Link en bio: https://dazperformance.com/guia-estructura-y-contraccion-muscular.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + La deuda de oxígeno | Recuperación pasiva y activa | Construir y gastar: mTOR y AMPK | Rutina de recuperación sencilla | Recuperación pasiva frente a activa | llamada a la acción.
+Texto: Tras el ejercicio el cuerpo sigue trabajando para reponer energía y reparar tejidos. Moverte suave, comer bien alrededor del entrenamiento y respetar los d
+#recuperación #activa #deuda #oxígeno #equilibrio #anabólico #performance
+Link en bio: https://dazperformance.com/guia-recuperacion-activa-y-deuda-de-oxigeno.html?utm_source=instagram&utm_medium=social&utm_campaign=post

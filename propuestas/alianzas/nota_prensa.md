@@ -1,12 +1,12 @@
 # Nota de prensa
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-13
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-14
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 **Biblioteca DAZ Performance**
 
-DAZ Performance publica biblioteca daz performance (2026-12-12). Biblioteca que crece cada día: técnica de ejercicios paso a paso, recetas fitness con macros y artículos con base científica.
+DAZ Performance publica biblioteca daz performance (2026-12-13). Biblioteca que crece cada día: técnica de ejercicios paso a paso, recetas fitness con macros y artículos con base científica.
 
 Más: https://dazperformance.com/biblioteca.html
 Contacto de prensa: contacto@dazperformance.com

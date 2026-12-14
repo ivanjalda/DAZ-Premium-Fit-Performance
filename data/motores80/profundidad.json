@@ -3,6 +3,7 @@
   "biblioteca.html",
   "blog-cafeina-preentreno.html",
   "blog-calentamiento-eficaz.html",
+  "blog-cardio-y-musculo.html",
   "blog-creatina-dosis-correcta.html",
   "blog-deficit-calorico-perder-grasa.html",
   "blog-descanso-entre-series.html",
@@ -20,6 +21,7 @@
   "ejercicio-dominadas.html",
   "ejercicio-elevaciones-laterales.html",
   "ejercicio-fondos-triceps.html",
+  "ejercicio-gemelos-pie.html",
   "ejercicio-hip-thrust.html",
   "ejercicio-jalon-pecho.html",
   "ejercicio-peso-muerto.html",
@@ -27,12 +29,10 @@
   "ejercicio-prensa-piernas.html",
   "ejercicio-press-banca.html",
   "ejercicio-press-militar.html",
-  "ejercicio-remo-barra.html",
-  "ejercicio-sentadilla-barra.html",
-  "ejercicio-zancadas.html"
+  "ejercicio-remo-barra.html"
  ],
  "ejemplos_lejos": [],
- "inalcanzables": 45,
+ "inalcanzables": 48,
  "lejos": 0,
  "maximo": 3
 }

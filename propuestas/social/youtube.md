@@ -1,70 +1,70 @@
 # YouTube
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-13
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-14
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## Nutrición para deportes de resistencia: carrera, ciclismo 
-En los deportes de resistencia los carbohidratos son el combustible que más limita el rendimiento a ritmos exigentes. Comer lo suficiente, entrenar la inge
+## Test aeróbicos y zonas de frecuencia cardiaca
+Con un cronómetro, una distancia conocida y un pulsómetro puedes estimar tu VO2máx y calcular tus zonas de entrenamiento. Las fórmulas son aproximadas, per
 
 Capítulos:
-00:00 Carbohidratos según la carga
-02:00 Comer durante la prueba
-04:00 Proteína y recuperación
-06:00 Hidratación y sodio
-08:00 Carbohidratos durante el ejercicio según la duración
+00:00 Frecuencia cardiaca máxima y de reserva
+02:00 Recomendaciones de intensidad
+04:00 Test de campo
+06:00 Recuperación de la frecuencia cardiaca
+08:00 Zonas orientativas con Karvonen (40 años, reposo 60)
 10:00 Claves para aplicarlo
 
-Más: https://dazperformance.com/guia-nutricion-deportes-de-resistencia.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://dazperformance.com/guia-test-aerobicos-y-frecuencia-cardiaca.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## El punto crítico y las variables que puedes modificar
-El punto crítico es el tramo del recorrido donde la barra casi se para. Aparece con cargas altas y se puede gestionar cambiando planos, palancas o herramie
+## Creatina: carga o mantenimiento, cuándo tomarla y mitos
+Hay dos formas válidas de tomar creatina: con fase de carga rápida o directamente con la dosis de mantenimiento. Aquí verás cuál elegir, en qué momento tom
 
 Capítulos:
-00:00 Qué es el sticking point
-02:00 Las leyes de Newton en el gimnasio
-04:00 Variables que puedes cambiar
-06:00 Técnica segura en los grandes básicos
-08:00 Variables biomecánicas y su efecto
+00:00 Carga rápida
+02:00 Carga lenta
+04:00 Cuándo tomarla
+06:00 Mitos frecuentes
+08:00 Protocolos de creatina
 10:00 Claves para aplicarlo
 
-Más: https://dazperformance.com/guia-punto-critico-y-variables-biomecanicas.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://dazperformance.com/guia-creatina-carga-mantenimiento-y-mitos.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## Alcohol: sus calorías y cómo afecta a tus resultados
-El alcohol aporta unas 7 kcal por gramo sin nutrientes útiles y frena la recuperación. Conocer las calorías de cada bebida te ayuda a decidir con cabeza y 
-
-Capítulos:
-00:00 Calorías vacías y casi invisibles
-02:00 Qué hace con tu cuerpo
-04:00 Si vas a beber, hazlo con estrategia
-06:00 Calorías aproximadas de bebidas habituales
-08:00 Claves para aplicarlo
-10:00 Llévalo a la práctica
-
-Más: https://dazperformance.com/guia-alcohol-calorias-y-rendimiento.html?utm_source=youtube&utm_medium=social&utm_campaign=video
-
-## Refeeds y diet breaks: pausas estratégicas en la dieta
-Las recargas de carbohidratos y los descansos de dieta son herramientas para aguantar mejor una definición larga. Ayudan a rellenar glucógeno, rendir en el
+## Progresión del entrenamiento de core: ejercicios anti-movi
+Un core fuerte no se construye solo con encogimientos. La clave está en aprender a resistir el movimiento en todas las direcciones y después integrar esa e
 
 Capítulos:
-00:00 Por qué la dieta se vuelve más difícil con el tiempo
-02:00 Qué es un refeed
-04:00 Qué es un diet break
-06:00 Errores comunes y caso de la mujer
-08:00 Refeed frente a diet break
+00:00 Los movimientos del tronco
+02:00 Las cuatro familias anti
+04:00 Cómo progresar
+06:00 Errores frecuentes
+08:00 Progresión de ejercicios de core por niveles
 10:00 Claves para aplicarlo
 
-Más: https://dazperformance.com/guia-refeeds-y-diet-breaks.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://dazperformance.com/guia-progresion-del-entrenamiento-de-core.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## Variabilidad de la frecuencia cardiaca (VFC)
-La VFC mide las pequeñas variaciones de tiempo entre latidos y refleja el equilibrio entre el sistema nervioso de activación y el de descanso. Medida cada 
+## Antes de empezar: PAR-Q, historial y consentimiento
+Una buena valoración previa detecta riesgos, adapta el plan a tu situación y aumenta tu motivación. El cuestionario PAR-Q es la primera puerta: si responde
 
 Capítulos:
-00:00 Qué indica la VFC
-02:00 Cómo medirla bien
-04:00 Crear tu línea base
-06:00 Cómo actuar según los datos
-08:00 Qué hacer según tu VFC
+00:00 Para qué sirve la valoración previa
+02:00 El cuestionario PAR-Q
+04:00 Consentimiento informado
+06:00 Señales para parar y consultar
+08:00 Qué incluye una valoración inicial completa
 10:00 Claves para aplicarlo
 
-Más: https://dazperformance.com/guia-variabilidad-de-la-frecuencia-cardiaca.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://dazperformance.com/guia-valoracion-inicial-parq-y-seguridad.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+
+## La fatiga: central y periférica
+La fatiga es cualquier pérdida de fuerza o potencia provocada por el ejercicio. Puede originarse en el cerebro y los nervios o en el propio músculo, y reco
+
+Capítulos:
+00:00 Qué es la fatiga
+02:00 Fatiga central
+04:00 Fatiga periférica
+06:00 Cómo medirla
+08:00 Central frente a periférica
+10:00 Claves para aplicarlo
+
+Más: https://dazperformance.com/guia-fatiga-central-y-periferica.html?utm_source=youtube&utm_medium=social&utm_campaign=video

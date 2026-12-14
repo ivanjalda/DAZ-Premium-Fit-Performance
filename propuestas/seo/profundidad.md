@@ -1,19 +1,20 @@
 # Profundidad de rastreo
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-13
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-14
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Enlazar desde índices o desde la portada las páginas profundas.
 
-Páginas a más de 3 clics: 0. Inalcanzables desde la portada: 45.
+Páginas a más de 3 clics: 0. Inalcanzables desde la portada: 48.
 
 A más de 3 clics:
 
 
 Inalcanzables:
-- (raíz): 45 páginas
+- (raíz): 48 páginas
   - ejemplo: biblioteca.html
   - ejemplo: blog-cafeina-preentreno.html
   - ejemplo: blog-calentamiento-eficaz.html
+  - ejemplo: blog-cardio-y-musculo.html
   - ejemplo: blog-creatina-dosis-correcta.html
   - ejemplo: blog-deficit-calorico-perder-grasa.html
   - ejemplo: blog-descanso-entre-series.html
@@ -25,4 +26,3 @@ Inalcanzables:
   - ejemplo: blog-sobrecarga-progresiva-guia.html
   - ejemplo: blog-sueno-y-musculo.html
   - ejemplo: blog-vitamina-d-deportistas.html
-  - ejemplo: blog-volumen-limpio-superavit.html

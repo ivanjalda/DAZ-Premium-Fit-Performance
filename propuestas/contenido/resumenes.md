@@ -1,6 +1,6 @@
 # Resumen de una línea
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-13
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-14
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Pegar como primer párrafo o como «En breve».
 

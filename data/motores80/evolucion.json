@@ -1,62 +1,97 @@
 {
  "aceptadas": [],
- "estado": "8 propuestas",
- "fecha": "2026-12-13",
+ "estado": "13 propuestas",
+ "fecha": "2026-12-14",
  "huecos": [],
  "propuestas": [
   {
    "idea": null,
    "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
-   "motor": "q01_enlaces_internos_rotos",
+   "motor": "i04_migas_pan",
    "nota": 40.0,
    "tipo": "reemplazo"
   },
   {
    "idea": null,
    "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
-   "motor": "q02_imagenes_alt",
+   "motor": "i06_resumen_tabla_contenido",
    "nota": 40.0,
    "tipo": "reemplazo"
   },
   {
    "idea": null,
    "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
-   "motor": "q04_titulos_duplicados",
+   "motor": "i15_formularios_cortos",
    "nota": 40.0,
    "tipo": "reemplazo"
   },
   {
    "idea": null,
    "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
-   "motor": "q06_canonical_hreflang",
+   "motor": "i16_preguntas_objeciones",
    "nota": 40.0,
    "tipo": "reemplazo"
   },
   {
    "idea": null,
    "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
-   "motor": "q09_robots_noindex",
+   "motor": "i28_preguntas_comentarios",
    "nota": 40.0,
    "tipo": "reemplazo"
   },
   {
    "idea": null,
    "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
-   "motor": "q11_imagenes_pesadas",
+   "motor": "i29_resumen_en_una_linea",
    "nota": 40.0,
    "tipo": "reemplazo"
   },
   {
    "idea": null,
    "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
-   "motor": "q12_bloqueo_render",
+   "motor": "i30_imagenes_webp",
    "nota": 40.0,
    "tipo": "reemplazo"
   },
   {
    "idea": null,
    "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
-   "motor": "q13_ancho_completo",
+   "motor": "i31_carga_perezosa",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": null,
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "i33_pruebas_formularios",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": null,
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "i34_cookies_consentimiento",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": null,
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "n01_cta_texto_generico",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": null,
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "n02_cta_mitad_pagina",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": null,
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "n16_schema_organizacion",
    "nota": 40.0,
    "tipo": "reemplazo"
   }

@@ -1,6 +1,6 @@
 # Programa de recomendación
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-13
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-14
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Cualquier recompensa económica necesita permiso del dueño.
 

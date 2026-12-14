@@ -1,6 +1,6 @@
 # Preguntas sin respuesta directa
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-13
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-14
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -16,6 +16,7 @@
 | ejercicio-dominadas.html | Cómo se hace | 0 |
 | ejercicio-elevaciones-laterales.html | Cómo se hace | 0 |
 | ejercicio-fondos-triceps.html | Cómo se hace | 0 |
+| ejercicio-gemelos-pie.html | Cómo se hace | 0 |
 | ejercicio-hip-thrust.html | Cómo se hace | 0 |
 | ejercicio-jalon-pecho.html | Cómo se hace | 0 |
 | ejercicio-peso-muerto.html | Cómo se hace | 0 |

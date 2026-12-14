@@ -1,10 +1,10 @@
 # Cobertura por intención
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-13
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-14
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-- aprender: 171 páginas
+- aprender: 174 páginas
 - comparar: 2 páginas
 - comprar: 10 páginas
 

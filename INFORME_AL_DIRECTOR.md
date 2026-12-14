@@ -1,7 +1,7 @@
 # Informe diario al director · DAZ Performance
 
 — Equipo Forja, DAZ Performance (reporta a ALTAIR)
-Fecha: 2026-12-13 · Para: ALTAIR
+Fecha: 2026-12-14 · Para: ALTAIR
 Motores: **175** (existentes 22 + nuevos 153) · de ventas: 82
 
 ## 1. Ventas y clientes nuevos
@@ -23,13 +23,13 @@ Motores: **175** (existentes 22 + nuevos 153) · de ventas: 82
 
 ## 4. Estado de los motores nuevos
 
-- Ejecutados hoy: 132 · bien: 130 · con aviso: 2 · con error: 0
-- Con aviso: q35_velocidad_pagespeed, q36_cadena_ia
+- Ejecutados hoy: 131 · bien: 130 · con aviso: 1 · con error: 0
+- Con aviso: q36_cadena_ia
 - Cambios aplicados hoy en la web (seguros, sin tocar precios ni pagos): 0
 
 ## 5. Autoaprendizaje
 
-- Nota media de utilidad: 62/100 · peores: v03_faq_schema, v15_embudo_mapa, v31_metricas_ventas
-- Evolución: 8 propuestas (ver `propuestas/EVOLUCION.md`)
+- Nota media de utilidad: 61/100 · peores: v03_faq_schema, v15_embudo_mapa, v31_metricas_ventas
+- Evolución: 13 propuestas (ver `propuestas/EVOLUCION.md`)
 
 — Equipo Forja, DAZ Performance (reporta a ALTAIR)

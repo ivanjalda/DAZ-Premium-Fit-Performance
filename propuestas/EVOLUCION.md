@@ -1,40 +1,60 @@
 # Evolución de los motores
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-13
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-14
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Propone, no ejecuta: ningún motor se borra ni se apaga solo. El director decide.
 
-Estado: 8 propuestas
+Estado: 13 propuestas
 
-## Reemplazar `q01_enlaces_internos_rotos` (nota 40.0)
+## Reemplazar `i04_migas_pan` (nota 40.0)
 Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
 Sin sustituto en la lista de ideas: pedir a la IA o al director.
 
-## Reemplazar `q02_imagenes_alt` (nota 40.0)
+## Reemplazar `i06_resumen_tabla_contenido` (nota 40.0)
 Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
 Sin sustituto en la lista de ideas: pedir a la IA o al director.
 
-## Reemplazar `q04_titulos_duplicados` (nota 40.0)
+## Reemplazar `i15_formularios_cortos` (nota 40.0)
 Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
 Sin sustituto en la lista de ideas: pedir a la IA o al director.
 
-## Reemplazar `q06_canonical_hreflang` (nota 40.0)
+## Reemplazar `i16_preguntas_objeciones` (nota 40.0)
 Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
 Sin sustituto en la lista de ideas: pedir a la IA o al director.
 
-## Reemplazar `q09_robots_noindex` (nota 40.0)
+## Reemplazar `i28_preguntas_comentarios` (nota 40.0)
 Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
 Sin sustituto en la lista de ideas: pedir a la IA o al director.
 
-## Reemplazar `q11_imagenes_pesadas` (nota 40.0)
+## Reemplazar `i29_resumen_en_una_linea` (nota 40.0)
 Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
 Sin sustituto en la lista de ideas: pedir a la IA o al director.
 
-## Reemplazar `q12_bloqueo_render` (nota 40.0)
+## Reemplazar `i30_imagenes_webp` (nota 40.0)
 Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
 Sin sustituto en la lista de ideas: pedir a la IA o al director.
 
-## Reemplazar `q13_ancho_completo` (nota 40.0)
+## Reemplazar `i31_carga_perezosa` (nota 40.0)
+Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
+Sin sustituto en la lista de ideas: pedir a la IA o al director.
+
+## Reemplazar `i33_pruebas_formularios` (nota 40.0)
+Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
+Sin sustituto en la lista de ideas: pedir a la IA o al director.
+
+## Reemplazar `i34_cookies_consentimiento` (nota 40.0)
+Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
+Sin sustituto en la lista de ideas: pedir a la IA o al director.
+
+## Reemplazar `n01_cta_texto_generico` (nota 40.0)
+Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
+Sin sustituto en la lista de ideas: pedir a la IA o al director.
+
+## Reemplazar `n02_cta_mitad_pagina` (nota 40.0)
+Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
+Sin sustituto en la lista de ideas: pedir a la IA o al director.
+
+## Reemplazar `n16_schema_organizacion` (nota 40.0)
 Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
 Sin sustituto en la lista de ideas: pedir a la IA o al director.
 
