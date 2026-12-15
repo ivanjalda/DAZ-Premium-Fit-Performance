@@ -1,11 +1,12 @@
 {
-  "fecha_utc": "2026-12-15 15:53 UTC",
+  "fecha_utc": "2026-12-15 15:55 UTC",
   "estado": "OK",
   "archivos_verificados": 5,
   "paginas_verificadas": 6,
   "cambios_detectados": [
-    "entrenamiento.html",
-    "ciencia.html"
+    "index.html",
+    "nutricion.html",
+    "suplementacion.html"
   ],
   "errores": []
 }
