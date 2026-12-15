@@ -1,18 +1,18 @@
 /* DAZ Performance: packs de pago (Entrenamiento, Nutrición, Suplementos, Completo) y zona gratis. */
 (() => {
   const PACKS = {
-    entreno: { url: "https://buy.stripe.com/cNi3cw87acKU8ay22a1gZ0X", price: "2,99 €", icon: "🏋️",
+    entreno: { url: "https://buy.stripe.com/cNi3cw87acKU8ay22a1gZ0X", price: "2,99 €", price_en: "€2.99", icon: "🏋️",
       es: { name: "Pack Entrenamiento", desc: "Todas las rutinas y tu sesión diaria en Telegram" },
       en: { name: "Training Pack", desc: "Every routine and your daily session on Telegram" } },
-    nutricion: { url: "https://buy.stripe.com/4gM8wQ7365is9eC5em1gZ0Y", price: "2,99 €", icon: "🍽️",
+    nutricion: { url: "https://buy.stripe.com/4gM8wQ7365is9eC5em1gZ0Y", price: "2,99 €", price_en: "€2.99", icon: "🍽️",
       es: { name: "Pack Nutrición", desc: "Tu menú diario en gramos y tus macros" },
       en: { name: "Nutrition Pack", desc: "Your daily meal plan in grams and your macros" } },
-    suplementos: { url: "https://buy.stripe.com/9B614oafibGQbmKgX41gZ0Z", price: "1,99 €", icon: "💊",
+    suplementos: { url: "https://buy.stripe.com/9B614oafibGQbmKgX41gZ0Z", price: "1,99 €", price_en: "€1.99", icon: "💊",
       es: { name: "Pack Suplementos", desc: "Tus suplementos con dosis y horario" },
       en: { name: "Supplements Pack", desc: "Your supplements with doses and timing" } },
-    full: { url: "https://buy.stripe.com/fZueVefzC9yI0I66iq1gY2W", price: "4,99 €", icon: "⭐",
+    full: { url: "https://buy.stripe.com/fZueVefzC9yI0I66iq1gY2W", price: "4,99 €", price_en: "€4.99", icon: "⭐",
       es: { name: "Pack Completo (Premium)", desc: "Los 3 packs juntos + planificador total. Ahorras 2,98 €" },
-      en: { name: "Complete Pack (Premium)", desc: "All 3 packs + full planner. Save 2.98 €" } },
+      en: { name: "Complete Pack (Premium)", desc: "All 3 packs + full planner. Save €2.98" } },
   };
   const KEY = "daz_packs";
   const OLD_KEY = "daz_premium";
@@ -33,7 +33,7 @@
       badge: "ACTIVO",
     },
     en: {
-      cta: "⭐ Packs from 1.99 €/mo",
+      cta: "⭐ Packs from €1.99/mo",
       lockTitle: "Paid content",
       lockText: "Unlock this section with its pack or with the Complete Pack.",
       lockBtn: "See packs",
@@ -77,6 +77,7 @@
   } catch (_) {}
 
   const css = `
+  body{padding-bottom:84px}
   .dzp-cta{position:fixed;right:18px;bottom:18px;z-index:9998;background:linear-gradient(135deg,#ef4444,#991b1b);color:#fff;
     font-weight:800;border:1px solid #d4af37;border-radius:999px;padding:13px 20px;font-size:.95rem;cursor:pointer;
     box-shadow:0 8px 28px rgba(239,68,68,.45);text-decoration:none;letter-spacing:.3px}
@@ -115,7 +116,7 @@
     const L = lang();
     const p = PACKS[id];
     const owned = hasPack(id) && (id === "full" ? isPremium() : true);
-    const right = owned ? `<span class="ok">✔ ${T[L].badge}</span>` : `<span class="pr">${p.price}/${T[L].month}</span>`;
+    const right = owned ? `<span class="ok">✔ ${T[L].badge}</span>` : `<span class="pr">${L === "en" ? p.price_en : p.price}/${T[L].month}</span>`;
     const tag = id === "full" ? `<span class="tag">${T[L].best}</span>` : "";
     const cls = `dzp-pack${id === "full" ? " full" : ""}${highlight === id ? " hl" : ""}`;
     const href = owned ? "#" : p.url;
@@ -148,7 +149,7 @@
     const v = document.createElement("div");
     v.className = "dzp-veil";
     v.innerHTML = `<h4>🔒 ${t.lockTitle}</h4><p>${t.lockText}</p>
-      <a class="dzp-btn" href="${PACKS[pack].url}" rel="noopener">${PACKS[pack].icon} ${name} · ${PACKS[pack].price}/${t.month}</a>
+      <a class="dzp-btn" href="${PACKS[pack].url}" rel="noopener">${PACKS[pack].icon} ${name} · ${t === T.en ? PACKS[pack].price_en : PACKS[pack].price}/${t.month}</a>
       <button type="button" class="dzp-btn" style="background:#11141b">${t.lockBtn}</button>`;
     v.querySelector("button").addEventListener("click", () => openModal(pack));
     el.appendChild(v);
