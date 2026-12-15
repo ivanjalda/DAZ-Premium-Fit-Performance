@@ -3,7 +3,7 @@
  "repo": "DAZ-Premium-Fit-Performance",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-14T13:56:38+00:00",
+ "actualizado": "2026-12-15T11:59:10+00:00",
  "dominio": "dazperformance.com",
  "web": {
   "responde": true,
@@ -72,59 +72,64 @@
   ]
  },
  "ejecuciones": {
+  "motores80.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-15T07:47:38Z",
+   "fallos_recientes": 0
+  },
   "social-publish.yml": {
    "resultado": "success",
-   "fecha": "2026-12-14T10:00:40Z",
+   "fecha": "2026-12-15T07:45:03Z",
+   "fallos_recientes": 0
+  },
+  "prediccion-semanal.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-15T05:03:02Z",
+   "fallos_recientes": 0
+  },
+  "mejora.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-15T04:04:48Z",
+   "fallos_recientes": 0
+  },
+  "daz_update.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-15T03:19:10Z",
+   "fallos_recientes": 0
+  },
+  "social.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-15T02:14:25Z",
+   "fallos_recientes": 0
+  },
+  "engine.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-15T00:57:34Z",
+   "fallos_recientes": 0
+  },
+  "viralidad.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-14T22:55:29Z",
+   "fallos_recientes": 0
+  },
+  "conectar-bot.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-14T14:55:08Z",
+   "fallos_recientes": 0
+  },
+  "auto-audit-repair.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-14T14:34:16Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-14T13:56:48Z",
    "fallos_recientes": 0
   },
   "revision.yml": {
    "resultado": "success",
    "fecha": "2026-12-14T08:33:04Z",
-   "fallos_recientes": 0
-  },
-  "motores80.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-14T02:02:20Z",
-   "fallos_recientes": 0
-  },
-  "auto-audit-repair.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-13T23:55:33Z",
-   "fallos_recientes": 0
-  },
-  "mejora.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-13T23:10:39Z",
-   "fallos_recientes": 0
-  },
-  "daz_update.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-13T22:41:30Z",
-   "fallos_recientes": 0
-  },
-  "conectar-bot.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-13T22:17:00Z",
-   "fallos_recientes": 0
-  },
-  "social.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-13T21:58:08Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-13T21:24:26Z",
-   "fallos_recientes": 0
-  },
-  "engine.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-13T21:04:22Z",
-   "fallos_recientes": 0
-  },
-  "viralidad.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-13T20:03:13Z",
    "fallos_recientes": 0
   }
  },
