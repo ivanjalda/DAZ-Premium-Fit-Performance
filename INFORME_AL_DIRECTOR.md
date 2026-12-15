@@ -1,13 +1,13 @@
 # Informe diario al director · DAZ Performance
 
 — Equipo Forja, DAZ Performance (reporta a ALTAIR)
-Fecha: 2026-12-14 · Para: ALTAIR
+Fecha: 2026-12-15 · Para: ALTAIR
 Motores: **175** (existentes 22 + nuevos 153) · de ventas: 82
 
 ## 1. Ventas y clientes nuevos
 
 - Todavía no hay cifras de altas leídas en los datos del repositorio.
-- Motores de ventas que hoy dejaron trabajo listo: 47 de 82 (propuestas en `propuestas/`).
+- Motores de ventas que hoy dejaron trabajo listo: 53 de 82 (propuestas en `propuestas/`).
 
 ## 2. Las 5 acciones principales para ALTAIR
 
@@ -20,16 +20,17 @@ Motores: **175** (existentes 22 + nuevos 153) · de ventas: 82
 ## 3. Lo que necesita al dueño
 
 - Valorar subir planes con precio muy bajo (propuesta en propuestas/precios/planes.md; necesita permiso del dueño).
+- Valorar un plan anual (2 meses gratis) en propuestas/precios/plan_anual.md; necesita permiso del dueño.
 
 ## 4. Estado de los motores nuevos
 
-- Ejecutados hoy: 131 · bien: 130 · con aviso: 1 · con error: 0
+- Ejecutados hoy: 138 · bien: 137 · con aviso: 1 · con error: 0
 - Con aviso: q36_cadena_ia
 - Cambios aplicados hoy en la web (seguros, sin tocar precios ni pagos): 0
 
 ## 5. Autoaprendizaje
 
-- Nota media de utilidad: 61/100 · peores: v03_faq_schema, v15_embudo_mapa, v31_metricas_ventas
+- Nota media de utilidad: 62/100 · peores: v03_faq_schema, v15_embudo_mapa, v31_metricas_ventas
 - Evolución: 13 propuestas (ver `propuestas/EVOLUCION.md`)
 
 — Equipo Forja, DAZ Performance (reporta a ALTAIR)

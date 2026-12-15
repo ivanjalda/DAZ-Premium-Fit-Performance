@@ -1,10 +1,10 @@
 # Contraste de colores
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-14
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-15
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Mínimo 4,5:1 para texto normal (3:1 para texto grande).
 
-Reglas con texto y fondo: 284; por debajo de 4,5: 0.
+Reglas con texto y fondo: 286; por debajo de 4,5: 0.
 
 
 Colores de marca (pares):

@@ -1,34 +1,34 @@
 # Fichas para plataformas externas
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-14
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-15
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Crear la ficha solo con autorización del dueño y sin gastar nada.
 
-## Gumroad · Test aeróbicos y zonas de frecuencia cardiaca
-- Título: Test aeróbicos y zonas de frecuencia cardiaca — por DAZ Performance
-- Descripción: Con un cronómetro, una distancia conocida y un pulsómetro puedes estimar tu VO2máx y calcular tus zonas de entrenamiento. Las fórmulas son aproximadas, per
-- Capítulos: Frecuencia cardiaca máxima y de reserva; Recomendaciones de intensidad; Test de campo; Recuperación de la frecuencia cardiaca; Zonas orientativas con Karvonen (40 años, reposo 60); Claves para aplicarlo; Llévalo a la práctica; Sigue aprendiendo
+## Gumroad · Nutrición para futbolistas: entrenamiento y día de partido
+- Título: Nutrición para futbolistas: entrenamiento y día de partido — por DAZ Performance
+- Descripción: El fútbol alterna carreras suaves con sprints, saltos y cambios de ritmo durante 90 minutos. La dieta debe variar entre días de entrenamiento y de partido,
+- Capítulos: Cuánta energía gasta un futbolista; Carbohidratos y proteína; El día de partido; Hidratación y recuperación; Carbohidratos a lo largo de la semana (un partido el domingo); Claves para aplicarlo; Llévalo a la práctica; Sigue aprendiendo
 - Portada: imagen real con el logo de DAZ Performance.
-- Enlace de vuelta a la web: https://dazperformance.com/guia-test-aerobicos-y-frecuencia-cardiaca.html?utm_source=gumroad&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://dazperformance.com/guia-nutricion-para-futbolistas.html?utm_source=gumroad&utm_medium=social&utm_campaign=ficha
 
-## Hotmart · Test aeróbicos y zonas de frecuencia cardiaca
-- Título: Test aeróbicos y zonas de frecuencia cardiaca — por DAZ Performance
-- Descripción: Con un cronómetro, una distancia conocida y un pulsómetro puedes estimar tu VO2máx y calcular tus zonas de entrenamiento. Las fórmulas son aproximadas, per
-- Capítulos: Frecuencia cardiaca máxima y de reserva; Recomendaciones de intensidad; Test de campo; Recuperación de la frecuencia cardiaca; Zonas orientativas con Karvonen (40 años, reposo 60); Claves para aplicarlo; Llévalo a la práctica; Sigue aprendiendo
+## Hotmart · Nutrición para futbolistas: entrenamiento y día de partido
+- Título: Nutrición para futbolistas: entrenamiento y día de partido — por DAZ Performance
+- Descripción: El fútbol alterna carreras suaves con sprints, saltos y cambios de ritmo durante 90 minutos. La dieta debe variar entre días de entrenamiento y de partido,
+- Capítulos: Cuánta energía gasta un futbolista; Carbohidratos y proteína; El día de partido; Hidratación y recuperación; Carbohidratos a lo largo de la semana (un partido el domingo); Claves para aplicarlo; Llévalo a la práctica; Sigue aprendiendo
 - Portada: imagen real con el logo de DAZ Performance.
-- Enlace de vuelta a la web: https://dazperformance.com/guia-test-aerobicos-y-frecuencia-cardiaca.html?utm_source=hotmart&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://dazperformance.com/guia-nutricion-para-futbolistas.html?utm_source=hotmart&utm_medium=social&utm_campaign=ficha
 
-## Amazon KDP · Test aeróbicos y zonas de frecuencia cardiaca
-- Título: Test aeróbicos y zonas de frecuencia cardiaca — por DAZ Performance
-- Descripción: Con un cronómetro, una distancia conocida y un pulsómetro puedes estimar tu VO2máx y calcular tus zonas de entrenamiento. Las fórmulas son aproximadas, per
-- Capítulos: Frecuencia cardiaca máxima y de reserva; Recomendaciones de intensidad; Test de campo; Recuperación de la frecuencia cardiaca; Zonas orientativas con Karvonen (40 años, reposo 60); Claves para aplicarlo; Llévalo a la práctica; Sigue aprendiendo
+## Amazon KDP · Nutrición para futbolistas: entrenamiento y día de partido
+- Título: Nutrición para futbolistas: entrenamiento y día de partido — por DAZ Performance
+- Descripción: El fútbol alterna carreras suaves con sprints, saltos y cambios de ritmo durante 90 minutos. La dieta debe variar entre días de entrenamiento y de partido,
+- Capítulos: Cuánta energía gasta un futbolista; Carbohidratos y proteína; El día de partido; Hidratación y recuperación; Carbohidratos a lo largo de la semana (un partido el domingo); Claves para aplicarlo; Llévalo a la práctica; Sigue aprendiendo
 - Portada: imagen real con el logo de DAZ Performance.
-- Enlace de vuelta a la web: https://dazperformance.com/guia-test-aerobicos-y-frecuencia-cardiaca.html?utm_source=amazon kdp&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://dazperformance.com/guia-nutricion-para-futbolistas.html?utm_source=amazon kdp&utm_medium=social&utm_campaign=ficha
 
-## Etsy · Test aeróbicos y zonas de frecuencia cardiaca
-- Título: Test aeróbicos y zonas de frecuencia cardiaca — por DAZ Performance
-- Descripción: Con un cronómetro, una distancia conocida y un pulsómetro puedes estimar tu VO2máx y calcular tus zonas de entrenamiento. Las fórmulas son aproximadas, per
-- Capítulos: Frecuencia cardiaca máxima y de reserva; Recomendaciones de intensidad; Test de campo; Recuperación de la frecuencia cardiaca; Zonas orientativas con Karvonen (40 años, reposo 60); Claves para aplicarlo; Llévalo a la práctica; Sigue aprendiendo
+## Etsy · Nutrición para futbolistas: entrenamiento y día de partido
+- Título: Nutrición para futbolistas: entrenamiento y día de partido — por DAZ Performance
+- Descripción: El fútbol alterna carreras suaves con sprints, saltos y cambios de ritmo durante 90 minutos. La dieta debe variar entre días de entrenamiento y de partido,
+- Capítulos: Cuánta energía gasta un futbolista; Carbohidratos y proteína; El día de partido; Hidratación y recuperación; Carbohidratos a lo largo de la semana (un partido el domingo); Claves para aplicarlo; Llévalo a la práctica; Sigue aprendiendo
 - Portada: imagen real con el logo de DAZ Performance.
-- Enlace de vuelta a la web: https://dazperformance.com/guia-test-aerobicos-y-frecuencia-cardiaca.html?utm_source=etsy&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://dazperformance.com/guia-nutricion-para-futbolistas.html?utm_source=etsy&utm_medium=social&utm_campaign=ficha
 

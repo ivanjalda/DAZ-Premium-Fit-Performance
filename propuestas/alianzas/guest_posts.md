@@ -1,6 +1,6 @@
 # Artículos de invitado
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-10
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-15
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo propuesta.
 

@@ -3,12 +3,14 @@
   "biblioteca.html",
   "blog-cafeina-preentreno.html",
   "blog-calentamiento-eficaz.html",
+  "blog-carbohidratos-entreno.html",
   "blog-cardio-y-musculo.html",
   "blog-creatina-dosis-correcta.html",
   "blog-deficit-calorico-perder-grasa.html",
   "blog-descanso-entre-series.html",
   "blog-fallo-muscular-cuando.html",
   "blog-frecuencia-dos-veces.html",
+  "blog-grasas-saludables-hormonas.html",
   "blog-hidratacion-rendimiento.html",
   "blog-proteina-diaria-cuanta.html",
   "blog-series-por-musculo-semana.html",
@@ -27,12 +29,10 @@
   "ejercicio-peso-muerto.html",
   "ejercicio-plancha.html",
   "ejercicio-prensa-piernas.html",
-  "ejercicio-press-banca.html",
-  "ejercicio-press-militar.html",
-  "ejercicio-remo-barra.html"
+  "ejercicio-press-banca.html"
  ],
  "ejemplos_lejos": [],
- "inalcanzables": 48,
+ "inalcanzables": 50,
  "lejos": 0,
  "maximo": 3
 }

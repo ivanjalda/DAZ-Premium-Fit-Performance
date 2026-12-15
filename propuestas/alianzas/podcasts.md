@@ -1,6 +1,6 @@
 # Podcasts para invitados
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-10
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-15
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Nada se envía solo; verificar cada programa a mano.
 
@@ -13,11 +13,11 @@ Búsquedas para encontrar programas reales:
 - site:podcasts.apple.com rutina push pull legs
 
 Temas de charla (con enlace a la página que los respalda):
-- Ensalada de atún y garbanzos → https://dazperformance.com/receta-ensalada-atun-garbanzos.html
-- Elevaciones laterales: técnica correcta paso a paso → https://dazperformance.com/ejercicio-elevaciones-laterales.html
-- Skyr con frutos rojos y nueces → https://dazperformance.com/receta-skyr-frutos-rojos.html
+- Nutrición para futbolistas: entrenamiento y día de partido → https://dazperformance.com/guia-nutricion-para-futbolistas.html
+- Entrenamiento basado en la velocidad (VBT) → https://dazperformance.com/guia-entrenamiento-basado-en-velocidad.html
+- Periodización nutricional en deportes de fuerza → https://dazperformance.com/guia-periodizacion-nutricional-deportes-de-fuerza.html
 
 Mensaje base:
-> Hola, soy del equipo de DAZ Performance (dazperformance.com). Preparamos contenido útil sobre Ensalada de atún y garbanzos.  Si te encaja, te enviamos datos y ejemplos para tu audiencia. Sin compromiso.
+> Hola, soy del equipo de DAZ Performance (dazperformance.com). Preparamos contenido útil sobre Nutrición para futbolistas: entrenamiento y día de partido.  Si te encaja, te enviamos datos y ejemplos para tu audiencia. Sin compromiso.
 
 Aviso en la charla: Contenido informativo; no sustituye el consejo de un médico ni de un profesional sanitario.

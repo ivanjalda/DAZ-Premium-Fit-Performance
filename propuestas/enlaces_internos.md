@@ -1,6 +1,6 @@
 # Enlaces internos sugeridos
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-14
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-15
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -12,6 +12,8 @@
 | blog-cafeina-preentreno.html | guia-carbohidratos-antes-y-despues-de-entrenar.html | Carbohidratos antes y después de entrenar |
 | blog-calentamiento-eficaz.html | guia-calentamiento-y-series-de-aproximacion.html | Calentamiento y series de aproximación |
 | blog-calentamiento-eficaz.html | guia-beta-alanina.html | Beta-alanina: más aguante en esfuerzos de 1 a 4 minutos |
+| blog-carbohidratos-entreno.html | guia-entrenamiento-de-fuerza-en-adolescentes.html | Entrenamiento de fuerza en adolescentes |
+| blog-carbohidratos-entreno.html | guia-carbohidratos-y-grasas-por-kilo.html | Carbohidratos y grasas: cuánto comer según tu entrenamiento |
 | blog-cardio-y-musculo.html | guia-perder-grasa-sin-perder-musculo.html | Perder grasa sin perder músculo |
 | blog-cardio-y-musculo.html | guia-cardio-para-perder-grasa.html | Cardio para perder grasa: la zona fatmax y un plan semanal |
 | blog-creatina-dosis-correcta.html | guia-creatina-que-es-y-formas.html | Creatina: qué es, cómo funciona y qué forma elegir |
@@ -23,6 +25,8 @@
 | blog-fallo-muscular-cuando.html | guia-ganar-masa-muscular-superavit-limpio.html | Ganar masa muscular con un superávit limpio |
 | blog-frecuencia-dos-veces.html | guia-frecuencia-de-entrenamiento-por-musculo.html | Frecuencia: cuántas veces por semana entrenar cada músculo |
 | blog-frecuencia-dos-veces.html | blog-series-por-musculo-semana.html | ¿Cuántas series por músculo a la semana? |
+| blog-grasas-saludables-hormonas.html | guia-principios-del-entrenamiento.html | Los principios del entrenamiento que debes conocer |
+| blog-grasas-saludables-hormonas.html | guia-carbohidratos-y-grasas-por-kilo.html | Carbohidratos y grasas: cuánto comer según tu entrenamiento |
 | blog-hidratacion-rendimiento.html | guia-hidratacion-y-electrolitos.html | Hidratación y electrolitos: cuánto beber y por qué |
 | blog-hidratacion-rendimiento.html | guia-rir-y-rpe-medir-el-esfuerzo.html | RIR y RPE: cómo medir lo duro que entrenas |
 | blog-proteina-diaria-cuanta.html | guia-cuanta-proteina-y-cuando-tomarla.html | Cuánta proteína necesitas y cuándo tomarla |
@@ -152,7 +156,3 @@
 | guia-ejercicio-y-diabetes.html | guia-zonas-de-intensidad-en-cardio.html | Zonas de intensidad en el cardio: umbrales y cómo entrenarlas |
 | guia-ejercicio-y-diabetes.html | guia-volumen-para-hipertrofia-mev-mav-mrv.html | Cuántas series hacer para ganar músculo: MEV, MAV y MRV |
 | guia-electrolitos-e-hidratacion.html | guia-hidratacion-y-electrolitos.html | Hidratación y electrolitos: cuánto beber y por qué |
-| guia-electrolitos-e-hidratacion.html | guia-zonas-de-intensidad-en-cardio.html | Zonas de intensidad en el cardio: umbrales y cómo entrenarlas |
-| guia-entrenamiento-basado-en-velocidad.html | guia-tension-longitud-velocidad-y-contracciones.html | Longitud, velocidad y tipos de contracción |
-| guia-entrenamiento-basado-en-velocidad.html | guia-progresion-del-entrenamiento-de-core.html | Progresión del entrenamiento de core: ejercicios anti-movimiento |
-| guia-entrenamiento-con-sobrepeso.html | guia-variables-del-entrenamiento.html | Las variables del entrenamiento: volumen, intensidad, densidad y frecuencia |

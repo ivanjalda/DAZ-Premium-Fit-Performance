@@ -1,7 +1,7 @@
 # Reciclaje de contenido
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-14
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-15
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Misma regla de calidad: foto real con logo.
 
-Publicaciones propias registradas: 18 (la más antigua: 2026-11-26). Candidatas con 60 días o más: 0.
+Publicaciones propias registradas: 20 (la más antigua: 2026-11-26). Candidatas con 60 días o más: 0.
