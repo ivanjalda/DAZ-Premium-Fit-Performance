@@ -1,16 +1,16 @@
 {
-  "fecha": "14/12/2026",
+  "fecha": "15/12/2026",
   "items": [
     {
       "t": "Guía",
-      "n": "Sobreentrenamiento: señales y cómo evitarlo",
-      "n_en": "Overtraining: Warning Signs and Prevention",
-      "u": "guia-sobreentrenamiento-como-evitarlo.html"
+      "n": "Supercompensación y modelos de adaptación",
+      "n_en": "Supercompensation and Adaptation Models",
+      "u": "guia-supercompensacion-y-modelos-de-adaptacion.html"
     },
     {
       "t": "Artículo",
-      "n": "Carbohidratos y entrenamiento de fuerza",
-      "u": "blog-carbohidratos-entreno.html"
+      "n": "Grasas: el mínimo que no debes recortar",
+      "u": "blog-grasas-saludables-hormonas.html"
     },
     {
       "t": "Ejercicio",

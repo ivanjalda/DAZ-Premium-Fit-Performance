@@ -1,5 +1,22 @@
 [
   {
+    "id": "grasas-saludables-hormonas",
+    "category": "NUTRICIÓN",
+    "title": "Grasas: el mínimo que no debes recortar",
+    "summary": "Las grasas son necesarias para las hormonas y la absorción de vitaminas. No conviene bajarlas demasiado.",
+    "points": [
+      "Mínimo orientativo: 0,6–0,8 g por kilo de peso al día.",
+      "Prioriza aceite de oliva, frutos secos, aguacate y pescado azul.",
+      "Son muy calóricas (9 kcal/g): pésalas, sobre todo el aceite.",
+      "El omega-3 del pescado azul tiene beneficios para la salud cardiovascular."
+    ],
+    "tip": "Una cucharada sopera de aceite son unos 10 g: cuéntala en tu menú.",
+    "date": "15/12/2026",
+    "iso": "2026-12-15",
+    "read_time": "2 min",
+    "page": "blog-grasas-saludables-hormonas.html"
+  },
+  {
     "id": "carbohidratos-entreno",
     "category": "NUTRICIÓN",
     "title": "Carbohidratos y entrenamiento de fuerza",
