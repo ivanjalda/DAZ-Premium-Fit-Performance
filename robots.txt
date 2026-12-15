@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://dazperformance.com/sitemap.xml
+Sitemap: https://dazperformance.com/sitemap-c16.xml
