@@ -94,7 +94,7 @@
    "message_id": 1104,
    "foto": true
   },
-  "intentos": 1
+  "intentos": 2
  },
  "2026-12-14": {
   "estado": "en_espera",
@@ -104,7 +104,8 @@
    "chat_id": 5568511513,
    "message_id": 1109,
    "foto": true
-  }
+  },
+  "intentos": 1
  },
  "2026-12-15": {
   "estado": "en_espera",
@@ -114,6 +115,7 @@
    "chat_id": 5568511513,
    "message_id": 1114,
    "foto": true
-  }
+  },
+  "intentos": 1
  }
 }
