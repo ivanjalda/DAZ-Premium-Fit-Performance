@@ -216,16 +216,27 @@ async function setPub(env, date, status) {
   await env.DAZ_USERS.put(`pub_${date}`, JSON.stringify(cur), { expirationTtl: 60 * 86400 });
 }
 
+// Google retira modelos para cuentas nuevas (404): se prueban en orden; GEMINI_MODELS (separados por comas) los cambia.
+const MODELOS_GEMINI = ["gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.1-flash-lite", "gemini-flash-lite-latest", "gemini-flash-latest"];
+
 async function askGemini(env, question, context) {
   if (!env.GEMINI_API_KEY) return null;
-  try {
-    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${env.GEMINI_API_KEY}`, {
-      method: "POST", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ contents: [{ parts: [{ text: `Eres el asistente del dueño de DAZ Performance (web de fitness con suscripciones y bot de Telegram). Responde en español sencillo, breve y en positivo. Datos actuales:\n${context}\n\nMensaje del dueño: ${question}` }] }] }),
-    });
-    const j = await r.json();
-    return j.candidates[0].content.parts[0].text.slice(0, 3500);
-  } catch (e) { return null; }
+  const modelos = [...new Set([...String(env.GEMINI_MODELS || "").split(",").map((m) => m.trim()).filter(Boolean), ...MODELOS_GEMINI])];
+  for (const modelo of modelos) {
+    try {
+      const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${modelo}:generateContent?key=${env.GEMINI_API_KEY}`, {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ contents: [{ parts: [{ text: `Eres el asistente del dueño de DAZ Performance (web de fitness con suscripciones y bot de Telegram). Responde en español sencillo, breve y en positivo. Datos actuales:\n${context}\n\nMensaje del dueño: ${question}` }] }] }),
+      });
+      if (!r.ok) {
+        if ([400, 403, 404, 429, 500, 503].includes(r.status)) continue; // modelo retirado, sin cuota u ocupado
+        return null;
+      }
+      const j = await r.json();
+      return j.candidates[0].content.parts[0].text.slice(0, 3500);
+    } catch (e) { return null; }
+  }
+  return null;
 }
 
 async function ownerChat(env, text) {

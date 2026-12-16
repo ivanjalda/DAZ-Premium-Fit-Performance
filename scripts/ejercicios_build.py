@@ -126,16 +126,29 @@ def name_es(name: str) -> str:
     return (txt[:1].upper() + txt[1:]) if txt else name
 
 
+# Modelos de Gemini en orden (Google retira modelos para cuentas nuevas: 404). GEMINI_MODELS los cambia.
+MODELOS_GEMINI = ["gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.1-flash-lite", "gemini-flash-lite-latest", "gemini-flash-latest"]
+
+
 def gemini_translate(batch):
     prompt = ("Traduce al español de España, con lenguaje claro de entrenador personal, estos ejercicios de gimnasio. "
               "Devuelve SOLO JSON: lista de objetos {id, nombre, pasos} (pasos = lista de frases cortas). Datos:\n" +
               json.dumps([{"id": e["id"], "name": e["name"], "steps": e["instructions"]} for e in batch], ensure_ascii=False))
     body = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
                        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2}}).encode()
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={GEMINI}"
-    r = urllib.request.urlopen(urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"}), timeout=120)
-    txt = json.loads(r.read().decode())["candidates"][0]["content"]["parts"][0]["text"]
-    return json.loads(txt)
+    ultimo = None
+    for modelo in list(dict.fromkeys([m.strip() for m in os.environ.get("GEMINI_MODELS", "").split(",") if m.strip()] + MODELOS_GEMINI)):
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent?key={GEMINI}"
+        try:
+            r = urllib.request.urlopen(urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"}), timeout=120)
+        except urllib.error.HTTPError as ex:
+            if ex.code in (400, 403, 404, 429, 500, 503):
+                ultimo = ex
+                continue  # modelo retirado, sin cuota u ocupado: el siguiente
+            raise
+        txt = json.loads(r.read().decode())["candidates"][0]["content"]["parts"][0]["text"]
+        return json.loads(txt)
+    raise ultimo or RuntimeError("Gemini sin modelos")
 
 
 def main():
