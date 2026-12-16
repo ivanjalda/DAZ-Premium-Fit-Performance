@@ -3,11 +3,6 @@
   {
    "cobertura": 0.0,
    "idioma": "en",
-   "q": "push pull legs routine price"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
    "q": "creatine dosage price"
   },
   {
@@ -36,19 +31,14 @@
    "q": "evidence based supplements price"
   },
   {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "beginner gym routine price"
-  },
-  {
-   "cobertura": 0.2,
-   "idioma": "es",
-   "q": "rutina push pull legs precio"
-  },
-  {
    "cobertura": 0.2,
    "idioma": "en",
    "q": "how much protein per day price"
+  },
+  {
+   "cobertura": 0.25,
+   "idioma": "en",
+   "q": "beginner gym routine price"
   },
   {
    "cobertura": 0.5,
@@ -69,11 +59,6 @@
    "cobertura": 0.67,
    "idioma": "es",
    "q": "suplementos con evidencia precio"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "push pull legs routine for beginners"
   },
   {
    "cobertura": 0.0,
@@ -106,19 +91,14 @@
    "q": "evidence based supplements for beginners"
   },
   {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "beginner gym routine for beginners"
-  },
-  {
-   "cobertura": 0.2,
-   "idioma": "es",
-   "q": "rutina push pull legs para principiantes"
-  },
-  {
    "cobertura": 0.2,
    "idioma": "en",
    "q": "how much protein per day for beginners"
+  },
+  {
+   "cobertura": 0.25,
+   "idioma": "en",
+   "q": "beginner gym routine for beginners"
   },
   {
    "cobertura": 0.6,
@@ -139,11 +119,6 @@
    "cobertura": 0.67,
    "idioma": "es",
    "q": "rutina de gimnasio para principiantes para principiantes"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "push pull legs routine step by step"
   },
   {
    "cobertura": 0.0,
@@ -176,19 +151,14 @@
    "q": "evidence based supplements step by step"
   },
   {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "beginner gym routine step by step"
-  },
-  {
-   "cobertura": 0.2,
-   "idioma": "es",
-   "q": "rutina push pull legs paso a paso"
-  },
-  {
    "cobertura": 0.2,
    "idioma": "en",
    "q": "how much protein per day step by step"
+  },
+  {
+   "cobertura": 0.25,
+   "idioma": "en",
+   "q": "beginner gym routine step by step"
   },
   {
    "cobertura": 0.5,
@@ -211,54 +181,44 @@
    "q": "suplementos con evidencia paso a paso"
   },
   {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "push pull legs routine free"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "creatine dosage free"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "calorie deficit to lose fat free"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "progressive overload free"
-  },
-  {
-   "cobertura": 0.0,
+   "cobertura": 0.17,
    "idioma": "en",
    "q": "how many sets per muscle per week free"
   },
   {
-   "cobertura": 0.0,
+   "cobertura": 0.2,
    "idioma": "en",
-   "q": "how to build muscle free"
+   "q": "calorie deficit to lose fat free"
   },
   {
-   "cobertura": 0.0,
+   "cobertura": 0.25,
    "idioma": "en",
    "q": "evidence based supplements free"
   },
   {
-   "cobertura": 0.0,
+   "cobertura": 0.33,
    "idioma": "en",
-   "q": "beginner gym routine free"
+   "q": "creatine dosage free"
   },
   {
-   "cobertura": 0.2,
+   "cobertura": 0.33,
+   "idioma": "en",
+   "q": "progressive overload free"
+  },
+  {
+   "cobertura": 0.33,
+   "idioma": "en",
+   "q": "how to build muscle free"
+  },
+  {
+   "cobertura": 0.4,
    "idioma": "en",
    "q": "how much protein per day free"
   },
   {
-   "cobertura": 0.4,
-   "idioma": "es",
-   "q": "rutina push pull legs gratis"
+   "cobertura": 0.5,
+   "idioma": "en",
+   "q": "beginner gym routine free"
   },
   {
    "cobertura": 0.6,
@@ -274,11 +234,6 @@
    "cobertura": 0.67,
    "idioma": "es",
    "q": "suplementos con evidencia gratis"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "push pull legs routine example"
   },
   {
    "cobertura": 0.0,
@@ -311,19 +266,14 @@
    "q": "evidence based supplements example"
   },
   {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "beginner gym routine example"
-  },
-  {
-   "cobertura": 0.2,
-   "idioma": "es",
-   "q": "rutina push pull legs ejemplo"
-  },
-  {
    "cobertura": 0.2,
    "idioma": "en",
    "q": "how much protein per day example"
+  },
+  {
+   "cobertura": 0.25,
+   "idioma": "en",
+   "q": "beginner gym routine example"
   },
   {
    "cobertura": 0.5,
@@ -339,11 +289,6 @@
    "cobertura": 0.67,
    "idioma": "es",
    "q": "suplementos con evidencia ejemplo"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "push pull legs routine calculator"
   },
   {
    "cobertura": 0.0,
@@ -376,19 +321,14 @@
    "q": "evidence based supplements calculator"
   },
   {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "beginner gym routine calculator"
-  },
-  {
-   "cobertura": 0.2,
-   "idioma": "es",
-   "q": "rutina push pull legs calculadora"
-  },
-  {
    "cobertura": 0.2,
    "idioma": "en",
    "q": "how much protein per day calculator"
+  },
+  {
+   "cobertura": 0.25,
+   "idioma": "en",
+   "q": "beginner gym routine calculator"
   },
   {
    "cobertura": 0.5,
@@ -409,11 +349,6 @@
    "cobertura": 0.67,
    "idioma": "es",
    "q": "suplementos con evidencia calculadora"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "push pull legs routine common mistakes"
   },
   {
    "cobertura": 0.0,
@@ -446,19 +381,14 @@
    "q": "evidence based supplements common mistakes"
   },
   {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "beginner gym routine common mistakes"
-  },
-  {
    "cobertura": 0.17,
    "idioma": "en",
    "q": "how much protein per day common mistakes"
   },
   {
-   "cobertura": 0.33,
-   "idioma": "es",
-   "q": "rutina push pull legs errores comunes"
+   "cobertura": 0.2,
+   "idioma": "en",
+   "q": "beginner gym routine common mistakes"
   },
   {
    "cobertura": 0.4,
@@ -523,6 +453,11 @@
   {
    "cobertura": 0.67,
    "idioma": "es",
+   "q": "rutina push pull legs errores comunes"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "es",
    "q": "cuántas series por músculo a la semana errores comunes"
   },
   {
@@ -531,9 +466,9 @@
    "q": "cómo ganar masa muscular errores comunes"
   },
   {
-   "cobertura": 0.0,
+   "cobertura": 0.67,
    "idioma": "en",
-   "q": "push pull legs routine complete guide"
+   "q": "push pull legs routine common mistakes"
   },
   {
    "cobertura": 0.0,
@@ -566,19 +501,14 @@
    "q": "evidence based supplements complete guide"
   },
   {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "beginner gym routine complete guide"
-  },
-  {
    "cobertura": 0.17,
    "idioma": "en",
    "q": "how much protein per day complete guide"
   },
   {
-   "cobertura": 0.33,
-   "idioma": "es",
-   "q": "rutina push pull legs guía completa"
+   "cobertura": 0.2,
+   "idioma": "en",
+   "q": "beginner gym routine complete guide"
   },
   {
    "cobertura": 0.4,
@@ -623,12 +553,22 @@
   {
    "cobertura": 0.67,
    "idioma": "es",
+   "q": "rutina push pull legs guía completa"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "es",
    "q": "déficit calórico para perder grasa guía completa"
   },
   {
    "cobertura": 0.67,
    "idioma": "es",
    "q": "cuántas series por músculo a la semana guía completa"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "en",
+   "q": "push pull legs routine complete guide"
   }
  ]
 }

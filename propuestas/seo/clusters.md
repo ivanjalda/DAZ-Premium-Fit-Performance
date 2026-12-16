@@ -5,10 +5,10 @@
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 ## músculo (16 páginas)
-Eje sugerido: guia-como-crece-el-musculo-hipertrofia.html
+Eje sugerido: guia-frecuencia-de-entrenamiento-por-musculo.html
 
 ## correcta (16 páginas)
-Eje sugerido: blog-creatina-dosis-correcta.html
+Eje sugerido: ejercicio-curl-biceps.html
 
 ## técnica (16 páginas)
 Eje sugerido: ejercicio-curl-biceps.html

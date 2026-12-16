@@ -107,6 +107,7 @@
 | online-personal-trainer.html | largo (66) | Affordable Online Personal Trainer from €1.99/mo | DAZ | DAZ Perf |
 | plan-de-entrenamiento-y-dieta.html | largo (73) | Plan de Entrenamiento y Dieta Personalizado en tu Móvil | | DAZ P |
 | premium.html | largo (79) | DAZ Performance Packs | Entrenamiento, Nutrición y | DAZ Performa |
+| rutina-push-pull-legs.html | largo (66) | Rutina Push Pull Legs (PPL) gratis de 3 y 6 días | DAZ | DAZ Perf |
 | rutina.html | largo (96) | Crea tu rutina de gimnasio personalizada gratis (PPL, | DAZ Perfo |
 | start.html | largo (69) | Start your 7-day free trial · Empieza gratis 7 días | DAZ | DAZ P |
 | workout-and-meal-plan.html | largo (66) | Personalized Workout and Meal Plan on Your Phone | DAZ | DAZ Perf |

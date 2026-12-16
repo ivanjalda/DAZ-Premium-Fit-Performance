@@ -5,7 +5,7 @@
 > PROPUESTA: nada de esto se publica ni se envía solo. No se borra nada solo; el director decide.
 
 - 404.html: pendiente (cobertura 0 %)
-- beginner-gym-routine.html: pendiente (cobertura 0 %)
+- beginner-gym-routine.html: pendiente (cobertura 33 %)
 - calorie-deficit-to-lose-fat.html: pendiente (cobertura 25 %)
 - creatine-dosage.html: pendiente (cobertura 0 %)
 - evidence-based-supplements.html: pendiente (cobertura 0 %)
@@ -16,6 +16,6 @@
 - how-much-protein-per-day.html: pendiente (cobertura 25 %)
 - how-to-build-muscle.html: pendiente (cobertura 0 %)
 - progressive-overload.html: pendiente (cobertura 0 %)
-- push-pull-legs-routine.html: pendiente (cobertura 0 %)
+- push-pull-legs-routine.html: aplicada (cobertura 100 %)
 - rutina-de-gimnasio-para-principiantes.html: pendiente (cobertura 67 %)
-- rutina-push-pull-legs.html: pendiente (cobertura 25 %)
+- rutina-push-pull-legs.html: aplicada (cobertura 100 %)

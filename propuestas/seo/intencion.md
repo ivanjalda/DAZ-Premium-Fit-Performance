@@ -4,8 +4,8 @@
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-- aprender: 178 páginas
+- aprender: 179 páginas
 - comparar: 2 páginas
-- comprar: 10 páginas
+- comprar: 11 páginas
 
 Etapas con poco contenido: comparar

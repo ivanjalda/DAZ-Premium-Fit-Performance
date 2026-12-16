@@ -11,5 +11,6 @@
 - mapa-web.html: sin botón de conversión entre los primeros enlaces
 - nutricion.html: sin botón de conversión entre los primeros enlaces
 - perfil.html: sin botón de conversión entre los primeros enlaces
+- rutina-push-pull-legs.html: sin botón de conversión entre los primeros enlaces
 - rutina.html: sin botón de conversión entre los primeros enlaces
 - suplementacion.html: sin botón de conversión entre los primeros enlaces

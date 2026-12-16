@@ -32,8 +32,8 @@
    "area": "seo",
    "ejecuciones": 7,
    "fiabilidad": 1.0,
-   "nota": 75.0,
-   "novedad": 0.0,
+   "nota": 79.2,
+   "novedad": 0.17,
    "venta": true
   },
   "i06_resumen_tabla_contenido": {
@@ -219,10 +219,10 @@
   "i37_motores_sin_uso": {
    "aporte": 1.0,
    "area": "mejora",
-   "ejecuciones": 6,
+   "ejecuciones": 7,
    "fiabilidad": 1.0,
-   "nota": 85.0,
-   "novedad": 0.4,
+   "nota": 87.5,
+   "novedad": 0.5,
    "venta": false
   },
   "n01_cta_texto_generico": {
@@ -257,8 +257,8 @@
    "area": "cro",
    "ejecuciones": 7,
    "fiabilidad": 1.0,
-   "nota": 75.0,
-   "novedad": 0.0,
+   "nota": 79.2,
+   "novedad": 0.17,
    "venta": true
   },
   "n08_captura_email_cobertura": {
@@ -307,12 +307,12 @@
    "venta": true
   },
   "n17_twitter_cards": {
-   "aporte": 0.0,
+   "aporte": 0.14,
    "area": "seo",
    "ejecuciones": 7,
    "fiabilidad": 1.0,
-   "nota": 40.0,
-   "novedad": 0.0,
+   "nota": 49.2,
+   "novedad": 0.17,
    "venta": true
   },
   "n18_afiliados_rel": {
@@ -356,8 +356,8 @@
    "area": "contenido",
    "ejecuciones": 7,
    "fiabilidad": 1.0,
-   "nota": 75.0,
-   "novedad": 0.0,
+   "nota": 79.2,
+   "novedad": 0.17,
    "venta": true
   },
   "n23_conversion_en_vivo": {
@@ -372,16 +372,16 @@
   "n24_seguimiento_propuestas": {
    "aporte": 1.0,
    "area": "mejora",
-   "ejecuciones": 6,
+   "ejecuciones": 7,
    "fiabilidad": 1.0,
-   "nota": 85.0,
-   "novedad": 0.4,
+   "nota": 83.3,
+   "novedad": 0.33,
    "venta": false
   },
   "n25_antiguedad_propuestas": {
    "aporte": 0.0,
    "area": "mejora",
-   "ejecuciones": 6,
+   "ejecuciones": 7,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -390,10 +390,10 @@
   "n26_presupuesto_tiempo": {
    "aporte": 1.0,
    "area": "coste",
-   "ejecuciones": 6,
+   "ejecuciones": 7,
    "fiabilidad": 1.0,
-   "nota": 85.0,
-   "novedad": 0.4,
+   "nota": 83.3,
+   "novedad": 0.33,
    "venta": false
   },
   "n27_riesgo_resenas_inventadas": {
@@ -536,8 +536,8 @@
    "area": "seo",
    "ejecuciones": 8,
    "fiabilidad": 1.0,
-   "nota": 75.0,
-   "novedad": 0.0,
+   "nota": 78.6,
+   "novedad": 0.14,
    "venta": false
   },
   "q06_canonical_hreflang": {
@@ -784,12 +784,12 @@
    "venta": false
   },
   "q33_widgets_presentes": {
-   "aporte": 0.0,
+   "aporte": 0.12,
    "area": "comunidad",
    "ejecuciones": 8,
    "fiabilidad": 1.0,
-   "nota": 40.0,
-   "novedad": 0.0,
+   "nota": 47.9,
+   "novedad": 0.14,
    "venta": false
   },
   "q34_enlaces_externos": {
@@ -842,8 +842,8 @@
    "area": "seo",
    "ejecuciones": 8,
    "fiabilidad": 1.0,
-   "nota": 75.0,
-   "novedad": 0.0,
+   "nota": 78.6,
+   "novedad": 0.14,
    "venta": true
   },
   "v02_landings_borrador": {
@@ -869,8 +869,8 @@
    "area": "seo",
    "ejecuciones": 8,
    "fiabilidad": 1.0,
-   "nota": 82.1,
-   "novedad": 0.29,
+   "nota": 85.7,
+   "novedad": 0.43,
    "venta": true
   },
   "v05_enlaces_sugeridos": {
@@ -1085,8 +1085,8 @@
    "area": "seo",
    "ejecuciones": 8,
    "fiabilidad": 1.0,
-   "nota": 75.0,
-   "novedad": 0.0,
+   "nota": 78.6,
+   "novedad": 0.14,
    "venta": true
   },
   "v29_b2b_alianzas": {
@@ -1148,8 +1148,8 @@
    "area": "seo",
    "ejecuciones": 8,
    "fiabilidad": 1.0,
-   "nota": 89.3,
-   "novedad": 0.57,
+   "nota": 92.9,
+   "novedad": 0.71,
    "venta": true
   },
   "v36_intencion_cobertura": {

@@ -9,7 +9,6 @@
 - entrenador personal online: guía paso a paso
 - plan de entrenamiento y dieta: errores comunes
 - plan de entrenamiento y dieta: guía paso a paso
-- rutina push pull legs: ¿cuánto cuesta?
 - rutina push pull legs: ¿cuál es la mejor opción?
 - rutina push pull legs: errores comunes
 - rutina push pull legs: guía paso a paso
@@ -40,7 +39,6 @@
 - workout and meal plan: what is the best option?
 - workout and meal plan: common mistakes
 - workout and meal plan: step-by-step guide
-- push pull legs routine: how much does it cost?
 - push pull legs routine: what is the best option?
 - push pull legs routine: common mistakes
 - push pull legs routine: step-by-step guide

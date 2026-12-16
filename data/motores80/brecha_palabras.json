@@ -14,6 +14,12 @@
   },
   {
    "idioma": "es",
+   "k": "rutina push pull legs",
+   "mejor": 1.0,
+   "pagina": "rutina-push-pull-legs.html"
+  },
+  {
+   "idioma": "es",
    "k": "cuánta proteína al día",
    "mejor": 1.0,
    "pagina": "guia-nutricion-para-futbolistas.html"
@@ -74,6 +80,12 @@
   },
   {
    "idioma": "en",
+   "k": "push pull legs routine",
+   "mejor": 1.0,
+   "pagina": "push-pull-legs-routine.html"
+  },
+  {
+   "idioma": "en",
    "k": "online nutrition coach",
    "mejor": 1.0,
    "pagina": "online-nutrition-coach.html"
@@ -82,21 +94,9 @@
  "gaps": [
   {
    "idioma": "es",
-   "k": "rutina push pull legs",
-   "mejor": 0.25,
-   "pagina": "rutina.html"
-  },
-  {
-   "idioma": "es",
    "k": "rutina de gimnasio para principiantes",
    "mejor": 0.6666666666666666,
    "pagina": "rutina.html"
-  },
-  {
-   "idioma": "en",
-   "k": "push pull legs routine",
-   "mejor": 0.0,
-   "pagina": "workout-and-meal-plan.html"
   },
   {
    "idioma": "en",
@@ -143,8 +143,8 @@
   {
    "idioma": "en",
    "k": "beginner gym routine",
-   "mejor": 0.0,
-   "pagina": "workout-and-meal-plan.html"
+   "mejor": 0.3333333333333333,
+   "pagina": "push-pull-legs-routine.html"
   }
  ]
 }

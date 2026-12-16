@@ -54,7 +54,7 @@ Sin sustituto en la lista de ideas: pedir a la IA o al director.
 Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
 Sin sustituto en la lista de ideas: pedir a la IA o al director.
 
-## Reemplazar `n17_twitter_cards` (nota 40.0)
+## Reemplazar `n18_afiliados_rel` (nota 40.0)
 Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
 Sin sustituto en la lista de ideas: pedir a la IA o al director.
 

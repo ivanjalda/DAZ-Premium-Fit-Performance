@@ -4,7 +4,7 @@
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## Article (11)
+## Article (13)
 - biblioteca.html
 - entrenador-personal-online.html
 - entrenamiento.html
@@ -15,5 +15,7 @@
 - nutricion.html
 - online-personal-trainer.html
 - premium.html
+- push-pull-legs-routine.html
+- rutina-push-pull-legs.html
 - suplementacion.html
 

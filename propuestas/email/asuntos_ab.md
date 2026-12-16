@@ -4,8 +4,6 @@
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo se anota un ganador con aperturas reales; nunca se envía nada desde aquí.
 
-- guia-nutricion-para-futbolistas.html: A «Nutrición para futbolistas: entrenamiento y día de part» · B «Cómo aplicar «Nutrición para futbolistas: en» hoy» · resultado: pendiente de datos reales de Brevo
-- guia-entrenamiento-basado-en-velocidad.html: A «Entrenamiento basado en la velocidad (VBT): lo esencial» · B «Cómo aplicar «Entrenamiento basado en la vel» hoy» · resultado: pendiente de datos reales de Brevo
 - guia-periodizacion-nutricional-deportes-de-fuerza.html: A «Periodización nutricional en deportes de fuerza: lo ese» · B «Cómo aplicar «Periodización nutricional en d» hoy» · resultado: pendiente de datos reales de Brevo
 - guia-umbrales-zonas-y-adaptaciones-aerobicas.html: A «Umbrales, zonas de intensidad y adaptaciones al cardio:» · B «Cómo aplicar «Umbrales, zonas de intensidad » hoy» · resultado: pendiente de datos reales de Brevo
 - guia-levantamientos-olimpicos-basicos.html: A «Levantamientos olímpicos: arrancada, cargada y envión p» · B «Cómo aplicar «Levantamientos olímpicos: arra» hoy» · resultado: pendiente de datos reales de Brevo
@@ -16,3 +14,5 @@
 - guia-hierro.html: A «Hierro: energía y oxígeno para el músculo: lo esencial» · B «Cómo aplicar «Hierro: energía y oxígeno para» hoy» · resultado: pendiente de datos reales de Brevo
 - guia-tension-longitud-velocidad-y-contracciones.html: A «Longitud, velocidad y tipos de contracción: lo esencial» · B «Cómo aplicar «Longitud, velocidad y tipos de» hoy» · resultado: pendiente de datos reales de Brevo
 - guia-vitamina-d.html: A «Vitamina D: la vitamina del sol: lo esencial» · B «Cómo aplicar «Vitamina D: la vitamina del so» hoy» · resultado: pendiente de datos reales de Brevo
+- guia-electrolitos-e-hidratacion.html: A «Electrolitos e hidratación: lo esencial» · B «Cómo aplicar «Electrolitos e hidratación» hoy» · resultado: pendiente de datos reales de Brevo
+- guia-magnesio-y-zinc.html: A «Magnesio y zinc: minerales que se pierden con el sudor:» · B «Cómo aplicar «Magnesio y zinc: minerales que» hoy» · resultado: pendiente de datos reales de Brevo

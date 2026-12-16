@@ -4,9 +4,9 @@
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Añadir «Actualizado: fecha» y dateModified en el JSON-LD.
 
-16 páginas sin fecha.
+18 páginas sin fecha.
 
-- (raíz): 16 páginas
+- (raíz): 18 páginas
   - ejemplo: biblioteca.html
   - ejemplo: calculadoras.html
   - ejemplo: entrenador-personal-online.html
@@ -21,5 +21,7 @@
   - ejemplo: online-personal-trainer.html
   - ejemplo: plan-de-entrenamiento-y-dieta.html
   - ejemplo: premium.html
+  - ejemplo: push-pull-legs-routine.html
+  - ejemplo: rutina-push-pull-legs.html
   - ejemplo: suplementacion.html
   - ejemplo: workout-and-meal-plan.html

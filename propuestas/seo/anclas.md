@@ -17,9 +17,9 @@
 - «packs desde 1,99 €/mes» → premium.html: 31 veces
 - «← biblioteca completa» → biblioteca.html: 30 veces
 - «guía daz» → guia.html: 121 veces
+- «🎁 empieza gratis 7 días» → start.html: 10 veces
+- «dazperformance.com» → index.html: 8 veces
+- «legal» → legal.html: 8 veces
 - «crear mi rutina» → rutina.html: 122 veces
 - «inicio» → index.html: 120 veces
 - «entrenamiento» → guia.html: 23 veces
-- «calcular mis calorías y macros» → calculadoras.html: 120 veces
-- «plan diario en telegram» → premium.html: 120 veces
-- «buenas prácticas: seguridad y relación con tu entrenador» → guia-buenas-practicas-y-seguridad-en-el-entrenamiento.html: 22 veces

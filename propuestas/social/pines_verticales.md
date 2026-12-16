@@ -7,8 +7,6 @@
 0 páginas ya tienen imagen vertical.
 
 Sin versión vertical:
-- guia-poleas-y-maquinas-del-gimnasio.html (sin imagen propia)
-- guia-quemagrasas-evidencia-real.html (sin imagen propia)
 - guia-creatina-que-es-y-formas.html (sin imagen propia)
 - guia-hierro.html (sin imagen propia)
 - guia-tension-longitud-velocidad-y-contracciones.html (sin imagen propia)
@@ -19,6 +17,7 @@ Sin versión vertical:
 - guia-leer-etiqueta-y-riesgo-de-dopaje.html (sin imagen propia)
 - guia-melatonina-y-ayudas-para-dormir.html (sin imagen propia)
 - guia-composicion-corporal.html (sin imagen propia)
+- push-pull-legs-routine.html (sin imagen propia)
 - guia-objetivos-smart.html (sin imagen propia)
 - guia-core-que-es-y-respiracion.html (sin imagen propia)
 - faq.html (sin imagen propia)
@@ -37,3 +36,4 @@ Sin versión vertical:
 - guia-bicarbonato-sodico.html (sin imagen propia)
 - guia-caseina-proteina-de-liberacion-lenta.html (sin imagen propia)
 - guia-beta-alanina.html (sin imagen propia)
+- guia-superar-el-estancamiento-mental.html (sin imagen propia)

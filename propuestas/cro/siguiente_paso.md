@@ -4,11 +4,11 @@
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo enlaces internos de esta marca. Los fragmentos completos están en data/motores80/siguiente_paso.json.
 
-116 páginas sin bloque de siguiente paso. Ejemplos:
+120 páginas sin bloque de siguiente paso. Ejemplos:
 
 ### entrenador-personal-online.html
 ```html
-<aside class="siguiente-paso" aria-label="Siguiente paso"><p><strong>Siguiente paso:</strong> <a href="/premium.html">Tu entrenador personal en el bolsillo</a> · <a href="/perfil.html">Empieza gratis (7 días)</a></p></aside>
+<aside class="siguiente-paso" aria-label="Siguiente paso"><p><strong>Siguiente paso:</strong> <a href="/rutina-push-pull-legs.html">Rutina Push Pull Legs: el plan gratis de 3 y 6 días</a> · <a href="/perfil.html">Empieza gratis (7 días)</a></p></aside>
 ```
 ### entrenamiento.html
 ```html

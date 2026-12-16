@@ -1,4 +1,11 @@
 {
- "cambios": [],
+ "cambios": [
+  {
+   "fecha": "2026-12-16",
+   "motivo": "twitter:card",
+   "motor": "n17",
+   "ruta": "mapa-web.html"
+  }
+ ],
  "fecha": "2026-12-16"
 }

@@ -135,5 +135,9 @@
 | online-nutrition-coach.html | How it works | 0 |
 | online-personal-trainer.html | How it works | 0 |
 | plan-de-entrenamiento-y-dieta.html | Cómo funciona | 0 |
+| push-pull-legs-routine.html | How to schedule it | 16 |
+| push-pull-legs-routine.html | How it works | 0 |
+| rutina-push-pull-legs.html | Cómo repartirla en la semana | 17 |
+| rutina-push-pull-legs.html | Cómo funciona | 0 |
 | suplementacion.html | Cómo leer la etiqueta de un suplemento y evitar el dopaje | 0 |
 | workout-and-meal-plan.html | How it works | 0 |

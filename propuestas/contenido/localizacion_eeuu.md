@@ -6,4 +6,5 @@
 
 - online-nutrition-coach.html: precio en euros
 - online-personal-trainer.html: precio en euros
+- push-pull-legs-routine.html: precio en euros
 - workout-and-meal-plan.html: precio en euros

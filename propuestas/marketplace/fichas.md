@@ -4,31 +4,31 @@
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Crear la ficha solo con autorización del dueño y sin gastar nada.
 
-## Gumroad · Poleas y máquinas: cuánto peso mueves de verdad
-- Título: Poleas y máquinas: cuánto peso mueves de verdad — por DAZ Performance
-- Descripción: El número que marcan las placas no siempre es el peso que llega a tu mano. Según el tipo de polea, la máquina puede redirigir, dividir o multiplicar la car
-- Capítulos: Poleas redireccionadoras; Poleas desmultiplicadoras; Poleas multiplicadoras; Consejos prácticos; Tipos de polea; Claves para aplicarlo; Llévalo a la práctica; Sigue aprendiendo
+## Gumroad · Creatina: qué es, cómo funciona y qué forma elegir
+- Título: Creatina: qué es, cómo funciona y qué forma elegir — por DAZ Performance
+- Descripción: La creatina es el suplemento con más respaldo científico para ganar fuerza y masa muscular. El monohidrato es la forma más estudiada, eficaz y barata, y el
+- Capítulos: Qué es; Qué beneficios tiene; Las formas del mercado; Quién responde mejor; Formas de creatina; Claves para aplicarlo; Llévalo a la práctica; Sigue aprendiendo
 - Portada: imagen real con el logo de DAZ Performance.
-- Enlace de vuelta a la web: https://dazperformance.com/guia-poleas-y-maquinas-del-gimnasio.html?utm_source=gumroad&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://dazperformance.com/guia-creatina-que-es-y-formas.html?utm_source=gumroad&utm_medium=social&utm_campaign=ficha
 
-## Hotmart · Poleas y máquinas: cuánto peso mueves de verdad
-- Título: Poleas y máquinas: cuánto peso mueves de verdad — por DAZ Performance
-- Descripción: El número que marcan las placas no siempre es el peso que llega a tu mano. Según el tipo de polea, la máquina puede redirigir, dividir o multiplicar la car
-- Capítulos: Poleas redireccionadoras; Poleas desmultiplicadoras; Poleas multiplicadoras; Consejos prácticos; Tipos de polea; Claves para aplicarlo; Llévalo a la práctica; Sigue aprendiendo
+## Hotmart · Creatina: qué es, cómo funciona y qué forma elegir
+- Título: Creatina: qué es, cómo funciona y qué forma elegir — por DAZ Performance
+- Descripción: La creatina es el suplemento con más respaldo científico para ganar fuerza y masa muscular. El monohidrato es la forma más estudiada, eficaz y barata, y el
+- Capítulos: Qué es; Qué beneficios tiene; Las formas del mercado; Quién responde mejor; Formas de creatina; Claves para aplicarlo; Llévalo a la práctica; Sigue aprendiendo
 - Portada: imagen real con el logo de DAZ Performance.
-- Enlace de vuelta a la web: https://dazperformance.com/guia-poleas-y-maquinas-del-gimnasio.html?utm_source=hotmart&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://dazperformance.com/guia-creatina-que-es-y-formas.html?utm_source=hotmart&utm_medium=social&utm_campaign=ficha
 
-## Amazon KDP · Poleas y máquinas: cuánto peso mueves de verdad
-- Título: Poleas y máquinas: cuánto peso mueves de verdad — por DAZ Performance
-- Descripción: El número que marcan las placas no siempre es el peso que llega a tu mano. Según el tipo de polea, la máquina puede redirigir, dividir o multiplicar la car
-- Capítulos: Poleas redireccionadoras; Poleas desmultiplicadoras; Poleas multiplicadoras; Consejos prácticos; Tipos de polea; Claves para aplicarlo; Llévalo a la práctica; Sigue aprendiendo
+## Amazon KDP · Creatina: qué es, cómo funciona y qué forma elegir
+- Título: Creatina: qué es, cómo funciona y qué forma elegir — por DAZ Performance
+- Descripción: La creatina es el suplemento con más respaldo científico para ganar fuerza y masa muscular. El monohidrato es la forma más estudiada, eficaz y barata, y el
+- Capítulos: Qué es; Qué beneficios tiene; Las formas del mercado; Quién responde mejor; Formas de creatina; Claves para aplicarlo; Llévalo a la práctica; Sigue aprendiendo
 - Portada: imagen real con el logo de DAZ Performance.
-- Enlace de vuelta a la web: https://dazperformance.com/guia-poleas-y-maquinas-del-gimnasio.html?utm_source=amazon kdp&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://dazperformance.com/guia-creatina-que-es-y-formas.html?utm_source=amazon kdp&utm_medium=social&utm_campaign=ficha
 
-## Etsy · Poleas y máquinas: cuánto peso mueves de verdad
-- Título: Poleas y máquinas: cuánto peso mueves de verdad — por DAZ Performance
-- Descripción: El número que marcan las placas no siempre es el peso que llega a tu mano. Según el tipo de polea, la máquina puede redirigir, dividir o multiplicar la car
-- Capítulos: Poleas redireccionadoras; Poleas desmultiplicadoras; Poleas multiplicadoras; Consejos prácticos; Tipos de polea; Claves para aplicarlo; Llévalo a la práctica; Sigue aprendiendo
+## Etsy · Creatina: qué es, cómo funciona y qué forma elegir
+- Título: Creatina: qué es, cómo funciona y qué forma elegir — por DAZ Performance
+- Descripción: La creatina es el suplemento con más respaldo científico para ganar fuerza y masa muscular. El monohidrato es la forma más estudiada, eficaz y barata, y el
+- Capítulos: Qué es; Qué beneficios tiene; Las formas del mercado; Quién responde mejor; Formas de creatina; Claves para aplicarlo; Llévalo a la práctica; Sigue aprendiendo
 - Portada: imagen real con el logo de DAZ Performance.
-- Enlace de vuelta a la web: https://dazperformance.com/guia-poleas-y-maquinas-del-gimnasio.html?utm_source=etsy&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://dazperformance.com/guia-creatina-que-es-y-formas.html?utm_source=etsy&utm_medium=social&utm_campaign=ficha
 

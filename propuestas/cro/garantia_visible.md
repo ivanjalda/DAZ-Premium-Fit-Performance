@@ -133,4 +133,6 @@
 - online-personal-trainer.html
 - plan-de-entrenamiento-y-dieta.html
 - premium.html
+- push-pull-legs-routine.html
+- rutina-push-pull-legs.html
 - workout-and-meal-plan.html

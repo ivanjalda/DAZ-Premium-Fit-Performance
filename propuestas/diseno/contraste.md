@@ -4,7 +4,7 @@
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Mínimo 4,5:1 para texto normal (3:1 para texto grande).
 
-Reglas con texto y fondo: 288; por debajo de 4,5: 0.
+Reglas con texto y fondo: 290; por debajo de 4,5: 0.
 
 
 Colores de marca (pares):

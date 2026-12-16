@@ -8,7 +8,7 @@
   },
   {
    "borrador": "beginner-gym-routine.html",
-   "cobertura": 0.0,
+   "cobertura": 0.33,
    "estado": "pendiente"
   },
   {
@@ -63,8 +63,8 @@
   },
   {
    "borrador": "push-pull-legs-routine.html",
-   "cobertura": 0.0,
-   "estado": "pendiente"
+   "cobertura": 1.0,
+   "estado": "aplicada"
   },
   {
    "borrador": "rutina-de-gimnasio-para-principiantes.html",
@@ -73,8 +73,8 @@
   },
   {
    "borrador": "rutina-push-pull-legs.html",
-   "cobertura": 0.25,
-   "estado": "pendiente"
+   "cobertura": 1.0,
+   "estado": "aplicada"
   }
  ]
 }
