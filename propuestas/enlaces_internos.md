@@ -1,6 +1,6 @@
 # Enlaces internos sugeridos
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-15
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -37,6 +37,8 @@
 | blog-sobrecarga-progresiva-guia.html | guia-sobrecarga-progresiva-y-doble-progresion.html | Sobrecarga progresiva y doble progresión |
 | blog-sueno-y-musculo.html | plan-de-entrenamiento-y-dieta.html | Un plan de entrenamiento y dieta hecho para ti, no una plantilla |
 | blog-sueno-y-musculo.html | perfil.html | Mi Perfil & Entrenamiento Diario en Telegram |
+| blog-tecnica-sentadilla.html | ejercicio-sentadilla-barra.html | Sentadilla con barra: técnica correcta paso a paso |
+| blog-tecnica-sentadilla.html | ejercicios.html | Todos los ejercicios por músculo |
 | blog-vitamina-d-deportistas.html | guia-vitamina-d.html | Vitamina D: la vitamina del sol |
 | blog-volumen-limpio-superavit.html | guia-ganar-masa-muscular-superavit-limpio.html | Ganar masa muscular con un superávit limpio |
 | blog-volumen-limpio-superavit.html | guia-volumen-para-hipertrofia-mev-mav-mrv.html | Cuántas series hacer para ganar músculo: MEV, MAV y MRV |
@@ -154,5 +156,3 @@
 | guia-ejercicio-e-hipertension.html | guia-zonas-de-intensidad-en-cardio.html | Zonas de intensidad en el cardio: umbrales y cómo entrenarlas |
 | guia-ejercicio-e-hipertension.html | guia-volumen-para-hipertrofia-mev-mav-mrv.html | Cuántas series hacer para ganar músculo: MEV, MAV y MRV |
 | guia-ejercicio-y-diabetes.html | guia-zonas-de-intensidad-en-cardio.html | Zonas de intensidad en el cardio: umbrales y cómo entrenarlas |
-| guia-ejercicio-y-diabetes.html | guia-volumen-para-hipertrofia-mev-mav-mrv.html | Cuántas series hacer para ganar músculo: MEV, MAV y MRV |
-| guia-electrolitos-e-hidratacion.html | guia-hidratacion-y-electrolitos.html | Hidratación y electrolitos: cuánto beber y por qué |

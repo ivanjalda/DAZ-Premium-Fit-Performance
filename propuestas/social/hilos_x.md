@@ -1,37 +1,37 @@
 # Hilos para X/Threads
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-15
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Publicación siempre con el aviso de Telegram «🚫 No publicar».
 
-## Nutrición para futbolistas: entrenamiento y día de partido
-- Lo que casi nadie te cuenta sobre Nutrición para futbolistas: entrenamiento y día de partido 🧵
-- 1/ Cuánta energía gasta un futbolista
-- 2/ Carbohidratos y proteína
-- 3/ El día de partido
-- 4/ Hidratación y recuperación
-- Todo explicado aquí: https://dazperformance.com/guia-nutricion-para-futbolistas.html?utm_source=x&utm_medium=social&utm_campaign=hilo · Contenido informativo; no sustituye el consejo de un médico ni de un profesional sanitario.
+## Poleas y máquinas: cuánto peso mueves de verdad
+- 3 errores con Poleas y máquinas: cuánto peso mueves de verdad que te cuestan tiempo 🧵
+- 1/ Poleas redireccionadoras
+- 2/ Poleas desmultiplicadoras
+- 3/ Poleas multiplicadoras
+- 4/ Consejos prácticos
+- Todo explicado aquí: https://dazperformance.com/guia-poleas-y-maquinas-del-gimnasio.html?utm_source=x&utm_medium=social&utm_campaign=hilo · Contenido informativo; no sustituye el consejo de un médico ni de un profesional sanitario.
 
-## Entrenamiento basado en la velocidad (VBT)
-- Lo que casi nadie te cuenta sobre Entrenamiento basado en la velocidad (VBT) 🧵
-- 1/ La idea clave
-- 2/ Las tres variables del VBT
-- 3/ Dispositivos disponibles
-- 4/ Cuándo usarlo
-- Todo explicado aquí: https://dazperformance.com/guia-entrenamiento-basado-en-velocidad.html?utm_source=x&utm_medium=social&utm_campaign=hilo · Contenido informativo; no sustituye el consejo de un médico ni de un profesional sanitario.
+## Quemagrasas: lo que dice realmente la evidencia
+- 3 errores con Quemagrasas: lo que dice realmente la evidencia que te cuestan tiempo 🧵
+- 1/ La verdad del déficit
+- 2/ Ingredientes con algo de evidencia
+- 3/ Lo que no funciona o es peligroso
+- 4/ Qué hacer en su lugar
+- Todo explicado aquí: https://dazperformance.com/guia-quemagrasas-evidencia-real.html?utm_source=x&utm_medium=social&utm_campaign=hilo · Contenido informativo; no sustituye el consejo de un médico ni de un profesional sanitario.
 
-## Periodización nutricional en deportes de fuerza
-- Lo que casi nadie te cuenta sobre Periodización nutricional en deportes de fuerza 🧵
-- 1/ La carga de entrenamiento manda
-- 2/ Fases para ganar y para perder masa
-- 3/ Un ejemplo real de planificación
-- 4/ Competiciones largas como strongman
-- Todo explicado aquí: https://dazperformance.com/guia-periodizacion-nutricional-deportes-de-fuerza.html?utm_source=x&utm_medium=social&utm_campaign=hilo · Contenido informativo; no sustituye el consejo de un médico ni de un profesional sanitario.
+## Creatina: qué es, cómo funciona y qué forma elegir
+- 3 errores con Creatina: qué es, cómo funciona y qué forma elegir que te cuestan tiempo 🧵
+- 1/ Qué es
+- 2/ Qué beneficios tiene
+- 3/ Las formas del mercado
+- 4/ Quién responde mejor
+- Todo explicado aquí: https://dazperformance.com/guia-creatina-que-es-y-formas.html?utm_source=x&utm_medium=social&utm_campaign=hilo · Contenido informativo; no sustituye el consejo de un médico ni de un profesional sanitario.
 
-## Umbrales, zonas de intensidad y adaptaciones al cardio
-- Lo que casi nadie te cuenta sobre Umbrales, zonas de intensidad y adaptaciones al cardio 🧵
-- 1/ El modelo de tres fases
-- 2/ Qué es realmente el umbral anaeróbico
-- 3/ Adaptaciones del entrenamiento aeróbico
-- 4/ Adaptaciones del trabajo de alta intensidad
-- Todo explicado aquí: https://dazperformance.com/guia-umbrales-zonas-y-adaptaciones-aerobicas.html?utm_source=x&utm_medium=social&utm_campaign=hilo · Contenido informativo; no sustituye el consejo de un médico ni de un profesional sanitario.
+## Hierro: energía y oxígeno para el músculo
+- 3 errores con Hierro: energía y oxígeno para el músculo que te cuestan tiempo 🧵
+- 1/ Para qué sirve
+- 2/ Quién tiene más riesgo
+- 3/ Cómo mejorar la absorción
+- 4/ Nunca sin análisis
+- Todo explicado aquí: https://dazperformance.com/guia-hierro.html?utm_source=x&utm_medium=social&utm_campaign=hilo · Contenido informativo; no sustituye el consejo de un médico ni de un profesional sanitario.

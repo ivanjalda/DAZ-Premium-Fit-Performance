@@ -1,6 +1,6 @@
 # Garantía junto a cada botón
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-15
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Añadir una línea corta («7 días gratis, cancela cuando quieras») bajo el botón; solo con condiciones reales.
 
@@ -127,6 +127,7 @@
 - guia-zonas-de-intensidad-en-cardio.html
 - guia.html
 - index.html
+- mapa-web.html
 - nutricionista-deportivo-online.html
 - online-nutrition-coach.html
 - online-personal-trainer.html

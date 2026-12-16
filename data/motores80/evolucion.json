@@ -1,7 +1,7 @@
 {
  "aceptadas": [],
  "estado": "13 propuestas",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "huecos": [],
  "propuestas": [
   {
@@ -36,13 +36,6 @@
    "idea": null,
    "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
    "motor": "i28_preguntas_comentarios",
-   "nota": 40.0,
-   "tipo": "reemplazo"
-  },
-  {
-   "idea": null,
-   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
-   "motor": "i29_resumen_en_una_linea",
    "nota": 40.0,
    "tipo": "reemplazo"
   },
@@ -92,6 +85,13 @@
    "idea": null,
    "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
    "motor": "n16_schema_organizacion",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": null,
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "n17_twitter_cards",
    "nota": 40.0,
    "tipo": "reemplazo"
   }

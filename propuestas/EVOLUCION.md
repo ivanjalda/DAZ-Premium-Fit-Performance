@@ -1,6 +1,6 @@
 # Evolución de los motores
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-15
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Propone, no ejecuta: ningún motor se borra ni se apaga solo. El director decide.
 
@@ -23,10 +23,6 @@ Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
 Sin sustituto en la lista de ideas: pedir a la IA o al director.
 
 ## Reemplazar `i28_preguntas_comentarios` (nota 40.0)
-Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
-Sin sustituto en la lista de ideas: pedir a la IA o al director.
-
-## Reemplazar `i29_resumen_en_una_linea` (nota 40.0)
 Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
 Sin sustituto en la lista de ideas: pedir a la IA o al director.
 
@@ -55,6 +51,10 @@ Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
 Sin sustituto en la lista de ideas: pedir a la IA o al director.
 
 ## Reemplazar `n16_schema_organizacion` (nota 40.0)
+Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
+Sin sustituto en la lista de ideas: pedir a la IA o al director.
+
+## Reemplazar `n17_twitter_cards` (nota 40.0)
 Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
 Sin sustituto en la lista de ideas: pedir a la IA o al director.
 

@@ -1,12 +1,12 @@
 # Páginas sin fecha visible
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-15
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Añadir «Actualizado: fecha» y dateModified en el JSON-LD.
 
-15 páginas sin fecha.
+16 páginas sin fecha.
 
-- (raíz): 15 páginas
+- (raíz): 16 páginas
   - ejemplo: biblioteca.html
   - ejemplo: calculadoras.html
   - ejemplo: entrenador-personal-online.html
@@ -14,6 +14,7 @@
   - ejemplo: faq.html
   - ejemplo: guia.html
   - ejemplo: index.html
+  - ejemplo: mapa-web.html
   - ejemplo: nutricion.html
   - ejemplo: nutricionista-deportivo-online.html
   - ejemplo: online-nutrition-coach.html

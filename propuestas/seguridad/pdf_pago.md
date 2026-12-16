@@ -1,6 +1,6 @@
 # Guardia de PDF de pago
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-15
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Un PDF de pago publicado en un repositorio público lo puede descargar cualquiera.
 

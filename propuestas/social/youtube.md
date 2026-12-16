@@ -1,70 +1,70 @@
 # YouTube
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-15
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## Nutrición para futbolistas: entrenamiento y día de partido
-El fútbol alterna carreras suaves con sprints, saltos y cambios de ritmo durante 90 minutos. La dieta debe variar entre días de entrenamiento y de partido,
+## Poleas y máquinas: cuánto peso mueves de verdad
+El número que marcan las placas no siempre es el peso que llega a tu mano. Según el tipo de polea, la máquina puede redirigir, dividir o multiplicar la car
 
 Capítulos:
-00:00 Cuánta energía gasta un futbolista
-02:00 Carbohidratos y proteína
-04:00 El día de partido
-06:00 Hidratación y recuperación
-08:00 Carbohidratos a lo largo de la semana (un partido el domingo
+00:00 Poleas redireccionadoras
+02:00 Poleas desmultiplicadoras
+04:00 Poleas multiplicadoras
+06:00 Consejos prácticos
+08:00 Tipos de polea
 10:00 Claves para aplicarlo
 
-Más: https://dazperformance.com/guia-nutricion-para-futbolistas.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://dazperformance.com/guia-poleas-y-maquinas-del-gimnasio.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## Entrenamiento basado en la velocidad (VBT)
-Medir la velocidad con la que mueves la barra te dice qué porcentaje de tu máximo estás usando ese día y cuánta fatiga acumulas en la serie. Es una forma p
+## Quemagrasas: lo que dice realmente la evidencia
+Ningún quemagrasas sustituye al déficit calórico. Algunos ingredientes, como la cafeína o el té verde, tienen un efecto pequeño, y muchos productos contien
 
 Capítulos:
-00:00 La idea clave
-02:00 Las tres variables del VBT
-04:00 Dispositivos disponibles
-06:00 Cuándo usarlo
-08:00 Tipos de dispositivos para medir velocidad
+00:00 La verdad del déficit
+02:00 Ingredientes con algo de evidencia
+04:00 Lo que no funciona o es peligroso
+06:00 Qué hacer en su lugar
+08:00 Ingredientes de quemagrasas
 10:00 Claves para aplicarlo
 
-Más: https://dazperformance.com/guia-entrenamiento-basado-en-velocidad.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://dazperformance.com/guia-quemagrasas-evidencia-real.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## Periodización nutricional en deportes de fuerza
-En powerlifting, halterofilia, strongman o culturismo la dieta debe cambiar al ritmo del entrenamiento. Subir o bajar calorías y carbohidratos según la car
+## Creatina: qué es, cómo funciona y qué forma elegir
+La creatina es el suplemento con más respaldo científico para ganar fuerza y masa muscular. El monohidrato es la forma más estudiada, eficaz y barata, y el
 
 Capítulos:
-00:00 La carga de entrenamiento manda
-02:00 Fases para ganar y para perder masa
-04:00 Un ejemplo real de planificación
-06:00 Competiciones largas como strongman
-08:00 Plan anual orientativo para un atleta de fuerza
+00:00 Qué es
+02:00 Qué beneficios tiene
+04:00 Las formas del mercado
+06:00 Quién responde mejor
+08:00 Formas de creatina
 10:00 Claves para aplicarlo
 
-Más: https://dazperformance.com/guia-periodizacion-nutricional-deportes-de-fuerza.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://dazperformance.com/guia-creatina-que-es-y-formas.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## Umbrales, zonas de intensidad y adaptaciones al cardio
-Al subir la intensidad, el cuerpo pasa por tres fases separadas por dos umbrales. Entrenar en cada zona produce adaptaciones distintas en corazón, músculo 
+## Hierro: energía y oxígeno para el músculo
+El hierro transporta el oxígeno en la sangre y es esencial para rendir. Su déficit es frecuente en mujeres y deportistas de resistencia, pero solo se debe 
 
 Capítulos:
-00:00 El modelo de tres fases
-02:00 Qué es realmente el umbral anaeróbico
-04:00 Adaptaciones del entrenamiento aeróbico
-06:00 Adaptaciones del trabajo de alta intensidad
-08:00 Fases de intensidad (modelo trifásico)
+00:00 Para qué sirve
+02:00 Quién tiene más riesgo
+04:00 Cómo mejorar la absorción
+06:00 Nunca sin análisis
+08:00 Hierro: claves prácticas
 10:00 Claves para aplicarlo
 
-Más: https://dazperformance.com/guia-umbrales-zonas-y-adaptaciones-aerobicas.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://dazperformance.com/guia-hierro.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## Levantamientos olímpicos: arrancada, cargada y envión para
-La arrancada y el dos tiempos son los movimientos más potentes del gimnasio. Aprenderlos por fases, empezando desde arriba y con poco peso, permite aprovec
+## Longitud, velocidad y tipos de contracción
+La fuerza que puede producir un músculo depende de lo estirado que esté y de lo rápido que se mueva. Conocer estas relaciones y los tipos de contracción te
 
 Capítulos:
-00:00 Los movimientos y sus fases
-02:00 Detalles técnicos clave
-04:00 Cómo enseñarlos: de arriba abajo
-06:00 Programación segura
-08:00 Secuencia de aprendizaje de la cargada (de arriba abajo)
+00:00 Relación longitud-tensión
+02:00 Relación fuerza-velocidad
+04:00 Concéntrica, excéntrica e isométrica
+06:00 Aplicación práctica
+08:00 Tipos de contracción
 10:00 Claves para aplicarlo
 
-Más: https://dazperformance.com/guia-levantamientos-olimpicos-basicos.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://dazperformance.com/guia-tension-longitud-velocidad-y-contracciones.html?utm_source=youtube&utm_medium=social&utm_campaign=video
