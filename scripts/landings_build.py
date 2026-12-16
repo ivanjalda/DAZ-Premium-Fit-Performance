@@ -189,6 +189,58 @@ PAGES += [
 ]
 
 
+# Dosis de creatina (EE. UU.): todo sale de las guías ya publicadas guia-creatina-carga-mantenimiento-y-mitos.html
+# y guia-creatina-que-es-y-formas.html (texto en inglés de esas guías); solo se añaden las libras junto a los kilos.
+CREATINE_BODY = (
+    '<section class="s" id="dosage"><div class="w"><h2>Creatine dosage at a glance</h2>'
+    '<table class="rt"><tr><th>Phase</th><th>Dose</th><th>Duration</th><th>Timing</th></tr>'
+    '<tr><td>Maintenance (what most people need)</td><td>3-5 g/day</td><td>Ongoing</td><td>Near training or with a meal</td></tr>'
+    '<tr><td>Slow loading</td><td>3-5 g/day from day one</td><td>3-4 weeks to saturate</td><td>One daily dose</td></tr>'
+    '<tr><td>Fast loading (optional)</td><td>20 g/day in 4 doses of 5 g</td><td>5-7 days, then maintenance</td><td>Spread through the day</td></tr></table>'
+    '<div class="g3" style="margin-top:22px">'
+    '<div class="c"><h3>Fast loading</h3><p>About 20 grams a day, or 0.3 grams per kilo (about 0.14 grams per pound), split into four 5 gram doses, for five to seven days. That fills your stores within a week. You then switch to maintenance, with 3 to 5 grams a day in a single dose. It is useful if you want to feel the effect quickly, for example before a competition.</p></div>'
+    '<div class="c best"><h3>Slow loading (our pick for most people)</h3><p>Take the maintenance dose, 3 to 5 grams daily, from day one. It takes about three or four weeks to fill your stores, but the end result is the same and there is less risk of an upset stomach or early water retention. One teaspoon a day and done.</p></div>'
+    '<div class="c"><h3>When to take it</h3><p>The most important thing is to take it every day, rest days included. The exact time matters little. Some studies show a slight edge when taken close to training, before or after, with a meal containing carbs and protein. If that is a hassle, take it whenever you remember, for example with breakfast.</p></div>'
+    '</div></div></section>'
+    '<section class="s"><div class="w"><h2>Which creatine to buy</h2>'
+    '<p class="lead">Monohydrate is the most researched, effective and affordable form, and other forms have not proven to be better. Micronized is simply monohydrate ground finer so it mixes better.</p>'
+    '<table class="rt"><tr><th>Form</th><th>Research</th><th>Price</th><th>Evidence</th></tr>'
+    '<tr><td>Monohydrate</td><td>Hundreds of studies</td><td>Low</td><td>A</td></tr>'
+    '<tr><td>Micronized</td><td>Same as monohydrate</td><td>Low</td><td>A</td></tr>'
+    '<tr><td>Hydrochloride (HCl)</td><td>Few</td><td>High</td><td>C</td></tr>'
+    '<tr><td>Buffered</td><td>Few, no advantage</td><td>High</td><td>C</td></tr>'
+    '<tr><td>Ethyl ester</td><td>Performs worse</td><td>High</td><td>C</td></tr></table>'
+    '<p class="note" style="margin-top:14px">DAZ coach tip: look for creatine monohydrate on the label, ideally with a quality seal such as Creapure, and do not pay extra for fancy names. Keep it next to the coffee maker or your toothbrush so you never miss a dose.</p>'
+    '</div></section>'
+    '<section class="s"><div class="w"><h2>Myths and who responds best</h2><div class="g3">'
+    '<div class="c"><h3>Common myths</h3><p>It does not harm the kidneys in healthy people at recommended doses. It is not a steroid or a banned substance. You do not need to cycle off it every few weeks. Caffeine does not cancel it out if you take them at different times. And it works equally well in women.</p></div>'
+    '<div class="c"><h3>The first pounds are water</h3><p>The initial weight gain of one or two kilos (about 2 to 4 lb) is water inside the muscle, not fat or puffiness under the skin.</p></div>'
+    '<div class="c"><h3>Who responds best</h3><p>People with low starting levels, such as vegetarians or those who eat little meat and fish, usually notice more effect. Muscle has a storage ceiling, so more than the recommended dose brings no extra benefit. Try it for at least a month before judging how you respond.</p></div>'
+    '</div><p class="note" style="margin-top:14px">Check with your doctor before using it if you have a medical condition, are pregnant or take medication.</p>'
+    '<div class="ctas" style="margin-top:18px"><a class="b g" href="start.html?lang=en">🎁 Get your supplement plan free for 7 days</a></div>'
+    '<p class="note more" style="margin-top:8px"><a href="guia-creatina-carga-mantenimiento-y-mitos.html?lang=en">Full guide: loading, maintenance and myths</a> · '
+    '<a href="guia-creatina-que-es-y-formas.html?lang=en">Full guide: what creatine is and which form to choose</a> · <a href="calculadoras.html">Free macro and 1RM calculators</a></p>'
+    '</div></section>')
+
+PAGES += [
+    {"file": "creatine-dosage.html", "lang": "en", "pair": "guia-creatina-carga-mantenimiento-y-mitos.html", "no_creds": True, "body": CREATINE_BODY,
+     "title": "Creatine Dosage: How Much Per Day, Loading & Timing | DAZ Performance",
+     "desc": "How much creatine to take: 3-5 g a day, or an optional 20 g/day loading phase for 5-7 days. When to take it, which form to buy and the myths. Free 7-day plan.",
+     "kicker": "Supplements · Creatine", "h1": "Creatine dosage: how much to take per day",
+     "lead": "Take 3 to 5 grams of creatine monohydrate every day, rest days included. A loading phase of 20 grams a day for 5 to 7 days is optional: it fills your muscles faster, but the end result is the same. Here is the full dosage, when to take it and which creatine to buy.",
+     "points": [("One simple daily dose", "3 to 5 g a day, every day. Consistency matters more than the exact time."),
+                ("Loading is optional", "Fast loading takes about a week; slow loading reaches the same result in 3 to 4 weeks."),
+                ("Your supplements, free for 7 days", "Your free plan includes your supplements with doses and timing, every morning on Telegram.")],
+     "faq": [("How much creatine should I take per day?", "3 to 5 grams a day, every day, including rest days. Optionally, you can start with a loading phase of 20 grams a day split into four 5 gram doses for 5 to 7 days."),
+             ("Do I need a loading phase?", "No. Taking 3 to 5 grams a day from day one fills your stores in about 3 to 4 weeks with the same end result, and with less risk of an upset stomach or early water retention."),
+             ("When should I take creatine?", "Every day; the exact time matters little. Some studies show a slight edge close to training with a meal containing carbs and protein, but taking it whenever you remember works."),
+             ("Is creatine bad for your kidneys?", "It does not harm the kidneys in healthy people at recommended doses. Check with your doctor before using it if you have a medical condition, are pregnant or take medication."),
+             ("Does creatine make you gain weight?", "The initial gain of one or two kilos (about 2 to 4 lb) is water inside the muscle, not fat."),
+             ("Which type of creatine is best?", "Monohydrate: it is the most researched, effective and affordable form. Micronized monohydrate mixes better; pricier forms have not proven to be superior."),
+             ("What happens after the 7-day free trial?", "Nothing is charged automatically. If you like it, choose a pack. If not, you just stop getting the plan.")]},
+]
+
+
 def routine_html(L):
     t = PPL_T[L]
     days = ""
@@ -269,7 +321,7 @@ def page(pg):
 <p class="note">{e(t['nocard'])}</p>
 </div></section>
 <section class="s"><div class="w"><div class="g3">{pts}</div></div></section>
-{routine_html(L) if pg.get("routine") else ""}
+{routine_html(L) if pg.get("routine") else ""}{pg.get("body", "")}
 <section class="s"><div class="w"><h2>{e(t['how'])}</h2><div class="g3">{steps}</div></div></section>
 <section class="s" id="plans"><div class="w"><h2>{e(t['plans_t'])}</h2><div class="g5">{plans}</div><p class="note" style="margin-top:14px">💳 {e(t['eur'])}</p></div></section>
 {"" if pg.get("no_creds") else f"""<section class="s"><div class="w"><h2>{e(t['coach'])}</h2><div class="cred">{creds}</div></div></section>
