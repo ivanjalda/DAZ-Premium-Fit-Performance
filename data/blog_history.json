@@ -1,5 +1,23 @@
 [
   {
+    "id": "tecnica-sentadilla",
+    "category": "TÉCNICA",
+    "title": "Sentadilla: 5 claves de técnica",
+    "summary": "La sentadilla es uno de los ejercicios más completos, pero la técnica decide si suma o resta.",
+    "points": [
+      "Pies a la anchura de hombros, puntas ligeramente hacia fuera.",
+      "Rodillas en la dirección de las puntas de los pies.",
+      "Baja controlado hasta donde mantengas la espalda neutra.",
+      "Respira y aprieta el abdomen antes de bajar; suelta el aire al subir.",
+      "Todo el pie apoyado: el peso repartido entre talón y parte delantera."
+    ],
+    "tip": "Practica con poco peso y grábate de lado: la profundidad y la espalda se ven al momento.",
+    "date": "16/12/2026",
+    "iso": "2026-12-16",
+    "read_time": "2 min",
+    "page": "blog-tecnica-sentadilla.html"
+  },
+  {
     "id": "grasas-saludables-hormonas",
     "category": "NUTRICIÓN",
     "title": "Grasas: el mínimo que no debes recortar",
