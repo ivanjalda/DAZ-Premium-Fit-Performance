@@ -114,6 +114,96 @@ PAGES = [
              ("¿Está en español?", "Sí. El plan, el bot y la web están en español y en inglés.")]},
 ]
 
+# Rutina Push Pull Legs (lo pide el informe del director: «push pull legs routine» cubría 0 % y «rutina push pull legs» 25 %).
+# Ejemplo de programación general (series y repeticiones habituales), no datos de clientes ni cifras inventadas.
+PPL = {
+    "en": [
+        ("Push · chest, shoulders, triceps", [("Bench press", "4 × 6-8", None), ("Overhead press", "3 × 8-10", None),
+                                              ("Triceps dips", "3 × 8-12", None), ("Lateral raises", "3 × 12-15", None)]),
+        ("Pull · back, biceps", [("Pull-ups (or lat pulldown)", "4 × 6-10", None), ("Barbell row", "3 × 8-10", None),
+                                 ("Lat pulldown", "3 × 10-12", None), ("Biceps curl", "3 × 10-12", None)]),
+        ("Legs · quads, hamstrings, glutes, calves", [("Barbell back squat", "4 × 6-8", None), ("Leg press", "3 × 10-12", None),
+                                                      ("Lunges", "3 × 10 per leg", None), ("Hip thrust", "3 × 8-12", None),
+                                                      ("Standing calf raises", "4 × 12-15", None), ("Plank", "3 × 30-45 s", None)]),
+    ],
+    "es": [
+        ("Push (empuje) · pecho, hombro, tríceps", [("Press de banca", "4 × 6-8", "ejercicio-press-banca.html"),
+                                                    ("Press militar", "3 × 8-10", "ejercicio-press-militar.html"),
+                                                    ("Fondos de tríceps", "3 × 8-12", "ejercicio-fondos-triceps.html"),
+                                                    ("Elevaciones laterales", "3 × 12-15", "ejercicio-elevaciones-laterales.html")]),
+        ("Pull (tirón) · espalda, bíceps", [("Dominadas (o jalón al pecho)", "4 × 6-10", "ejercicio-dominadas.html"),
+                                            ("Remo con barra", "3 × 8-10", "ejercicio-remo-barra.html"),
+                                            ("Jalón al pecho", "3 × 10-12", "ejercicio-jalon-pecho.html"),
+                                            ("Curl de bíceps", "3 × 10-12", "ejercicio-curl-biceps.html")]),
+        ("Legs (pierna) · cuádriceps, femoral, glúteo, gemelo", [("Sentadilla con barra", "4 × 6-8", "ejercicio-sentadilla-barra.html"),
+                                                                 ("Prensa de piernas", "3 × 10-12", "ejercicio-prensa-piernas.html"),
+                                                                 ("Zancadas", "3 × 10 por pierna", "ejercicio-zancadas.html"),
+                                                                 ("Hip thrust", "3 × 8-12", "ejercicio-hip-thrust.html"),
+                                                                 ("Gemelos de pie", "4 × 12-15", "ejercicio-gemelos-pie.html"),
+                                                                 ("Plancha", "3 × 30-45 s", "ejercicio-plancha.html")]),
+    ],
+}
+PPL_T = {
+    "en": {"h": "A sample Push Pull Legs routine", "ex": "Exercise", "sr": "Sets × reps",
+           "week": "How to schedule it", "w3": "3 days (beginners): Mon Push · Wed Pull · Fri Legs. Each muscle once a week.",
+           "w6": "6 days (intermediate): Push · Pull · Legs · Push · Pull · Legs · rest. Each muscle twice a week.",
+           "rules": "Rest 2-3 min on the big lifts and 60-90 s on the rest. Stop 1-3 reps before failure. When you hit the top of the rep range on every set, add a little weight next time.",
+           "more": [("calculadoras.html", "Free macro and 1RM calculators"), ("rutina.html", "Free routine builder")],
+           "note": "This is a general template. Your 7-day free plan adapts the exercises, sets and loads to your goal, level and schedule."},
+    "es": {"h": "Ejemplo de rutina Push Pull Legs", "ex": "Ejercicio", "sr": "Series × repeticiones",
+           "week": "Cómo repartirla en la semana", "w3": "3 días (principiantes): lunes Push · miércoles Pull · viernes Legs. Cada músculo una vez por semana.",
+           "w6": "6 días (intermedios): Push · Pull · Legs · Push · Pull · Legs · descanso. Cada músculo dos veces por semana.",
+           "rules": "Descansa 2-3 min en los ejercicios grandes y 60-90 s en el resto. Para 1-3 repeticiones antes del fallo. Cuando llegues al máximo de repeticiones en todas las series, sube un poco el peso la siguiente vez.",
+           "more": [("guia-sobrecarga-progresiva-y-doble-progresion.html", "Guía: sobrecarga progresiva y doble progresión"),
+                    ("guia-rir-y-rpe-medir-el-esfuerzo.html", "Guía: RIR y RPE para medir el esfuerzo"),
+                    ("guia-frecuencia-de-entrenamiento-por-musculo.html", "Guía: frecuencia por músculo"),
+                    ("rutina.html", "Crea tu rutina gratis")],
+           "note": "Es una plantilla general. Tu plan gratis de 7 días adapta ejercicios, series y cargas a tu objetivo, tu nivel y tus días."},
+}
+
+PAGES += [
+    {"file": "push-pull-legs-routine.html", "lang": "en", "pair": "rutina-push-pull-legs.html", "routine": True, "no_creds": True,
+     "title": "Push Pull Legs Routine: Free 3 & 6-Day PPL Plan | DAZ Performance",
+     "desc": "A free Push Pull Legs (PPL) routine with sets and reps for 3 or 6 days a week, plus how to progress. Want it adapted to you? Try your plan free for 7 days.",
+     "kicker": "Push Pull Legs (PPL)", "h1": "Push Pull Legs routine: the free 3 and 6-day plan",
+     "lead": "Push Pull Legs splits your training into three days: pushing muscles (chest, shoulders, triceps), pulling muscles (back, biceps) and legs. Below is a complete sample routine you can use today, and how to run it 3 or 6 days a week.",
+     "points": [("Simple to follow", "Every day has one clear job, so you always know what to train and in what order."),
+                ("Fits your week", "Run it 3 days a week to start, or 6 days to train every muscle twice."),
+                ("Made for you, free for 7 days", "Your free plan adapts this routine to your goal, level and training days, every morning on Telegram.")],
+     "faq": [("Is Push Pull Legs good for beginners?", "Yes, on 3 days a week. Once you recover well and progress every week, you can move to 6 days."),
+             ("3 or 6 days a week?", "3 days hits each muscle once a week; 6 days hits each muscle twice. Choose the one you can keep up every week."),
+             ("Can I do it at home?", "The sample is for the gym. In your free plan, tell your coach you train at home and the exercises are adapted."),
+             ("What happens after the 7-day free trial?", "Nothing is charged automatically. If you like it, choose a pack. If not, you just stop getting the plan.")]},
+    {"file": "rutina-push-pull-legs.html", "lang": "es", "pair": "push-pull-legs-routine.html", "routine": True, "no_creds": True,
+     "title": "Rutina Push Pull Legs (PPL) gratis de 3 y 6 días | DAZ Performance",
+     "desc": "Rutina Push Pull Legs (PPL) gratis con series y repeticiones para 3 o 6 días por semana y cómo progresar. ¿La quieres adaptada a ti? Prueba tu plan 7 días gratis.",
+     "kicker": "Push Pull Legs (PPL)", "h1": "Rutina Push Pull Legs: el plan gratis de 3 y 6 días",
+     "lead": "La rutina Push Pull Legs divide el entrenamiento en tres días: empuje (pecho, hombro y tríceps), tirón (espalda y bíceps) y pierna. Aquí tienes una rutina completa de ejemplo para usar hoy y cómo hacerla 3 o 6 días por semana.",
+     "points": [("Fácil de seguir", "Cada día tiene una tarea clara: sabes siempre qué entrenar y en qué orden."),
+                ("Se adapta a tu semana", "Empieza con 3 días por semana o haz 6 para entrenar cada músculo dos veces."),
+                ("Hecha para ti, 7 días gratis", "Tu plan gratis adapta esta rutina a tu objetivo, tu nivel y tus días, cada mañana en Telegram.")],
+     "faq": [("¿La rutina Push Pull Legs sirve para principiantes?", "Sí, con 3 días por semana. Cuando recuperes bien y progreses cada semana, puedes pasar a 6 días."),
+             ("¿3 o 6 días por semana?", "Con 3 días entrenas cada músculo una vez por semana; con 6, dos veces. Elige la que puedas mantener todas las semanas."),
+             ("¿Puedo hacerla en casa?", "El ejemplo es para gimnasio. En tu plan gratis, dile a tu coach que entrenas en casa y adaptamos los ejercicios."),
+             ("¿Qué pasa después de los 7 días gratis?", "No se cobra nada solo. Si te gusta, eliges un pack. Si no, dejas de recibir el plan.")]},
+]
+
+
+def routine_html(L):
+    t = PPL_T[L]
+    days = ""
+    for name, rows in PPL[L]:
+        celda = lambda x, u: ('<a href="%s">%s</a>' % (u, e(x))) if u else e(x)
+        trs = "".join("<tr><td>%s</td><td>%s</td></tr>" % (celda(x, u), e(sr)) for x, sr, u in rows)
+        days += f'<div class="c"><h3>{e(name)}</h3><table class="rt"><tr><th>{e(t["ex"])}</th><th>{e(t["sr"])}</th></tr>{trs}</table></div>'
+    more = " · ".join(f'<a href="{u}">{e(n)}</a>' for u, n in t["more"])
+    return (f'<section class="s" id="routine"><div class="w"><h2>{e(t["h"])}</h2><div class="g3">{days}</div>'
+            f'<h3 style="margin-top:26px">{e(t["week"])}</h3><p>{e(t["w3"])}</p><p>{e(t["w6"])}</p><p style="margin-top:10px">{e(t["rules"])}</p>'
+            f'<p class="note" style="margin-top:14px">{e(t["note"])}</p>'
+            f'<div class="ctas" style="margin-top:18px"><a class="b g" href="start.html?lang={L}">🎁 {e(T[L]["trial"])}</a></div>'
+            f'<p class="note more" style="margin-top:8px">{more}</p></div></section>')
+
+
 CSS = """*{box-sizing:border-box;margin:0;padding:0}body{width:100%;overflow-x:hidden;background:#0b0b0b;color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .w{width:100%;padding:0 clamp(16px,4vw,64px)}.hero{padding:clamp(40px,7vw,88px) 0;background:radial-gradient(1100px 480px at 80% -10%,rgba(212,175,55,.18),transparent 60%),linear-gradient(180deg,#12151c,#090b0f);border-bottom:1px solid rgba(255,255,255,.1)}
 .k{display:inline-block;font-size:.78rem;font-weight:900;color:#d4af37;letter-spacing:1.6px;text-transform:uppercase;margin-bottom:12px}h1{font-size:clamp(2rem,4.2vw,3.3rem);font-weight:900;line-height:1.08;margin-bottom:16px;max-width:1000px}
@@ -126,6 +216,7 @@ h2{font-size:clamp(1.4rem,2.4vw,2.1rem);font-weight:900;margin-bottom:18px}h3{fo
 details{background:#12151c;border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:16px 18px;margin-bottom:12px}summary{cursor:pointer;font-weight:800}details p{margin-top:8px}
 .n{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(212,175,55,.4);color:#d4af37;font-weight:900;margin-bottom:12px}
 .f{padding:30px clamp(16px,4vw,64px);font-size:.85rem;color:#718096}.f a{color:#cbd5e1}
+table.rt{width:100%;border-collapse:collapse;margin-top:8px}.rt th,.rt td{text-align:left;padding:8px 6px;border-bottom:1px solid rgba(255,255,255,.08);color:#cbd5e1;font-size:.95rem}.rt th{color:#d4af37;font-size:.8rem;text-transform:uppercase;letter-spacing:.8px}.rt a,.more a{color:#f3d266}
 @media(max-width:1100px){.g5{grid-template-columns:repeat(3,1fr)}}@media(max-width:800px){.g3,.g5{grid-template-columns:1fr}}"""
 
 
@@ -178,25 +269,31 @@ def page(pg):
 <p class="note">{e(t['nocard'])}</p>
 </div></section>
 <section class="s"><div class="w"><div class="g3">{pts}</div></div></section>
+{routine_html(L) if pg.get("routine") else ""}
 <section class="s"><div class="w"><h2>{e(t['how'])}</h2><div class="g3">{steps}</div></div></section>
 <section class="s" id="plans"><div class="w"><h2>{e(t['plans_t'])}</h2><div class="g5">{plans}</div><p class="note" style="margin-top:14px">💳 {e(t['eur'])}</p></div></section>
-<section class="s"><div class="w"><h2>{e(t['coach'])}</h2><div class="cred">{creds}</div></div></section>
-<section class="s"><div class="w"><h2>{e(t['faq'])}</h2>{faq}
+{"" if pg.get("no_creds") else f"""<section class="s"><div class="w"><h2>{e(t['coach'])}</h2><div class="cred">{creds}</div></div></section>
+"""}<section class="s"><div class="w"><h2>{e(t['faq'])}</h2>{faq}
 <div class="ctas" style="margin-top:22px"><a class="b g" href="start.html?lang={L}">🎁 {e(t['trial'])}</a></div></div></section>
-<footer class="f"><p>DAZ Performance · Community16 LLC · <a href="{t['home']}">dazperformance.com</a> · <a href="{pg['pair']}">{e(t['other'])}</a> · <a href="legal.html">Legal</a></p><p style="margin-top:6px">{e(t['disc'])}</p></footer>
+<footer class="f"><p>DAZ Performance · Community16 LLC · <a href="{t['home']}">dazperformance.com</a> · <a href="{pg['pair']}">{e(t['other'])}</a> · <a href="legal.html">Legal</a></p><p style="margin-top:6px">{e(t['disc'])}</p><p style="margin-top:6px"><a href="https://www.instagram.com/dazperformance.oficial/" target="_blank" rel="noopener">Instagram @dazperformance.oficial</a></p></footer>
 <script src="nav.js"></script><script src="/support.js" defer></script>
+<script src="self-heal.js"></script>
 </body>
 </html>
 """
 
 
-def main():
+def main(solo=None):
+    """Sin argumentos rehace todas; con nombres de archivo, solo esas (p. ej. una página nueva)."""
     for pg in PAGES:
+        if solo and pg["file"] not in solo:
+            continue
         with open(pg["file"], "w", encoding="utf-8") as f:
             f.write(page(pg))
         print("OK", pg["file"])
 
 
 if __name__ == "__main__":
+    import sys
     os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-    main()
+    main(sys.argv[1:] or None)
