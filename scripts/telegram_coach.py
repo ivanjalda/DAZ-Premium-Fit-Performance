@@ -285,7 +285,7 @@ def supplement_lines(lang: str, weight_kg: float, goal: str, training_day: bool)
     out.append(f"💊 Whey {whey} g if you don't reach {prot} g of protein with food" if en
                else f"💊 Proteína whey {whey} g si no llegas a {prot} g de proteína con la comida")
     if training_day:
-        out.append(f"💊 Caffeine {caf} mg 30-60 min before training (not after 16:00)" if en
+        out.append(f"💊 Caffeine {caf} mg 30-60 min before training (not after 4 p.m.)" if en
                    else f"💊 Cafeína {caf} mg 30-60 min antes de entrenar (no después de las 16:00)")
     out.append("💊 Vitamin D 1000-2000 IU with a meal if you get little sun" if en
                else "💊 Vitamina D 1000-2000 UI con una comida si te da poco el sol")
@@ -507,7 +507,7 @@ def run() -> None:
             weight_kg=88.0,
             goal="volumen",
         )
-        msg_en_channel += "\n\n⭐ DAZ Performance Premium · 4.99 €/month\nYour personal workout every morning, every routine, meal plan in grams and custom supplements 👉 https://dazperformance.com/premium.html"
+        msg_en_channel += "\n\n⭐ DAZ Performance Premium · €4.99/month\nYour personal workout every morning, every routine, meal plan in grams and custom supplements 👉 https://dazperformance.com/premium.html"
         ok_en = send_telegram_message(TELEGRAM_CHANNEL_EN, msg_en_channel)
         print(f"[CHANNEL_EN] sent={ok_en}")
 
@@ -573,10 +573,11 @@ def run() -> None:
                 teaser = (f"🔒 DAZ PERFORMANCE · Your free trial has ended.\n\n"
                           + (f"Today's session was ready for you: {focus}.\n\n" if focus else "")
                           + "Choose your pack and keep your plan every morning:\n"
-                          + f"🏋️ Training 2.99 €/mo → {link('entreno')}\n"
-                          + f"🍽️ Nutrition 2.99 €/mo → {link('nutricion')}\n"
-                          + f"💊 Supplements 1.99 €/mo → {link('suplementos')}\n"
-                          + f"⭐ Complete 4.99 €/mo (all 3) → {link('full')}")
+                          + f"🏋️ Training €2.99/mo → {link('entreno')}\n"
+                          + f"🍽️ Nutrition €2.99/mo → {link('nutricion')}\n"
+                          + f"💊 Supplements €1.99/mo → {link('suplementos')}\n"
+                          + f"⭐ Complete €4.99/mo (all 3) → {link('full')}\n"
+                          + "Billed in euros; your bank converts it to dollars.")
             else:
                 teaser = (f"🔒 DAZ PERFORMANCE · Tu prueba gratis ha terminado.\n\n"
                           + (f"Hoy tenías lista tu sesión: {focus}.\n\n" if focus else "")
@@ -613,7 +614,7 @@ def run() -> None:
             phases_es = ["Fuerza base: usa el rango bajo de repeticiones y sube +2,5 kg si completas todas las series",
                          "Hipertrofia: rango medio, bajada lenta en 3 segundos y 1 segundo de pausa abajo",
                          "Densidad: descansos un 20% más cortos y la última serie al fallo técnico"]
-            phases_en = ["Base strength: low end of the rep range, add 2.5 kg if you complete every set",
+            phases_en = ["Base strength: low end of the rep range, add 5 lb (2.5 kg) if you complete every set",
                          "Hypertrophy: mid rep range, 3-second lowering and a 1-second pause at the bottom",
                          "Density: 20% shorter rests and last set to technical failure"]
             ptxt = (phases_en if is_en else phases_es)[phase]
@@ -682,20 +683,20 @@ def run() -> None:
             if not has("entreno"):
                 head = lines[0] if lines else "DAZ PERFORMANCE"
                 keep = [l for l in lines if l.startswith("🍽️") or l.startswith("💊")]
-                locked = (f"🔒 Today's session ({focus or 'training'}) is in the Training Pack · 2.99 €/mo → {link('entreno')}"
+                locked = (f"🔒 Today's session ({focus or 'training'}) is in the Training Pack · €2.99/mo → {link('entreno')}"
                           if is_en else
                           f"🔒 Tu sesión de hoy ({focus or 'entrenamiento'}) está en el Pack Entrenamiento · 2,99 €/mes → {link('entreno')}")
                 lines = [head, ""] + keep + ["", locked]
             personal_msg = "\n".join(lines)
             missing = [p for p in ("entreno", "nutricion", "suplementos") if p not in packs]
             if missing:
-                personal_msg += ("\n\n⭐ Get everything with the Complete Pack · 4.99 €/mo → " if is_en
+                personal_msg += ("\n\n⭐ Get everything with the Complete Pack · €4.99/mo → " if is_en
                                  else "\n\n⭐ Tenlo todo con el Pack Completo · 4,99 €/mes → ") + link("full")
         elif in_trial and not is_owner and "full" not in packs:
             left = TRIAL_DAYS - days_used
             if is_en:
                 personal_msg += (f"\n\n🎁 Free trial: {left} day(s) left." if left > 1 else "\n\n⏳ Your free trial ends tomorrow.")
-                personal_msg += f"\n⭐ Keep it with a pack from 1.99 €/mo (send /premium) or the Complete Pack 4.99 € → {link('full')}"
+                personal_msg += f"\n⭐ Keep it with a pack from €1.99/mo (send /premium) or the Complete Pack €4.99 → {link('full')}"
             else:
                 personal_msg += (f"\n\n🎁 Prueba gratis: te quedan {left} día(s)." if left > 1 else "\n\n⏳ Tu prueba gratis termina mañana.")
                 personal_msg += f"\n⭐ Sigue con un pack desde 1,99 €/mes (escribe /premium) o el Pack Completo 4,99 € → {link('full')}"
