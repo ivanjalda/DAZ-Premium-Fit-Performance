@@ -86,7 +86,7 @@
   ]
  },
  "2026-12-13": {
-  "estado": "en_espera",
+  "estado": "con_fallos",
   "revisada": "2026-12-13T21:58:03.512227+00:00",
   "publicar_desde": "2026-12-13T23:58:03.512227+00:00",
   "mensaje": {
@@ -94,7 +94,12 @@
    "message_id": 1104,
    "foto": true
   },
-  "intentos": 2
+  "intentos": 3,
+  "fallos": [
+   "ig_reel: sin cuenta de Instagram",
+   "fb_reel: Unsupported post request. Object with ID '1521333467721963' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at ",
+   "ig_story: sin cuenta de Instagram"
+  ]
  },
  "2026-12-14": {
   "estado": "en_espera",
@@ -105,7 +110,7 @@
    "message_id": 1109,
    "foto": true
   },
-  "intentos": 1
+  "intentos": 2
  },
  "2026-12-15": {
   "estado": "en_espera",
@@ -116,7 +121,7 @@
    "message_id": 1114,
    "foto": true
   },
-  "intentos": 1
+  "intentos": 2
  },
  "2026-12-16": {
   "estado": "en_espera",
