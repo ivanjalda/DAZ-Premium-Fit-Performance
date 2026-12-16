@@ -2,6 +2,7 @@
 // - GET  /subscribers  -> lista de clientes activos (solo con ADMIN_SECRET)
 // - POST /stripe       -> aviso de Stripe cuando alguien paga o cancela Premium
 // - POST /             -> webhook de Telegram (/start, /plan, /stop, /premium, /revision, /guia, /ayuda, /peso)
+//                         y en inglés para EE. UU.: /review, /guide, /help, /weight (peso en lb por defecto en inglés)
 //   + atención al cliente automática y revisión semanal (peso, sueño, agua, entrenos, energía, dieta, notas)
 const WEB = "https://dazperformance.com";
 const PREMIUM = "https://dazperformance.com/premium.html";
@@ -28,10 +29,29 @@ const PACK_NAMES = {
   suplementos: { es: "💊 Pack Suplementos", en: "💊 Supplements Pack" },
 };
 const packLink = (p, chatId) => `${PACK_URLS[p]}?client_reference_id=${chatId}`;
+// Peso: siempre se guarda en kg; en inglés (EE. UU.) se enseña y se escribe en lb.
+const LB_PER_KG = 2.20462;
+const weightText = (kg, L) => {
+  const v = Math.round((parseFloat(kg) || 80) * 10) / 10;
+  return L === "en" ? `${Math.round(v * LB_PER_KG)} lb (${v} kg)` : `${v} kg`;
+};
+// Sin unidad: en español kg; en inglés lb, salvo que el número en kg esté mucho más
+// cerca del último peso guardado (p. ej. alguien de EE. UU. que usa kilos y escribe 82).
+function parseWeight(t, L, prevKg) {
+  const x = String(t).toLowerCase().replace(",", ".").trim();
+  const v = parseFloat(x.replace(/[^0-9.]/g, " ").trim().split(/\s+/)[0]);
+  if (!isFinite(v)) return null;
+  const isKg = /kg|kilo/.test(x);
+  const isLb = /lb|pound|libra/.test(x);
+  let kg = isKg ? v : (isLb || L === "en") ? v / LB_PER_KG : v;
+  const prev = parseFloat(prevKg);
+  if (!isKg && !isLb && L === "en" && isFinite(prev) && prev > 0 && Math.abs(v - prev) < Math.abs(kg - prev)) kg = v;
+  return kg >= 35 && kg <= 250 ? Math.round(kg * 10) / 10 : null;
+}
 const userPacks = (u) => { const s = new Set(u.packs || []); if (u.premium) s.add("full"); return [...s]; };
 function packsMenu(L, chatId) {
   return L === "en"
-    ? `⭐ DAZ Performance packs (cancel anytime):\n\n🏋️ Training · 2.99 €/mo\nEvery routine + your daily session\n👉 ${packLink("entreno", chatId)}\n\n🍽️ Nutrition · 2.99 €/mo\nDaily meal plan in grams + macros\n👉 ${packLink("nutricion", chatId)}\n\n💊 Supplements · 1.99 €/mo\nYour stack with doses and timing\n👉 ${packLink("suplementos", chatId)}\n\n⭐ COMPLETE · 4.99 €/mo (all 3, save 2.98 €)\n👉 ${packLink("full", chatId)}`
+    ? `⭐ DAZ Performance packs (cancel anytime):\n\n🏋️ Training · €2.99/mo\nEvery routine + your daily session\n👉 ${packLink("entreno", chatId)}\n\n🍽️ Nutrition · €2.99/mo\nDaily meal plan in grams + macros\n👉 ${packLink("nutricion", chatId)}\n\n💊 Supplements · €1.99/mo\nYour stack with doses and timing\n👉 ${packLink("suplementos", chatId)}\n\n⭐ COMPLETE · €4.99/mo (all 3, save €2.98)\n\nBilled in euros; your bank converts it to dollars.\n👉 ${packLink("full", chatId)}`
     : `⭐ Packs DAZ Performance (cancela cuando quieras):\n\n🏋️ Entrenamiento · 2,99 €/mes\nTodas las rutinas + tu sesión diaria\n👉 ${packLink("entreno", chatId)}\n\n🍽️ Nutrición · 2,99 €/mes\nTu menú diario en gramos + macros\n👉 ${packLink("nutricion", chatId)}\n\n💊 Suplementos · 1,99 €/mes\nTu stack con dosis y horario\n👉 ${packLink("suplementos", chatId)}\n\n⭐ COMPLETO · 4,99 €/mes (los 3, ahorras 2,98 €)\n👉 ${packLink("full", chatId)}`;
 }
 
@@ -89,7 +109,7 @@ function summary(u) {
   const kcal = Math.round((w * kcalF) / 50) * 50;
   const prot = Math.round(w * 2);
   if (L === "en") {
-    return `🔥 DAZ PERFORMANCE — ACCOUNT LINKED\n\nWelcome, ${u.name}.\n• Program: ${SPLITS[u.split].en}\n• Goal: ${GOALS[u.goal].en}\n• Weight: ${w} kg\n• Daily target: ~${kcal} kcal · ${prot} g protein\n• ${status(u)}\n\nEvery morning you'll get your exact session here (or a recovery plan on rest days).\n\nEvery Sunday: weekly review to adjust your plan (/revision)\nCommands: /guia your guide · /ayuda help · /premium packs\nChange your data: ${PERFIL}\n\n⭐ Packs from 1.99 €/month — send /premium · Complete Pack 4.99 € → ${payLink(u.chat_id)}`;
+    return `🔥 DAZ PERFORMANCE — ACCOUNT LINKED\n\nWelcome, ${u.name}.\n• Program: ${SPLITS[u.split].en}\n• Goal: ${GOALS[u.goal].en}\n• Weight: ${weightText(w, "en")}\n• Daily target: ~${kcal} kcal · ${prot} g protein\n• ${status(u)}\n\nEvery morning you'll get your exact session here (or a recovery plan on rest days).\n\nEvery Sunday: weekly review to adjust your plan (/review)\nCommands: /guide your guide · /weight 180 update your weight (lb) · /help help · /premium packs\nChange your data: ${PERFIL}\n\n⭐ Packs from €1.99/month — send /premium · Complete Pack €4.99 → ${payLink(u.chat_id)}`;
   }
   return `🔥 DAZ PERFORMANCE — CUENTA VINCULADA\n\nBienvenido, ${u.name}.\n• Programa: ${SPLITS[u.split].es}\n• Objetivo: ${GOALS[u.goal].es}\n• Peso: ${w} kg\n• Objetivo diario: ~${kcal} kcal · ${prot} g de proteína\n• ${status(u)}\n\nCada mañana recibirás aquí tu sesión exacta del día (o tu plan de recuperación en días de descanso).\n\nCada domingo: revisión semanal para ajustar tu plan (/revision)\nComandos: /guia tu guía · /ayuda ayuda · /premium packs\nCambiar tus datos: ${PERFIL}\n\n⭐ Packs desde 1,99 €/mes — escribe /premium · Pack Completo 4,99 € → ${payLink(u.chat_id)}`;
 }
@@ -295,7 +315,7 @@ function sendClean(env, chatId, text) {
 
 // ---------- Revisión semanal ----------
 const CHECKIN = [
-  { id: "weight", es: "⚖️ 1/7 · ¿Cuánto pesas hoy? Escribe solo el número en kg (por ejemplo 81.5).", en: "⚖️ 1/7 · What do you weigh today? Type the number in kg (e.g. 81.5).", kb: null },
+  { id: "weight", es: "⚖️ 1/7 · ¿Cuánto pesas hoy? Escribe solo el número en kg (por ejemplo 81.5); si usas libras, añade lb (por ejemplo 180 lb).", en: "⚖️ 1/7 · What do you weigh today? Type the number in lb (e.g. 180), or add kg if you use kilos (e.g. 81.5 kg).", kb: null },
   { id: "sleep", es: "😴 2/7 · ¿Cuántas horas duermes de media?", en: "😴 2/7 · How many hours do you sleep on average?", kb: [["5", "6", "7"], ["8", "9+"]] },
   { id: "water", es: "💧 3/7 · ¿Cuánta agua bebes al día?", en: "💧 3/7 · How much water do you drink a day?", kb: [["<1 L", "1-2 L"], ["2-3 L", "3+ L"]] },
   { id: "workouts", es: "🏋️ 4/7 · ¿Cuántos entrenamientos completaste esta semana?", en: "🏋️ 4/7 · How many workouts did you complete this week?", kb: [["0", "1", "2", "3"], ["4", "5", "6", "7"]] },
@@ -336,14 +356,14 @@ function weeklyReport(u, a) {
   const t = [];
   if (L === "en") {
     t.push(`📊 DAZ PERFORMANCE · WEEKLY REVIEW`, ``, `🏅 Weekly score: ${score}/100`);
-    t.push(`⚖️ Weight: ${a.weight} kg (${diff >= 0 ? "+" : ""}${diff} kg vs last week)`);
+    t.push(`⚖️ Weight: ${weightText(a.weight, "en")} (${diff >= 0 ? "+" : ""}${Math.round(diff * LB_PER_KG * 10) / 10} lb vs last week)`);
     t.push(`🏋️ Workouts: ${a.workouts}/${planned}${a.workouts >= planned ? " ✅" : " — aim for all " + planned + " next week"}`);
     t.push(`😴 Sleep: ${a.sleep} h${a.sleep < 7 ? " ⚠️ target 7-9 h: same bedtime every day, no screens 30 min before" : " ✅"}`);
     t.push(`💧 Water: ${a.water} L${a.water < waterTarget ? ` ⚠️ your target is ${waterTarget} L/day: one big glass with every meal` : " ✅"}`);
     t.push(`🍽️ Diet: ${Math.round(a.diet * 100)}%${a.diet < 0.75 ? " ⚠️ prepare tomorrow's meals the night before" : " ✅"}`);
     t.push(``, `🔧 NEXT WEEK'S ADJUSTMENT`);
     t.push(change ? `• Calories ${change > 0 ? "+" : ""}${change} kcal/day (total adjustment ${adj >= 0 ? "+" : ""}${adj})` : `• Calories: keep them — you're on track`);
-    t.push(deload ? `• Recovery week: 1 set less per exercise and stop 2 reps short of failure` : `• Progression: +2.5 kg or +1 rep on your main lifts`);
+    t.push(deload ? `• Recovery week: 1 set less per exercise and stop 2 reps short of failure` : `• Progression: +5 lb (2.5 kg) or +1 rep on your main lifts`);
     if (a.notes && !/^no\b/i.test(a.notes)) t.push(`• Your note has been passed to the team: "${a.notes.slice(0, 120)}"`);
     t.push(``, `Your new plan arrives tomorrow morning. Keep going 💪`);
   } else {
@@ -366,7 +386,7 @@ async function checkinStep(env, u, key, text) {
   const L = u.lang === "en" ? "en" : "es";
   const st = u.checkin;
   const q = CHECKIN[st.step];
-  const val = parseAnswer(q.id, text);
+  const val = q.id === "weight" ? parseWeight(text, L, u.weight) : parseAnswer(q.id, text);
   if (val === null) {
     await (q.kb ? sendKb(env, u.chat_id, (L === "en" ? "I didn't get that 🙂 " : "No lo he entendido 🙂 ") + q[L], q.kb) : send(env, u.chat_id, (L === "en" ? "I didn't get that 🙂 " : "No lo he entendido 🙂 ") + q[L]));
     return;
@@ -396,18 +416,18 @@ async function checkinStep(env, u, key, text) {
 
 // ---------- Atención al cliente ----------
 const FAQ = [
-  { k: ["hola", "buenas", "buenos dias", "buenos días", "hello", "hey", "hi "], es: "👋 ¡Hola! Soy el asistente de DAZ Performance. Escribe tu pregunta o usa /guia para ver tu guía personal y /revision para tu revisión semanal.", en: "👋 Hi! I'm the DAZ Performance assistant. Type your question or use /guia for your personal guide and /revision for your weekly review." },
+  { k: ["hola", "buenas", "buenos dias", "buenos días", "hello", "hey", "hi "], es: "👋 ¡Hola! Soy el asistente de DAZ Performance. Escribe tu pregunta o usa /guia para ver tu guía personal y /revision para tu revisión semanal.", en: "👋 Hi! I'm the DAZ Performance assistant. Type your question or use /guide for your personal guide and /review for your weekly review." },
   { k: ["gracias", "thank"], es: "🙌 ¡A ti! Seguimos. Mañana tienes tu plan a primera hora.", en: "🙌 Thank you! Your plan arrives tomorrow morning." },
-  { k: ["precio", "cuesta", "cuanto", "cuánto", "pack", "price", "cost"], es: "💶 Packs: 🏋️ Entrenamiento 2,99 €/mes · 🍽️ Nutrición 2,99 €/mes · 💊 Suplementos 1,99 €/mes · ⭐ Completo 4,99 €/mes (los 3). Escribe /premium para ver tus enlaces de pago.", en: "💶 Packs: 🏋️ Training 2.99 €/mo · 🍽️ Nutrition 2.99 €/mo · 💊 Supplements 1.99 €/mo · ⭐ Complete 4.99 €/mo (all 3). Send /premium for your payment links." },
+  { k: ["precio", "cuesta", "cuanto", "cuánto", "pack", "price", "cost"], es: "💶 Packs: 🏋️ Entrenamiento 2,99 €/mes · 🍽️ Nutrición 2,99 €/mes · 💊 Suplementos 1,99 €/mes · ⭐ Completo 4,99 €/mes (los 3). Escribe /premium para ver tus enlaces de pago.", en: "💶 Packs: 🏋️ Training €2.99/mo · 🍽️ Nutrition €2.99/mo · 💊 Supplements €1.99/mo · ⭐ Complete €4.99/mo (all 3). Billed in euros; your bank converts it to dollars. Send /premium for your payment links." },
   { k: ["cancel", "baja", "darme de baja", "anular", "unsubscribe"], es: "🔓 Puedes cancelar cuando quieras, sin permanencia. Escríbenos a contacto@dazperformance.com con el correo con el que pagaste y lo cancelamos ese mismo día. Para pausar solo los mensajes: /stop", en: "🔓 Cancel anytime, no commitment. Email contacto@dazperformance.com with the email you paid with and we cancel it the same day. To pause messages only: /stop" },
   { k: ["pago", "pagar", "tarjeta", "factura", "cobro", "payment", "card", "invoice", "charge"], es: "💳 Los pagos son seguros con Stripe (tarjeta, Apple Pay, Google Pay). La factura te llega por correo al pagar. Si ves un cobro que no reconoces, escríbenos a contacto@dazperformance.com.", en: "💳 Payments are secure with Stripe (card, Apple Pay, Google Pay). The invoice reaches your email. For any unknown charge, email contacto@dazperformance.com." },
-  { k: ["cambiar", "objetivo", "dias", "días", "rutina distinta", "change", "goal", "days"], es: `✏️ Para cambiar objetivo o días de entreno, entra en ${PERFIL}, elige los nuevos datos y pulsa de nuevo "Activar en Telegram". Para actualizar solo el peso escribe por ejemplo: /peso 82.5`, en: `✏️ To change goal or training days go to ${PERFIL}, choose the new data and tap "Activate on Telegram" again. To update only your weight type e.g.: /peso 82.5` },
+  { k: ["cambiar", "objetivo", "dias", "días", "rutina distinta", "change", "goal", "days"], es: `✏️ Para cambiar objetivo o días de entreno, entra en ${PERFIL}, elige los nuevos datos y pulsa de nuevo "Activar en Telegram". Para actualizar solo el peso escribe por ejemplo: /peso 82.5`, en: `✏️ To change goal or training days go to ${PERFIL}, choose the new data and tap "Activate on Telegram" again. To update only your weight type e.g.: /weight 180 (lb) or /weight 82 kg` },
   { k: ["gratis", "prueba", "trial", "free"], es: "🎁 Tienes 7 días gratis con el plan completo desde que te apuntas. Después eliges el pack que quieras con /premium.", en: "🎁 You get 7 free days of the full plan from sign-up. Then choose your pack with /premium." },
-  { k: ["hora", "cuando llega", "cuándo", "no me llega", "no recibo", "time", "not receiving"], es: "⏰ Tu plan llega cada mañana sobre las 7:00 (hora de España). Si un día no te llega, escribe /plan para comprobar tus datos o /start para reactivar los envíos.", en: "⏰ Your plan arrives every morning around 7:00 (Spain time). If it doesn't, send /plan to check your data or /start to reactivate." },
+  { k: ["hora", "cuando llega", "cuándo", "no me llega", "no recibo", "time", "not receiving"], es: "⏰ Tu plan llega cada mañana sobre las 7:00 (hora de España). Si un día no te llega, escribe /plan para comprobar tus datos o /start para reactivar los envíos.", en: "⏰ Your plan arrives every morning around 7:00 Spain time (about 1 a.m. in New York), so it is waiting when you wake up. If it doesn't, send /plan to check your data or /start to reactivate." },
   { k: ["vegetarian", "vegano", "vegan", "alergia", "intoleran", "lactosa", "gluten", "allerg"], es: "🥗 Dinos tu caso en una frase (por ejemplo: vegetariano, sin lactosa) y el equipo adapta tu menú. Te contestamos en menos de 24 h.", en: "🥗 Tell us your case in one sentence (e.g. vegetarian, lactose-free) and the team adapts your menu. We reply within 24 h.", fw: true },
   { k: ["dolor", "lesion", "lesión", "molestia", "duele", "pain", "injur"], es: "🩺 Si hay dolor, para ese ejercicio y no fuerces. Si dura más de unos días o es intenso, consulta con un médico o fisioterapeuta. Hemos pasado tu mensaje al equipo para adaptar tu rutina.", en: "🩺 If there's pain, stop that exercise and don't push. If it lasts several days or is intense, see a doctor or physio. We've passed your message to the team to adapt your routine.", fw: true },
   { k: ["creatina", "proteina", "proteína", "suplement", "creatine", "protein"], es: "💊 Base con evidencia: creatina 3-5 g al día, proteína whey si no llegas a tu proteína diaria, cafeína antes de entrenar y vitamina D si te da poco el sol. Con el Pack Suplementos recibes dosis y horario a tu medida cada día.", en: "💊 Evidence-based basics: creatine 3-5 g/day, whey if you don't reach your daily protein, caffeine pre-workout and vitamin D if you get little sun. The Supplements Pack gives you personal doses and timing daily." },
-  { k: ["revision", "revisión", "check", "progreso", "progress"], es: "📋 Cada domingo te hacemos una revisión semanal (peso, sueño, agua, entrenos, energía y dieta) y ajustamos tu plan. Puedes hacerla cuando quieras con /revision", en: "📋 Every Sunday we run a weekly review (weight, sleep, water, workouts, energy, diet) and adjust your plan. Do it anytime with /revision" },
+  { k: ["revision", "revisión", "check", "progreso", "progress"], es: "📋 Cada domingo te hacemos una revisión semanal (peso, sueño, agua, entrenos, energía y dieta) y ajustamos tu plan. Puedes hacerla cuando quieras con /revision", en: "📋 Every Sunday we run a weekly review (weight, sleep, water, workouts, energy, diet) and adjust your plan. Do it anytime with /review" },
 ];
 
 function faqAnswer(text, L) {
@@ -423,11 +443,11 @@ function guide(u, L) {
   const hasCheck = (u.history || []).length > 0;
   const lines = L === "en" ? [
     `🧭 YOUR DAZ PERFORMANCE GUIDE, ${u.name}`, ``,
-    `✅ 1. Profile set up: ${SPLITS[u.split] ? SPLITS[u.split].en : u.split} · ${GOALS[u.goal] ? GOALS[u.goal].en : u.goal} · ${u.weight} kg`,
+    `✅ 1. Profile set up: ${SPLITS[u.split] ? SPLITS[u.split].en : u.split} · ${GOALS[u.goal] ? GOALS[u.goal].en : u.goal} · ${weightText(u.weight, "en")}`,
     `✅ 2. Telegram connected: your plan arrives every morning`,
-    `${hasCheck ? "✅" : "⏳"} 3. Weekly review: ${hasCheck ? "last score " + u.history[u.history.length - 1].score + "/100" : "do your first one now with /revision"}`,
+    `${hasCheck ? "✅" : "⏳"} 3. Weekly review: ${hasCheck ? "last score " + u.history[u.history.length - 1].score + "/100" : "do your first one now with /review"}`,
     `${ps.length ? "✅" : "⏳"} 4. Your pack: ${ps.length ? ps.map((p) => PACK_NAMES[p].en).join(" + ") : left > 0 ? `free trial, ${left} day(s) left — /premium` : "choose it with /premium"}`,
-    ``, `👉 Next step: ${!hasCheck ? "send /revision (2 minutes)" : !ps.length ? "choose your pack with /premium" : "follow today's plan and log your weight on Sunday"}`,
+    ``, `👉 Next step: ${!hasCheck ? "send /review (2 minutes)" : !ps.length ? "choose your pack with /premium" : "follow today's plan and log your weight on Sunday"}`,
     ``, `Questions? Just write them here 💬`,
   ] : [
     `🧭 TU GUÍA DAZ PERFORMANCE, ${u.name}`, ``,
@@ -443,7 +463,7 @@ function guide(u, L) {
 
 function helpText(L) {
   return L === "en"
-    ? `🤖 DAZ PERFORMANCE · HELP\n\n/guia your personal guide\n/revision weekly review (2 min)\n/peso 82.5 update your weight\n/plan your data\n/premium packs and payment\n/stop pause messages\n\n💬 Or just type your question and we'll answer.\n🌐 ${WEB}`
+    ? `🤖 DAZ PERFORMANCE · HELP\n\n/guide your personal guide\n/review weekly review (2 min)\n/weight 180 update your weight in lb (or /weight 82 kg)\n/plan your data\n/premium packs and payment\n/stop pause messages\n\n💬 Or just type your question and we'll answer.\n🌐 ${WEB}`
     : `🤖 DAZ PERFORMANCE · AYUDA\n\n/guia tu guía personal\n/revision revisión semanal (2 min)\n/peso 82.5 actualizar tu peso\n/plan tus datos\n/premium packs y pago\n/stop pausar envíos\n\n💬 O escribe tu pregunta y te respondemos.\n🌐 ${WEB}`;
 }
 
@@ -545,7 +565,7 @@ export default {
         await send(env, chatId, lang === "en"
           ? `👋 Set up your profile first (1 minute): ${PERFIL}\n\nThen tap "Activate on Telegram".`
           : `👋 Primero configura tu perfil (1 minuto): ${PERFIL}\n\nLuego pulsa "Activar en Telegram".`);
-      } else if (text.startsWith("/revision") || text.startsWith("/revisión")) {
+      } else if (text.startsWith("/revision") || text.startsWith("/revisión") || text.startsWith("/review")) {
         saved.checkin = { step: 0, data: {} };
         await env.DAZ_USERS.put(key, JSON.stringify(saved));
         await sendClean(env, chatId, (lang === "en"
@@ -553,16 +573,16 @@ export default {
           : "📋 REVISIÓN SEMANAL · 7 preguntas rápidas (2 minutos). Con tus respuestas ajustamos tu dieta y tu entrenamiento.\n\n") + CHECKIN[0][lang]);
       } else if (saved.checkin) {
         await checkinStep(env, saved, key, text);
-      } else if (text.startsWith("/peso")) {
-        const v = parseAnswer("weight", text.replace("/peso", ""));
+      } else if (text.startsWith("/peso") || text.startsWith("/weight")) {
+        const v = parseWeight(text.replace(/^\/(peso|weight)(@\w+)?/, ""), lang, saved.weight);
         if (v) {
           saved.weight = String(v); saved.updated = new Date().toISOString();
           await env.DAZ_USERS.put(key, JSON.stringify(saved));
-          await send(env, chatId, lang === "en" ? `✅ Weight updated: ${v} kg. Your plan adapts from tomorrow.` : `✅ Peso actualizado: ${v} kg. Tu plan se adapta desde mañana.`);
+          await send(env, chatId, lang === "en" ? `✅ Weight updated: ${weightText(v, "en")}. Your plan adapts from tomorrow.` : `✅ Peso actualizado: ${v} kg. Tu plan se adapta desde mañana.`);
         } else {
-          await send(env, chatId, lang === "en" ? "Type it like this: /peso 82.5" : "Escríbelo así: /peso 82.5");
+          await send(env, chatId, lang === "en" ? "Type it like this: /weight 180 (lb) or /weight 82 kg" : "Escríbelo así: /peso 82.5");
         }
-      } else if (text.startsWith("/guia") || text.startsWith("/guía")) {
+      } else if (text.startsWith("/guia") || text.startsWith("/guía") || text.startsWith("/guide")) {
         await send(env, chatId, guide(saved, lang));
       } else if (text.startsWith("/ayuda") || text.startsWith("/help")) {
         await send(env, chatId, helpText(lang));
@@ -571,10 +591,10 @@ export default {
       } else {
         const f = faqAnswer(text, lang);
         if (f) {
-          await send(env, chatId, f[lang] + (lang === "en" ? "\n\nMore help: /ayuda" : "\n\nMás ayuda: /ayuda"));
+          await send(env, chatId, f[lang] + (lang === "en" ? "\n\nMore help: /help" : "\n\nMás ayuda: /ayuda"));
         } else {
           await send(env, chatId, lang === "en"
-            ? "💬 Thanks! A person from the DAZ Performance team will answer you here within 24 h. Meanwhile, /guia shows your personal guide."
+            ? "💬 Thanks! A person from the DAZ Performance team will answer you here within 24 h. Meanwhile, /guide shows your personal guide."
             : "💬 ¡Gracias! Una persona del equipo DAZ Performance te responde aquí en menos de 24 h. Mientras tanto, /guia te muestra tu guía personal.");
         }
         if (!f || f.fw) {
