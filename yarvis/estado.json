@@ -3,7 +3,7 @@
  "repo": "DAZ-Premium-Fit-Performance",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-16T05:53:52+00:00",
+ "actualizado": "2026-12-16T17:06:46+00:00",
  "dominio": "dazperformance.com",
  "web": {
   "responde": true,
@@ -75,6 +75,36 @@
   ]
  },
  "ejecuciones": {
+  "engine.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T16:51:15Z",
+   "fallos_recientes": 0
+  },
+  "viralidad.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T16:06:24Z",
+   "fallos_recientes": 0
+  },
+  "revision.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T13:33:08Z",
+   "fallos_recientes": 0
+  },
+  "conectar-bot.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T08:50:22Z",
+   "fallos_recientes": 0
+  },
+  "auto-audit-repair.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T07:02:09Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T05:53:58Z",
+   "fallos_recientes": 0
+  },
   "motores80.yml": {
    "resultado": "success",
    "fecha": "2026-12-16T04:47:32Z",
@@ -100,39 +130,9 @@
    "fecha": "2026-12-16T02:29:27Z",
    "fallos_recientes": 0
   },
-  "engine.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T02:01:22Z",
-   "fallos_recientes": 0
-  },
-  "viralidad.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T01:21:59Z",
-   "fallos_recientes": 0
-  },
-  "revision.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T23:18:18Z",
-   "fallos_recientes": 0
-  },
   "c16-seo-diario.yml": {
    "resultado": "success",
    "fecha": "2026-12-15T15:34:17Z",
-   "fallos_recientes": 0
-  },
-  "conectar-bot.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T14:26:07Z",
-   "fallos_recientes": 0
-  },
-  "auto-audit-repair.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T12:48:05Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T11:59:18Z",
    "fallos_recientes": 0
   },
   "prediccion-semanal.yml": {
