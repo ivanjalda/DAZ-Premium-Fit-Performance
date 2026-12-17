@@ -241,6 +241,147 @@ PAGES += [
 ]
 
 
+# Proteína al día (EE. UU., «how much protein per day»): cifras del texto en inglés de las guías ya publicadas
+# guia-cuanta-proteina-y-cuando-tomarla.html y guia-proteina-por-kilo-segun-objetivo.html; solo se añaden
+# las libras (1 kg = 2,2046 lb) y los ejemplos en libras calculados con esos mismos rangos.
+PROTEIN_BODY = (
+    '<section class="s" id="protein"><div class="w"><h2>Daily protein by goal</h2>'
+    '<table class="rt"><tr><th>Profile</th><th>g per kg per day</th><th>g per lb per day</th><th>Per serving</th></tr>'
+    '<tr><td>Sedentary</td><td>0.8</td><td>about 0.36</td><td>20-25 g</td></tr>'
+    '<tr><td>Endurance (runners, cyclists)</td><td>1.2-1.6</td><td>about 0.55-0.73</td><td>20-30 g</td></tr>'
+    '<tr><td>Strength training, maintenance</td><td>1.3-1.8</td><td>about 0.6-0.8</td><td>20-40 g</td></tr>'
+    '<tr><td>Strength, muscle gain</td><td>1.6-2.2</td><td>about 0.73-1.0</td><td>0.25-0.5 g/kg</td></tr>'
+    '<tr><td>Strength, calorie deficit</td><td>1.6-2.4</td><td>about 0.73-1.1</td><td>30-40 g</td></tr>'
+    '<tr><td>Vegan athlete</td><td>1.6-2.5</td><td>about 0.73-1.1</td><td>20-40 g</td></tr></table>'
+    '<h3 style="margin-top:26px">Examples in pounds (lifting to build muscle, 1.6-2.2 g/kg)</h3>'
+    '<table class="rt"><tr><th>Body weight</th><th>Protein per day</th><th>In 4 meals</th></tr>'
+    '<tr><td>130 lb (59 kg)</td><td>94-130 g</td><td>about 24-32 g each</td></tr>'
+    '<tr><td>150 lb (68 kg)</td><td>109-150 g</td><td>about 27-37 g each</td></tr>'
+    '<tr><td>180 lb (82 kg)</td><td>131-180 g</td><td>about 33-45 g each</td></tr>'
+    '<tr><td>200 lb (91 kg)</td><td>145-200 g</td><td>about 36-50 g each</td></tr></table>'
+    '<p class="note" style="margin-top:14px">DAZ coach tip: multiply your body weight in kilos by 2 (or your weight in pounds by about 0.9) and that is your daily protein target in grams; divide it by four meals and you will know exactly how much to put on each plate.</p>'
+    '</div></section>'
+    '<section class="s"><div class="w"><h2>How to spread it through the day</h2><div class="g3">'
+    '<div class="c"><h3>4 or 5 servings</h3><p>Muscle responds better to several moderate servings than to one huge one. The best results have come from eating 0.25 to 0.5 grams per kilo, about 20 to 40 grams, every three to four hours: eggs, meat, fish, dairy, legumes or a shake when you fall short.</p></div>'
+    '<div class="c"><h3>The anabolic window is hours, not minutes</h3><p>If you ate protein in the hours before, you have plenty of leeway. The sensible approach is a protein serving within two hours before or after training. If you train fasted, do not delay your post-workout meal too long. A pre-bed serving adds up and supports recovery.</p></div>'
+    '<div class="c"><h3>Dieting, overweight and vegans</h3><p>In a calorie deficit protein goes up (1.6 to 2.4 g/kg) to preserve muscle, and it is the most filling macronutrient. With overweight, calculate from your goal weight, not your total weight. Vegans should aim for the top of the range, because plant protein is digested slightly less well.</p></div>'
+    '</div><p class="note" style="margin-top:14px">In healthy people, amounts up to 2.2 grams per kilo have shown no risk to the liver or kidneys. Going beyond about 2.4 g per kilo at maintenance brings no extra muscle benefit. Check with your doctor first if you have a medical condition, are pregnant or take medication.</p>'
+    '<div class="ctas" style="margin-top:18px"><a class="b g" href="start.html?lang=en">🎁 Get your meal plan in grams free for 7 days</a></div>'
+    '<p class="note more" style="margin-top:8px"><a href="guia-cuanta-proteina-y-cuando-tomarla.html?lang=en">Full guide: how much protein you need and when to take it</a> · '
+    '<a href="guia-proteina-por-kilo-segun-objetivo.html?lang=en">Full guide: protein per kilo for your goal</a> · <a href="calculadoras.html">Free macro calculator</a> · <a href="creatine-dosage.html">Creatine dosage</a></p>'
+    '</div></section>')
+
+# Rutina de gimnasio para principiantes (lo pide el informe del director): cuerpo completo 3 días, la recomendación
+# que ya da la web (faq.html y articulos.py «principiante-primer-mes»); rangos de las guías publicadas
+# (umbral de carga: 10-12 rep en principiantes; plan de inicio: 2 series x 12-15 → 3 series x 10-12; frecuencia:
+# volver a estimular el músculo cada 2-3 días; RIR; sin test de 1RM en principiantes). Plantilla general, no datos de clientes.
+BEG = {
+    "es": {"h": "Rutina de ejemplo: cuerpo completo 3 días", "ex": "Ejercicio", "sr": "Series × repeticiones",
+           "days": [("Día A · lunes y viernes", [("Sentadilla con barra", "3 × 10-12", "ejercicio-sentadilla-barra.html"),
+                                                 ("Press de banca", "3 × 10-12", "ejercicio-press-banca.html"),
+                                                 ("Remo con barra", "3 × 10-12", "ejercicio-remo-barra.html"),
+                                                 ("Plancha", "3 × 20-30 s", "ejercicio-plancha.html")]),
+                    ("Día B · miércoles", [("Peso muerto", "3 × 8-10", "ejercicio-peso-muerto.html"),
+                                           ("Press militar", "3 × 10-12", "ejercicio-press-militar.html"),
+                                           ("Jalón al pecho", "3 × 10-12", "ejercicio-jalon-pecho.html"),
+                                           ("Zancadas", "2 × 10 por pierna", "ejercicio-zancadas.html")]),
+                    ],
+           "alt": ("La semana siguiente", "Cambia el orden: lunes y viernes Día B, miércoles Día A. Sigue alternando A-B-A / B-A-B cada semana."),
+           "plan_h": "Tus primeras 8 semanas",
+           "plan": [("Semanas 1-2", "2 series × 12-15 con poco peso: aprende la técnica de cada ejercicio."),
+                    ("Semanas 3-4", "2-3 series por ejercicio; sube un poco el peso cuando todas las series salgan bien."),
+                    ("Semanas 5-6", "3 series × 10-12, como en la tabla."),
+                    ("Semanas 7-8", "3 series con algo más de carga cada semana.")],
+           "rules": "Entrena lunes, miércoles y viernes: cada músculo recibe estímulo cada 2 o 3 días, justo cuando la síntesis de proteína vuelve a bajar. Descansa 1-2 minutos entre series y termina cada serie con 2 o 3 repeticiones de reserva (al principio solemos calcular de menos: de vez en cuando prueba en una máquina cuántas te quedaban de verdad). No hagas test de 1RM todavía.",
+           "more": [("guia-umbral-de-carga-y-sobrecarga-progresiva.html", "Guía: sobrecarga progresiva"),
+                    ("guia-rir-y-rpe-medir-el-esfuerzo.html", "Guía: RIR y RPE"),
+                    ("guia-adaptaciones-neurales-y-fuerza.html", "Guía: por qué al principio subes tan rápido"),
+                    ("rutina-push-pull-legs.html", "Siguiente paso: rutina Push Pull Legs"), ("rutina.html", "Crea tu rutina gratis")],
+           "note": "Es una plantilla general para adultos sanos. Tu plan gratis de 7 días adapta ejercicios, series y cargas a tu objetivo, tu nivel y tus días, y el bot te explica la técnica de cada ejercicio."},
+    "en": {"h": "Sample routine: 3-day full body", "ex": "Exercise", "sr": "Sets × reps",
+           "days": [("Day A · Monday and Friday", [("Barbell back squat", "3 × 10-12", None), ("Bench press", "3 × 10-12", None),
+                                                    ("Barbell row", "3 × 10-12", None), ("Plank", "3 × 20-30 s", None)]),
+                    ("Day B · Wednesday", [("Deadlift", "3 × 8-10", None), ("Overhead press", "3 × 10-12", None),
+                                           ("Lat pulldown", "3 × 10-12", None), ("Lunges", "2 × 10 per leg", None)]),
+                    ],
+           "alt": ("The following week", "Swap the order: Day B on Monday and Friday, Day A on Wednesday. Keep alternating A-B-A / B-A-B every week."),
+           "plan_h": "Your first 8 weeks",
+           "plan": [("Weeks 1-2", "2 sets × 12-15 with light weight: learn the technique of every exercise."),
+                    ("Weeks 3-4", "2-3 sets per exercise; add a little weight when every set feels solid."),
+                    ("Weeks 5-6", "3 sets × 10-12, as in the table."),
+                    ("Weeks 7-8", "3 sets with a bit more load each week.")],
+           "rules": "Train Monday, Wednesday and Friday: each muscle gets a new stimulus every 2 or 3 days, right when protein synthesis drops back down. Rest 1-2 minutes between sets and finish each set with 2 or 3 reps in reserve (beginners tend to underestimate this: now and then, check on a machine how many you really had left). Do not test your 1RM yet.",
+           "more": [("push-pull-legs-routine.html", "Next step: Push Pull Legs routine"), ("how-much-protein-per-day.html", "How much protein per day"),
+                    ("calculadoras.html", "Free macro and 1RM calculators"), ("rutina.html", "Free routine builder")],
+           "note": "This is a general template for healthy adults. Your 7-day free plan adapts the exercises, sets and loads to your goal, level and schedule, and the bot explains the technique of every exercise."},
+}
+
+
+def beginner_html(L):
+    t = BEG[L]
+    celda = lambda x, u: ('<a href="%s">%s</a>' % (u, e(x))) if u else e(x)
+    days = ""
+    for name, rows in t["days"]:
+        trs = "".join("<tr><td>%s</td><td>%s</td></tr>" % (celda(x, u), e(sr)) for x, sr, u in rows)
+        days += f'<div class="c"><h3>{e(name)}</h3><table class="rt"><tr><th>{e(t["ex"])}</th><th>{e(t["sr"])}</th></tr>{trs}</table></div>'
+    days += f'<div class="c"><h3>{e(t["alt"][0])}</h3><p>{e(t["alt"][1])}</p></div>'
+    plan = "".join(f'<div class="c"><h3>{e(a)}</h3><p>{e(b)}</p></div>' for a, b in t["plan"])
+    more = " · ".join(f'<a href="{u}">{e(n)}</a>' for u, n in t["more"])
+    return (f'<section class="s" id="routine"><div class="w"><h2>{e(t["h"])}</h2><div class="g3">{days}</div>'
+            f'<p style="margin-top:18px">{e(t["rules"])}</p></div></section>'
+            f'<section class="s"><div class="w"><h2>{e(t["plan_h"])}</h2><div class="g4">{plan}</div>'
+            f'<p class="note" style="margin-top:14px">{e(t["note"])}</p>'
+            f'<div class="ctas" style="margin-top:18px"><a class="b g" href="start.html?lang={L}">🎁 {e(T[L]["trial"])}</a></div>'
+            f'<p class="note more" style="margin-top:8px">{more}</p></div></section>')
+
+
+PAGES += [
+    {"file": "how-much-protein-per-day.html", "lang": "en", "pair": "guia-cuanta-proteina-y-cuando-tomarla.html", "no_creds": True, "body": PROTEIN_BODY,
+     "title": "How Much Protein Per Day? Grams per Pound by Goal | DAZ Performance",
+     "desc": "How much protein you need per day: 0.8 g/kg if sedentary, 1.6-2.2 g/kg (about 0.7-1 g per lb) to build muscle. Tables in pounds, how to split it and a free 7-day plan.",
+     "kicker": "Nutrition · Protein", "h1": "How much protein per day do you really need?",
+     "lead": "A sedentary adult needs about 0.8 grams of protein per kilo of body weight (0.36 g per pound). If you lift, aim for 1.6 to 2.2 grams per kilo, about 0.7 to 1 gram per pound, split into 4 or 5 meals of 20 to 40 grams. Here are the numbers for your goal and your weight in pounds.",
+     "points": [("Your total matters most", "Daily protein and how you spread it count far more than which shake you use."),
+                ("20 to 40 g per meal", "Four or five servings, roughly every 3 to 4 hours, real food first."),
+                ("Your meal plan, free for 7 days", "Your free plan calculates your protein and macros and gives you meals in grams, every morning on Telegram.")],
+     "faq": [("How much protein do I need per day to build muscle?", "1.6 to 2.2 grams per kilo of body weight per day, about 0.7 to 1 gram per pound, split into 4 or 5 servings of 20 to 40 grams."),
+             ("How much protein per day if I don't work out?", "About 0.8 grams per kilo of body weight, roughly 0.36 grams per pound."),
+             ("How much protein do I need to lose fat?", "In a calorie deficit, 1.6 to 2.4 grams per kilo helps preserve muscle. If you are overweight, calculate it from your goal weight, not your total weight."),
+             ("How much protein can my body use in one meal?", "Muscle responds best to servings of about 0.25 to 0.5 grams per kilo, usually 20 to 40 grams, every three to four hours."),
+             ("Is too much protein bad for your kidneys?", "In healthy people, amounts up to 2.2 grams per kilo have shown no risk to the liver or kidneys. Check with your doctor if you have a medical condition."),
+             ("Do I need a protein shake right after training?", "No. The post-workout window lasts hours, not minutes. Have a protein serving within two hours before or after training."),
+             ("What happens after the 7-day free trial?", "Nothing is charged automatically. If you like it, choose a pack. If not, you just stop getting the plan.")]},
+    {"file": "rutina-gimnasio-principiantes.html", "lang": "es", "pair": "beginner-gym-routine.html", "beginner": True, "no_creds": True,
+     "title": "Rutina de gimnasio para principiantes: cuerpo completo 3 días | DAZ Performance",
+     "desc": "Rutina de gimnasio para principiantes gratis: cuerpo completo 3 días por semana con series y repeticiones, plan de 8 semanas y cómo progresar. Prueba tu plan 7 días gratis.",
+     "kicker": "Principiantes · Gimnasio", "h1": "Rutina de gimnasio para principiantes: cuerpo completo 3 días",
+     "lead": "Si empiezas en el gimnasio, lo mejor es entrenar 3 días por semana todo el cuerpo y aprender 5 movimientos básicos: sentadilla, bisagra de cadera, empuje, tirón y zancada. Aquí tienes la rutina completa de ejemplo, cómo hacerla las primeras 8 semanas y cómo subir el peso.",
+     "points": [("El primer mes es para aprender", "Técnica y hábito primero. Al principio progresas rápido porque tu sistema nervioso aprende cada movimiento."),
+                ("Empieza ligero y sube poco a poco", "Cuando todas las series te salgan bien en el máximo de repeticiones, sube un poco el peso la siguiente vez."),
+                ("Hecha para ti, 7 días gratis", "Tu plan gratis adapta esta rutina a tu objetivo y tus días, y te explica la técnica de cada ejercicio en Telegram.")],
+     "faq": [("¿Cuántos días debe entrenar un principiante?", "3 días por semana de cuerpo completo, por ejemplo lunes, miércoles y viernes. Así entrenas cada músculo cada 2 o 3 días y descansas entre sesiones."),
+             ("¿Cuántas series y repeticiones hago al empezar?", "Las 2 primeras semanas, 2 series de 12 a 15 con poco peso. Después, hasta 3 series de 10 a 12 por ejercicio."),
+             ("¿Cuándo subo el peso?", "Cuando completes todas las series en el máximo de repeticiones con buena técnica y 2 o 3 repeticiones de reserva, sube un poco la carga la siguiente sesión."),
+             ("¿Tengo que entrenar hasta el fallo?", "No. Termina cada serie con 2 o 3 repeticiones de reserva. Al principio solemos calcular de menos cuántas nos quedan."),
+             ("¿Debo hacer un test de mi máximo (1RM)?", "No si eres principiante: tu técnica con cargas máximas aún no es estable. Puedes estimarlo con nuestra calculadora gratis."),
+             ("¿Qué pasa después de los 7 días gratis?", "No se cobra nada solo. Si te gusta, eliges un pack. Si no, dejas de recibir el plan.")]},
+    {"file": "beginner-gym-routine.html", "lang": "en", "pair": "rutina-gimnasio-principiantes.html", "beginner": True, "no_creds": True,
+     "title": "Beginner Gym Routine: Free 3-Day Full Body Workout Plan | DAZ Performance",
+     "desc": "A free beginner gym routine: 3-day full body workout with sets and reps, your first 8 weeks and how to progress. Want it adapted to you? Try your plan free for 7 days.",
+     "kicker": "Beginners · Gym", "h1": "Beginner gym routine: the 3-day full body plan",
+     "lead": "If you are new to the gym, the best start is training your whole body 3 days a week and learning 5 basic movements: squat, hip hinge, push, pull and lunge. Here is the complete sample routine, how to run it for your first 8 weeks and when to add weight.",
+     "points": [("Your first month is for learning", "Technique and habit first. You progress fast at the start because your nervous system is learning each movement."),
+                ("Start light, add weight slowly", "When every set reaches the top of the rep range with good form, add a little weight next time."),
+                ("Made for you, free for 7 days", "Your free plan adapts this routine to your goal and schedule, and explains the technique of every exercise on Telegram.")],
+     "faq": [("How many days a week should a beginner work out?", "3 full-body days a week, for example Monday, Wednesday and Friday. Each muscle is trained every 2 or 3 days with rest in between."),
+             ("How many sets and reps should a beginner do?", "For the first 2 weeks, 2 sets of 12 to 15 with light weight. Then build up to 3 sets of 10 to 12 per exercise."),
+             ("When should I increase the weight?", "When you complete every set at the top of the rep range with good form and 2 or 3 reps in reserve, add a little load next session."),
+             ("Should I train to failure?", "No. Finish each set with 2 or 3 reps in reserve. Beginners tend to underestimate how many reps they have left."),
+             ("Should I test my one-rep max?", "Not as a beginner: your technique under maximal loads is not stable yet. You can estimate it with our free calculator."),
+             ("What happens after the 7-day free trial?", "Nothing is charged automatically. If you like it, choose a pack. If not, you just stop getting the plan.")]},
+]
+
+
 def routine_html(L):
     t = PPL_T[L]
     days = ""
@@ -262,14 +403,14 @@ CSS = """*{box-sizing:border-box;margin:0;padding:0}body{width:100%;overflow-x:h
 h2{font-size:clamp(1.4rem,2.4vw,2.1rem);font-weight:900;margin-bottom:18px}h3{font-size:1.08rem;margin-bottom:6px}p{color:#a0aec0;line-height:1.65}.lead{font-size:1.12rem;max-width:860px;margin-bottom:24px}
 .b{display:inline-flex;align-items:center;justify-content:center;font-weight:900;padding:15px 24px;border-radius:10px;text-decoration:none;border:1px solid transparent}.g{background:linear-gradient(135deg,#d4af37,#f3d266);color:#0b0b0b}.o{border-color:rgba(255,255,255,.18);color:#fff}
 .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:12px}.note{font-size:.88rem;color:#cbd5e1}.s{padding:clamp(44px,6vw,80px) 0;border-bottom:1px solid rgba(255,255,255,.08)}
-.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.g5{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.c{background:#12151c;border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:22px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.g5{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.c{background:#12151c;border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:22px}
 .c.best{border-color:#d4af37;background:linear-gradient(180deg,#1a170b,#12151c 45%)}.pr{font-size:1.8rem;font-weight:900;margin:6px 0}.pr small{font-size:.85rem;color:#a0aec0}.c .b{width:100%;margin-top:14px}
 .cred{display:flex;flex-wrap:wrap;gap:10px}.cred span{border:1px solid rgba(212,175,55,.4);border-radius:20px;padding:8px 14px;color:#f3d266;font-weight:700;font-size:.9rem}
 details{background:#12151c;border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:16px 18px;margin-bottom:12px}summary{cursor:pointer;font-weight:800}details p{margin-top:8px}
 .n{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(212,175,55,.4);color:#d4af37;font-weight:900;margin-bottom:12px}
 .f{padding:30px clamp(16px,4vw,64px);font-size:.85rem;color:#718096}.f a{color:#cbd5e1}
 table.rt{width:100%;border-collapse:collapse;margin-top:8px}.rt th,.rt td{text-align:left;padding:8px 6px;border-bottom:1px solid rgba(255,255,255,.08);color:#cbd5e1;font-size:.95rem}.rt th{color:#d4af37;font-size:.8rem;text-transform:uppercase;letter-spacing:.8px}.rt a,.more a{color:#f3d266}
-@media(max-width:1100px){.g5{grid-template-columns:repeat(3,1fr)}}@media(max-width:800px){.g3,.g5{grid-template-columns:1fr}}"""
+@media(max-width:1100px){.g5{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(2,1fr)}}@media(max-width:800px){.g3,.g4,.g5{grid-template-columns:1fr}}"""
 
 
 def e(s):
@@ -321,7 +462,7 @@ def page(pg):
 <p class="note">{e(t['nocard'])}</p>
 </div></section>
 <section class="s"><div class="w"><div class="g3">{pts}</div></div></section>
-{routine_html(L) if pg.get("routine") else ""}{pg.get("body", "")}
+{routine_html(L) if pg.get("routine") else ""}{beginner_html(L) if pg.get("beginner") else ""}{pg.get("body", "")}
 <section class="s"><div class="w"><h2>{e(t['how'])}</h2><div class="g3">{steps}</div></div></section>
 <section class="s" id="plans"><div class="w"><h2>{e(t['plans_t'])}</h2><div class="g5">{plans}</div><p class="note" style="margin-top:14px">💳 {e(t['eur'])}</p></div></section>
 {"" if pg.get("no_creds") else f"""<section class="s"><div class="w"><h2>{e(t['coach'])}</h2><div class="cred">{creds}</div></div></section>
