@@ -1,16 +1,16 @@
 {
-  "fecha": "16/12/2026",
+  "fecha": "17/12/2026",
   "items": [
     {
       "t": "Guía",
-      "n": "Variabilidad de la frecuencia cardiaca (VFC)",
-      "n_en": "Heart Rate Variability (HRV)",
-      "u": "guia-variabilidad-de-la-frecuencia-cardiaca.html"
+      "n": "Ejercicio con diabetes tipo 1 y tipo 2",
+      "n_en": "Exercise with Type 1 and Type 2 Diabetes",
+      "u": "guia-ejercicio-y-diabetes.html"
     },
     {
       "t": "Artículo",
-      "n": "Sentadilla: 5 claves de técnica",
-      "u": "blog-tecnica-sentadilla.html"
+      "n": "Press de banca seguro y fuerte",
+      "u": "blog-tecnica-press-banca.html"
     },
     {
       "t": "Ejercicio",

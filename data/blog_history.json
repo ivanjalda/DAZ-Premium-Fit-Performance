@@ -1,5 +1,22 @@
 [
   {
+    "id": "tecnica-press-banca",
+    "category": "TÉCNICA",
+    "title": "Press de banca seguro y fuerte",
+    "summary": "Una buena posición en el banco protege los hombros y te permite mover más peso.",
+    "points": [
+      "Escápulas juntas y hacia abajo durante todo el movimiento.",
+      "Ligero arco natural en la espalda y pies firmes en el suelo.",
+      "La barra baja a la parte baja del pecho, codos a unos 45–70 grados.",
+      "Usa siempre seguros o un compañero cuando entrenes pesado."
+    ],
+    "tip": "Si te molesta el hombro, cierra un poco el agarre y baja más controlado.",
+    "date": "17/12/2026",
+    "iso": "2026-12-17",
+    "read_time": "2 min",
+    "page": "blog-tecnica-press-banca.html"
+  },
+  {
     "id": "tecnica-sentadilla",
     "category": "TÉCNICA",
     "title": "Sentadilla: 5 claves de técnica",
