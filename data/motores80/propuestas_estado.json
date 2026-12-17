@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "landings": [
   {
    "borrador": "404.html",
@@ -8,18 +8,18 @@
   },
   {
    "borrador": "beginner-gym-routine.html",
-   "cobertura": 0.33,
-   "estado": "pendiente"
+   "cobertura": 1.0,
+   "estado": "aplicada"
   },
   {
    "borrador": "calorie-deficit-to-lose-fat.html",
-   "cobertura": 0.25,
-   "estado": "pendiente"
+   "cobertura": 1.0,
+   "estado": "aplicada"
   },
   {
    "borrador": "creatine-dosage.html",
-   "cobertura": 0.0,
-   "estado": "pendiente"
+   "cobertura": 1.0,
+   "estado": "aplicada"
   },
   {
    "borrador": "evidence-based-supplements.html",
@@ -48,12 +48,12 @@
   },
   {
    "borrador": "how-much-protein-per-day.html",
-   "cobertura": 0.25,
-   "estado": "pendiente"
+   "cobertura": 1.0,
+   "estado": "aplicada"
   },
   {
    "borrador": "how-to-build-muscle.html",
-   "cobertura": 0.0,
+   "cobertura": 0.5,
    "estado": "pendiente"
   },
   {
@@ -68,8 +68,8 @@
   },
   {
    "borrador": "rutina-de-gimnasio-para-principiantes.html",
-   "cobertura": 0.67,
-   "estado": "pendiente"
+   "cobertura": 1.0,
+   "estado": "cubierta por otra página"
   },
   {
    "borrador": "rutina-push-pull-legs.html",

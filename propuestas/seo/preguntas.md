@@ -1,6 +1,6 @@
 # Búsquedas de compra y comparación sin respuesta en la web
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-16
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -29,10 +29,7 @@
 - nutricionista deportivo online: ¿cuál es la mejor opción?
 - nutricionista deportivo online: errores comunes
 - nutricionista deportivo online: guía paso a paso
-- rutina de gimnasio para principiantes: ¿cuánto cuesta?
-- rutina de gimnasio para principiantes: ¿cuál es la mejor opción?
 - rutina de gimnasio para principiantes: errores comunes
-- rutina de gimnasio para principiantes: guía paso a paso
 - online personal trainer: what is the best option?
 - online personal trainer: common mistakes
 - online personal trainer: step-by-step guide
@@ -42,18 +39,11 @@
 - push pull legs routine: what is the best option?
 - push pull legs routine: common mistakes
 - push pull legs routine: step-by-step guide
-- how much protein per day: how much does it cost?
-- how much protein per day: what is the best option?
 - how much protein per day: common mistakes
 - how much protein per day: step-by-step guide
-- creatine dosage: how much does it cost?
-- creatine dosage: what is the best option?
 - creatine dosage: common mistakes
 - creatine dosage: step-by-step guide
-- calorie deficit to lose fat: how much does it cost?
-- calorie deficit to lose fat: what is the best option?
 - calorie deficit to lose fat: common mistakes
-- calorie deficit to lose fat: step-by-step guide
 - progressive overload: how much does it cost?
 - progressive overload: what is the best option?
 - progressive overload: common mistakes
@@ -73,7 +63,4 @@
 - online nutrition coach: what is the best option?
 - online nutrition coach: common mistakes
 - online nutrition coach: step-by-step guide
-- beginner gym routine: how much does it cost?
-- beginner gym routine: what is the best option?
 - beginner gym routine: common mistakes
-- beginner gym routine: step-by-step guide

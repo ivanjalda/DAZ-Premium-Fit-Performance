@@ -3,27 +3,7 @@
   {
    "cobertura": 0.0,
    "idioma": "en",
-   "q": "creatine dosage price"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "calorie deficit to lose fat price"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
    "q": "progressive overload price"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "how many sets per muscle per week price"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "how to build muscle price"
   },
   {
    "cobertura": 0.0,
@@ -31,19 +11,14 @@
    "q": "evidence based supplements price"
   },
   {
-   "cobertura": 0.2,
+   "cobertura": 0.17,
    "idioma": "en",
-   "q": "how much protein per day price"
+   "q": "how many sets per muscle per week price"
   },
   {
-   "cobertura": 0.25,
+   "cobertura": 0.33,
    "idioma": "en",
-   "q": "beginner gym routine price"
-  },
-  {
-   "cobertura": 0.5,
-   "idioma": "es",
-   "q": "rutina de gimnasio para principiantes precio"
+   "q": "how to build muscle price"
   },
   {
    "cobertura": 0.6,
@@ -61,14 +36,9 @@
    "q": "suplementos con evidencia precio"
   },
   {
-   "cobertura": 0.0,
+   "cobertura": 0.67,
    "idioma": "en",
-   "q": "creatine dosage for beginners"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "calorie deficit to lose fat for beginners"
+   "q": "creatine dosage price"
   },
   {
    "cobertura": 0.0,
@@ -78,27 +48,17 @@
   {
    "cobertura": 0.0,
    "idioma": "en",
-   "q": "how many sets per muscle per week for beginners"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "how to build muscle for beginners"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
    "q": "evidence based supplements for beginners"
   },
   {
-   "cobertura": 0.2,
+   "cobertura": 0.17,
    "idioma": "en",
-   "q": "how much protein per day for beginners"
+   "q": "how many sets per muscle per week for beginners"
   },
   {
-   "cobertura": 0.25,
+   "cobertura": 0.33,
    "idioma": "en",
-   "q": "beginner gym routine for beginners"
+   "q": "how to build muscle for beginners"
   },
   {
    "cobertura": 0.6,
@@ -117,53 +77,23 @@
   },
   {
    "cobertura": 0.67,
-   "idioma": "es",
-   "q": "rutina de gimnasio para principiantes para principiantes"
-  },
-  {
-   "cobertura": 0.0,
    "idioma": "en",
-   "q": "creatine dosage step by step"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "calorie deficit to lose fat step by step"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "progressive overload step by step"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "how many sets per muscle per week step by step"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "how to build muscle step by step"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "evidence based supplements step by step"
-  },
-  {
-   "cobertura": 0.2,
-   "idioma": "en",
-   "q": "how much protein per day step by step"
+   "q": "creatine dosage for beginners"
   },
   {
    "cobertura": 0.25,
    "idioma": "en",
-   "q": "beginner gym routine step by step"
+   "q": "evidence based supplements step by step"
   },
   {
-   "cobertura": 0.5,
-   "idioma": "es",
-   "q": "rutina de gimnasio para principiantes paso a paso"
+   "cobertura": 0.33,
+   "idioma": "en",
+   "q": "progressive overload step by step"
+  },
+  {
+   "cobertura": 0.33,
+   "idioma": "en",
+   "q": "how many sets per muscle per week step by step"
   },
   {
    "cobertura": 0.6,
@@ -181,24 +111,24 @@
    "q": "suplementos con evidencia paso a paso"
   },
   {
+   "cobertura": 0.67,
+   "idioma": "en",
+   "q": "creatine dosage step by step"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "en",
+   "q": "how to build muscle step by step"
+  },
+  {
    "cobertura": 0.17,
    "idioma": "en",
    "q": "how many sets per muscle per week free"
   },
   {
-   "cobertura": 0.2,
-   "idioma": "en",
-   "q": "calorie deficit to lose fat free"
-  },
-  {
    "cobertura": 0.25,
    "idioma": "en",
    "q": "evidence based supplements free"
-  },
-  {
-   "cobertura": 0.33,
-   "idioma": "en",
-   "q": "creatine dosage free"
   },
   {
    "cobertura": 0.33,
@@ -209,16 +139,6 @@
    "cobertura": 0.33,
    "idioma": "en",
    "q": "how to build muscle free"
-  },
-  {
-   "cobertura": 0.4,
-   "idioma": "en",
-   "q": "how much protein per day free"
-  },
-  {
-   "cobertura": 0.5,
-   "idioma": "en",
-   "q": "beginner gym routine free"
   },
   {
    "cobertura": 0.6,
@@ -236,14 +156,9 @@
    "q": "suplementos con evidencia gratis"
   },
   {
-   "cobertura": 0.0,
+   "cobertura": 0.67,
    "idioma": "en",
-   "q": "creatine dosage example"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "calorie deficit to lose fat example"
+   "q": "creatine dosage free"
   },
   {
    "cobertura": 0.0,
@@ -253,32 +168,17 @@
   {
    "cobertura": 0.0,
    "idioma": "en",
-   "q": "how many sets per muscle per week example"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "how to build muscle example"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
    "q": "evidence based supplements example"
   },
   {
-   "cobertura": 0.2,
+   "cobertura": 0.17,
    "idioma": "en",
-   "q": "how much protein per day example"
+   "q": "how many sets per muscle per week example"
   },
   {
-   "cobertura": 0.25,
+   "cobertura": 0.33,
    "idioma": "en",
-   "q": "beginner gym routine example"
-  },
-  {
-   "cobertura": 0.5,
-   "idioma": "es",
-   "q": "rutina de gimnasio para principiantes ejemplo"
+   "q": "how to build muscle example"
   },
   {
    "cobertura": 0.6,
@@ -291,14 +191,9 @@
    "q": "suplementos con evidencia ejemplo"
   },
   {
-   "cobertura": 0.0,
+   "cobertura": 0.67,
    "idioma": "en",
-   "q": "creatine dosage calculator"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "calorie deficit to lose fat calculator"
+   "q": "creatine dosage example"
   },
   {
    "cobertura": 0.0,
@@ -308,32 +203,17 @@
   {
    "cobertura": 0.0,
    "idioma": "en",
-   "q": "how many sets per muscle per week calculator"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "how to build muscle calculator"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
    "q": "evidence based supplements calculator"
   },
   {
-   "cobertura": 0.2,
+   "cobertura": 0.17,
    "idioma": "en",
-   "q": "how much protein per day calculator"
+   "q": "how many sets per muscle per week calculator"
   },
   {
-   "cobertura": 0.25,
+   "cobertura": 0.33,
    "idioma": "en",
-   "q": "beginner gym routine calculator"
-  },
-  {
-   "cobertura": 0.5,
-   "idioma": "es",
-   "q": "rutina de gimnasio para principiantes calculadora"
+   "q": "how to build muscle calculator"
   },
   {
    "cobertura": 0.6,
@@ -351,14 +231,9 @@
    "q": "suplementos con evidencia calculadora"
   },
   {
-   "cobertura": 0.0,
+   "cobertura": 0.67,
    "idioma": "en",
-   "q": "creatine dosage common mistakes"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "calorie deficit to lose fat common mistakes"
+   "q": "creatine dosage calculator"
   },
   {
    "cobertura": 0.0,
@@ -368,32 +243,17 @@
   {
    "cobertura": 0.0,
    "idioma": "en",
-   "q": "how many sets per muscle per week common mistakes"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "how to build muscle common mistakes"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
    "q": "evidence based supplements common mistakes"
   },
   {
-   "cobertura": 0.17,
+   "cobertura": 0.14,
    "idioma": "en",
-   "q": "how much protein per day common mistakes"
+   "q": "how many sets per muscle per week common mistakes"
   },
   {
-   "cobertura": 0.2,
+   "cobertura": 0.25,
    "idioma": "en",
-   "q": "beginner gym routine common mistakes"
-  },
-  {
-   "cobertura": 0.4,
-   "idioma": "es",
-   "q": "rutina de gimnasio para principiantes errores comunes"
+   "q": "how to build muscle common mistakes"
   },
   {
    "cobertura": 0.5,
@@ -409,6 +269,11 @@
    "cobertura": 0.5,
    "idioma": "es",
    "q": "suplementos con evidencia errores comunes"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "en",
+   "q": "creatine dosage common mistakes"
   },
   {
    "cobertura": 0.6,
@@ -437,6 +302,11 @@
   },
   {
    "cobertura": 0.6,
+   "idioma": "es",
+   "q": "rutina de gimnasio para principiantes errores comunes"
+  },
+  {
+   "cobertura": 0.6,
    "idioma": "en",
    "q": "online personal trainer common mistakes"
   },
@@ -449,6 +319,11 @@
    "cobertura": 0.6,
    "idioma": "en",
    "q": "online nutrition coach common mistakes"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "en",
+   "q": "beginner gym routine common mistakes"
   },
   {
    "cobertura": 0.67,
@@ -471,14 +346,14 @@
    "q": "push pull legs routine common mistakes"
   },
   {
-   "cobertura": 0.0,
+   "cobertura": 0.67,
    "idioma": "en",
-   "q": "creatine dosage complete guide"
+   "q": "how much protein per day common mistakes"
   },
   {
-   "cobertura": 0.0,
+   "cobertura": 0.67,
    "idioma": "en",
-   "q": "calorie deficit to lose fat complete guide"
+   "q": "calorie deficit to lose fat common mistakes"
   },
   {
    "cobertura": 0.0,
@@ -488,32 +363,22 @@
   {
    "cobertura": 0.0,
    "idioma": "en",
+   "q": "evidence based supplements complete guide"
+  },
+  {
+   "cobertura": 0.14,
+   "idioma": "en",
    "q": "how many sets per muscle per week complete guide"
   },
   {
-   "cobertura": 0.0,
+   "cobertura": 0.25,
    "idioma": "en",
    "q": "how to build muscle complete guide"
   },
   {
-   "cobertura": 0.0,
+   "cobertura": 0.5,
    "idioma": "en",
-   "q": "evidence based supplements complete guide"
-  },
-  {
-   "cobertura": 0.17,
-   "idioma": "en",
-   "q": "how much protein per day complete guide"
-  },
-  {
-   "cobertura": 0.2,
-   "idioma": "en",
-   "q": "beginner gym routine complete guide"
-  },
-  {
-   "cobertura": 0.4,
-   "idioma": "es",
-   "q": "rutina de gimnasio para principiantes guía completa"
+   "q": "creatine dosage complete guide"
   },
   {
    "cobertura": 0.6,
@@ -537,6 +402,11 @@
   },
   {
    "cobertura": 0.6,
+   "idioma": "es",
+   "q": "rutina de gimnasio para principiantes guía completa"
+  },
+  {
+   "cobertura": 0.6,
    "idioma": "en",
    "q": "online personal trainer complete guide"
   },
@@ -549,6 +419,11 @@
    "cobertura": 0.6,
    "idioma": "en",
    "q": "online nutrition coach complete guide"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "en",
+   "q": "beginner gym routine complete guide"
   },
   {
    "cobertura": 0.67,
@@ -569,6 +444,16 @@
    "cobertura": 0.67,
    "idioma": "en",
    "q": "push pull legs routine complete guide"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "en",
+   "q": "how much protein per day complete guide"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "en",
+   "q": "calorie deficit to lose fat complete guide"
   }
  ]
 }

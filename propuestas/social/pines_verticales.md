@@ -1,33 +1,12 @@
 # Imágenes verticales para Pinterest
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-16
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Crear con foto real y el logo; nada de renders planos ni recortes feos.
 
 0 páginas ya tienen imagen vertical.
 
 Sin versión vertical:
-- guia-creatina-que-es-y-formas.html (sin imagen propia)
-- guia-hierro.html (sin imagen propia)
-- guia-tension-longitud-velocidad-y-contracciones.html (sin imagen propia)
-- guia-vitamina-d.html (sin imagen propia)
-- guia-electrolitos-e-hidratacion.html (sin imagen propia)
-- guia-magnesio-y-zinc.html (sin imagen propia)
-- guia-cuanta-proteina-y-cuando-tomarla.html (sin imagen propia)
-- guia-leer-etiqueta-y-riesgo-de-dopaje.html (sin imagen propia)
-- guia-melatonina-y-ayudas-para-dormir.html (sin imagen propia)
-- guia-composicion-corporal.html (sin imagen propia)
-- push-pull-legs-routine.html (sin imagen propia)
-- guia-objetivos-smart.html (sin imagen propia)
-- guia-core-que-es-y-respiracion.html (sin imagen propia)
-- faq.html (sin imagen propia)
-- guia-habitos-y-adherencia.html (sin imagen propia)
-- guia-plan-de-accion-paso-a-paso.html (sin imagen propia)
-- guia-creencias-limitantes.html (sin imagen propia)
-- guia-preguntas-de-coaching-para-ti.html (sin imagen propia)
-- guia-inteligencia-emocional-en-el-entrenamiento.html (sin imagen propia)
-- guia-proteina-vegetal.html (sin imagen propia)
-- guia-dialogo-interno-y-visualizacion.html (sin imagen propia)
 - guia-hmb.html (sin imagen propia)
 - guia-modelo-grow.html (sin imagen propia)
 - guia-disciplina-frente-a-motivacion.html (sin imagen propia)
@@ -37,3 +16,24 @@ Sin versión vertical:
 - guia-caseina-proteina-de-liberacion-lenta.html (sin imagen propia)
 - guia-beta-alanina.html (sin imagen propia)
 - guia-superar-el-estancamiento-mental.html (sin imagen propia)
+- guia-entrenar-en-equipo-o-en-pareja.html (sin imagen propia)
+- legal.html (sin imagen propia)
+- guia-multivitaminicos.html (sin imagen propia)
+- biblioteca.html (sin imagen propia)
+- guia-motivacion-que-dura.html (sin imagen propia)
+- premium.html (sin imagen propia)
+- entrenador-personal-online.html (sin imagen propia)
+- online-personal-trainer.html (sin imagen propia)
+- nutricionista-deportivo-online.html (sin imagen propia)
+- plan-de-entrenamiento-y-dieta.html (sin imagen propia)
+- online-nutrition-coach.html (sin imagen propia)
+- workout-and-meal-plan.html (sin imagen propia)
+- calculadoras.html (sin imagen propia)
+- perfil.html (sin imagen propia)
+- start.html (sin imagen propia)
+- blog-creatina-dosis-correcta.html (sin imagen propia)
+- rutina.html (sin imagen propia)
+- blog-proteina-diaria-cuanta.html (sin imagen propia)
+- blog-deficit-calorico-perder-grasa.html (sin imagen propia)
+- blog-series-por-musculo-semana.html (sin imagen propia)
+- blog-fallo-muscular-cuando.html (sin imagen propia)

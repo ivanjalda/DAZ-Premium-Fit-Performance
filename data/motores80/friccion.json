@@ -1,10 +1,8 @@
 {
  "paginas": [
   {
-   "motivos": [
-    "sin botón de conversión"
-   ],
-   "nota": 75,
+   "motivos": [],
+   "nota": 100,
    "ruta": "perfil.html"
   },
   {

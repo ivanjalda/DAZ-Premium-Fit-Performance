@@ -1,11 +1,15 @@
 {
  "dias": {
+  "3": [
+   "beginner-gym-routine.html",
+   "mapa-web.html"
+  ],
   "7": [
+   "beginner-gym-routine.html",
    "blog-cafeina-preentreno.html",
    "blog-calentamiento-eficaz.html",
    "blog-carbohidratos-entreno.html",
-   "blog-cardio-y-musculo.html",
-   "blog-creatina-dosis-correcta.html"
+   "blog-cardio-y-musculo.html"
   ]
  },
  "oficiales": [

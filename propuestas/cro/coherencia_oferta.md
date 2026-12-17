@@ -1,10 +1,10 @@
 # Coherencia de la oferta
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-16
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Corregir a mano el texto que no coincida; los precios nunca se tocan desde aquí.
 
-Duraciones de prueba gratuita encontradas: {7: 60}
+Duraciones de prueba gratuita encontradas: {3: 2, 7: 68}
 
-Precios mensuales mencionados: {1.99: 58, 2.99: 8, 4.99: 7}
+Precios mensuales mencionados: {1.99: 61, 2.99: 9, 4.99: 8}
 Precios oficiales (negocio.json): [0.0, 1.99, 2.99, 4.99]

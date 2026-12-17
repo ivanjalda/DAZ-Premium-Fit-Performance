@@ -67,6 +67,12 @@
    "pagina": "nutricionista-deportivo-online.html"
   },
   {
+   "idioma": "es",
+   "k": "rutina de gimnasio para principiantes",
+   "mejor": 1.0,
+   "pagina": "rutina-gimnasio-principiantes.html"
+  },
+  {
    "idioma": "en",
    "k": "online personal trainer",
    "mejor": 1.0,
@@ -86,36 +92,36 @@
   },
   {
    "idioma": "en",
-   "k": "online nutrition coach",
-   "mejor": 1.0,
-   "pagina": "online-nutrition-coach.html"
-  }
- ],
- "gaps": [
-  {
-   "idioma": "es",
-   "k": "rutina de gimnasio para principiantes",
-   "mejor": 0.6666666666666666,
-   "pagina": "rutina.html"
-  },
-  {
-   "idioma": "en",
    "k": "how much protein per day",
-   "mejor": 0.25,
-   "pagina": "start.html"
+   "mejor": 1.0,
+   "pagina": "how-much-protein-per-day.html"
   },
   {
    "idioma": "en",
    "k": "creatine dosage",
-   "mejor": 0.0,
-   "pagina": "workout-and-meal-plan.html"
+   "mejor": 1.0,
+   "pagina": "creatine-dosage.html"
   },
   {
    "idioma": "en",
    "k": "calorie deficit to lose fat",
-   "mejor": 0.25,
-   "pagina": "blog-deficit-calorico-perder-grasa.html"
+   "mejor": 1.0,
+   "pagina": "calorie-deficit-to-lose-fat.html"
   },
+  {
+   "idioma": "en",
+   "k": "online nutrition coach",
+   "mejor": 1.0,
+   "pagina": "online-nutrition-coach.html"
+  },
+  {
+   "idioma": "en",
+   "k": "beginner gym routine",
+   "mejor": 1.0,
+   "pagina": "beginner-gym-routine.html"
+  }
+ ],
+ "gaps": [
   {
    "idioma": "en",
    "k": "progressive overload",
@@ -126,25 +132,19 @@
    "idioma": "en",
    "k": "how many sets per muscle per week",
    "mejor": 0.2,
-   "pagina": "guia-tecnicas-avanzadas-de-musculacion.html"
+   "pagina": "how-much-protein-per-day.html"
   },
   {
    "idioma": "en",
    "k": "how to build muscle",
-   "mejor": 0.0,
-   "pagina": "workout-and-meal-plan.html"
+   "mejor": 0.5,
+   "pagina": "calorie-deficit-to-lose-fat.html"
   },
   {
    "idioma": "en",
    "k": "evidence based supplements",
    "mejor": 0.0,
    "pagina": "workout-and-meal-plan.html"
-  },
-  {
-   "idioma": "en",
-   "k": "beginner gym routine",
-   "mejor": 0.3333333333333333,
-   "pagina": "push-pull-legs-routine.html"
   }
  ]
 }

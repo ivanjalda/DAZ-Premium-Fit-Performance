@@ -1,17 +1,21 @@
 # Preguntas sin respuesta directa
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-16
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 | Página | Pregunta | Palabras |
 |---|---|---|
+| beginner-gym-routine.html | How it works | 0 |
 | biblioteca.html | ¿Hay que llegar al fallo muscular? | 1 |
 | biblioteca.html | ¿Cuánto descansar entre series? | 1 |
 | biblioteca.html | ¿Cuántas series por músculo a la semana? | 1 |
 | biblioteca.html | Cómo perder grasa sin perder músculo | 1 |
 | biblioteca.html | ¿Cuánta proteína necesitas al día para ganar músculo? | 1 |
 | calculadoras.html | ¿Quieres que lo calculemos y ajustemos cada semana por ti? | 0 |
+| calorie-deficit-to-lose-fat.html | How to calculate your deficit, step by step | 0 |
+| calorie-deficit-to-lose-fat.html | How it works | 0 |
+| creatine-dosage.html | How it works | 0 |
 | ejercicio-curl-biceps.html | Cómo se hace | 0 |
 | ejercicio-dominadas.html | Cómo se hace | 0 |
 | ejercicio-elevaciones-laterales.html | Cómo se hace | 0 |
@@ -128,6 +132,8 @@
 | guia.html | Multivitamínicos: ¿los necesitas? | 0 |
 | guia.html | Cómo superar un estancamiento con la mente | 0 |
 | guia.html | ¿Quieres que lo apliquemos por ti? | 0 |
+| how-much-protein-per-day.html | How to spread it through the day | 0 |
+| how-much-protein-per-day.html | How it works | 0 |
 | legal.html | Qué datos usamos | 0 |
 | nutricion.html | Cómo calcular tus calorías: metabolismo basal y factor de ac | 0 |
 | nutricion.html | Cómo leer las etiquetas de los alimentos | 0 |
@@ -135,8 +141,10 @@
 | online-nutrition-coach.html | How it works | 0 |
 | online-personal-trainer.html | How it works | 0 |
 | plan-de-entrenamiento-y-dieta.html | Cómo funciona | 0 |
+| pre-workout-caffeine.html | What you need to know | 0 |
 | push-pull-legs-routine.html | How to schedule it | 16 |
 | push-pull-legs-routine.html | How it works | 0 |
+| rutina-gimnasio-principiantes.html | Cómo funciona | 0 |
 | rutina-push-pull-legs.html | Cómo repartirla en la semana | 17 |
 | rutina-push-pull-legs.html | Cómo funciona | 0 |
 | suplementacion.html | Cómo leer la etiqueta de un suplemento y evitar el dopaje | 0 |

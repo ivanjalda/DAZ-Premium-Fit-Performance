@@ -1,11 +1,13 @@
 # Enlaces internos sugeridos
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-16
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 | Desde | Hacia | Texto del enlace |
 |---|---|---|
+| beginner-gym-routine.html | workout-and-meal-plan.html | A workout and meal plan made for you, not a template |
+| beginner-gym-routine.html | online-nutrition-coach.html | Your macros and meal plan, done for you every day |
 | biblioteca.html | guia-repeticiones-descansos-y-orden-de-ejercicios.html | Repeticiones, descansos y orden de los ejercicios para hipertrofia |
 | biblioteca.html | guia-progresion-del-entrenamiento-de-core.html | Progresión del entrenamiento de core: ejercicios anti-movimiento |
 | blog-cafeina-preentreno.html | guia-que-comer-antes-durante-y-despues-de-entrenar.html | Qué comer antes, durante y después de entrenar |
@@ -37,6 +39,8 @@
 | blog-sobrecarga-progresiva-guia.html | guia-sobrecarga-progresiva-y-doble-progresion.html | Sobrecarga progresiva y doble progresión |
 | blog-sueno-y-musculo.html | plan-de-entrenamiento-y-dieta.html | Un plan de entrenamiento y dieta hecho para ti, no una plantilla |
 | blog-sueno-y-musculo.html | perfil.html | Mi Perfil & Entrenamiento Diario en Telegram |
+| blog-tecnica-press-banca.html | ejercicio-press-banca.html | Press de banca: técnica correcta paso a paso |
+| blog-tecnica-press-banca.html | ejercicio-press-militar.html | Press militar de pie: técnica correcta paso a paso |
 | blog-tecnica-sentadilla.html | ejercicio-sentadilla-barra.html | Sentadilla con barra: técnica correcta paso a paso |
 | blog-tecnica-sentadilla.html | ejercicios.html | Todos los ejercicios por músculo |
 | blog-vitamina-d-deportistas.html | guia-vitamina-d.html | Vitamina D: la vitamina del sol |
@@ -46,6 +50,8 @@
 | calculadoras.html | rutina.html | Crea tu rutina de gimnasio |
 | ciencia.html | guia-repeticiones-descansos-y-orden-de-ejercicios.html | Repeticiones, descansos y orden de los ejercicios para hipertrofia |
 | ciencia.html | guia-como-crece-el-musculo-hipertrofia.html | Cómo crece el músculo: la hipertrofia explicada |
+| creatine-dosage.html | pre-workout-caffeine.html | Pre-workout caffeine: how much and when to take it |
+| creatine-dosage.html | how-much-protein-per-day.html | How much protein per day do you really need? |
 | ejercicio-curl-biceps.html | ejercicio-zancadas.html | Zancadas con mancuernas: técnica correcta paso a paso |
 | ejercicio-curl-biceps.html | ejercicio-sentadilla-barra.html | Sentadilla con barra: técnica correcta paso a paso |
 | ejercicio-dominadas.html | ejercicio-zancadas.html | Zancadas con mancuernas: técnica correcta paso a paso |
@@ -76,8 +82,8 @@
 | ejercicio-sentadilla-barra.html | ejercicio-zancadas.html | Zancadas con mancuernas: técnica correcta paso a paso |
 | ejercicio-zancadas.html | ejercicio-curl-biceps.html | Curl de bíceps con mancuernas: técnica correcta paso a paso |
 | ejercicio-zancadas.html | ejercicio-sentadilla-barra.html | Sentadilla con barra: técnica correcta paso a paso |
+| ejercicios.html | rutina-gimnasio-principiantes.html | Rutina de gimnasio para principiantes: cuerpo completo 3 días |
 | ejercicios.html | guia-volumen-para-hipertrofia-mev-mav-mrv.html | Cuántas series hacer para ganar músculo: MEV, MAV y MRV |
-| ejercicios.html | guia-repeticiones-descansos-y-orden-de-ejercicios.html | Repeticiones, descansos y orden de los ejercicios para hipertrofia |
 | entrenador-personal-online.html | premium.html | Tu entrenador personal en el bolsillo |
 | entrenador-personal-online.html | nutricionista-deportivo-online.html | Tu dieta y tus macros, hechos para ti cada día |
 | entrenamiento.html | nutricion.html | Nutrición por Objetivos & Calculadora en Gramos |
@@ -150,9 +156,3 @@
 | guia-digestion-y-absorcion-de-nutrientes.html | guia-zonas-de-intensidad-en-cardio.html | Zonas de intensidad en el cardio: umbrales y cómo entrenarlas |
 | guia-digestion-y-absorcion-de-nutrientes.html | guia-volumen-para-hipertrofia-mev-mav-mrv.html | Cuántas series hacer para ganar músculo: MEV, MAV y MRV |
 | guia-disciplina-frente-a-motivacion.html | guia-zonas-de-intensidad-en-cardio.html | Zonas de intensidad en el cardio: umbrales y cómo entrenarlas |
-| guia-disciplina-frente-a-motivacion.html | guia-volumen-para-hipertrofia-mev-mav-mrv.html | Cuántas series hacer para ganar músculo: MEV, MAV y MRV |
-| guia-ejercicio-durante-el-embarazo.html | guia-que-comer-antes-durante-y-despues-de-entrenar.html | Qué comer antes, durante y después de entrenar |
-| guia-ejercicio-durante-el-embarazo.html | guia-zonas-de-intensidad-en-cardio.html | Zonas de intensidad en el cardio: umbrales y cómo entrenarlas |
-| guia-ejercicio-e-hipertension.html | guia-zonas-de-intensidad-en-cardio.html | Zonas de intensidad en el cardio: umbrales y cómo entrenarlas |
-| guia-ejercicio-e-hipertension.html | guia-volumen-para-hipertrofia-mev-mav-mrv.html | Cuántas series hacer para ganar músculo: MEV, MAV y MRV |
-| guia-ejercicio-y-diabetes.html | guia-zonas-de-intensidad-en-cardio.html | Zonas de intensidad en el cardio: umbrales y cómo entrenarlas |

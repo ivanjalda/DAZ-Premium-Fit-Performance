@@ -1,11 +1,12 @@
 # Títulos propuestos
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-16
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Revisar y aplicar a mano o con el revisor.
 
 | Página | Problema | Propuesta |
 |---|---|---|
+| beginner-gym-routine.html | largo (73) | Beginner Gym Routine: Free 3-Day Full Body Workout Plan | | DAZ P |
 | biblioteca.html | largo (73) | Biblioteca DAZ: ejercicios, recetas fitness y artículos | | DAZ P |
 | blog-creatina-dosis-correcta.html | largo (69) | Creatina: por qué 3–5 g al día es la dosis correcta | DAZ | DAZ P |
 | blog-proteina-diaria-cuanta.html | largo (71) | ¿Cuánta proteína necesitas al día para ganar músculo? | | DAZ Per |
@@ -13,6 +14,7 @@
 | blog-sueno-y-musculo.html | largo (71) | Dormir para crecer: el sueño también es entrenamiento | | DAZ Per |
 | blog-volumen-limpio-superavit.html | largo (71) | Volumen limpio: el superávit justo para ganar músculo | | DAZ Per |
 | calculadoras.html | largo (84) | Calculadoras Fitness Gratis: Calorías, Macros, 1RM, Grasa | DAZ P |
+| creatine-dosage.html | largo (69) | Creatine Dosage: How Much Per Day, Loading & Timing | DAZ | DAZ P |
 | ejercicio-curl-biceps.html | largo (77) | Curl de bíceps con mancuernas: técnica correcta paso a | DAZ Perf |
 | ejercicio-elevaciones-laterales.html | largo (69) | Elevaciones laterales: técnica correcta paso a paso | DAZ | DAZ P |
 | ejercicio-fondos-triceps.html | largo (67) | Fondos en paralelas: técnica correcta paso a paso | DAZ | DAZ Per |
@@ -100,6 +102,7 @@
 | guia-volumen-para-hipertrofia-mev-mav-mrv.html | largo (78) | Cuántas series hacer para ganar músculo: MEV, MAV y MRV | | DAZ P |
 | guia-zonas-de-intensidad-en-cardio.html | largo (84) | Zonas de intensidad en el cardio: umbrales y cómo | DAZ Performan |
 | guia.html | largo (81) | Guía DAZ: entrenamiento, nutrición, suplementación y | DAZ Perfor |
+| how-much-protein-per-day.html | largo (67) | How Much Protein Per Day? Grams per Pound by Goal | DAZ | DAZ Per |
 | index.html | largo (101) | DAZ Performance | Coaching online de entrenamiento y | DAZ Perfor |
 | legal.html | largo (84) | Aviso legal, privacidad y términos · Legal notice, | DAZ Performa |
 | nutricionista-deportivo-online.html | largo (81) | Nutricionista Deportivo Online: Dieta y Macros desde 2,99 | DAZ P |
@@ -107,6 +110,7 @@
 | online-personal-trainer.html | largo (66) | Affordable Online Personal Trainer from €1.99/mo | DAZ | DAZ Perf |
 | plan-de-entrenamiento-y-dieta.html | largo (73) | Plan de Entrenamiento y Dieta Personalizado en tu Móvil | | DAZ P |
 | premium.html | largo (79) | DAZ Performance Packs | Entrenamiento, Nutrición y | DAZ Performa |
+| rutina-gimnasio-principiantes.html | largo (79) | Rutina de gimnasio para principiantes: cuerpo completo 3 | DAZ Pe |
 | rutina-push-pull-legs.html | largo (66) | Rutina Push Pull Legs (PPL) gratis de 3 y 6 días | DAZ | DAZ Perf |
 | rutina.html | largo (96) | Crea tu rutina de gimnasio personalizada gratis (PPL, | DAZ Perfo |
 | start.html | largo (69) | Start your 7-day free trial · Empieza gratis 7 días | DAZ | DAZ P |

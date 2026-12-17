@@ -1,8 +1,4 @@
 {
- "cafeína": [
-  "blog-cafeina-preentreno.html",
-  "guia-cafeina.html"
- ],
  "carbohidratos": [
   "blog-carbohidratos-entreno.html",
   "guia-carbohidratos-antes-y-despues-de-entrenar.html",
@@ -48,6 +44,11 @@
   "guia-nutricion-para-tenistas.html",
   "guia-nutricion-y-ciclo-menstrual.html",
   "nutricion.html"
+ ],
+ "press": [
+  "blog-tecnica-press-banca.html",
+  "ejercicio-press-banca.html",
+  "ejercicio-press-militar.html"
  ],
  "proteína": [
   "guia-proteina-por-kilo-segun-objetivo.html",

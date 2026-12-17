@@ -1,70 +1,70 @@
 # YouTube
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-16
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## Creatina: qué es, cómo funciona y qué forma elegir
-La creatina es el suplemento con más respaldo científico para ganar fuerza y masa muscular. El monohidrato es la forma más estudiada, eficaz y barata, y el
+## HMB: ¿protege el músculo de verdad?
+El HMB es un derivado de la leucina que puede reducir la degradación muscular. Su beneficio es más claro en principiantes, personas mayores o fases de much
 
 Capítulos:
 00:00 Qué es
-02:00 Qué beneficios tiene
-04:00 Las formas del mercado
-06:00 Quién responde mejor
-08:00 Formas de creatina
-10:00 Claves para aplicarlo
+02:00 Qué dice la evidencia
+04:00 Dosis
+06:00 HMB según perfil
+08:00 Claves para aplicarlo
+10:00 Llévalo a la práctica
 
-Más: https://dazperformance.com/guia-creatina-que-es-y-formas.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://dazperformance.com/guia-hmb.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## Hierro: energía y oxígeno para el músculo
-El hierro transporta el oxígeno en la sangre y es esencial para rendir. Su déficit es frecuente en mujeres y deportistas de resistencia, pero solo se debe 
-
-Capítulos:
-00:00 Para qué sirve
-02:00 Quién tiene más riesgo
-04:00 Cómo mejorar la absorción
-06:00 Nunca sin análisis
-08:00 Hierro: claves prácticas
-10:00 Claves para aplicarlo
-
-Más: https://dazperformance.com/guia-hierro.html?utm_source=youtube&utm_medium=social&utm_campaign=video
-
-## Longitud, velocidad y tipos de contracción
-La fuerza que puede producir un músculo depende de lo estirado que esté y de lo rápido que se mueva. Conocer estas relaciones y los tipos de contracción te
+## El modelo GROW: tu sesión de coaching personal
+GROW es una estructura sencilla de cuatro pasos para pasar de un problema a un plan: meta, realidad, opciones y voluntad. La puedes usar contigo mismo o co
 
 Capítulos:
-00:00 Relación longitud-tensión
-02:00 Relación fuerza-velocidad
-04:00 Concéntrica, excéntrica e isométrica
-06:00 Aplicación práctica
-08:00 Tipos de contracción
+00:00 Por qué preguntas y no consejos
+02:00 Meta y realidad
+04:00 Opciones y voluntad
+06:00 Un ejemplo rápido
+08:00 Preguntas del modelo GROW
 10:00 Claves para aplicarlo
 
-Más: https://dazperformance.com/guia-tension-longitud-velocidad-y-contracciones.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://dazperformance.com/guia-modelo-grow.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## Vitamina D: la vitamina del sol
-La vitamina D es clave para los huesos, el músculo y las defensas, y es muy común tenerla baja, sobre todo en invierno o si pasas mucho tiempo en interiore
+## Disciplina frente a motivación: el autoliderazgo
+La motivación sube y baja; la disciplina es lo que te mantiene en marcha cuando no hay ganas. El autoliderazgo consiste en dirigirte a ti mismo con la mism
 
 Capítulos:
-00:00 Por qué importa
-02:00 Quién suele tenerla baja
-04:00 Cómo suplementar
-06:00 Cuidado con el exceso
-08:00 Vitamina D: referencias
+00:00 Por qué no basta la motivación
+02:00 El autoliderazgo
+04:00 Sistemas mejor que fuerza de voluntad
+06:00 La regla de los cinco minutos
+08:00 Motivación frente a disciplina
 10:00 Claves para aplicarlo
 
-Más: https://dazperformance.com/guia-vitamina-d.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://dazperformance.com/guia-disciplina-frente-a-motivacion.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## Electrolitos e hidratación
-Perder solo un 2 por ciento del peso en sudor ya reduce el rendimiento. Beber bien antes, durante y después, y reponer sodio en sesiones largas o calurosas
+## BCAA y EAA: aminoácidos ramificados y esenciales
+Los BCAA son tres de los nueve aminoácidos esenciales, y los EAA son los nueve juntos. Si comes suficiente proteína, su aporte extra es pequeño; los EAA ti
 
 Capítulos:
-00:00 Qué son los electrolitos
-02:00 Antes y durante
-04:00 Después del ejercicio
-06:00 Señales prácticas
-08:00 Plan de hidratación
-10:00 Claves para aplicarlo
+00:00 Qué son
+02:00 Qué dice la evidencia
+04:00 Cuándo pueden tener sentido
+06:00 BCAA frente a EAA frente a whey
+08:00 Claves para aplicarlo
+10:00 Llévalo a la práctica
 
-Más: https://dazperformance.com/guia-electrolitos-e-hidratacion.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://dazperformance.com/guia-bcaa-y-eaa.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+
+## Entrenamiento de fuerza en adolescentes
+El entrenamiento de fuerza bien supervisado es seguro y beneficioso para los adolescentes. La prioridad es aprender técnica, progresar despacio y disfrutar
+
+Capítulos:
+00:00 Mitos y beneficios
+02:00 Cómo programarlo
+04:00 Variedad, juego y supervisión
+06:00 Progresión orientativa para adolescentes
+08:00 Claves para aplicarlo
+10:00 Llévalo a la práctica
+
+Más: https://dazperformance.com/guia-entrenamiento-de-fuerza-en-adolescentes.html?utm_source=youtube&utm_medium=social&utm_campaign=video

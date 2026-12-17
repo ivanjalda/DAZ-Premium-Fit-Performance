@@ -1,61 +1,61 @@
 # Instagram (7 días)
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-16
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Foto real con logo; sin renders.
 
-## Día 1 · Creatina: qué es, cómo funciona y qué forma elegir
-Lo que casi nadie te cuenta sobre Creatina: qué es, cómo funciona y qué forma elegir
+## Día 1 · HMB: ¿protege el músculo de verdad?
+Lo que casi nadie te cuenta sobre HMB: ¿protege el músculo de verdad?
 
-Carrusel: portada con logo + Qué es | Qué beneficios tiene | Las formas del mercado | Quién responde mejor | Formas de creatina | llamada a la acción.
-Texto: La creatina es el suplemento con más respaldo científico para ganar fuerza y masa muscular. El monohidrato es la forma más estudiada, eficaz y barata, y el
-#creatina #cómo #funciona #forma #elegir #performance
-Link en bio: https://dazperformance.com/guia-creatina-que-es-y-formas.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Qué es | Qué dice la evidencia | Dosis | HMB según perfil | Claves para aplicarlo | llamada a la acción.
+Texto: El HMB es un derivado de la leucina que puede reducir la degradación muscular. Su beneficio es más claro en principiantes, personas mayores o fases de much
+#protege #músculo #verdad #performance
+Link en bio: https://dazperformance.com/guia-hmb.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 2 · Hierro: energía y oxígeno para el músculo
-3 errores con Hierro: energía y oxígeno para el músculo que te cuestan tiempo
+## Día 2 · El modelo GROW: tu sesión de coaching personal
+3 errores con El modelo GROW: tu sesión de coaching personal que te cuestan tiempo
 
-Carrusel: portada con logo + Para qué sirve | Quién tiene más riesgo | Cómo mejorar la absorción | Nunca sin análisis | Hierro: claves prácticas | llamada a la acción.
-Texto: El hierro transporta el oxígeno en la sangre y es esencial para rendir. Su déficit es frecuente en mujeres y deportistas de resistencia, pero solo se debe 
-#hierro #energía #oxígeno #músculo #performance
-Link en bio: https://dazperformance.com/guia-hierro.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Por qué preguntas y no consejos | Meta y realidad | Opciones y voluntad | Un ejemplo rápido | Preguntas del modelo GROW | llamada a la acción.
+Texto: GROW es una estructura sencilla de cuatro pasos para pasar de un problema a un plan: meta, realidad, opciones y voluntad. La puedes usar contigo mismo o co
+#modelo #grow #sesión #coaching #personal #performance
+Link en bio: https://dazperformance.com/guia-modelo-grow.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 3 · Longitud, velocidad y tipos de contracción
-Longitud, velocidad y tipos de contracción: explicado en 30 segundos
+## Día 3 · Disciplina frente a motivación: el autoliderazgo
+Disciplina frente a motivación: el autoliderazgo: explicado en 30 segundos
 
-Carrusel: portada con logo + Relación longitud-tensión | Relación fuerza-velocidad | Concéntrica, excéntrica e isométrica | Aplicación práctica | Tipos de contracción | llamada a la acción.
-Texto: La fuerza que puede producir un músculo depende de lo estirado que esté y de lo rápido que se mueva. Conocer estas relaciones y los tipos de contracción te
-#longitud #velocidad #tipos #contracción #performance
-Link en bio: https://dazperformance.com/guia-tension-longitud-velocidad-y-contracciones.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Por qué no basta la motivación | El autoliderazgo | Sistemas mejor que fuerza de voluntad | La regla de los cinco minutos | Motivación frente a disciplina | llamada a la acción.
+Texto: La motivación sube y baja; la disciplina es lo que te mantiene en marcha cuando no hay ganas. El autoliderazgo consiste en dirigirte a ti mismo con la mism
+#disciplina #frente #motivación #autoliderazgo #performance
+Link en bio: https://dazperformance.com/guia-disciplina-frente-a-motivacion.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 4 · Vitamina D: la vitamina del sol
-Si haces esto con Vitamina D: la vitamina del sol, para ya
+## Día 4 · BCAA y EAA: aminoácidos ramificados y esenciales
+Si haces esto con BCAA y EAA: aminoácidos ramificados y esenciales, para ya
 
-Carrusel: portada con logo + Por qué importa | Quién suele tenerla baja | Cómo suplementar | Cuidado con el exceso | Vitamina D: referencias | llamada a la acción.
-Texto: La vitamina D es clave para los huesos, el músculo y las defensas, y es muy común tenerla baja, sobre todo en invierno o si pasas mucho tiempo en interiore
-#vitamina #performance
-Link en bio: https://dazperformance.com/guia-vitamina-d.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Qué son | Qué dice la evidencia | Cuándo pueden tener sentido | BCAA frente a EAA frente a whey | Claves para aplicarlo | llamada a la acción.
+Texto: Los BCAA son tres de los nueve aminoácidos esenciales, y los EAA son los nueve juntos. Si comes suficiente proteína, su aporte extra es pequeño; los EAA ti
+#bcaa #aminoácidos #ramificados #esenciales #performance
+Link en bio: https://dazperformance.com/guia-bcaa-y-eaa.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 5 · Electrolitos e hidratación
-La forma más sencilla de entender Electrolitos e hidratación
+## Día 5 · Entrenamiento de fuerza en adolescentes
+La forma más sencilla de entender Entrenamiento de fuerza en adolescentes
 
-Carrusel: portada con logo + Qué son los electrolitos | Antes y durante | Después del ejercicio | Señales prácticas | Plan de hidratación | llamada a la acción.
-Texto: Perder solo un 2 por ciento del peso en sudor ya reduce el rendimiento. Beber bien antes, durante y después, y reponer sodio en sesiones largas o calurosas
-#electrolitos #hidratación #performance
-Link en bio: https://dazperformance.com/guia-electrolitos-e-hidratacion.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Mitos y beneficios | Cómo programarlo | Variedad, juego y supervisión | Progresión orientativa para adolescentes | Claves para aplicarlo | llamada a la acción.
+Texto: El entrenamiento de fuerza bien supervisado es seguro y beneficioso para los adolescentes. La prioridad es aprender técnica, progresar despacio y disfrutar
+#entrenamiento #fuerza #adolescentes #performance
+Link en bio: https://dazperformance.com/guia-entrenamiento-de-fuerza-en-adolescentes.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 6 · Magnesio y zinc: minerales que se pierden con el sudor
-Lo que casi nadie te cuenta sobre Magnesio y zinc: minerales que se pierden con el sudor
+## Día 6 · Bicarbonato sódico: el tampón para esfuerzos muy intensos
+Lo que casi nadie te cuenta sobre Bicarbonato sódico: el tampón para esfuerzos muy intensos
 
-Carrusel: portada con logo + Magnesio | Cómo suplementar magnesio | Zinc | Cuidado con el exceso de zinc | Magnesio y zinc | llamada a la acción.
-Texto: El magnesio y el zinc participan en la contracción muscular, la energía, el sueño y las hormonas. Quien entrena mucho y suda bastante puede necesitar algo 
-#magnesio #zinc #minerales #pierden #sudor #performance
-Link en bio: https://dazperformance.com/guia-magnesio-y-zinc.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Para qué sirve | Cómo tomarlo | Cuidado con el estómago | Estrategias con bicarbonato | Claves para aplicarlo | llamada a la acción.
+Texto: El bicarbonato sódico ayuda a neutralizar la acidez en la sangre durante esfuerzos máximos de corta duración. Es eficaz, pero puede dar molestias digestiva
+#bicarbonato #sódico #tampón #esfuerzos #intensos #performance
+Link en bio: https://dazperformance.com/guia-bicarbonato-sodico.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 7 · Cuánta proteína necesitas y cuándo tomarla
-3 errores con Cuánta proteína necesitas y cuándo tomarla que te cuestan tiempo
+## Día 7 · Caseína: la proteína de liberación lenta
+3 errores con Caseína: la proteína de liberación lenta que te cuestan tiempo
 
-Carrusel: portada con logo + Cantidad diaria | Reparto a lo largo del día | La ventana anabólica | Proteína y deportes de resistencia | Proteína diaria según objetivo | llamada a la acción.
-Texto: Para ganar o mantener músculo, la proteína diaria total y su reparto en varias tomas importan mucho más que el batido exacto que uses. Aquí tienes las cant
-#cuánta #proteína #necesitas #cuándo #tomarla #performance
-Link en bio: https://dazperformance.com/guia-cuanta-proteina-y-cuando-tomarla.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Cómo funciona | Cuándo tomarla | Alternativas con comida | Claves para aplicarlo | Llévalo a la práctica | llamada a la acción.
+Texto: La caseína es la proteína mayoritaria de la leche y se digiere despacio, soltando aminoácidos durante varias horas. Es una buena opción antes de dormir o c
+#caseína #proteína #liberación #lenta #performance
+Link en bio: https://dazperformance.com/guia-caseina-proteina-de-liberacion-lenta.html?utm_source=instagram&utm_medium=social&utm_campaign=post

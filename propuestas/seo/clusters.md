@@ -1,6 +1,6 @@
 # Grupos de contenido
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-16
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -8,10 +8,10 @@
 Eje sugerido: guia-frecuencia-de-entrenamiento-por-musculo.html
 
 ## correcta (16 páginas)
-Eje sugerido: ejercicio-curl-biceps.html
+Eje sugerido: ejercicio-jalon-pecho.html
 
 ## técnica (16 páginas)
-Eje sugerido: ejercicio-curl-biceps.html
+Eje sugerido: ejercicio-jalon-pecho.html
 
 ## entrenamiento (15 páginas)
 Eje sugerido: guia-entrenamiento-basado-en-velocidad.html
