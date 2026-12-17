@@ -8,108 +8,178 @@
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html[data-lang="en"] [data-l="es"], html:not([data-lang="en"]) [data-l="en"] { display: none !important; }
-    :root { --gold:#d4af37; --gold-2:#f3d266; --border-gold:rgba(212,175,55,.3); --border:rgba(255,255,255,.1); --text-muted:#a0aec0; --bg:#0b0b0b; --card:#12151c; }
-    body { width:100%; overflow-x:hidden; background:var(--bg); color:#fff; font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
-    a { color:inherit; }
-    .wrap { width:100%; padding:0 clamp(16px,4vw,64px); }
-    section { width:100%; }
-    .kicker { display:inline-block; font-size:.78rem; font-weight:900; color:var(--gold); letter-spacing:1.6px; text-transform:uppercase; margin-bottom:12px; }
-    h1 { font-size:clamp(2rem,4.2vw,3.4rem); font-weight:900; line-height:1.08; margin-bottom:18px; }
-    h1 .g { color:var(--gold); }
-    h2 { font-size:clamp(1.5rem,2.6vw,2.3rem); font-weight:900; line-height:1.15; margin-bottom:10px; }
-    h3 { font-size:1.12rem; font-weight:800; margin-bottom:8px; }
-    p { color:var(--text-muted); line-height:1.65; }
-    .btn { display:inline-flex; align-items:center; gap:8px; font-weight:900; padding:15px 26px; border-radius:10px; text-decoration:none; font-size:1rem; transition:transform .15s,opacity .15s; border:1px solid transparent; cursor:pointer; }
-    .btn:hover { transform:translateY(-2px); }
-    .btn-gold { background:linear-gradient(135deg,var(--gold),var(--gold-2)); color:#0b0b0b; }
-    .btn-ghost { background:transparent; color:#fff; border-color:var(--border); }
-    .btn-ghost:hover { border-color:var(--gold); color:var(--gold); }
+    :root {
+      --gold: #d4af37;
+      --gold-2: #f3d266;
+      --gold-glow: rgba(212, 175, 55, 0.25);
+      --border-gold: rgba(212, 175, 55, .32);
+      --border: rgba(255, 255, 255, .08);
+      --text-muted: #94a3b8;
+      --text-soft: #cbd5e1;
+      --bg: #090a0f;
+      --card: #12151f;
+      --card-alt: #171b28;
+      --badge-bg: rgba(212, 175, 55, 0.12);
+      --hiit-red: #ef4444;
+      --cross-orange: #f97316;
+    }
+    body { width: 100%; min-height: 100vh; overflow-x: hidden; background: var(--bg); color: #fff; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    a { color: inherit; }
+    .wrap { width: 100%; max-width: 100%; padding: 0 clamp(16px, 4vw, 64px); }
+    section { width: 100%; }
+    .kicker { display: inline-flex; align-items: center; gap: 8px; font-size: .8rem; font-weight: 900; color: var(--gold); letter-spacing: 1.8px; text-transform: uppercase; margin-bottom: 12px; }
+    .kicker-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 10px var(--gold); }
+    h1 { font-size: clamp(2.1rem, 4.4vw, 3.6rem); font-weight: 900; line-height: 1.1; margin-bottom: 18px; }
+    h1 .g { color: var(--gold); background: linear-gradient(135deg, var(--gold), #ffe484); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    h2 { font-size: clamp(1.6rem, 2.8vw, 2.4rem); font-weight: 900; line-height: 1.18; margin-bottom: 10px; }
+    h3 { font-size: 1.15rem; font-weight: 800; margin-bottom: 8px; }
+    p { color: var(--text-muted); line-height: 1.65; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-weight: 900; padding: 14px 26px; border-radius: 12px; text-decoration: none; font-size: 1rem; transition: transform .15s, box-shadow .15s, opacity .15s; border: 1px solid transparent; cursor: pointer; text-align: center; }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px var(--gold-glow); }
+    .btn-gold { background: linear-gradient(135deg, var(--gold), var(--gold-2)); color: #0b0b0b; font-weight: 900; }
+    .btn-ghost { background: rgba(255, 255, 255, 0.04); color: #fff; border-color: var(--border); }
+    .btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
 
-    .hero { background:radial-gradient(1200px 500px at 80% -10%,rgba(212,175,55,.18),transparent 60%),linear-gradient(180deg,#12151c 0%,#090b0f 100%); border-bottom:1px solid var(--border); padding:clamp(40px,7vw,90px) 0; }
-    .hero-grid { display:grid; grid-template-columns:1.25fr 1fr; gap:clamp(24px,4vw,56px); align-items:center; }
-    .hero-sub { font-size:1.12rem; max-width:720px; margin-bottom:26px; }
-    .hero-ctas { display:flex; gap:14px; flex-wrap:wrap; margin-bottom:18px; }
-    .hero-note { font-size:.88rem; color:#cbd5e1; }
-    .coach { background:linear-gradient(145deg,#141821,#0a0c11); border:1px solid var(--border-gold); border-radius:18px; padding:26px; box-shadow:0 30px 80px rgba(0,0,0,.45); }
-    .coach .badge { display:inline-block; font-size:.7rem; font-weight:900; letter-spacing:1.2px; color:#0b0b0b; background:var(--gold); border-radius:6px; padding:4px 8px; margin-bottom:12px; }
-    .coach ul { list-style:none; margin:14px 0 4px; }
-    .coach li { display:flex; gap:10px; align-items:flex-start; padding:9px 0; border-bottom:1px solid rgba(255,255,255,.06); color:#e5e7eb; }
-    .coach li:last-child { border-bottom:0; }
-    .tgc { margin-top:16px; background:#0e1621; border:1px solid #1f3a56; border-radius:16px; overflow:hidden; }
-    .tgc-h { display:flex; gap:10px; align-items:center; padding:10px 14px; background:#17212b; border-bottom:1px solid #1f3a56; }
-    .tgc-h img { width:34px; height:34px; border-radius:50%; object-fit:cover; }
-    .tgc-h b { display:block; color:#fff; font-size:.92rem; } .tgc-h small { color:#7f9bb8; font-size:.75rem; }
-    .tgc-b { padding:12px; display:flex; flex-direction:column; gap:8px; background:linear-gradient(180deg,#0e1621,#0b131c); }
-    .bub { position:relative; background:#182533; color:#dbeafe; border-radius:4px 14px 14px 14px; padding:9px 12px 18px; font-size:.84rem; line-height:1.5; max-width:96%; }
-    .bub b { display:block; color:#fff; margin-bottom:3px; } .bub u { text-decoration:none; color:var(--gold); font-weight:800; }
-    .bub i { position:absolute; right:10px; bottom:4px; font-style:normal; font-size:.68rem; color:#6d8aa8; }
-    .tgc-k { display:grid; grid-template-columns:1fr 1fr; gap:6px; } .tgc-k span { text-align:center; background:#22364a; color:#e5f0ff; border-radius:10px; padding:7px; font-size:.8rem; font-weight:700; }
-    .tgc-n { margin:0; padding:8px 14px 12px; font-size:.75rem; color:#94a3b8; }
-    .tg { margin-top:16px; background:#0e1621; border:1px solid #1f3a56; border-radius:14px; padding:14px; font-size:.9rem; color:#dbeafe; line-height:1.55; white-space:pre-line; }
-    .tg b { color:#fff; }
+    /* Hero */
+    .hero { background: radial-gradient(1400px 600px at 85% -10%, rgba(212,175,55,.18), transparent 60%), linear-gradient(180deg, #131722 0%, #090a0f 100%); border-bottom: 1px solid var(--border); padding: clamp(44px, 7vw, 92px) 0; }
+    .hero-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: clamp(24px, 4vw, 56px); align-items: center; }
+    .hero-sub { font-size: 1.12rem; max-width: 740px; margin-bottom: 26px; color: var(--text-soft); }
+    .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 18px; }
+    .hero-note { font-size: .88rem; color: #94a3b8; }
+    .coach { background: linear-gradient(145deg, #141824, #0a0c12); border: 1px solid var(--border-gold); border-radius: 20px; padding: 26px; box-shadow: 0 30px 80px rgba(0,0,0,.5); }
+    .coach .badge { display: inline-block; font-size: .72rem; font-weight: 900; letter-spacing: 1.2px; color: #0b0b0b; background: var(--gold); border-radius: 6px; padding: 4px 10px; margin-bottom: 12px; }
+    .coach ul { list-style: none; margin: 14px 0 4px; }
+    .coach li { display: flex; gap: 10px; align-items: flex-start; padding: 9px 0; border-bottom: 1px solid rgba(255,255,255,.06); color: #e5e7eb; font-size: .95rem; }
+    .coach li:last-child { border-bottom: 0; }
+    .tgc { margin-top: 16px; background: #0e1621; border: 1px solid #1f3a56; border-radius: 16px; overflow: hidden; }
+    .tgc-h { display: flex; gap: 10px; align-items: center; padding: 10px 14px; background: #17212b; border-bottom: 1px solid #1f3a56; }
+    .tgc-h img { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; }
+    .tgc-h b { display: block; color: #fff; font-size: .92rem; } .tgc-h small { color: #7f9bb8; font-size: .75rem; }
+    .tgc-b { padding: 12px; display: flex; flex-direction: column; gap: 8px; background: linear-gradient(180deg,#0e1621,#0b131c); }
+    .bub { position: relative; background: #182533; color: #dbeafe; border-radius: 4px 14px 14px 14px; padding: 9px 12px 18px; font-size: .84rem; line-height: 1.5; max-width: 96%; }
+    .bub b { display: block; color: #fff; margin-bottom: 3px; } .bub u { text-decoration: none; color: var(--gold); font-weight: 800; }
+    .bub i { position: absolute; right: 10px; bottom: 4px; font-style: normal; font-size: .68rem; color: #6d8aa8; }
+    .tgc-k { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; } .tgc-k span { text-align: center; background: #22364a; color: #e5f0ff; border-radius: 10px; padding: 7px; font-size: .8rem; font-weight: 700; }
+    .tgc-n { margin: 0; padding: 8px 14px 12px; font-size: .75rem; color: #94a3b8; }
 
-    .trust { background:#0e1117; border-bottom:1px solid var(--border); padding:16px 0; }
-    .trust-row { display:flex; justify-content:space-between; flex-wrap:wrap; gap:14px 28px; font-size:.9rem; color:#e5e7eb; }
-    .trust-row span b { color:var(--gold); }
+    /* Trust bar */
+    .trust { background: #0c0e14; border-bottom: 1px solid var(--border); padding: 16px 0; }
+    .trust-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px 28px; font-size: .9rem; color: #e5e7eb; }
+    .trust-row span b { color: var(--gold); }
 
-    .block { padding:clamp(48px,7vw,90px) 0; border-bottom:1px solid var(--border); }
-    .head { max-width:860px; margin-bottom:34px; }
-    .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
-    .step { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:26px; }
-    .step .n { width:42px; height:42px; border-radius:50%; display:grid; place-items:center; background:rgba(212,175,55,.12); border:1px solid var(--border-gold); color:var(--gold); font-weight:900; margin-bottom:14px; }
+    /* General Blocks */
+    .block { padding: clamp(48px, 7vw, 90px) 0; border-bottom: 1px solid var(--border); width: 100%; }
+    .head { max-width: 900px; margin-bottom: 34px; }
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .step { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 26px; }
+    .step .n { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--badge-bg); border: 1px solid var(--border-gold); color: var(--gold); font-weight: 900; margin-bottom: 14px; font-size: 1.1rem; }
 
-    .plans { display:grid; grid-template-columns:repeat(5,1fr); gap:16px; align-items:stretch; }
-    .plan { position:relative; background:var(--card); border:1px solid var(--border); border-radius:18px; padding:24px 20px; display:flex; flex-direction:column; }
-    .plan.best { border-color:var(--gold); background:linear-gradient(180deg,#1a170b,#12151c 45%); box-shadow:0 20px 60px rgba(212,175,55,.12); }
-    .plan .ribbon { position:absolute; top:-12px; left:20px; background:var(--gold); color:#0b0b0b; font-size:.7rem; font-weight:900; letter-spacing:1px; padding:5px 10px; border-radius:6px; }
-    .plan .ico { font-size:1.7rem; margin-bottom:8px; }
-    .price { font-size:2.1rem; font-weight:900; margin:8px 0 2px; }
-    .price small { font-size:.9rem; color:var(--text-muted); font-weight:700; }
-    .plan ul { list-style:none; margin:14px 0 20px; flex:1; }
-    .plan li { font-size:.9rem; color:#d1d5db; padding:6px 0 6px 22px; position:relative; line-height:1.45; }
-    .plan li::before { content:"✓"; position:absolute; left:0; color:var(--gold); font-weight:900; }
-    .plan .btn { justify-content:center; width:100%; }
-    .plans-note { margin-top:18px; font-size:.88rem; color:#cbd5e1; }
+    /* Planes */
+    .plans { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; align-items: stretch; }
+    .plan { position: relative; background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 24px 20px; display: flex; flex-direction: column; }
+    .plan.best { border-color: var(--gold); background: linear-gradient(180deg, #1b170c, #12151f 45%); box-shadow: 0 20px 60px rgba(212,175,55,.14); }
+    .plan .ribbon { position: absolute; top: -12px; left: 20px; background: var(--gold); color: #0b0b0b; font-size: .7rem; font-weight: 900; letter-spacing: 1px; padding: 5px 12px; border-radius: 6px; }
+    .plan .ico { font-size: 1.7rem; margin-bottom: 8px; }
+    .price { font-size: 2.1rem; font-weight: 900; margin: 8px 0 2px; }
+    .price small { font-size: .9rem; color: var(--text-muted); font-weight: 700; }
+    .plan ul { list-style: none; margin: 14px 0 20px; flex: 1; }
+    .plan li { font-size: .9rem; color: #d1d5db; padding: 6px 0 6px 22px; position: relative; line-height: 1.45; }
+    .plan li::before { content: "✓"; position: absolute; left: 0; color: var(--gold); font-weight: 900; }
+    .plan .btn { justify-content: center; width: 100%; }
+    .plans-note { margin-top: 18px; font-size: .88rem; color: var(--text-soft); }
 
-    .inc { display:grid; grid-template-columns:repeat(4,1fr); gap:20px; }
-    .inc .card, .tools .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:24px; }
-    .inc .card .e { font-size:1.6rem; margin-bottom:10px; }
-    .creds { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-top:26px; }
-    .cred { border:1px solid var(--border-gold); border-radius:14px; padding:18px; background:rgba(212,175,55,.05); }
-    .cred b { display:block; color:var(--gold-2); margin-bottom:4px; }
+    /* Includes */
+    .inc { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .inc .card, .tools .card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 24px; transition: border-color .2s; }
+    .inc .card:hover, .tools .card:hover { border-color: rgba(212,175,55,.4); }
+    .inc .card .e { font-size: 1.6rem; margin-bottom: 10px; }
+    .creds { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 26px; }
+    .cred { border: 1px solid var(--border-gold); border-radius: 14px; padding: 18px; background: rgba(212,175,55,.05); }
+    .cred b { display: block; color: var(--gold-2); margin-bottom: 4px; }
 
-    .tools { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-top:22px; }
-    .tools .card a { display:inline-block; margin-top:12px; color:var(--gold); font-weight:800; text-decoration:none; }
-    .planner { background:var(--card); border:1px solid var(--border-gold); border-radius:18px; padding:26px; }
-    .calc-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:14px; margin:18px 0; }
-    .field label { display:block; font-size:.74rem; font-weight:800; color:var(--text-muted); text-transform:uppercase; margin-bottom:6px; }
-    .field input, .field select { width:100%; background:#060709; border:1px solid var(--border); color:#fff; padding:12px; border-radius:8px; font-size:1rem; }
-    .kpi-row { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-top:20px; }
-    .kpi { background:#060709; border:1px solid var(--border); border-radius:10px; padding:16px; text-align:center; }
-    .kpi strong { display:block; font-size:1.6rem; color:var(--gold); font-weight:900; }
-    .kpi span { font-size:.8rem; color:var(--text-muted); }
-    .upsell { margin-top:18px; display:flex; flex-wrap:wrap; gap:14px; align-items:center; justify-content:space-between; background:#0e1117; border:1px dashed var(--border-gold); border-radius:12px; padding:16px 18px; }
+    /* Crossfit Section */
+    .crossfit-section { background: radial-gradient(800px 400px at 10% 20%, rgba(249,115,22,.08), transparent 70%), linear-gradient(180deg, #090a0f 0%, #10121a 100%); }
+    .wod-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 22px; margin-top: 24px; }
+    .wod-card { background: var(--card); border: 1px solid rgba(249,115,22,.3); border-radius: 18px; padding: 24px; position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; }
+    .wod-card::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, #f97316, var(--gold)); }
+    .wod-badge { display: inline-flex; align-items: center; gap: 6px; font-size: .75rem; font-weight: 900; letter-spacing: 1px; color: #fff; background: rgba(249,115,22,.25); border: 1px solid rgba(249,115,22,.5); padding: 4px 10px; border-radius: 6px; text-transform: uppercase; margin-bottom: 12px; }
+    .wod-timer { font-size: 1.4rem; font-weight: 900; color: #f97316; margin-bottom: 14px; font-family: monospace; display: flex; align-items: center; gap: 8px; }
+    .wod-list { list-style: none; margin: 12px 0 18px; }
+    .wod-list li { font-size: .92rem; color: #e2e8f0; padding: 7px 0; border-bottom: 1px solid rgba(255,255,255,.06); display: flex; justify-content: space-between; gap: 10px; }
+    .wod-list li:last-child { border-bottom: 0; }
+    .wod-list span.rep { color: var(--gold-2); font-weight: 800; }
+    .wod-note { font-size: .82rem; color: #94a3b8; font-style: italic; background: rgba(0,0,0,.35); padding: 10px 12px; border-radius: 8px; }
 
-    .faq details { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:16px 18px; margin-bottom:12px; }
-    .faq summary { cursor:pointer; font-weight:800; }
-    .faq details p { margin-top:10px; }
+    /* HIIT Section */
+    .hiit-section { background: radial-gradient(800px 400px at 90% 20%, rgba(239,68,68,.08), transparent 70%), linear-gradient(180deg, #10121a 0%, #090a0f 100%); }
+    .hiit-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 22px; margin-top: 24px; }
+    .hiit-card { background: var(--card); border: 1px solid rgba(239,68,68,.3); border-radius: 18px; padding: 24px; position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; }
+    .hiit-card::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, #ef4444, #f59e0b); }
+    .hiit-badge { display: inline-flex; align-items: center; gap: 6px; font-size: .75rem; font-weight: 900; letter-spacing: 1px; color: #fff; background: rgba(239,68,68,.25); border: 1px solid rgba(239,68,68,.5); padding: 4px 10px; border-radius: 6px; text-transform: uppercase; margin-bottom: 12px; }
+    .hiit-ratio { display: flex; gap: 10px; margin: 12px 0 16px; }
+    .hiit-box { flex: 1; text-align: center; padding: 10px; border-radius: 10px; background: rgba(0,0,0,.35); border: 1px solid rgba(255,255,255,.05); }
+    .hiit-box strong { display: block; font-size: 1.25rem; font-weight: 900; color: #ef4444; }
+    .hiit-box span { font-size: .75rem; color: #94a3b8; text-transform: uppercase; font-weight: 700; }
+    .hiit-box.rest strong { color: var(--gold-2); }
+    .hiit-circuits { list-style: none; margin-bottom: 14px; }
+    .hiit-circuits li { font-size: .9rem; color: #e2e8f0; padding: 6px 0; border-bottom: 1px solid rgba(255,255,255,.05); display: flex; align-items: center; gap: 8px; }
+    .hiit-circuits li::before { content: "⚡"; font-size: .85rem; }
 
-    .final { text-align:center; padding:clamp(56px,8vw,100px) 0; background:radial-gradient(900px 400px at 50% 0%,rgba(212,175,55,.16),transparent 70%); }
-    .final .hero-ctas { justify-content:center; }
+    /* Interactive Exercise Catalog */
+    .catalog-section { background: #0b0d14; }
+    .catalog-controls { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 28px; }
+    .filter-btn { background: var(--card); border: 1px solid var(--border); color: #cbd5e1; padding: 9px 18px; border-radius: 10px; font-weight: 800; font-size: .88rem; cursor: pointer; transition: all .2s; }
+    .filter-btn:hover, .filter-btn.active { background: var(--gold); color: #0b0b0b; border-color: var(--gold); }
+    .exercise-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 20px; }
+    .ex-card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 22px; transition: transform .2s, border-color .2s; display: flex; flex-direction: column; justify-content: space-between; }
+    .ex-card:hover { transform: translateY(-3px); border-color: var(--border-gold); }
+    .ex-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 12px; }
+    .ex-tag { font-size: .72rem; font-weight: 800; text-transform: uppercase; padding: 3px 8px; border-radius: 6px; letter-spacing: .6px; }
+    .ex-tag.principiante { background: rgba(34,197,94,.18); color: #4ade80; border: 1px solid rgba(34,197,94,.3); }
+    .ex-tag.intermedio { background: rgba(234,179,8,.18); color: #facc15; border: 1px solid rgba(234,179,8,.3); }
+    .ex-tag.avanzado { background: rgba(239,68,68,.18); color: #f87171; border: 1px solid rgba(239,68,68,.3); }
+    .ex-meta { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; font-size: .8rem; }
+    .ex-meta span { background: rgba(255,255,255,.05); padding: 3px 8px; border-radius: 6px; color: var(--gold-2); font-weight: 700; }
+    .ex-desc { font-size: .88rem; color: #cbd5e1; line-height: 1.5; margin-bottom: 14px; }
+    .ex-cue { background: rgba(212,175,55,.08); border-left: 3px solid var(--gold); padding: 8px 12px; font-size: .8rem; color: #f3d266; border-radius: 0 8px 8px 0; }
 
-    .site-foot { width:100%; background:#07080b; border-top:1px solid rgba(255,255,255,.08); color:#a0aec0; padding:40px clamp(16px,4vw,64px); font-size:.88rem; }
-    .site-foot .cols { display:flex; flex-wrap:wrap; justify-content:space-between; gap:28px; }
-    .site-foot h4 { color:#fff; font-size:.95rem; margin-bottom:10px; text-transform:uppercase; letter-spacing:1px; }
-    .site-foot a { color:#cbd5e1; text-decoration:none; }
-    .site-foot a:hover { color:var(--gold); }
-    .site-foot .links a { display:block; margin-bottom:8px; }
-    .site-foot .disc { margin-top:24px; border-top:1px solid rgba(255,255,255,.05); padding-top:18px; font-size:.78rem; color:#718096; }
+    /* Planner & Tools */
+    .tools { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 22px; }
+    .tools .card a { display: inline-block; margin-top: 12px; color: var(--gold); font-weight: 800; text-decoration: none; }
+    .planner { background: var(--card); border: 1px solid var(--border-gold); border-radius: 18px; padding: 26px; }
+    .calc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; margin: 18px 0; }
+    .field label { display: block; font-size: .74rem; font-weight: 800; color: var(--text-muted); text-transform: uppercase; margin-bottom: 6px; }
+    .field input, .field select { width: 100%; background: #060709; border: 1px solid var(--border); color: #fff; padding: 12px; border-radius: 8px; font-size: 1rem; }
+    .kpi-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 20px; }
+    .kpi { background: #060709; border: 1px solid var(--border); border-radius: 10px; padding: 16px; text-align: center; }
+    .kpi strong { display: block; font-size: 1.6rem; color: var(--gold); font-weight: 900; }
+    .kpi span { font-size: .8rem; color: var(--text-muted); }
+    .upsell { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between; background: #0e1117; border: 1px dashed var(--border-gold); border-radius: 12px; padding: 16px 18px; }
 
-    @media (max-width:1200px) { .plans { grid-template-columns:repeat(3,1fr); } .inc, .tools, .creds { grid-template-columns:repeat(2,1fr); } }
-    @media (max-width:900px) { .hero-grid, .steps { grid-template-columns:1fr; } .plans { grid-template-columns:1fr 1fr; } .kpi-row { grid-template-columns:repeat(2,1fr); } }
-    @media (max-width:600px) { .plans, .inc, .tools, .creds { grid-template-columns:1fr; } }
+    /* FAQ */
+    .faq details { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; margin-bottom: 12px; }
+    .faq summary { cursor: pointer; font-weight: 800; }
+    .faq details p { margin-top: 10px; }
+
+    /* Final CTA */
+    .final { text-align: center; padding: clamp(56px, 8vw, 100px) 0; background: radial-gradient(900px 400px at 50% 0%, rgba(212,175,55,.16), transparent 70%); }
+    .final .hero-ctas { justify-content: center; }
+
+    /* Footer */
+    .site-foot { width: 100%; background: #06070a; border-top: 1px solid rgba(255,255,255,.08); color: #a0aec0; padding: 48px clamp(16px, 4vw, 64px) 36px; font-size: .88rem; }
+    .site-foot .cols { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px; }
+    .site-foot h4 { color: #fff; font-size: .95rem; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 1px; }
+    .site-foot a { color: #cbd5e1; text-decoration: none; }
+    .site-foot a:hover { color: var(--gold); }
+    .site-foot .links a { display: block; margin-bottom: 8px; }
+    .site-foot .disc { margin-top: 28px; border-top: 1px solid rgba(255,255,255,.06); padding-top: 20px; font-size: .8rem; color: #718096; line-height: 1.6; }
+
+    /* Responsive */
+    @media (max-width: 1200px) { .plans { grid-template-columns: repeat(3, 1fr); } .inc, .tools, .creds { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 900px) { .hero-grid, .steps { grid-template-columns: 1fr; } .plans { grid-template-columns: 1fr 1fr; } .kpi-row { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 640px) { .plans, .inc, .tools, .creds { grid-template-columns: 1fr; } .wod-grid, .hiit-grid, .exercise-grid { grid-template-columns: 1fr; } }
   </style>
-  <meta name="description" content="Coaching online de entrenamiento y nutrición por Telegram desde 1,99 €/mes: plan diario según tu peso y objetivo. 7 días gratis. · Online fitness coaching." />
+  <meta name="description" content="Coaching online de entrenamiento, CrossFit, HIIT y nutrición por Telegram desde 1,99 €/mes: plan diario según tu peso y objetivo. 7 días gratis. · Online fitness coaching." />
   <link rel="alternate" hreflang="es" href="https://dazperformance.com/?lang=es" />
   <link rel="alternate" hreflang="en" href="https://dazperformance.com/?lang=en" />
   <link rel="alternate" hreflang="x-default" href="https://dazperformance.com/" />
@@ -119,21 +189,21 @@
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/logo-192.png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/site.webmanifest" />
-  <meta name="theme-color" content="#0b0b0b" />
+  <meta name="theme-color" content="#090a0f" />
   <meta name="p:domain_verify" content="100a472addbe74dfa86830be7b8fe4f6" />
   <link rel="alternate" type="application/rss+xml" title="DAZ Performance" href="https://dazperformance.com/social/feed.xml" />
   <link rel="canonical" href="https://dazperformance.com/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="DAZ Performance" />
   <meta property="og:title" content="DAZ Performance | Coaching online de entrenamiento y nutrición · Online training &amp; nutrition coaching" />
-  <meta property="og:description" content="Coaching online de entrenamiento y nutrición por Telegram desde 1,99 €/mes: plan diario según tu peso y objetivo. 7 días gratis. · Online fitness coaching." />
+  <meta property="og:description" content="Coaching online de entrenamiento, CrossFit, HIIT y nutrición por Telegram desde 1,99 €/mes: plan diario según tu peso y objetivo. 7 días gratis. · Online fitness coaching." />
   <meta property="og:url" content="https://dazperformance.com/" />
   <meta property="og:image" content="https://dazperformance.com/assets/og-image.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="DAZ Performance | Coaching online de entrenamiento y nutrición · Online training &amp; nutrition coaching" />
-  <meta name="twitter:description" content="Coaching online de entrenamiento y nutrición por Telegram desde 1,99 €/mes: plan diario según tu peso y objetivo. 7 días gratis. · Online fitness coaching." />
+  <meta name="twitter:description" content="Coaching online de entrenamiento, CrossFit, HIIT y nutrición por Telegram desde 1,99 €/mes: plan diario según tu peso y objetivo. 7 días gratis. · Online fitness coaching." />
   <meta name="twitter:image" content="https://dazperformance.com/assets/og-image.jpg" />
   <script src="/premium.js" defer></script><script src="/store-links.js" defer></script><script src="/support.js" defer></script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://dazperformance.com/#organization", "name": "DAZ Performance", "url": "https://dazperformance.com/", "logo": {"@type": "ImageObject", "url": "https://dazperformance.com/assets/logo-512.png", "width": 512, "height": 512}, "image": "https://dazperformance.com/assets/og-image.jpg", "parentOrganization": {"@type": "Organization", "name": "Community16 LLC"}, "sameAs": ["https://t.me/DPFPerformance_bot"]}, {"@type": "WebSite", "@id": "https://dazperformance.com/#website", "name": "DAZ Performance", "url": "https://dazperformance.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://dazperformance.com/#organization"}}]}</script>
@@ -144,33 +214,33 @@
 <section class="hero" id="tab-planner-hero">
   <div class="wrap hero-grid">
     <div>
-      <span class="kicker"><span data-l="es">Asesoría deportiva online · Coaching personalizado</span><span data-l="en">Online fitness coaching · Personalized plans</span></span>
-      <h1><span data-l="es">Tu entrenador y tu nutricionista <span class="g">en el móvil</span>, desde 1,99 €/mes</span><span data-l="en">Your personal trainer and nutrition coach <span class="g">on your phone</span>, from €1.99/mo</span></h1>
-      <p class="hero-sub"><span data-l="es">Cada mañana recibes en Telegram tu entrenamiento, tu menú en gramos y tus suplementos, calculados para tu peso, tu objetivo y tus días de entreno. Cada semana revisamos tu progreso y ajustamos el plan.</span><span data-l="en">Every morning you get your workout, your meal plan in grams and your supplements on Telegram, calculated for your weight, your goal and your training days. Every week we review your progress and adjust the plan.</span></p>
+      <span class="kicker"><span class="kicker-dot"></span><span data-l="es">Asesoría deportiva online · Fuerza, CrossFit y Rendimiento</span><span data-l="en">Online fitness coaching · Strength, CrossFit &amp; Performance</span></span>
+      <h1><span data-l="es">Tu entrenador, WODs y nutrición <span class="g">en tu móvil</span>, desde 1,99 €/mes</span><span data-l="en">Your trainer, WODs and nutrition <span class="g">on your phone</span>, from €1.99/mo</span></h1>
+      <p class="hero-sub"><span data-l="es">Recibe cada mañana en Telegram tu sesión estructurada (Gimnasio, CrossFit o HIIT), tu menú en gramos y tus suplementos, calculados según tu peso y objetivo con revisiones semanales continuas.</span><span data-l="en">Receive your structured session every morning on Telegram (Gym, CrossFit or HIIT), your meal plan in grams and supplements tailored to your weight and goal with weekly check-ins.</span></p>
       <div class="hero-ctas">
         <a class="btn btn-gold" href="start.html"><span data-l="es">🎁 Empieza gratis 7 días</span><span data-l="en">🎁 Start your 7-day free trial</span></a>
         <a class="btn btn-ghost" href="#planes"><span data-l="es">Ver planes y precios</span><span data-l="en">See plans &amp; pricing</span></a>
       </div>
-      <p class="hero-note"><span data-l="es">Sin tarjeta para probar · Sin permanencia · Cancela cuando quieras</span><span data-l="en">No card needed to try · No commitment · Cancel anytime</span></p>
+      <p class="hero-note"><span data-l="es">Sin tarjeta para probar · Sin permanencia · Cancela con 1 clic</span><span data-l="en">No card needed to try · No commitment · Cancel anytime</span></p>
     </div>
     <aside class="coach" aria-label="Coach">
       <span class="badge"><span data-l="es">TU COACH DAZ</span><span data-l="en">YOUR DAZ COACH</span></span>
       <h3><span data-l="es">Formación del entrenador que diseña tu plan</span><span data-l="en">Your coach's qualifications</span></h3>
       <ul>
         <li>🎓 <span><span data-l="es">Máster en Nutrición Deportiva</span><span data-l="en">Master's in Sports Nutrition</span></span></li>
-        <li>🏋️ <span><span data-l="es">Entrenador Personal certificado</span><span data-l="en">Certified Personal Trainer</span></span></li>
-        <li>🧠 <span><span data-l="es">Coaching Deportivo</span><span data-l="en">Sports Coaching</span></span></li>
-        <li>💊 <span><span data-l="es">Suplementación Deportiva</span><span data-l="en">Sports Supplementation</span></span></li>
+        <li>🏋️ <span><span data-l="es">Entrenador Personal certificado &amp; Coach Funcional</span><span data-l="en">Certified Personal Trainer &amp; Functional Coach</span></span></li>
+        <li>🧠 <span><span data-l="es">Coaching Deportivo y Rendimiento</span><span data-l="en">Sports Coaching &amp; Performance</span></span></li>
+        <li>💊 <span><span data-l="es">Suplementación con Evidencia Científica</span><span data-l="en">Evidence-Based Sports Supplementation</span></span></li>
       </ul>
       <div class="tgc" role="img" aria-label="Ejemplo del plan diario en Telegram · Example of the daily plan on Telegram">
         <div class="tgc-h"><img src="apple-touch-icon.png" alt="DAZ Performance" width="34" height="34" loading="lazy" /><div><b>DAZ Performance Bot</b><small><span data-l="es">bot · así llega cada mañana</span><span data-l="en">bot · what arrives every morning</span></small></div></div>
         <div class="tgc-b">
-          <div class="bub"><b><span data-l="es">☀️ Buenos días · Día 12 de tu plan</span><span data-l="en">☀️ Good morning · Day 12 of your plan</span></b><span data-l="es">🏋️ <u>Empuje</u> · 55 min<br>Press banca 4×8 · 70 kg · RIR 2<br>Press militar 3×10 · 35 kg<br>Fondos 3×12 · Elevaciones laterales 3×15</span><span data-l="en">🏋️ <u>Push</u> · 55 min<br>Bench press 4×8 · 155 lb · RIR 2<br>Overhead press 3×10 · 75 lb<br>Dips 3×12 · Lateral raises 3×15</span><i>07:00</i></div>
+          <div class="bub"><b><span data-l="es">☀️ Buenos días · Día 12 de tu plan</span><span data-l="en">☀️ Good morning · Day 12 of your plan</span></b><span data-l="es">🔥 <u>WOD / Empuje + MetCon</u> · 50 min<br>Bloque Fuerza: Press banca 4×8 · 70 kg<br>AMRAP 12': 10 Thrusters + 12 Burpees + 200m Sprint</span><span data-l="en">🔥 <u>WOD / Push + MetCon</u> · 50 min<br>Strength: Bench Press 4×8 · 155 lb<br>AMRAP 12': 10 Thrusters + 12 Burpees + 200m Sprint</span><i>07:00</i></div>
           <div class="bub"><span data-l="es">🍽️ <u>Menú de hoy</u> · 2.450 kcal · 180 g proteína<br>Desayuno: avena 80 g + 3 huevos + plátano<br>Comida: arroz 100 g + pollo 200 g + verdura<br>Cena: salmón 180 g + patata 250 g</span><span data-l="en">🍽️ <u>Today's meals</u> · 2,450 kcal · 180 g protein<br>Breakfast: oats 80 g + 3 eggs + banana<br>Lunch: rice 100 g + chicken 200 g + veggies<br>Dinner: salmon 180 g + potatoes 250 g</span><i>07:00</i></div>
           <div class="bub"><span data-l="es">💊 Creatina 5 g con el desayuno<br>📋 Domingo: revisión semanal y ajuste del plan</span><span data-l="en">💊 Creatine 5 g with breakfast<br>📋 Sunday: weekly check-in and plan update</span><i>07:01</i></div>
           <div class="tgc-k"><span><span data-l="es">✅ Entreno hecho</span><span data-l="en">✅ Workout done</span></span><span><span data-l="es">📊 Mi progreso</span><span data-l="en">📊 My progress</span></span></div>
         </div>
-        <p class="tgc-n"><span data-l="es">Ejemplo del formato: tu plan se calcula con tu peso, tu objetivo y tus días de entreno.</span><span data-l="en">Format example: your plan is built from your weight, goal and training days.</span></p>
+        <p class="tgc-n"><span data-l="es">Ejemplo real de formato: plan personalizado según tu nivel, gimnasio o box.</span><span data-l="en">Real format example: personalized to your fitness level, gym or box.</span></p>
       </div>
     </aside>
   </div>
@@ -186,26 +256,283 @@
   </div>
 </div>
 
+<!-- SECCIÓN CROSSFIT Y WODS -->
+<section class="block crossfit-section" id="crossfit">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker"><span class="kicker-dot" style="background:#f97316;box-shadow:0 0 10px #f97316"></span><span data-l="es">CrossFit &amp; Entrenamiento Funcional</span><span data-l="en">CrossFit &amp; Functional Training</span></span>
+      <h2><span data-l="es">WODs estructurados para potencia, resistencia y fuerza</span><span data-l="en">Structured WODs for power, stamina &amp; raw strength</span></h2>
+      <p><span data-l="es">Entrenamientos exigentes organizados con los formatos estándar de box (AMRAP, EMOM, For Time y Tabata) con escalado según tu nivel de condición física.</span><span data-l="en">Demanding workouts organized into standard box formats (AMRAP, EMOM, For Time &amp; Tabata) fully scalable to your fitness level.</span></p>
+    </div>
+    <div class="wod-grid">
+      <!-- WOD 1 -->
+      <div class="wod-card">
+        <div>
+          <span class="wod-badge">AMRAP · As Many Rounds As Possible</span>
+          <h3><span data-l="es">WOD «Tormenta MetCon»</span><span data-l="en">WOD "MetCon Storm"</span></h3>
+          <div class="wod-timer">⏱️ 15:00 <span style="font-size:.85rem;color:#cbd5e1;font-weight:400">Cap</span></div>
+          <p style="font-size:.88rem;margin-bottom:10px"><span data-l="es">Completa el máximo número de rondas y repeticiones posibles en 15 minutos exactos sin parar:</span><span data-l="en">Complete as many rounds and reps as possible within exactly 15 minutes non-stop:</span></p>
+          <ul class="wod-list">
+            <li><span>🏋️ Dumbbell Thrusters</span><span class="rep">12 reps</span></li>
+            <li><span>🔥 Burpees over Dumbbell</span><span class="rep">10 reps</span></li>
+            <li><span>💨 Kettlebell Swings (24/16 kg)</span><span class="rep">15 reps</span></li>
+            <li><span>⚡ Double Unders / Saltos dobles</span><span class="rep">30 reps</span></li>
+          </ul>
+        </div>
+        <div class="wod-note"><span data-l="es">💡 Ritmo: Mantén un ritmo sostenido del 80%. Descanso: 2 minutos tras terminar el crono.</span><span data-l="en">💡 Pacing: Keep a steady 80% pace. Rest: 2 minutes after timer sounds.</span></div>
+      </div>
+
+      <!-- WOD 2 -->
+      <div class="wod-card">
+        <div>
+          <span class="wod-badge">EMOM · Every Minute On the Minute</span>
+          <h3><span data-l="es">WOD «Poder de Barra»</span><span data-l="en">WOD "Barbell Engine"</span></h3>
+          <div class="wod-timer">⏱️ 20:00 <span style="font-size:.85rem;color:#cbd5e1;font-weight:400">4 Rondas</span></div>
+          <p style="font-size:.88rem;margin-bottom:10px"><span data-l="es">Al inicio de cada minuto realizas el trabajo pautado. El tiempo restante del minuto es tu descanso:</span><span data-l="en">At the start of each minute, perform the prescribed reps. Remaining seconds are your rest:</span></p>
+          <ul class="wod-list">
+            <li><span>Min 1: Clean &amp; Jerk (Cargada y envión)</span><span class="rep">5 reps (70%)</span></li>
+            <li><span>Min 2: Toes to Bar / Rodillas a codos</span><span class="rep">12 reps</span></li>
+            <li><span>Min 3: Box Jumps / Saltos al cajón</span><span class="rep">15 reps</span></li>
+            <li><span>Min 4: Remo ergómetro o Assault Bike</span><span class="rep">15 cal</span></li>
+            <li><span>Min 5: Descanso absoluto</span><span class="rep">Rest</span></li>
+          </ul>
+        </div>
+        <div class="wod-note"><span data-l="es">💡 Objetivo: Completar el trabajo en menos de 40s para asegurar 20s mínimos de recuperación.</span><span data-l="en">💡 Goal: Finish reps under 40s to guarantee at least 20s of recovery per minute.</span></div>
+      </div>
+
+      <!-- WOD 3 -->
+      <div class="wod-card">
+        <div>
+          <span class="wod-badge">FOR TIME · Contra el reloj</span>
+          <h3><span data-l="es">WOD «Infierno Chipper»</span><span data-l="en">WOD "Chipper Fire"</span></h3>
+          <div class="wod-timer">⏱️ For Time <span style="font-size:.85rem;color:#cbd5e1;font-weight:400">Time Cap: 18'</span></div>
+          <p style="font-size:.88rem;margin-bottom:10px"><span data-l="es">Completa la lista de movimientos por orden en el menor tiempo posible:</span><span data-l="en">Complete all movements in exact sequential order in the shortest time possible:</span></p>
+          <ul class="wod-list">
+            <li><span>🏃 Carrera / Remo de apertura</span><span class="rep">400 m</span></li>
+            <li><span>💪 Dominadas en barra (Pull-ups)</span><span class="rep">30 reps</span></li>
+            <li><span>🏋️ Flexiones de pecho (Push-ups)</span><span class="rep">40 reps</span></li>
+            <li><span>🦵 Sentadillas libres con aire</span><span class="rep">50 reps</span></li>
+            <li><span>🔥 Wall Ball Shots (Balón 9/6 kg)</span><span class="rep">30 reps</span></li>
+          </ul>
+        </div>
+        <div class="wod-note"><span data-l="es">💡 Estrategia: Divide las dominadas y flexiones en microseries (ej. 5x6) para no quemar el agarre.</span><span data-l="en">💡 Strategy: Break pull-ups and push-ups into small sets (e.g. 5x6) to protect grip.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECCIÓN HIIT: INTERVALOS DE ALTA INTENSIDAD -->
+<section class="block hiit-section" id="hiit">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker"><span class="kicker-dot" style="background:#ef4444;box-shadow:0 0 10px #ef4444"></span><span data-l="es">HIIT · Quema de Grasa y Capacidad Metabólica</span><span data-l="en">HIIT · Fat Burn &amp; Metabolic Conditioning</span></span>
+      <h2><span data-l="es">Entrenamientos por intervalos de máxima eficiencia</span><span data-l="en">High efficiency interval training protocols</span></h2>
+      <p><span data-l="es">Bloques de esfuerzo submáximo y pausas cronometradas diseñados para elevar el gasto calórico (efecto EPOC) y acelerar la pérdida de tejido graso sin perder masa muscular.</span><span data-l="en">Submaximal bursts with precise rest periods engineered to maximize EPOC caloric expenditure and burn stubborn fat while preserving lean muscle.</span></p>
+    </div>
+    <div class="hiit-grid">
+      <!-- HIIT 1 -->
+      <div class="hiit-card">
+        <div>
+          <span class="hiit-badge">Tabata Protocol · 8 Rondas</span>
+          <h3><span data-l="es">Tabata Core &amp; Sprints</span><span data-l="en">Tabata Core &amp; Sprints</span></h3>
+          <div class="hiit-ratio">
+            <div class="hiit-box"><strong>20s</strong><span><span data-l="es">Trabajo</span><span data-l="en">Work</span></span></div>
+            <div class="hiit-box rest"><strong>10s</strong><span><span data-l="es">Descanso</span><span data-l="en">Rest</span></span></div>
+            <div class="hiit-box"><strong>4 min</strong><span><span data-l="es">Total</span><span data-l="en">Total</span></span></div>
+          </div>
+          <ul class="hiit-circuits">
+            <li><span>Mountain Climbers explosivos</span></li>
+            <li><span>Sprints en el sitio con rodillas altas</span></li>
+            <li><span>Plancha militar dinámica con cambio de codos</span></li>
+            <li><span>Jumping Jacks rápidos</span></li>
+          </ul>
+        </div>
+        <div class="wod-note"><span data-l="es">🔥 Intensidad: 95% al 100% de frecuencia cardíaca máxima durante cada intervalo de 20 segundos.</span><span data-l="en">🔥 Intensity: 95% to 100% of max heart rate during each 20-second work window.</span></div>
+      </div>
+
+      <!-- HIIT 2 -->
+      <div class="hiit-card">
+        <div>
+          <span class="hiit-badge">Intervalo 30:30 · Resistencia Láctica</span>
+          <h3><span data-l="es">Circuito Quema Grasa Full-Body</span><span data-l="en">Full-Body Fat Shredder</span></h3>
+          <div class="hiit-ratio">
+            <div class="hiit-box"><strong>30s</strong><span><span data-l="es">Trabajo</span><span data-l="en">Work</span></span></div>
+            <div class="hiit-box rest"><strong>30s</strong><span><span data-l="es">Descanso</span><span data-l="en">Rest</span></span></div>
+            <div class="hiit-box"><strong>15 min</strong><span><span data-l="es">Total</span><span data-l="en">Total</span></span></div>
+          </div>
+          <ul class="hiit-circuits">
+            <li><span>Zancadas con salto alterno (Jump lunges)</span></li>
+            <li><span>Kettlebell Swing o mancuerna a dos manos</span></li>
+            <li><span>Battle Ropes (ondas dobles continuas)</span></li>
+            <li><span>Burpees completos con salto vertical</span></li>
+            <li><span>Sombra de golpeo o skipping con cuerda</span></li>
+          </ul>
+        </div>
+        <div class="wod-note"><span data-l="es">🔥 Ejecuta 3 vueltas completas al circuito. Descanso entre vueltas: 60 segundos.</span><span data-l="en">🔥 Run 3 complete rounds through the circuit. Rest 60s between rounds.</span></div>
+      </div>
+
+      <!-- HIIT 3 -->
+      <div class="hiit-card">
+        <div>
+          <span class="hiit-badge">Piramidal 40:20 · Densidad Metabólica</span>
+          <h3><span data-l="es">Metabolic Burner con Peso Corporal</span><span data-l="en">Metabolic Bodyweight Burner</span></h3>
+          <div class="hiit-ratio">
+            <div class="hiit-box"><strong>40s</strong><span><span data-l="es">Trabajo</span><span data-l="en">Work</span></span></div>
+            <div class="hiit-box rest"><strong>20s</strong><span><span data-l="es">Descanso</span><span data-l="en">Rest</span></span></div>
+            <div class="hiit-box"><strong>16 min</strong><span><span data-l="es">Total</span><span data-l="en">Total</span></span></div>
+          </div>
+          <ul class="hiit-circuits">
+            <li><span>Sprawls explosivos sin flexión</span></li>
+            <li><span>Sentadilla búlgara rápida (20s por pierna)</span></li>
+            <li><span>Bear Crawl / Paso del oso adelante y atrás</span></li>
+            <li><span>Hollow body rock para tensión abdominal</span></li>
+          </ul>
+        </div>
+        <div class="wod-note"><span data-l="es">🔥 Diseñado para entrenar en casa o en cualquier espacio abierto sin necesidad de equipamiento.</span><span data-l="en">🔥 Designed for home or travel workouts with zero gear required.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CATÁLOGO INTERACTIVO DE EJERCICIOS -->
+<section class="block catalog-section" id="catalogo">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker"><span class="kicker-dot"></span><span data-l="es">Catálogo de Ejercicios</span><span data-l="en">Exercise Database</span></span>
+      <h2><span data-l="es">Guía interactiva de técnica y biomecánica</span><span data-l="en">Interactive biomechanics &amp; exercise technique guide</span></h2>
+      <p><span data-l="es">Filtra por grupo muscular y revisa la técnica correcta, músculos principales y consejos clave para evitar lesiones y optimizar el estímulo hipertrófico.</span><span data-l="en">Filter by muscle group and master flawless technique, target muscles and key cues to prevent injury and stimulate growth.</span></p>
+    </div>
+    
+    <div class="catalog-controls">
+      <button class="filter-btn active" data-target="all"><span data-l="es">Todos</span><span data-l="en">All</span></button>
+      <button class="filter-btn" data-target="pecho"><span data-l="es">Pecho y Hombro</span><span data-l="en">Chest &amp; Shoulders</span></button>
+      <button class="filter-btn" data-target="espalda"><span data-l="es">Espalda</span><span data-l="en">Back</span></button>
+      <button class="filter-btn" data-target="pierna"><span data-l="es">Piernas</span><span data-l="en">Legs</span></button>
+      <button class="filter-btn" data-target="funcional"><span data-l="es">Funcional &amp; WOD</span><span data-l="en">Functional &amp; WOD</span></button>
+    </div>
+
+    <div class="exercise-grid">
+      <!-- Ex 1 -->
+      <div class="ex-card" data-cat="pecho">
+        <div>
+          <div class="ex-header">
+            <h3>Press de Banca con Barra</h3>
+            <span class="ex-tag intermedio"><span data-l="es">Intermedio</span><span data-l="en">Intermediate</span></span>
+          </div>
+          <div class="ex-meta">
+            <span>🎯 Pectoral mayor</span>
+            <span>🦾 Tríceps &amp; Deltoides anterior</span>
+          </div>
+          <p class="ex-desc"><span data-l="es">Túmbate con 5 puntos de apoyo (pies, glúteo, escápulas y cabeza). Retrae y deprime escápulas. Baja la barra de forma controlada rozando el esternón y empuja en trayectoria diagonal suave hacia los ojos.</span><span data-l="en">Lie down with 5 points of contact. Retract and depress scapulae. Lower the bar controlled to lower sternum and press up and slightly backward over eyes.</span></p>
+        </div>
+        <div class="ex-cue">💡 <strong>Clave DAZ:</strong> <span data-l="es">No abras los codos a 90°; mantenlos a 45°-60° del torso para proteger el manguito rotador.</span><span data-l="en">Keep elbows at 45°-60° angle from torso, never 90°, to protect rotator cuffs.</span></div>
+      </div>
+
+      <!-- Ex 2 -->
+      <div class="ex-card" data-cat="pierna">
+        <div>
+          <div class="ex-header">
+            <h3>Sentadilla Trasera Profunda</h3>
+            <span class="ex-tag intermedio"><span data-l="es">Intermedio</span><span data-l="en">Intermediate</span></span>
+          </div>
+          <div class="ex-meta">
+            <span>🎯 Cuádriceps</span>
+            <span>🍑 Glúteo mayor &amp; Aductores</span>
+          </div>
+          <p class="ex-desc"><span data-l="es">Apoya la barra sobre los trapecios. Toma aire hinchando el abdomen (maniobra de Valsalva). Desciende flexionando rodillas y cadera al unísono manteniendo el torso erguido hasta romper el paralelo.</span><span data-l="en">Bar on traps. Inhale and brace core (Valsalva). Descend by simultaneously bending knees and hips, keeping chest upright until hip crease passes knee level.</span></p>
+        </div>
+        <div class="ex-cue">💡 <strong>Clave DAZ:</strong> <span data-l="es">Presiona el suelo repartiendo el peso entre talón y primer metatarso: no levantes talones.</span><span data-l="en">Drive through mid-foot with active feet: never let heels elevate off the floor.</span></div>
+      </div>
+
+      <!-- Ex 3 -->
+      <div class="ex-card" data-cat="espalda">
+        <div>
+          <div class="ex-header">
+            <h3>Peso Muerto Convencional</h3>
+            <span class="ex-tag avanzado"><span data-l="es">Avanzado</span><span data-l="en">Advanced</span></span>
+          </div>
+          <div class="ex-meta">
+            <span>🎯 Isquiosurales &amp; Glúteo</span>
+            <span>🛡️ Erectores espinales &amp; Dorsal</span>
+          </div>
+          <p class="ex-desc"><span data-l="es">Barra a 2 cm de las espinillas. Pies a la anchura de caderas. Agarra con brazos rectos, activa los dorsales («dobla la barra») y levanta empujando el suelo con las piernas manteniendo la columna neutra.</span><span data-l="en">Bar 1 inch from shins. Feet hip-width. Grip outside legs, engage lats ("bend the bar"), and drive feet into floor keeping a neutral spine throughout.</span></p>
+        </div>
+        <div class="ex-cue">💡 <strong>Clave DAZ:</strong> <span data-l="es">Bloquea con los glúteos al subir, nunca hiperextiendas las lumbares al final del recorrido.</span><span data-l="en">Lock out with glute contraction, never hyperextend your lower back at top.</span></div>
+      </div>
+
+      <!-- Ex 4 -->
+      <div class="ex-card" data-cat="funcional">
+        <div>
+          <div class="ex-header">
+            <h3>Thruster con Mancuernas</h3>
+            <span class="ex-tag avanzado"><span data-l="es">Avanzado</span><span data-l="en">Advanced</span></span>
+          </div>
+          <div class="ex-meta">
+            <span>🎯 Piernas &amp; Hombros</span>
+            <span>⚡ Potencia metabólica</span>
+          </div>
+          <p class="ex-desc"><span data-l="es">Mancuernas en apoyo frontal sobre hombros. Realiza una sentadilla completa y utiliza el impulso explosivo de la extensión de caderas para proyectar las mancuernas por encima de la cabeza en un solo tiempo.</span><span data-l="en">Dumbbells resting in front rack on shoulders. Perform a full squat and transfer the hip drive power smoothly into an overhead lockout in one continuous move.</span></p>
+        </div>
+        <div class="ex-cue">💡 <strong>Clave DAZ:</strong> <span data-l="es">No empujes con los brazos antes de que tus caderas estén completamente extendidas.</span><span data-l="en">Do not press with arms until hips have reached full explosive extension.</span></div>
+      </div>
+
+      <!-- Ex 5 -->
+      <div class="ex-card" data-cat="espalda">
+        <div>
+          <div class="ex-header">
+            <h3>Dominadas Pronas Estrictas</h3>
+            <span class="ex-tag intermedio"><span data-l="es">Intermedio</span><span data-l="en">Intermediate</span></span>
+          </div>
+          <div class="ex-meta">
+            <span>🎯 Dorsal ancho</span>
+            <span>🦾 Bíceps &amp; Trapecio medio</span>
+          </div>
+          <p class="ex-desc"><span data-l="es">Colgado de la barra con agarre ligeramente más ancho que los hombros. Inicia el movimiento deprimiendo escápulas y tira de los codos hacia abajo y atrás hasta que tu barbilla supere la barra con control.</span><span data-l="en">Hang with grip slightly wider than shoulders. Initiate by depressing scapulae and drive elbows down and back until chin clears the bar cleanly without swing.</span></p>
+        </div>
+        <div class="ex-cue">💡 <strong>Clave DAZ:</strong> <span data-l="es">Evita el balanceo (kipping) si buscas ganancia de fuerza e hipertrofia muscular.</span><span data-l="en">Avoid kipping when the goal is raw strength and muscle hypertrophy.</span></div>
+      </div>
+
+      <!-- Ex 6 -->
+      <div class="ex-card" data-cat="funcional">
+        <div>
+          <div class="ex-header">
+            <h3>Kettlebell Swing Ruso</h3>
+            <span class="ex-tag principiante"><span data-l="es">Principiante</span><span data-l="en">Beginner</span></span>
+          </div>
+          <div class="ex-meta">
+            <span>🎯 Glúteo mayor &amp; Isquios</span>
+            <span>🛡️ Core &amp; Agarre</span>
+          </div>
+          <p class="ex-desc"><span data-l="es">Bisagra de cadera pura: empuja la pelvis hacia atrás dejando que la pesa baje entre las piernas. Extiende la cadera con máxima potencia impulsando la pesa a la altura del pecho sin usar la fuerza de los hombros.</span><span data-l="en">Pure hip hinge: push pelvis back letting weight swing between legs. Snap hips forward explosively to drive kettlebell to chest height using zero shoulder force.</span></p>
+        </div>
+        <div class="ex-cue">💡 <strong>Clave DAZ:</strong> <span data-l="es">No es una sentadilla: tus rodillas se flexionan poco y tus caderas viajan hacia atrás.</span><span data-l="en">It's a hinge, not a squat: minimal knee flexion and maximal backward hip travel.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECCIÓN CÓMO FUNCIONA -->
 <section class="block" id="como-funciona">
   <div class="wrap">
     <div class="head">
-      <span class="kicker"><span data-l="es">Cómo funciona</span><span data-l="en">How it works</span></span>
+      <span class="kicker"><span class="kicker-dot"></span><span data-l="es">Cómo funciona</span><span data-l="en">How it works</span></span>
       <h2><span data-l="es">Empieza en 1 minuto. Sin apps nuevas.</span><span data-l="en">Get started in 1 minute. No new apps.</span></h2>
     </div>
     <div class="steps">
-      <div class="step"><div class="n">1</div><h3><span data-l="es">Cuéntanos tu objetivo</span><span data-l="en">Tell us your goal</span></h3><p><span data-l="es">Peso, altura, edad, objetivo (ganar músculo, perder grasa o recomposición) y los días que puedes entrenar.</span><span data-l="en">Weight, height, age, goal (build muscle, lose fat or recomposition) and the days you can train.</span></p></div>
+      <div class="step"><div class="n">1</div><h3><span data-l="es">Cuéntanos tu objetivo</span><span data-l="en">Tell us your goal</span></h3><p><span data-l="es">Peso, altura, edad, objetivo (ganar músculo, perder grasa o recomposición) y los días que puedes entrenar en gimnasio, box o casa.</span><span data-l="en">Weight, height, age, goal (build muscle, lose fat or recomposition) and the days you can train in gym, box or home.</span></p></div>
       <div class="step"><div class="n">2</div><h3><span data-l="es">Recibe tu plan cada mañana</span><span data-l="en">Get your plan every morning</span></h3><p><span data-l="es">Pulsa «Activar en Telegram» y el bot de DAZ Performance te manda en privado tu sesión, tu menú y tus suplementos del día.</span><span data-l="en">Tap "Activate on Telegram" and the DAZ Performance bot sends you, privately, today's session, meals and supplements.</span></p></div>
       <div class="step"><div class="n">3</div><h3><span data-l="es">Revisión semanal y ajustes</span><span data-l="en">Weekly check-in and adjustments</span></h3><p><span data-l="es">Cada semana respondes 7 preguntas (peso, sueño, agua, entrenos, energía, dieta y notas). Tu coach lo revisa, te contesta y ajusta el plan.</span><span data-l="en">Each week you answer 7 questions (weight, sleep, water, workouts, energy, diet and notes). Your coach reviews it, replies and adjusts your plan.</span></p></div>
     </div>
   </div>
 </section>
 
+<!-- SECCIÓN PLANES Y PRECIOS -->
 <section class="block" id="planes">
   <div class="wrap">
     <div class="head">
-      <span class="kicker"><span data-l="es">Planes y precios</span><span data-l="en">Plans &amp; pricing</span></span>
+      <span class="kicker"><span class="kicker-dot"></span><span data-l="es">Planes y precios</span><span data-l="en">Plans &amp; pricing</span></span>
       <h2><span data-l="es">Elige tu coaching. Paga solo lo que necesitas.</span><span data-l="en">Choose your coaching. Pay only for what you need.</span></h2>
-      <p><span data-l="es">Precios mensuales. Sin permanencia: cancela cuando quieras.</span><span data-l="en">Monthly prices. No commitment: cancel anytime.</span></p>
+      <p><span data-l="es">Precios mensuales. Sin permanencia: cancela cuando quieras con un solo mensaje.</span><span data-l="en">Monthly prices. No commitment: cancel anytime with one simple message.</span></p>
     </div>
     <div class="plans">
       <div class="plan">
@@ -214,8 +541,8 @@
         <div class="price">0 € <small><span data-l="es">7 días</span><span data-l="en">7 days</span></small></div>
         <ul>
           <li><span data-l="es">El plan completo en Telegram durante 7 días</span><span data-l="en">The full plan on Telegram for 7 days</span></li>
-          <li><span data-l="es">Guías, ejercicios y calculadoras gratis siempre</span><span data-l="en">Guides, exercises and calculators free forever</span></li>
-          <li><span data-l="es">Sin tarjeta</span><span data-l="en">No card needed</span></li>
+          <li><span data-l="es">WODs, HIIT, guías y calculadoras gratis siempre</span><span data-l="en">WODs, HIIT, guides and calculators free forever</span></li>
+          <li><span data-l="es">Sin tarjeta de crédito requerida</span><span data-l="en">No credit card needed</span></li>
         </ul>
         <a class="btn btn-ghost" href="start.html"><span data-l="es">Empezar gratis</span><span data-l="en">Start free</span></a>
       </div>
@@ -235,8 +562,8 @@
         <h3><span data-l="es">Pack Entrenamiento</span><span data-l="en">Training Pack</span></h3>
         <div class="price"><span data-l="es">2,99 €</span><span data-l="en">€2.99</span> <small><span data-l="es">/mes</span><span data-l="en">/mo</span></small></div>
         <ul>
-          <li><span data-l="es">Tu sesión diaria en Telegram</span><span data-l="en">Your daily session on Telegram</span></li>
-          <li><span data-l="es">Rutina según tus días (3 a 6)</span><span data-l="en">Routine for your days (3 to 6)</span></li>
+          <li><span data-l="es">Tu sesión diaria en Telegram (Gimnasio o CrossFit)</span><span data-l="en">Your daily session on Telegram (Gym or CrossFit)</span></li>
+          <li><span data-l="es">Rutina según tus días disponibles (3 a 6)</span><span data-l="en">Routine for your days (3 to 6)</span></li>
           <li><span data-l="es">Todas las rutinas de la web desbloqueadas</span><span data-l="en">Every routine on the site unlocked</span></li>
         </ul>
         <a class="btn btn-ghost" href="https://buy.stripe.com/cNi3cw87acKU8ay22a1gZ0X" target="_blank" rel="noopener"><span data-l="es">Elegir</span><span data-l="en">Choose</span></a>
@@ -246,9 +573,9 @@
         <h3><span data-l="es">Pack Nutrición</span><span data-l="en">Nutrition Pack</span></h3>
         <div class="price"><span data-l="es">2,99 €</span><span data-l="en">€2.99</span> <small><span data-l="es">/mes</span><span data-l="en">/mo</span></small></div>
         <ul>
-          <li><span data-l="es">Tu menú diario en gramos</span><span data-l="en">Your daily meal plan in grams</span></li>
+          <li><span data-l="es">Tu menú diario en gramos exactos</span><span data-l="en">Your daily meal plan in exact grams</span></li>
           <li><span data-l="es">Calorías y macros para tu objetivo</span><span data-l="en">Calories and macros for your goal</span></li>
-          <li><span data-l="es">Recetas fáciles de preparar</span><span data-l="en">Easy-to-make recipes</span></li>
+          <li><span data-l="es">Recetas fáciles de preparar con comida real</span><span data-l="en">Easy-to-make recipes with real food</span></li>
         </ul>
         <a class="btn btn-ghost" href="https://buy.stripe.com/4gM8wQ7365is9eC5em1gZ0Y" target="_blank" rel="noopener"><span data-l="es">Elegir</span><span data-l="en">Choose</span></a>
       </div>
@@ -258,8 +585,8 @@
         <h3><span data-l="es">Pack Completo</span><span data-l="en">Complete Pack</span></h3>
         <div class="price"><span data-l="es">4,99 €</span><span data-l="en">€4.99</span> <small><span data-l="es">/mes</span><span data-l="en">/mo</span></small></div>
         <ul>
-          <li><span data-l="es">Entrenamiento + nutrición + suplementos</span><span data-l="en">Training + nutrition + supplements</span></li>
-          <li><span data-l="es">Revisión semanal con tu coach</span><span data-l="en">Weekly check-in with your coach</span></li>
+          <li><span data-l="es">Entrenamiento (Gym/CrossFit) + nutrición + suplementos</span><span data-l="en">Training (Gym/CrossFit) + nutrition + supplements</span></li>
+          <li><span data-l="es">Revisión semanal con tu coach personal</span><span data-l="en">Weekly check-in with your personal coach</span></li>
           <li><span data-l="es">Mensajes directos al coach por Telegram</span><span data-l="en">Direct messages to your coach on Telegram</span></li>
           <li><span data-l="es">Ahorras 2,98 € al mes frente a los packs sueltos</span><span data-l="en">Save €2.98/mo vs. separate packs</span></li>
         </ul>
@@ -267,15 +594,16 @@
       </div>
     </div>
     <p class="plans-note" id="tras-7-dias">🎁 <strong><span data-l="es">¿Qué pasa a los 7 días?</span><span data-l="en">What happens after 7 days?</span></strong> <span data-l="es">No se cobra nada: la prueba no pide tarjeta y termina sola. Si quieres seguir recibiendo tu plan cada mañana, eliges tu pack (en Telegram, escribe /premium). Las guías, los ejercicios y las calculadoras siguen gratis.</span><span data-l="en">Nothing is charged: the trial needs no card and simply ends. To keep getting your plan every morning, pick your pack (send /premium on Telegram). Guides, exercises and calculators stay free.</span></p>
-    <p class="plans-note">💳 <span data-l="es">Se cobra en euros con Stripe; si pagas desde EE. UU., tu banco lo convierte a dólares automáticamente.</span><span data-l="en">Billed in euros by Stripe; if you pay from the U.S., your bank converts it to dollars automatically.</span></p>
+    <p class="plans-note">💳 <span data-l="es">Se cobra en euros con Stripe; si pagas desde EE. UU., tu banco lo convierte a dólares automáticamente sin comisiones ocultas.</span><span data-l="en">Billed in euros by Stripe; if you pay from the U.S., your bank converts it to dollars automatically without hidden fees.</span></p>
     <p class="plans-note"><span data-l="es">💡 Después de pagar, abre <a href="start.html" style="color:var(--gold)">esta página</a>, rellena tus datos y pulsa el botón de Telegram. Si ya tienes el bot abierto, escribe /plan para ver tu pack.</span><span data-l="en">💡 After paying, open <a href="start.html" style="color:var(--gold)">this page</a>, fill in your details and tap the Telegram button. If you already use the bot, send /plan to see your pack.</span></p>
   </div>
 </section>
 
+<!-- SECCIÓN QUÉ INCLUYE -->
 <section class="block" id="incluye">
   <div class="wrap">
     <div class="head">
-      <span class="kicker"><span data-l="es">Qué incluye el coaching</span><span data-l="en">What coaching includes</span></span>
+      <span class="kicker"><span class="kicker-dot"></span><span data-l="es">Qué incluye el coaching</span><span data-l="en">What coaching includes</span></span>
       <h2><span data-l="es">Un plan hecho para ti, no una plantilla</span><span data-l="en">A plan built for you, not a template</span></h2>
     </div>
     <div class="inc">
@@ -293,10 +621,11 @@
   </div>
 </section>
 
+<!-- HERRAMIENTA PLANNER Y RECURSOS -->
 <section class="block" id="tab-planner">
   <div class="wrap">
     <div class="head">
-      <span class="kicker"><span data-l="es">Herramienta gratis</span><span data-l="en">Free tool</span></span>
+      <span class="kicker"><span class="kicker-dot"></span><span data-l="es">Herramienta gratis</span><span data-l="en">Free tool</span></span>
       <h2><span data-l="es">Calcula tus calorías y macros ahora</span><span data-l="en">Calculate your calories and macros now</span></h2>
       <p><span data-l="es">Fórmula Mifflin-St Jeor. Es un punto de partida: en el coaching lo ajustamos cada semana con tu progreso real.</span><span data-l="en">Mifflin-St Jeor formula. It's a starting point: in coaching we adjust it every week with your real progress.</span></p>
     </div>
@@ -327,17 +656,20 @@
   </div>
 </section>
 
+<!-- SECCIÓN FAQ -->
 <section class="block faq" id="faq">
   <div class="wrap">
-    <div class="head"><span class="kicker"><span data-l="es">Preguntas frecuentes</span><span data-l="en">FAQ</span></span><h2><span data-l="es">Antes de empezar</span><span data-l="en">Before you start</span></h2></div>
+    <div class="head"><span class="kicker"><span class="kicker-dot"></span><span data-l="es">Preguntas frecuentes</span><span data-l="en">FAQ</span></span><h2><span data-l="es">Antes de empezar</span><span data-l="en">Before you start</span></h2></div>
     <details><summary><span data-l="es">¿El plan es personalizado de verdad?</span><span data-l="en">Is the plan really personalized?</span></summary><p><span data-l="es">Sí. Se calcula con tu peso, altura, edad, objetivo y días de entreno, y se ajusta cada semana con tu revisión. Puedes escribir al coach por Telegram cuando lo necesites.</span><span data-l="en">Yes. It's calculated from your weight, height, age, goal and training days, and adjusted every week with your check-in. You can message your coach on Telegram whenever you need.</span></p></details>
+    <details><summary><span data-l="es">¿Puedo elegir CrossFit o HIIT además de gimnasio tradicional?</span><span data-l="en">Can I choose CrossFit or HIIT in addition to traditional gym?</span></summary><p><span data-l="es">Por supuesto. Al iniciar tu plan en Telegram indicas tu disciplina preferida (Musculación/Gimnasio, CrossFit/Funcional o HIIT metabólico) y tu coach programa tu rutina exactamente para esa meta.</span><span data-l="en">Absolutely. When starting on Telegram you specify your preferred style (Gym/Bodybuilding, CrossFit/Functional or HIIT) and your coach tailors the routine precisely.</span></p></details>
     <details><summary><span data-l="es">¿Qué pasa al terminar los 7 días gratis?</span><span data-l="en">What happens after the 7 free days?</span></summary><p><span data-l="es">Nada se cobra solo. Si te gusta, eliges el pack que quieras. Si no, simplemente dejas de recibir el plan.</span><span data-l="en">Nothing is charged automatically. If you like it, pick the pack you want. If not, you just stop receiving the plan.</span></p></details>
-    <details><summary><span data-l="es">¿Cómo cancelo?</span><span data-l="en">How do I cancel?</span></summary><p><span data-l="es">Cuando quieras y sin permanencia: escríbenos a contacto@dazperformance.com o por Telegram y lo cancelamos al momento.</span><span data-l="en">Anytime, no commitment: email contacto@dazperformance.com or message us on Telegram and we cancel right away.</span></p></details>
-    <details><summary><span data-l="es">¿Necesito gimnasio?</span><span data-l="en">Do I need a gym?</span></summary><p><span data-l="es">El plan está pensado para gimnasio. Si entrenas en casa, indícalo al coach y adaptamos los ejercicios.</span><span data-l="en">The plan is designed for the gym. If you train at home, tell your coach and we'll adapt the exercises.</span></p></details>
+    <details><summary><span data-l="es">¿Cómo cancelo?</span><span data-l="en">How do I cancel?</span></summary><p><span data-l="es">Cuando quieras y sin permanencia: escríbenos a community16jalda@gmail.com o por Telegram y lo cancelamos al momento.</span><span data-l="en">Anytime, no commitment: email community16jalda@gmail.com or message us on Telegram and we cancel right away.</span></p></details>
+    <details><summary><span data-l="es">¿Necesito gimnasio?</span><span data-l="en">Do I need a gym?</span></summary><p><span data-l="es">El plan está adaptado para gimnasio comercial, box de CrossFit o rutinas en casa con mancuernas y peso corporal. Indícalo al coach y adaptamos los ejercicios.</span><span data-l="en">The plan is adapted for commercial gyms, CrossFit boxes or home setups with dumbbells and bodyweight. Just tell your coach.</span></p></details>
     <details><summary><span data-l="es">¿Sustituye al médico?</span><span data-l="en">Does it replace a doctor?</span></summary><p><span data-l="es">No. Es asesoría de entrenamiento y nutrición deportiva para personas sanas. Si tienes una enfermedad, lesión o estás embarazada, consulta antes con tu médico.</span><span data-l="en">No. It's training and sports nutrition coaching for healthy adults. If you have a medical condition, an injury or are pregnant, check with your doctor first.</span></p></details>
   </div>
 </section>
 
+<!-- SECCIÓN FINAL CTA -->
 <section class="final">
   <div class="wrap">
     <h2><span data-l="es">Empieza hoy. Mañana recibes tu primer plan.</span><span data-l="en">Start today. Get your first plan tomorrow morning.</span></h2>
@@ -369,6 +701,24 @@
       "p-act": en ? ["1-2 days/week", "3-4 days/week", "5-6 days/week", "Athlete / physical job"] : ["1-2 días/semana", "3-4 días/semana", "5-6 días/semana", "Atleta / trabajo físico"],
       "p-goal": en ? ["Build muscle (+300 kcal)", "Recomposition", "Lose fat (−450 kcal)"] : ["Ganar músculo (+300 kcal)", "Recomposición", "Perder grasa (−450 kcal)"] };
     Object.keys(O).forEach(function (id) { var opts = document.getElementById(id).options; O[id].forEach(function (t, i) { if (opts[i]) opts[i].textContent = t; }); });
+
+    // Interactive exercise filtering
+    var btns = document.querySelectorAll(".filter-btn");
+    var cards = document.querySelectorAll(".ex-card");
+    btns.forEach(function(btn) {
+      btn.addEventListener("click", function() {
+        btns.forEach(function(b) { b.classList.remove("active"); });
+        btn.classList.add("active");
+        var filter = btn.getAttribute("data-target");
+        cards.forEach(function(card) {
+          if (filter === "all" || card.getAttribute("data-cat") === filter) {
+            card.style.display = "flex";
+          } else {
+            card.style.display = "none";
+          }
+        });
+      });
+    });
   })();
   runPlanner();
 </script>
@@ -377,13 +727,16 @@
   <div class="cols">
     <div style="min-width:260px;flex:1">
       <h4>DAZ Performance</h4>
-      <p><span data-l="es">Asesoría deportiva online: entrenamiento, nutrición y suplementación.</span><span data-l="en">Online fitness coaching: training, nutrition and supplements.</span></p>
-      <p style="margin-top:10px">Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA</p>
-      <p><a href="mailto:contacto@dazperformance.com">contacto@dazperformance.com</a> · <a href="tel:+15054375675">+1 505 437 5675</a></p>
+      <p><span data-l="es">Asesoría deportiva online de alto rendimiento: entrenamiento, CrossFit, HIIT, nutrición y suplementación.</span><span data-l="en">High-performance online fitness coaching: training, CrossFit, HIIT, nutrition and supplementation.</span></p>
+      <p style="margin-top:12px">Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA</p>
+      <p><a href="mailto:community16jalda@gmail.com">community16jalda@gmail.com</a> · <a href="tel:+15054375675">+1 505 437 5675</a></p>
     </div>
-    <div class="links" style="min-width:200px">
+    <div class="links" style="min-width:180px">
       <h4><span data-l="es">Coaching</span><span data-l="en">Coaching</span></h4>
       <a href="#planes"><span data-l="es">Planes y precios</span><span data-l="en">Plans &amp; pricing</span></a>
+      <a href="#crossfit"><span data-l="es">WODs CrossFit</span><span data-l="en">CrossFit WODs</span></a>
+      <a href="#hiit"><span data-l="es">HIIT y MetCon</span><span data-l="en">HIIT &amp; MetCon</span></a>
+      <a href="#catalogo"><span data-l="es">Catálogo Ejercicios</span><span data-l="en">Exercise Database</span></a>
       <a href="perfil.html"><span data-l="es">Mi cuenta · Telegram</span><span data-l="en">My account · Telegram</span></a>
       <a href="faq.html"><span data-l="es">Preguntas frecuentes</span><span data-l="en">FAQ</span></a>
     </div>
@@ -406,15 +759,15 @@
       <a href="progressive-overload.html">Progressive overload</a>
       <a href="how-many-sets-per-muscle-per-week.html">How many sets per muscle per week</a>
     </div>
-    <div class="links" style="min-width:200px">
-      <h4><span data-l="es">Legal</span><span data-l="en">Legal</span></h4>
+    <div class="links" style="min-width:180px">
+      <h4><span data-l="es">Legal &amp; Empresa</span><span data-l="en">Legal &amp; Company</span></h4>
       <a href="legal.html#aviso"><span data-l="es">Aviso legal</span><span data-l="en">Legal notice</span></a>
       <a href="legal.html#privacidad"><span data-l="es">Política de privacidad</span><span data-l="en">Privacy policy</span></a>
       <a href="legal.html#terminos"><span data-l="es">Términos y cancelación</span><span data-l="en">Terms &amp; cancellation</span></a>
     </div>
   </div>
-  <p style="margin-top:10px"><a href="https://www.instagram.com/dazperformance.oficial/" target="_blank" rel="noopener">Instagram @dazperformance.oficial</a></p>
-  <p class="disc"><span data-l="es">La información de DAZ Performance es orientativa y no sustituye el consejo médico. © Community16 LLC.</span><span data-l="en">DAZ Performance information is for guidance only and does not replace medical advice. © Community16 LLC.</span></p>
+  <p style="margin-top:14px"><a href="https://www.instagram.com/dazperformance.oficial/" target="_blank" rel="noopener">Instagram @dazperformance.oficial</a></p>
+  <p class="disc"><span data-l="es">La información de DAZ Performance es orientativa y no sustituye el consejo médico. Todos los derechos reservados. Empresa propietaria: Community16 LLC (Nuevo México, EE. UU.).</span><span data-l="en">DAZ Performance information is for guidance only and does not replace medical advice. All rights reserved. Operating company: Community16 LLC (New Mexico, USA).</span></p>
 </footer>
 <!-- c16-seo-map --><nav aria-label="Mapa del sitio" style="width:100%;text-align:center;padding:14px 8px;font-size:13px"><a href="/mapa-web.html">Mapa del sitio · Site map</a></nav><!-- /c16-seo-map -->
 </body>
