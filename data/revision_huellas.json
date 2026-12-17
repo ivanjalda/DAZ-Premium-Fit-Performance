@@ -1,13 +1,13 @@
 {
-  "data/nutrition_matrix.json": "f3f4d28d6b72d7fc761b92b13c2d1902f6b2ef54418e80f826a30b2f79edddbf",
-  "data/fitness_plans.json": "65c4935188901155643d0c3f440a42b8fd0a0e12bcc6e0c73e612f4cf75e72d0",
-  "data/supplement_analysis.json": "b66a964960b32e50cce08a0299f229201804fe66c25940ca97b29747d89b54b2",
-  "data/marketing_showcase.json": "34ecb746f43c1d59ed3cdee73b96b603e0e49465bf831be56ae01cd3e8d0fec1",
-  "data/blog_posts.json": "58fc7fd5598f83e5534ed50da4a79b3a74e0afd642c3887622da285b5387e4fd",
-  "index.html": "724eb1c15fbb9668c7a68a835de4c663eb1655e6d5b7a3516a2718342ab274cc",
-  "entrenamiento.html": "15f9f351d20353c6d31c3fa6505996054c555064231b633d401278325c223736",
-  "nutricion.html": "9b457b7e892c8de111711f3ab6ca49c16f4c1925a96b01cb2c675141b19fedd8",
-  "suplementacion.html": "8c105f5e42887db6c24f670e36be0ad50604204397e67284ef77149d7b622d38",
+  "data/nutrition_matrix.json": "ec7637f2a5b29db726a4438e7351913b3f38346841bde678f33d314adadae4b2",
+  "data/fitness_plans.json": "199906832ed1a42fc7564d5c540f11d56fb742245a1b9c99c3eb4ee5ae4985e1",
+  "data/supplement_analysis.json": "63d8d4432cf865f84c407e33cdea890b133774cc46161d7588117aa94cf6659d",
+  "data/marketing_showcase.json": "e41b98b869780ee66e96eded74fc58a76c37022faa0f3e6d38f37aaac7d64b2d",
+  "data/blog_posts.json": "f447fb85c66a956d32e9ab180d81bd21df77ccaa09313eb25fc34748cc6339b6",
+  "index.html": "c032f70d78b4b7b0c7651a494f6b55af9cc92f26382ed4a40326d2b24ac2fcce",
+  "entrenamiento.html": "b770eb23a5fb8b1a4a579812bbe99cde3636e21949e6073fbe86b580be334d78",
+  "nutricion.html": "1abeed31f9792dba0c7337f39bdbe09a113daac4746948d9fec681adb7e119b8",
+  "suplementacion.html": "ff10d4f8945a2be3d0149787150a9918a2a78019233a30cdb3c43a4fc7da21a9",
   "ciencia.html": "61982dd9be70202da4bccbd4789dd9534ee56958708694dfe130a92bf79eb71f",
   "nav.js": "3d8322ab4e0b699eca202026078cbab52ef49bacaec61e395fd0d419964b2607"
 }
