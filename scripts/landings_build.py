@@ -501,6 +501,99 @@ PAGES += [
              ("What happens after the 7-day free trial?", "Nothing is charged automatically. If you like it, choose a pack. If not, you just stop getting the plan.")]},
 ]
 
+# Sobrecarga progresiva (EE. UU., «progressive overload»; acción 1 del informe del director, la mejor cubría 0 %):
+# todo sale del texto en inglés de las guías ya publicadas guia-sobrecarga-progresiva-y-doble-progresion.html y
+# guia-umbral-de-carga-y-sobrecarga-progresiva.html; solo se añaden las libras (12 kg = 26,5 lb; 14 kg = 30,9 lb).
+OVERLOAD_BODY = (
+    '<section class="s" id="overload"><div class="w"><h2>What progressive overload means</h2>'
+    '<p class="lead">For your body to improve, the stimulus has to exceed a minimum threshold without going past the maximum you can tolerate. Progressive overload means moving that bar up as you adapt: what is optimal today will only maintain you a few months from now.</p>'
+    '<table class="rt"><tr><th>Load type</th><th>Effect</th></tr>'
+    '<tr><td>No effect</td><td>Below threshold, nothing changes</td></tr>'
+    '<tr><td>Maintenance</td><td>Keeps your level</td></tr>'
+    '<tr><td>Optimal</td><td>Improves performance</td></tr>'
+    '<tr><td>Excessive</td><td>If repeated, performance declines</td></tr></table>'
+    '</div></section>'
+    '<section class="s"><div class="w"><h2>Four ways to progress</h2><div class="g4">'
+    '<div class="c"><h3>More weight</h3><p>Raise intensity. On squats, deadlifts or bench press it is realistic to add a few kilos per mesocycle for quite a long time.</p></div>'
+    '<div class="c"><h3>More volume</h3><p>More reps, sets or exercises. Do not exceed about 8 to 10 sets per muscle per session; if you need more, increase frequency.</p></div>'
+    '<div class="c"><h3>More frequency</h3><p>Train the muscle on more days, which also lets you spread the volume better.</p></div>'
+    '<div class="c"><h3>More time under tension</h3><p>Make each rep longer. If you lack small plates, add one rep or one second of controlled lowering.</p></div>'
+    '</div><p class="note" style="margin-top:14px">Ideally, change one variable at a time in small steps, so you can see what works for you and avoid exceeding your recovery capacity. Cutting rest (density) tends to raise fatigue and reduce the force you produce in each set, so it is not the best route for muscle growth.</p>'
+    '</div></section>'
+    '<section class="s"><div class="w"><h2>Compound lifts: load progression</h2>'
+    '<p>Choose a weight you can lift for 3 sets of 8 reps without reaching failure, and in the following weeks raise the weight a little while dropping one or two reps. Another option is to keep the weight and add reps up to a target before increasing it.</p>'
+    '<h2 style="margin-top:30px">Isolation work: double progression</h2>'
+    '<p>On exercises like biceps curls or lateral raises you cannot add weight every week. Choose a range, for example 12 to 15 reps, and a weight you can lift for 3 sets of 12. Each session try to add reps until you reach 3 sets of 15. Then raise the weight by the smallest available increment, go back to 3 sets of 12 and repeat.</p>'
+    '<table class="rt"><tr><th>Week</th><th>Weight</th><th>Set 1</th><th>Set 2</th><th>Set 3</th></tr>'
+    '<tr><td>1</td><td>12 kg (about 26 lb)</td><td>12</td><td>12</td><td>12</td></tr>'
+    '<tr><td>2</td><td>12 kg (about 26 lb)</td><td>14</td><td>13</td><td>12</td></tr>'
+    '<tr><td>3</td><td>12 kg (about 26 lb)</td><td>15</td><td>14</td><td>14</td></tr>'
+    '<tr><td>4</td><td>12 kg (about 26 lb)</td><td>15</td><td>15</td><td>15</td></tr>'
+    '<tr><td>5</td><td>14 kg (about 31 lb)</td><td>12</td><td>12</td><td>12</td></tr></table>'
+    '<p class="note" style="margin-top:14px">DAZ coach tip: log weights and reps every session. If you have not improved at all in three or four weeks, the stimulus no longer beats your threshold and it is time to change one variable.</p>'
+    '<div class="ctas" style="margin-top:18px"><a class="b g" href="start.html?lang=en">🎁 Get a workout that progresses for you, free for 7 days</a></div>'
+    '<p class="note more" style="margin-top:8px"><a href="guia-sobrecarga-progresiva-y-doble-progresion.html?lang=en">Full guide: progressive overload and double progression</a> · '
+    '<a href="guia-umbral-de-carga-y-sobrecarga-progresiva.html?lang=en">Full guide: training threshold</a> · <a href="how-many-sets-per-muscle-per-week.html">How many sets per muscle per week</a> · <a href="rutina.html">Free routine builder</a></p>'
+    '</div></section>')
+
+# Series por músculo y semana (EE. UU., «how many sets per muscle per week»; acción 2 del informe del director, 20 %):
+# todo sale del texto en inglés y de la tabla de la guía ya publicada guia-volumen-para-hipertrofia-mev-mav-mrv.html.
+SETS_ROWS = [("Chest", "4-6", "8", "12-20", "22+"), ("Back", "6-8", "10", "14-22", "25+"),
+             ("Side and rear delts", "0-6", "8", "16-22", "26+"), ("Biceps", "4-6", "8", "14-20", "26+"),
+             ("Triceps", "4-6", "6", "10-14", "18+"), ("Quads", "6", "8", "12-18", "20+"),
+             ("Hamstrings", "3-4", "6", "10-16", "20+"), ("Glutes", "0-4", "4", "8-12", "16+"), ("Calves", "6", "8", "12-16", "20+")]
+SETS_BODY = (
+    '<section class="s" id="sets"><div class="w"><h2>Weekly sets per muscle group</h2>'
+    '<p class="lead">Approximate ranges of hard sets per week. MEV is the least you can do and still progress; MAV is the sweet spot; MRV is the most you can recover from.</p>'
+    '<div style="overflow-x:auto"><table class="rt"><tr><th>Muscle group</th><th>Maintenance</th><th>MEV</th><th>MAV</th><th>MRV</th></tr>'
+    + "".join(f"<tr><td>{a}</td><td>{b}</td><td>{c}</td><td>{d}</td><td>{x}</td></tr>" for a, b, c, d, x in SETS_ROWS) +
+    '</table></div></div></section>'
+    '<section class="s"><div class="w"><h2>The four volume landmarks</h2><div class="g4">'
+    '<div class="c"><h3>MV</h3><p>Maintenance volume: the minimum to avoid losing muscle.</p></div>'
+    '<div class="c"><h3>MEV</h3><p>Minimum effective volume: the least you can do and still progress.</p></div>'
+    '<div class="c"><h3>MAV</h3><p>Maximum adaptive volume: the best ratio of effort to results.</p></div>'
+    '<div class="c"><h3>MRV</h3><p>Maximum recoverable volume: above it, gains stall or even reverse.</p></div>'
+    '</div><p class="note" style="margin-top:14px">A good mesocycle starts near MEV and moves toward MRV, only touching it at the end.</p></div></section>'
+    '<section class="s"><div class="w"><h2>How to find your number</h2><div class="g3">'
+    '<div class="c"><h3>Start at about 10 sets</h3><p>Start with a moderate volume, for example 10 weekly sets per muscle group, and increase it progressively each week.</p></div>'
+    '<div class="c"><h3>8 to 10 per session, max</h3><p>Beyond about 8 to 10 hard sets per muscle in one session, quality drops. If you need more volume, spread it over more days.</p></div>'
+    '<div class="c"><h3>Count compound lifts</h3><p>A squat counts for quads and glutes, and a bench press also stimulates triceps and front delts. Cover about half of a muscle\'s volume with direct exercises and half with compound lifts.</p></div>'
+    '</div><p class="note" style="margin-top:14px">When performance stops rising, effort spikes or you are not recovered for the next session, you are approaching your MRV. Poor sleep, eating below your needs, a physically demanding job and stress lower it; experience, good diet and rest raise it. That is why copying a pro bodybuilder\'s routine rarely works.</p>'
+    '<div class="ctas" style="margin-top:18px"><a class="b g" href="start.html?lang=en">🎁 Get your weekly sets planned for you, free for 7 days</a></div>'
+    '<p class="note more" style="margin-top:8px"><a href="guia-volumen-para-hipertrofia-mev-mav-mrv.html?lang=en">Full guide: MEV, MAV and MRV</a> · '
+    '<a href="progressive-overload.html">Progressive overload</a> · <a href="push-pull-legs-routine.html">Push Pull Legs routine</a> · <a href="rutina.html">Free routine builder</a></p>'
+    '</div></section>')
+
+PAGES += [
+    {"file": "progressive-overload.html", "lang": "en", "pair": "guia-sobrecarga-progresiva-y-doble-progresion.html", "no_creds": True, "body": OVERLOAD_BODY,
+     "title": "Progressive Overload: 4 Ways to Keep Building Muscle",
+     "desc": "Progressive overload explained: add weight, volume, frequency or time under tension, one variable at a time. Double progression example in pounds and a free 7-day plan.",
+     "kicker": "Training · Progression", "h1": "Progressive overload: how to keep getting stronger every month",
+     "lead": "If you always repeat the same load, its effect keeps shrinking. Progressive overload means raising the stimulus as you adapt: more weight, more volume, more frequency or more time under tension, one small step at a time.",
+     "points": [("One variable at a time", "Small steps show you what works and keep you inside your recovery capacity."),
+                ("Double progression", "On curls or lateral raises, add reps first, then the smallest weight jump."),
+                ("Your plan, free for 7 days", "Your free plan sets the weights and reps for each session, every morning on Telegram.")],
+     "faq": [("What is progressive overload?", "Raising the training stimulus as you adapt, so it keeps exceeding your threshold: more weight, more reps or sets, more training days or longer reps."),
+             ("How do I apply progressive overload on compound lifts?", "Choose a weight you can lift for 3 sets of 8 without failure, then raise the weight a little while dropping one or two reps, or keep the weight and add reps up to a target before increasing it."),
+             ("What is double progression?", "Pick a range such as 12 to 15 reps. Add reps each session until you reach 3 sets of 15, then raise the weight by the smallest increment and go back to 3 sets of 12."),
+             ("What if I have no small plates?", "Progress by adding one rep or one second of controlled lowering. Small steady gains beat big jumps."),
+             ("When should I change my program?", "If you have not improved at all in three or four weeks, the stimulus no longer beats your threshold: change one variable."),
+             ("What happens after the 7-day free trial?", "Nothing is charged automatically. If you like it, choose a pack. If not, you just stop getting the plan.")]},
+    {"file": "how-many-sets-per-muscle-per-week.html", "lang": "en", "pair": "guia-volumen-para-hipertrofia-mev-mav-mrv.html", "no_creds": True, "body": SETS_BODY,
+     "title": "How Many Sets per Muscle per Week? MEV, MAV & MRV Chart",
+     "desc": "How many sets per muscle per week to build muscle: weekly ranges for chest, back, delts, arms and legs (MEV, MAV, MRV), the 8-10 sets per session limit and a free 7-day plan.",
+     "kicker": "Training · Volume", "h1": "How many sets per muscle per week to build muscle",
+     "lead": "Volume is the variable with the biggest impact on muscle growth. In the chart below, the productive weekly range (MAV) goes from 8-12 sets for glutes to 16-22 for side and rear delts, and each person has their own range between the minimum that works and the maximum they can recover from.",
+     "points": [("Start around 10 sets", "Then add sets week by week while you keep recovering."),
+                ("No more than 8-10 per session", "Need more? Spread it over more training days."),
+                ("Your sets, free for 7 days", "Your free plan sets the weekly volume for each muscle, every morning on Telegram.")],
+     "faq": [("How many sets per muscle per week should I do?", "A moderate start is about 10 weekly sets per muscle group, increased progressively. The productive range (MAV) is roughly 12-20 for chest, 14-22 for back and 12-18 for quads."),
+             ("How many sets per muscle in one workout?", "Beyond about 8 to 10 hard sets for one muscle group in a session, quality drops and the rest adds little. Spread extra volume over more days."),
+             ("Do compound exercises count toward my sets?", "Yes. A squat counts for quads and glutes, and a bench press also stimulates triceps and front delts. Cover about half of a muscle's volume with direct exercises and half with compound lifts."),
+             ("How do I know I am doing too much?", "When performance stops rising, effort spikes or you are not recovered for the next session, you are near your maximum recoverable volume (MRV)."),
+             ("What happens after the 7-day free trial?", "Nothing is charged automatically. If you like it, choose a pack. If not, you just stop getting the plan.")]},
+]
+
 
 def e(s):
     return html.escape(s, quote=True)
