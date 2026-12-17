@@ -413,6 +413,95 @@ table.rt{width:100%;border-collapse:collapse;margin-top:8px}.rt th,.rt td{text-a
 @media(max-width:1100px){.g5{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(2,1fr)}}@media(max-width:800px){.g3,.g4,.g5{grid-template-columns:1fr}}"""
 
 
+# Déficit calórico (EE. UU., «calorie deficit»): todo sale del texto en inglés de las guías ya publicadas
+# guia-perder-grasa-sin-perder-musculo.html y guia-calcular-calorias-metabolismo-basal-y-actividad.html;
+# solo se añaden las libras (1 kg = 2,2046 lb) calculadas con esos mismos porcentajes.
+DEFICIT_BODY = (
+    '<section class="s" id="deficit"><div class="w"><h2>How big should your calorie deficit be?</h2>'
+    '<p class="lead">A sensible starting point is a deficit of about 20 percent below your maintenance calories. Losing around 0.5 percent of your body weight per week preserves muscle and performance better than losing 1 percent or more.</p>'
+    '<table class="rt"><tr><th>Body weight</th><th>0.5 % per week (ideal)</th><th>1 % per week (maximum)</th></tr>'
+    '<tr><td>130 lb (59 kg)</td><td>about 0.65 lb (0.3 kg)</td><td>about 1.3 lb (0.6 kg)</td></tr>'
+    '<tr><td>150 lb (68 kg)</td><td>about 0.75 lb (0.34 kg)</td><td>about 1.5 lb (0.68 kg)</td></tr>'
+    '<tr><td>180 lb (82 kg)</td><td>about 0.9 lb (0.41 kg)</td><td>about 1.8 lb (0.82 kg)</td></tr>'
+    '<tr><td>200 lb (91 kg)</td><td>about 1 lb (0.45 kg)</td><td>about 2 lb (0.91 kg)</td></tr>'
+    '<tr><td>220 lb (100 kg)</td><td>about 1.1 lb (0.5 kg)</td><td>about 2.2 lb (1 kg)</td></tr></table>'
+    '<p class="note" style="margin-top:14px">Very aggressive diets make the scale drop quickly in the first week, but much of it is water and glycogen. Then come more hunger, muscle loss, a lower resting burn and, often, rebound weight gain. Going slowly is, in the long run, the fastest route.</p>'
+    '</div></section>'
+    '<section class="s"><div class="w"><h2>How to calculate your deficit, step by step</h2><div class="g3">'
+    '<div class="c"><h3>1. Your basal metabolism</h3><p>Mifflin-St Jeor usually fits today\'s population best. Men: 10 x weight (kg) + 6.25 x height (cm) - 5 x age + 5. Women: the same, but - 161 instead of + 5. Basal metabolism is about 60 percent of your daily burn.</p></div>'
+    '<div class="c"><h3>2. Multiply by your activity</h3><p>Sedentary x 1.2 · light, 1-3 days x 1.375 · moderate, 3-5 days x 1.55 · high, 6-7 days x 1.725 · very high, two-a-days or a physical job x 1.9. That is your maintenance.</p></div>'
+    '<div class="c"><h3>3. Subtract about 20 %</h3><p>Example: a 30-year-old man, 80 kg (176 lb) and 180 cm (5\'11"): 1,780 kcal basal x 1.55 = about 2,760 kcal to maintain; minus 20 percent leaves about 2,200 kcal a day to lose fat.</p></div>'
+    '</div><p class="note" style="margin-top:14px">No formula is exact: they are based on population averages. Follow the plan for 2 to 3 weeks, review weight, measurements and how you feel, and adjust until you find your real number.</p>'
+    '</div></section>'
+    '<section class="s"><div class="w"><h2>Lose fat, not muscle</h2><div class="g3">'
+    '<div class="c"><h3>High protein, heavy lifting</h3><p>Keep protein between 1.6 and 2.4 g per kilo (about 0.73 to 1.1 g per pound) and keep lifting heavy: it is the signal that tells your body the muscle is still needed.</p></div>'
+    '<div class="c"><h3>Walk more</h3><p>Cardio helps raise output, and daily movement outside the gym, like walking, also counts a lot. Exercise creates a deficit without triggering as much hunger as cutting food all at once.</p></div>'
+    '<div class="c"><h3>Feel less hungry</h3><p>Fill the plate with vegetables, fruit, legumes and lean meats to eat volume with fewer calories. Cut back on sauces, fried food, pastries and fatty cold cuts. Sleep well and plan your meals: what you cannot sustain does not work.</p></div>'
+    '</div><p class="note" style="margin-top:14px">DAZ coach tip: if the scale stalls for two weeks in a row on the same plan, cut about 100 to 200 kcal or add about 2,000 daily steps, but change only one thing at a time. Weigh yourself 3 or 4 mornings a week under the same conditions and use the weekly average.</p>'
+    '<div class="ctas" style="margin-top:18px"><a class="b g" href="start.html?lang=en">🎁 Get your fat-loss meal plan free for 7 days</a></div>'
+    '<p class="note more" style="margin-top:8px"><a href="guia-perder-grasa-sin-perder-musculo.html?lang=en">Full guide: losing fat without losing muscle</a> · '
+    '<a href="guia-calcular-calorias-metabolismo-basal-y-actividad.html?lang=en">Full guide: how to calculate your calories</a> · <a href="calculadoras.html">Free calorie and macro calculator</a> · <a href="how-much-protein-per-day.html">How much protein per day</a></p>'
+    '</div></section>')
+
+# Cafeína antes de entrenar (EE. UU., «pre-workout caffeine»): todo sale del texto en inglés de la guía ya publicada
+# guia-cafeina.html; solo se añaden las libras y los ejemplos con esos mismos rangos (3-6 mg/kg, tope 400 mg/día).
+CAFFEINE_BODY = (
+    '<section class="s" id="caffeine"><div class="w"><h2>Caffeine before a workout: dose and timing</h2>'
+    '<table class="rt"><tr><th>Use</th><th>Dose</th><th>Timing</th><th>Evidence</th></tr>'
+    '<tr><td>Strength and power</td><td>3-6 mg/kg (about 1.4-2.7 mg/lb)</td><td>60 min before</td><td>A</td></tr>'
+    '<tr><td>Endurance</td><td>3-6 mg/kg or 100-300 mg during</td><td>Before or at 15-80 min</td><td>A</td></tr>'
+    '<tr><td>Focus</td><td>1-3 mg/kg</td><td>30-60 min before</td><td>A</td></tr>'
+    '<tr><td>Limit</td><td>No more than 9 mg/kg or 400 mg/day routinely</td><td>-</td><td>-</td></tr></table>'
+    '<h3 style="margin-top:26px">Examples in pounds (strength training)</h3>'
+    '<table class="rt"><tr><th>Body weight</th><th>Start here (3 mg/kg)</th><th>Upper end (6 mg/kg, never above 400 mg/day)</th></tr>'
+    '<tr><td>130 lb (59 kg)</td><td>about 180 mg</td><td>about 350 mg</td></tr>'
+    '<tr><td>150 lb (68 kg)</td><td>about 200 mg</td><td>400 mg</td></tr>'
+    '<tr><td>180 lb (82 kg)</td><td>about 245 mg</td><td>400 mg</td></tr>'
+    '<tr><td>200 lb (91 kg)</td><td>about 270 mg</td><td>400 mg</td></tr></table>'
+    '<p class="note" style="margin-top:14px">Always start at the low end of the range and see how your body reacts before increasing it. One cup of coffee may contain 60 to 150 milligrams, so check the label of your pre-workout for the exact amount.</p>'
+    '</div></section>'
+    '<section class="s"><div class="w"><h2>What you need to know</h2><div class="g3">'
+    '<div class="c"><h3>How it works</h3><p>Caffeine blocks adenosine receptors, a molecule that builds up in the brain and makes you feel tired. You feel more alert and focused, and effort feels easier. It peaks in the blood 30 to 60 minutes after intake and its effects can last between two and a half and ten hours.</p></div>'
+    '<div class="c"><h3>Side effects and sleep</h3><p>The most common are jitters, a racing heart, stomach upset, anxiety and insomnia. If you train in the evening, late caffeine can wreck your sleep, and poor sleep costs far more performance than caffeine gives. Avoid it 6 to 8 hours before bed.</p></div>'
+    '<div class="c"><h3>Tolerance</h3><p>If you consume a lot of caffeine daily, its training effect shrinks. Save the higher dose for your most important sessions or competitions and keep intake moderate on other days. Regular coffee works just as well as pills.</p></div>'
+    '</div><p class="note" style="margin-top:14px">Check with your doctor before using it if you have a medical condition, are pregnant or take medication.</p>'
+    '<div class="ctas" style="margin-top:18px"><a class="b g" href="start.html?lang=en">🎁 Get your supplement plan free for 7 days</a></div>'
+    '<p class="note more" style="margin-top:8px"><a href="guia-cafeina.html?lang=en">Full guide: caffeine, the most evidence-backed stimulant</a> · '
+    '<a href="creatine-dosage.html">Creatine dosage</a> · <a href="how-much-protein-per-day.html">How much protein per day</a> · <a href="calculadoras.html">Free macro and 1RM calculators</a></p>'
+    '</div></section>')
+
+PAGES += [
+    {"file": "calorie-deficit-to-lose-fat.html", "lang": "en", "pair": "guia-perder-grasa-sin-perder-musculo.html", "no_creds": True, "body": DEFICIT_BODY,
+     "title": "Calorie Deficit to Lose Fat: How Much & How to Calculate It",
+     "desc": "How big a calorie deficit should be: about 20% below maintenance, losing 0.5% of your weight per week. Step-by-step calculation, examples in pounds and a free 7-day plan.",
+     "kicker": "Nutrition · Fat loss", "h1": "Calorie deficit to lose fat: how much, and how to calculate it",
+     "lead": "To lose fat you must burn more energy than you take in. Start with a deficit of about 20 percent below your maintenance calories and aim to lose around 0.5 percent of your body weight per week: about 0.9 lb a week at 180 lb. Here is how to calculate it and how to keep your muscle.",
+     "points": [("About 20 % below maintenance", "A moderate deficit you can keep beats a crash diet that ends in rebound."),
+                ("0.5 % of your weight per week", "Slow enough to keep muscle and performance; 1 % is the maximum."),
+                ("Your meal plan, free for 7 days", "Your free plan sets your calories and a menu in grams, every morning on Telegram.")],
+     "faq": [("How big should my calorie deficit be?", "A sensible starting point is about 20 percent below your maintenance calories, aiming to lose around 0.5 percent of your body weight per week. 1 percent per week is the maximum."),
+             ("How do I calculate my maintenance calories?", "Estimate your basal metabolism with a formula such as Mifflin-St Jeor and multiply it by your activity factor (1.2 sedentary up to 1.9 very high). Then follow it for 2 to 3 weeks and adjust with your real results."),
+             ("How much weight should I lose per week?", "About 0.5 percent of your body weight: roughly 0.75 lb a week at 150 lb or 0.9 lb at 180 lb. Faster losses are often water and glycogen, and cost more muscle."),
+             ("How do I lose fat without losing muscle?", "Keep protein between 1.6 and 2.4 g per kilo (about 0.73 to 1.1 g per pound), keep lifting heavy and avoid very aggressive deficits."),
+             ("What if the scale stops moving?", "If it stalls for two weeks in a row on the same plan, cut about 100 to 200 kcal or add about 2,000 daily steps, changing only one thing at a time."),
+             ("What happens after the 7-day free trial?", "Nothing is charged automatically. If you like it, choose a pack. If not, you just stop getting the plan.")]},
+    {"file": "pre-workout-caffeine.html", "lang": "en", "pair": "guia-cafeina.html", "no_creds": True, "body": CAFFEINE_BODY,
+     "title": "Pre-Workout Caffeine: How Much & When to Take It",
+     "desc": "Pre-workout caffeine dose: 3-6 mg per kg (about 1.4-2.7 mg per lb) about 60 minutes before training, never above 400 mg a day. Examples in pounds, side effects and a free plan.",
+     "kicker": "Supplements · Caffeine", "h1": "Pre-workout caffeine: how much and when to take it",
+     "lead": "The best-supported dose is 3 to 6 milligrams of caffeine per kilo of body weight (about 1.4 to 2.7 mg per pound), taken about 60 minutes before training. Start at the low end, keep it under 400 mg a day and avoid it 6 to 8 hours before bed.",
+     "points": [("3-6 mg per kilo", "About 200 to 400 mg for a 150 lb adult; lower doses of 100 to 300 mg also help."),
+                ("About 60 minutes before", "It peaks in the blood 30 to 60 minutes after you take it."),
+                ("Your supplements, free for 7 days", "Your free plan includes your supplements with doses and timing, every morning on Telegram.")],
+     "faq": [("How much caffeine should I take before a workout?", "3 to 6 mg per kilo of body weight (about 1.4 to 2.7 mg per pound). For a 70 kilo (154 lb) person that is 210 to 420 mg; always start at the low end and stay under about 400 mg a day."),
+             ("When should I take caffeine before training?", "About 60 minutes before. It peaks in the blood 30 to 60 minutes after intake."),
+             ("Is more caffeine better?", "No. Above 9 mg per kilo there is no extra benefit and side effects rise sharply."),
+             ("Can I train in the evening with caffeine?", "Avoid it 6 to 8 hours before bed: poor sleep costs far more performance than caffeine gives."),
+             ("Is coffee as good as a pre-workout?", "Regular coffee works just as well as pills; it is just harder to know the exact dose, since one cup may contain 60 to 150 mg."),
+             ("What happens after the 7-day free trial?", "Nothing is charged automatically. If you like it, choose a pack. If not, you just stop getting the plan.")]},
+]
+
+
 def e(s):
     return html.escape(s, quote=True)
 
