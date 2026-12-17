@@ -286,6 +286,10 @@ def publish_library() -> None:
     build_biblioteca(lib)
 
 
+# Caja «Prueba tu plan 7 días gratis» (el motor de páginas sin llamada a la acción marcaba biblioteca.html).
+PLAN_CTA = '<!-- DAZ-PLAN-CTA:START -->\n<section id="daz-plan-cta" style="width:100%;padding:28px clamp(16px,4vw,64px);background:linear-gradient(90deg,#1a1206,#0b0d12);border-top:1px solid rgba(212,175,55,.38);display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;box-sizing:border-box">\n<div style="min-width:0;flex:1 1 320px"><strong style="color:#f3d266;font-size:1.1rem;display:block;margin-bottom:6px" data-cta="t">🎁 PRUEBA TU PLAN 7 DÍAS GRATIS</strong>\n<p style="color:#cbd5e1;margin:0;line-height:1.55" data-cta="p">Entrenamiento, menú en gramos y suplementos cada mañana en Telegram. Sin tarjeta · Sin permanencia.</p></div>\n<div style="display:flex;gap:10px;flex-wrap:wrap">\n<a style="display:inline-flex;align-items:center;font-weight:900;padding:13px 20px;border-radius:10px;text-decoration:none;background:linear-gradient(135deg,#d4af37,#f3d266);color:#0b0b0b" href="start.html?lang=es" data-cta="a">Empezar gratis 7 días</a>\n<a style="display:inline-flex;align-items:center;font-weight:900;padding:13px 20px;border-radius:10px;text-decoration:none;border:1px solid rgba(255,255,255,.25);color:#fff" href="premium.html?lang=es" data-cta="b">Ver planes desde 1,99 €/mes</a>\n</div></section>\n<script>(function(){var l=\'es\';try{var q=new URLSearchParams(location.search).get(\'lang\');var d=document.documentElement.getAttribute(\'data-lang\');l=(q===\'en\'||q===\'es\')?q:(d===\'en\'||d===\'es\')?d:(localStorage.getItem(\'daz_lang\')||\'es\');}catch(x){}\nif(l!==\'en\')return;var T={t:\'🎁 TRY YOUR PLAN FREE FOR 7 DAYS\',p:\'Workout, meals in grams and supplements every morning on Telegram. No card · No commitment.\',a:\'Start your 7-day free trial\',b:\'See plans from €1.99/mo\'};\ndocument.querySelectorAll(\'#daz-plan-cta [data-cta]\').forEach(function(n){var k=n.getAttribute(\'data-cta\');n.textContent=T[k];if(n.tagName===\'A\')n.href=n.href.replace(\'lang=es\',\'lang=en\');});})();</script>\n<!-- DAZ-PLAN-CTA:END -->\n'
+
+
 def build_biblioteca(lib) -> None:
     arts = load(HISTORY, [])
     def cards(items, sub):
@@ -320,6 +324,7 @@ def build_biblioteca(lib) -> None:
 </body>
 </html>
 """
+    body = body.replace('<footer class="daz-footer daz-legal">', PLAN_CTA + '<footer class="daz-footer daz-legal">', 1)
     old = open("biblioteca.html", encoding="utf-8").read() if os.path.exists("biblioteca.html") else ""
     import re as _re
     if _re.sub(r"<!-- DAZ-BRAND:START -->.*?<!-- DAZ-BRAND:END -->\n?", "", old, flags=_re.S) != body:
