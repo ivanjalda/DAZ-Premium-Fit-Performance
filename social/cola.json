@@ -145,5 +145,15 @@
    "foto": true
   },
   "intentos": 2
+ },
+ "2026-12-17": {
+  "estado": "en_espera",
+  "revisada": "2026-12-17T08:37:15.615052+00:00",
+  "publicar_desde": "2026-12-17T10:37:15.615052+00:00",
+  "mensaje": {
+   "chat_id": 5568511513,
+   "message_id": 1135,
+   "foto": true
+  }
  }
 }
