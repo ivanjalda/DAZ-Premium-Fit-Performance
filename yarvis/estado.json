@@ -3,7 +3,7 @@
  "repo": "DAZ-Premium-Fit-Performance",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-17T05:44:04+00:00",
+ "actualizado": "2026-12-17T12:54:35+00:00",
  "dominio": "dazperformance.com",
  "web": {
   "responde": true,
@@ -75,29 +75,54 @@
   ]
  },
  "ejecuciones": {
+  "engine.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T12:37:15Z",
+   "fallos_recientes": 0
+  },
+  "viralidad.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T11:46:42Z",
+   "fallos_recientes": 0
+  },
   "revision.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T03:19:19Z",
+   "fecha": "2026-12-17T10:18:53Z",
+   "fallos_recientes": 0
+  },
+  "mejora.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T08:39:28Z",
+   "fallos_recientes": 0
+  },
+  "daz_update.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T08:38:11Z",
+   "fallos_recientes": 0
+  },
+  "social.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T08:37:22Z",
    "fallos_recientes": 0
   },
   "auto-audit-repair.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T01:27:38Z",
+   "fecha": "2026-12-17T08:40:43Z",
+   "fallos_recientes": 0
+  },
+  "conectar-bot.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T06:37:47Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T05:44:11Z",
    "fallos_recientes": 0
   },
   "social-publish.yml": {
    "resultado": "success",
    "fecha": "2026-12-17T00:16:47Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T23:59:18Z",
-   "fallos_recientes": 0
-  },
-  "conectar-bot.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T21:23:45Z",
    "fallos_recientes": 0
   },
   "motores80.yml": {
@@ -108,36 +133,6 @@
   "c16-seo-diario.yml": {
    "resultado": "success",
    "fecha": "2026-12-16T19:30:37Z",
-   "fallos_recientes": 0
-  },
-  "mejora.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T18:24:51Z",
-   "fallos_recientes": 0
-  },
-  "daz_update.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T17:50:11Z",
-   "fallos_recientes": 0
-  },
-  "social.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T17:25:47Z",
-   "fallos_recientes": 0
-  },
-  "engine.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T16:51:15Z",
-   "fallos_recientes": 0
-  },
-  "viralidad.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T16:06:24Z",
-   "fallos_recientes": 0
-  },
-  "prediccion-semanal.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T05:03:02Z",
    "fallos_recientes": 0
   }
  },
