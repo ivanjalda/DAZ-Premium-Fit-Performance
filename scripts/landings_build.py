@@ -595,6 +595,66 @@ PAGES += [
 ]
 
 
+# Cómo ganar músculo (EE. UU., «how to build muscle»; acción 3 del informe del director, la mejor cubría 50 %):
+# todo sale del texto en inglés de las guías ya publicadas guia-como-crece-el-musculo-hipertrofia.html y
+# guia-ganar-masa-muscular-superavit-limpio.html; solo se añaden las libras (75 kg = 165 lb; 0,2-0,4 kg = 0,4-0,9 lb;
+# 1,6-2,2 g/kg = 0,7-1 g/lb; 4-5 g/kg = 1,8-2,3 g/lb).
+BUILD_BODY = (
+    '<section class="s" id="build"><div class="w"><h2>How muscle actually grows</h2>'
+    '<p class="lead">Muscle proteins are constantly being built and broken down. If synthesis beats breakdown, you gain mass; if they match, you maintain it; if breakdown wins, you lose it. Lifting weights and eating enough protein tip the balance toward synthesis after each session.</p>'
+    '<p>Current evidence suggests mechanical tension is the main driver of muscle growth, while muscle damage and metabolic stress are more likely consequences of that tension than independent causes. That is why each set has to be truly challenging, with good form.</p>'
+    '</div></section>'
+    '<section class="s"><div class="w"><h2>Step 1 · Train for growth</h2>'
+    '<div style="overflow-x:auto"><table class="rt"><tr><th>Variable</th><th>Recommendation</th></tr>'
+    '<tr><td>Intensity</td><td>60-80% of 1RM</td></tr>'
+    '<tr><td>Reps</td><td>6-12</td></tr>'
+    '<tr><td>Sets per muscle per session</td><td>3-5</td></tr>'
+    '<tr><td>Rest</td><td>1-2 min (3 min on heavy compound lifts)</td></tr>'
+    '<tr><td>Frequency</td><td>Twice a week per muscle</td></tr>'
+    '<tr><td>Eccentric</td><td>Controlled, about 2 s</td></tr></table></div>'
+    '<p class="note" style="margin-top:14px">The relationship between volume and growth is an inverted U: at first more work brings more results, but past a certain point the response plateaus or even drops because fatigue outweighs your ability to recover. Allow about 48 hours before loading the same muscle hard again and increase volume gradually.</p>'
+    '</div></section>'
+    '<section class="s"><div class="w"><h2>Step 2 · Eat a lean surplus</h2><div class="g4">'
+    '<div class="c"><h3>+300 to 500 kcal a day</h3><p>In a study in athletes, eating about 740 extra kcal a day instead of 390 gave similar lean mass gains but 15 to 20 percent more fat. Overeating does not speed up muscle growth; it just adds fat.</p></div>'
+    '<div class="c"><h3>Protein 1.6-2.2 g/kg</h3><p>About 0.7 to 1 g per pound of body weight. Going higher rarely adds anything.</p></div>'
+    '<div class="c"><h3>Carbs 4-5 g/kg or more</h3><p>About 1.8 to 2.3 g per pound. They fuel hard sessions and support recovery.</p></div>'
+    '<div class="c"><h3>Fat 20-30% of calories</h3><p>If reaching your calories is hard, use dense foods: nuts, olive oil, oats, rice and homemade shakes.</p></div>'
+    '</div></div></section>'
+    '<section class="s"><div class="w"><h2>Example: a 165 lb (75 kg) man, maintenance 2,700 kcal</h2>'
+    '<div style="overflow-x:auto"><table class="rt"><tr><th>Item</th><th>Amount</th><th>Calculation</th></tr>'
+    '<tr><td>Target calories</td><td>3,100 kcal</td><td>2,700 + 400</td></tr>'
+    '<tr><td>Protein</td><td>150 g (600 kcal)</td><td>2 g x 75 kg</td></tr>'
+    '<tr><td>Fat</td><td>85 g (765 kcal)</td><td>about 25% of kcal</td></tr>'
+    '<tr><td>Carbs</td><td>435 g (1,735 kcal)</td><td>remaining kcal / 4</td></tr>'
+    '<tr><td>Expected weekly gain</td><td>0.4-0.9 lb (0.2-0.4 kg)</td><td>0.25-0.5% of body weight</td></tr></table></div>'
+    '</div></section>'
+    '<section class="s"><div class="w"><h2>Step 3 · Check you are on track</h2>'
+    '<p>A reasonable gain is usually 0.25 to 0.5 percent of body weight per week, closer to the top if you are a beginner. If you gain much faster, you are probably adding extra fat: cut about 150 kcal. If your weight does not move in two or three weeks, add the same amount. Besides the scale, track your waist, photos and strength progress. If your waist grows much faster than your arms or chest, it is time to adjust.</p>'
+    '<p class="note" style="margin-top:14px">DAZ coach tip: if eating that much is hard, add a homemade shake with milk, oats, banana and peanut butter: about 700 easy-to-drink kcal.</p>'
+    '<div class="ctas" style="margin-top:18px"><a class="b g" href="start.html?lang=en">🎁 Get your muscle-building plan free for 7 days</a></div>'
+    '<p class="note more" style="margin-top:8px"><a href="guia-como-crece-el-musculo-hipertrofia.html?lang=en">Full guide: how muscle grows</a> · '
+    '<a href="guia-ganar-masa-muscular-superavit-limpio.html?lang=en">Full guide: building muscle with a lean surplus</a> · <a href="how-many-sets-per-muscle-per-week.html">How many sets per muscle per week</a> · '
+    '<a href="progressive-overload.html">Progressive overload</a> · <a href="how-much-protein-per-day.html">How much protein per day</a> · <a href="rutina.html">Free routine builder</a></p>'
+    '</div></section>')
+
+PAGES += [
+    {"file": "how-to-build-muscle.html", "lang": "en", "pair": "guia-ganar-masa-muscular-superavit-limpio.html", "no_creds": True, "body": BUILD_BODY,
+     "title": "How to Build Muscle: Training, Calories & Protein Guide",
+     "desc": "How to build muscle in 3 steps: hard sets of 6-12 reps, a 300-500 kcal surplus with 0.7-1 g of protein per lb, and weekly checks. Free 7-day plan.",
+     "kicker": "Training · Muscle gain", "h1": "How to build muscle: train hard, eat a little more, check every week",
+     "lead": "Muscle grows when protein synthesis outpaces breakdown over weeks. Mechanical tension from hard sets is the main trigger, and a moderate calorie surplus with enough protein turns it into new muscle with little fat.",
+     "points": [("Tension first", "3-5 hard sets of 6-12 reps per muscle, twice a week, with a controlled lowering."),
+                ("A lean surplus", "300-500 extra kcal a day is enough. Eating more only adds fat."),
+                ("Your plan, free for 7 days", "Your free plan sets your workout and meals in grams, every morning on Telegram.")],
+     "faq": [("How do I start building muscle?", "Lift at about 60-80% of your 1RM for 6-12 reps, 3-5 sets per muscle per session, twice a week, and eat 300-500 kcal above maintenance with 1.6-2.2 g of protein per kilo."),
+             ("How many calories do I need to build muscle?", "A surplus of 300 to 500 kcal a day over maintenance. In a study in athletes, eating about 740 extra kcal instead of 390 gave similar lean mass gains but more fat."),
+             ("How much protein do I need to build muscle?", "Between 1.6 and 2.2 g per kilo of body weight, about 0.7 to 1 g per pound. Going higher rarely adds anything."),
+             ("How fast can I build muscle?", "A reasonable gain is 0.25 to 0.5 percent of body weight per week, closer to the top if you are a beginner. Faster usually means extra fat."),
+             ("How often should I train each muscle?", "About twice a week, allowing around 48 hours before loading the same muscle hard again."),
+             ("What happens after the 7-day free trial?", "Nothing is charged automatically. If you like it, choose a pack. If not, you just stop getting the plan.")]},
+]
+
+
 def e(s):
     return html.escape(s, quote=True)
 
