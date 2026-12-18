@@ -710,6 +710,74 @@ PAGES += [
              ("What happens after the 7-day free trial?", "Nothing is charged automatically. If you like it, choose a pack. If not, you just stop getting the plan.")]},
 ]
 
+# Días de descanso y semanas de descarga (EE. UU., «rest days» / «deload week»; siguiente de la vuelta 22):
+# todo sale del texto en inglés de las guías ya publicadas guia-recuperacion-activa-y-deuda-de-oxigeno.html,
+# guia-mesociclos-y-semanas-de-descarga.html, guia-sobreentrenamiento-como-evitarlo.html,
+# guia-fatiga-recuperacion-y-carga-percibida.html y guia-supercompensacion-y-modelos-de-adaptacion.html; no se añade ningún dato nuevo.
+REST_BODY = (
+    '<section class="s" id="why"><div class="w"><h2>Why rest days make you stronger</h2>'
+    '<p class="lead">Every session produces two effects at once: it improves fitness, which builds slowly and fades slowly, and it creates fatigue, which rises fast and also disappears fast. Your performance on a given day is fitness minus fatigue. That is why, after a few easy days, you perform better.</p>'
+    '<p>Load and rest must go hand in hand. If you stack loads with too little rest, you never recover and performance falls. If you leave too long between sessions, you stall. Only when load and rest are well matched does performance climb step by step.</p>'
+    '<div style="overflow-x:auto"><table class="rt"><tr><th>Scenario</th><th>Outcome</th></tr>'
+    '<tr><td>Single isolated load</td><td>Back to baseline</td></tr>'
+    '<tr><td>Loads with too little rest</td><td>Performance drops</td></tr>'
+    '<tr><td>Loads too far apart</td><td>Plateau</td></tr>'
+    '<tr><td>Well matched load and rest</td><td>Steady improvement</td></tr></table></div>'
+    '</div></section>'
+    '<section class="s"><div class="w"><h2>What to do on a rest day</h2><div class="g4">'
+    '<div class="c"><h3>48 hours per muscle</h3><p>Allow at least 48 hours before loading the same muscle group hard again, especially if you feel intense soreness.</p></div>'
+    '<div class="c"><h3>Move gently</h3><p>On rest days, walk or do light mobility instead of staying still all day. Active recovery at about 50% of VO2max, like easy cycling or walking, helps clear lactate and restore glycogen.</p></div>'
+    '<div class="c"><h3>Eat for recovery</h3><p>Have a meal with protein and carbohydrates in the hours after training, and spread protein through the day.</p></div>'
+    '<div class="c"><h3>Sleep on a schedule</h3><p>Prioritize getting enough sleep on a regular schedule. Recovery does not happen in the gym but between sessions.</p></div>'
+    '</div>'
+    '<div style="overflow-x:auto;margin-top:14px"><table class="rt"><tr><th>Type</th><th>Examples</th><th>Main benefit</th></tr>'
+    '<tr><td>Passive</td><td>Massage, rest</td><td>Relaxation</td></tr>'
+    '<tr><td>Active</td><td>Walking, easy cycling (50% VO2max)</td><td>PCr, lactate and glycogen recovery</td></tr></table></div>'
+    '<p class="note" style="margin-top:14px">DAZ coach tip: the day after a heavy leg session, do 20 minutes of easy cycling or walking: you will feel less stiff than if you sit all day.</p>'
+    '</div></section>'
+    '<section class="s"><div class="w"><h2>Deload weeks: a planned rest from hard training</h2>'
+    '<p>A deload is an easier training week to clear accumulated fatigue without losing what you gained. The most common approach is to cut volume roughly in half, keeping the same exercises and a similar load but far from failure, around RIR 4 or 5. Another option is to keep the sets and lower the weight. It is not about stopping training, but about continuing to move with less stress.</p>'
+    '<div style="overflow-x:auto"><table class="rt"><tr><th>Week</th><th>Weekly sets</th><th>Target RIR</th><th>Note</th></tr>'
+    '<tr><td>1</td><td>10</td><td>3-4</td><td>Adaptation</td></tr>'
+    '<tr><td>2</td><td>12</td><td>2-3</td><td>Increase volume</td></tr>'
+    '<tr><td>3</td><td>14</td><td>2</td><td>Progressive loading</td></tr>'
+    '<tr><td>4</td><td>16</td><td>0-1</td><td>Hardest week</td></tr>'
+    '<tr><td>5</td><td>8</td><td>4-5</td><td>Deload</td></tr></table></div>'
+    '<p class="note" style="margin-top:14px">Sample 5-week hypertrophy mesocycle (sets per muscle). Schedule a deload week, with fewer sets or lighter weights, every 4 to 8 weeks of hard training. Put the deload on the calendar from day one: if you wait until you feel wrecked, you will already have lost several quality sessions.</p>'
+    '</div></section>'
+    '<section class="s"><div class="w"><h2>Signs you need more rest</h2>'
+    '<p>Performance drops two sessions in a row with the same load, session effort feels higher than usual, you sleep worse, you have persistent joint aches or you struggle to get motivated. One or two isolated signs do not mean you are overtrained, but several together for days are a reason to ease off.</p>'
+    '<div style="overflow-x:auto"><table class="rt"><tr><th>Area</th><th>Signs</th></tr>'
+    '<tr><td>Performance</td><td>Less strength, power or endurance; more technical errors</td></tr>'
+    '<tr><td>Physiology</td><td>Altered resting pulse; high pulse on easy efforts</td></tr>'
+    '<tr><td>Rest</td><td>Disturbed sleep and appetite</td></tr>'
+    '<tr><td>Mood</td><td>Irritability, low motivation</td></tr></table></div>'
+    '<p style="margin-top:14px">Not everything comes from the gym: poor sleep, poor eating, work stress or personal problems all add up. In a calorie deficit or with little sleep, lower volume. If symptoms persist for more than a couple of weeks despite rest, see a doctor to rule out other causes such as anemia, infections or hormonal issues.</p>'
+    '<p class="note" style="margin-top:14px">DAZ coach tip: each morning, rate your sleep, energy and soreness from 1 to 5: if the total drops several days in a row, it is time for an easy session or rest.</p>'
+    '<div class="ctas" style="margin-top:18px"><a class="b g" href="start.html?lang=en">🎁 Get your training plan free for 7 days</a></div>'
+    '<p class="note more" style="margin-top:8px"><a href="guia-recuperacion-activa-y-deuda-de-oxigeno.html?lang=en">Full guide: active recovery</a> · '
+    '<a href="guia-mesociclos-y-semanas-de-descarga.html?lang=en">Full guide: mesocycles and deload weeks</a> · '
+    '<a href="guia-sobreentrenamiento-como-evitarlo.html?lang=en">Full guide: overtraining</a> · '
+    '<a href="how-many-sets-per-muscle-per-week.html">How many sets per muscle per week</a> · <a href="progressive-overload.html">Progressive overload</a> · <a href="how-to-build-muscle.html">How to build muscle</a></p>'
+    '</div></section>')
+
+PAGES += [
+    {"file": "rest-days-and-deload-week.html", "lang": "en", "pair": "guia-mesociclos-y-semanas-de-descarga.html", "no_creds": True, "body": REST_BODY,
+     "title": "Rest Days & Deload Weeks: How Much Recovery You Need",
+     "desc": "How many rest days you need to build muscle: 48 hours per muscle, active recovery, a deload every 4-8 weeks and the signs you need more rest. Free 7-day plan.",
+     "kicker": "Training · Recovery", "h1": "Rest days and deload weeks: how to recover so you keep progressing",
+     "lead": "Training makes you fitter and more tired at the same time. Rest days and a planned deload clear the fatigue so the fitness you gained can show. Here is how much rest you need, what to do on rest days and when to deload.",
+     "points": [("48 hours per muscle", "Allow at least 48 hours before loading the same muscle group hard again."),
+                ("A deload every 4-8 weeks", "Half the volume at RIR 4-5: you keep moving with less stress."),
+                ("Your plan, free for 7 days", "Your free plan sets your workout and meals in grams, every morning on Telegram.")],
+     "faq": [("How many rest days do I need to build muscle?", "Allow at least 48 hours before loading the same muscle group hard again, especially if you feel intense soreness."),
+             ("What should I do on a rest day?", "Walk or do light mobility instead of staying still all day, eat protein and carbohydrates, and sleep on a regular schedule."),
+             ("What is a deload week?", "An easier training week to clear accumulated fatigue without losing what you gained. The most common approach is to cut volume roughly in half and train far from failure, around RIR 4 or 5."),
+             ("How often should I deload?", "Every 4 to 8 weeks of hard training. Bring it forward if performance drops two sessions in a row with the same load."),
+             ("What are the signs I need more rest?", "Falling performance, higher effort than usual, worse sleep, persistent joint aches or low motivation. Several together for days are a reason to ease off."),
+             ("What happens after the 7-day free trial?", "Nothing is charged automatically. If you like it, choose a pack. If not, you just stop getting the plan.")]},
+]
+
 def e(s):
     return html.escape(s, quote=True)
 
