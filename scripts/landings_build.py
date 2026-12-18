@@ -655,6 +655,61 @@ PAGES += [
 ]
 
 
+
+# Suplementos con evidencia (EE. UU., «evidence based supplements»; el motor de landings la marcaba pendiente con cobertura 0 %):
+# todo sale del texto en inglés de las guías ya publicadas guia-ayudas-ergogenicas-suplementos-con-evidencia.html,
+# guia-bcaa-y-eaa.html y guia-citrulina-y-nitratos.html; no se añade ningún dato nuevo. Lleva al Pack Suplementos (enlace de Stripe existente).
+SUPP_BODY = (
+    '<section class="s" id="groups"><div class="w"><h2>How supplements are graded</h2>'
+    '<p class="lead">The Australian Institute of Sport sorts supplements into four groups. Only group A has strong evidence; the rest are promising, unproven or risky.</p><div class="g4">'
+    '<div class="c"><h3>Group A · Strong evidence</h3><p>Sports foods (drinks, gels, protein powder), medical supplements such as iron or vitamin D when there is a deficiency, and performance supplements: caffeine, creatine, beta-alanine, bicarbonate and nitrates.</p></div>'
+    '<div class="c"><h3>Group B · Promising</h3><p>Promising but insufficient evidence.</p></div>'
+    '<div class="c"><h3>Group C · Little or none</h3><p>Little or no evidence behind them.</p></div>'
+    '<div class="c"><h3>Group D · Avoid</h3><p>Banned substances or products at risk of contamination that could cause a failed drug test.</p></div>'
+    '</div></div></section>'
+    '<section class="s"><div class="w"><h2>Evidence-based supplements and guide doses</h2>'
+    '<div style="overflow-x:auto"><table class="rt"><tr><th>Supplement</th><th>Dose</th><th>When</th><th>What for</th></tr>'
+    '<tr><td>Creatine monohydrate</td><td>3-5 g/day</td><td>Any time, daily</td><td>Strength, power, muscle</td></tr>'
+    '<tr><td>Caffeine</td><td>3-6 mg/kg</td><td>60 min before</td><td>Strength, endurance, focus</td></tr>'
+    '<tr><td>Beta-alanine</td><td>3-6.4 g/day split</td><td>Daily for weeks</td><td>Efforts of 30 s-10 min</td></tr>'
+    '<tr><td>Sodium bicarbonate</td><td>0.2-0.3 g/kg</td><td>60-150 min before with water</td><td>Very intense short efforts</td></tr>'
+    '<tr><td>Protein powder</td><td>20-40 g</td><td>When food falls short</td><td>Top up daily protein</td></tr>'
+    '<tr><td>Omega 3 (EPA+DHA)</td><td>1-2 g/day</td><td>With meals</td><td>General health</td></tr>'
+    '<tr><td>Vitamin D</td><td>Based on blood test</td><td>With a fatty meal</td><td>Fix deficiency</td></tr></table></div>'
+    '</div></section>'
+    '<section class="s"><div class="w"><h2>The four worth knowing</h2><div class="g4">'
+    '<div class="c"><h3>Creatine</h3><p>The most studied supplement for strength, power and muscle mass. 3 to 5 g a day at any time is enough; stores saturate within a few weeks, with no loading phase or sugar needed.</p></div>'
+    '<div class="c"><h3>Caffeine</h3><p>Improves strength, endurance and focus at 3 to 6 mg per kilo an hour before. 1 to 3 mg per kilo already helps with fatigue; above 6 mg per kilo jitters and poor sleep increase. Start low and avoid it in the afternoon.</p></div>'
+    '<div class="c"><h3>Beta-alanine</h3><p>Buffers acidity in intense efforts of 30 seconds to 10 minutes: long sets of 15+ reps, circuits, combat sports. Not for max lifts. Split the daily dose to reduce the harmless tingling.</p></div>'
+    '<div class="c"><h3>Nitrates (beetroot)</h3><p>5 to 13 mmol, roughly 300 to 500 ml of beetroot juice or 70 to 140 ml of concentrate, 2 to 3 hours before. Clearest effect in endurance efforts of 4 to 30 minutes and repeated sprints.</p></div>'
+    '</div></div></section>'
+    '<section class="s"><div class="w"><h2>What you do not need</h2>'
+    '<p>If you eat enough protein, BCAAs offer no extra benefit: a meal or a complete protein shake is a better choice. Glutamine has hospital uses but has not been shown to build muscle in healthy people. Citrulline malate has mixed research. Many pre-workouts are expensive and mostly provide caffeine with small doses of other ingredients. Before buying anything, review your diet, sleep and training, and choose products with a quality seal if you compete under drug testing.</p>'
+    '<p class="note" style="margin-top:14px">DAZ coach tip: if you buy only one supplement, make it creatine monohydrate; it is cheap, safe and has the most evidence for anyone who lifts. Check with your doctor before using any supplement if you have a medical condition, are pregnant or take medication.</p>'
+    '<div class="ctas" style="margin-top:18px"><a class="b g" href="start.html?lang=en">🎁 Get your supplement plan free for 7 days</a>'
+    '<a class="b o" href="' + PAY["sup"] + '" target="_blank" rel="noopener">💊 Supplements Pack · €1.99/mo</a></div>'
+    '<p class="note more" style="margin-top:8px"><a href="guia-ayudas-ergogenicas-suplementos-con-evidencia.html?lang=en">Full guide: evidence-based supplements</a> · '
+    '<a href="creatine-dosage.html">Creatine dosage</a> · <a href="pre-workout-caffeine.html">Pre-workout caffeine</a> · '
+    '<a href="guia-bcaa-y-eaa.html?lang=en">BCAA vs EAA</a> · <a href="guia-citrulina-y-nitratos.html?lang=en">Citrulline and nitrates</a> · <a href="how-much-protein-per-day.html">How much protein per day</a></p>'
+    '</div></section>')
+
+PAGES += [
+    {"file": "evidence-based-supplements.html", "lang": "en", "pair": "guia-ayudas-ergogenicas-suplementos-con-evidencia.html", "no_creds": True, "body": SUPP_BODY,
+     "title": "Evidence-Based Supplements: What Works & Doses (AIS Group A)",
+     "desc": "Evidence-based supplements for lifting: creatine 3-5 g/day, caffeine 3-6 mg/kg, beta-alanine, bicarbonate, nitrates and protein, with doses, timing and what to skip. Free 7-day plan.",
+     "kicker": "Nutrition · Supplements", "h1": "Evidence-based supplements: what actually works and how much to take",
+     "lead": "Only a handful of supplements have strong evidence: creatine, caffeine, beta-alanine, bicarbonate, nitrates and sports foods like protein powder. Here are their guide doses and timing, and what you can skip.",
+     "points": [("Group A only", "We follow the Australian Institute of Sport classification: strong evidence first."),
+                ("Doses and timing", "How much, when and what each one is for, in one chart."),
+                ("Your stack, free for 7 days", "Your free plan sets your supplements with doses and timing, every morning on Telegram.")],
+     "faq": [("Which supplements have the strongest evidence?", "Group A of the Australian Institute of Sport: sports foods such as protein powder, medical supplements like iron or vitamin D when there is a deficiency, and performance supplements: caffeine, creatine, beta-alanine, bicarbonate and nitrates."),
+             ("How much creatine should I take?", "3 to 5 g a day at any time is enough; stores saturate within a few weeks, with no loading phase or sugar needed."),
+             ("How much caffeine before a workout?", "3 to 6 mg per kilo about an hour before. 1 to 3 mg per kilo already helps with fatigue, and above 6 mg per kilo jitters and poor sleep increase."),
+             ("Do I need BCAAs?", "If you eat enough protein, BCAAs offer no extra benefit: a meal or a complete protein shake is a better choice."),
+             ("If I buy only one supplement, which should it be?", "Creatine monohydrate: it is cheap, safe and has the most evidence for anyone who lifts."),
+             ("What happens after the 7-day free trial?", "Nothing is charged automatically. If you like it, choose a pack. If not, you just stop getting the plan.")]},
+]
+
 def e(s):
     return html.escape(s, quote=True)
 
