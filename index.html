@@ -174,9 +174,31 @@
     .site-foot .links a { display: block; margin-bottom: 8px; }
     .site-foot .disc { margin-top: 28px; border-top: 1px solid rgba(255,255,255,.06); padding-top: 20px; font-size: .8rem; color: #718096; line-height: 1.6; }
 
+    /* Mobile Dock */
+    .mobile-dock { display: none; }
+
     /* Responsive */
     @media (max-width: 1200px) { .plans { grid-template-columns: repeat(3, 1fr); } .inc, .tools, .creds { grid-template-columns: repeat(2, 1fr); } }
     @media (max-width: 900px) { .hero-grid, .steps { grid-template-columns: 1fr; } .plans { grid-template-columns: 1fr 1fr; } .kpi-row { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 768px) {
+      body { padding-bottom: 74px; }
+      .mobile-dock {
+        display: flex;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        z-index: 9999;
+        background: rgba(9,10,15,0.95);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-top: 1px solid rgba(212,175,55,0.35);
+        padding: 10px 16px;
+        align-items: center;
+        justify-content: space-between;
+        box-shadow: 0 -10px 25px rgba(0,0,0,0.6);
+      }
+    }
     @media (max-width: 640px) { .plans, .inc, .tools, .creds { grid-template-columns: 1fr; } .wod-grid, .hiit-grid, .exercise-grid { grid-template-columns: 1fr; } }
   </style>
   <meta name="description" content="Coaching online de entrenamiento, CrossFit, HIIT y nutrición por Telegram desde 1,99 €/mes: plan diario según tu peso y objetivo. 7 días gratis. · Online fitness coaching." />
@@ -772,5 +794,12 @@
   <p class="disc"><span data-l="es">La información de DAZ Performance es orientativa y no sustituye el consejo médico. Todos los derechos reservados. Empresa propietaria: Community16 LLC (Nuevo México, EE. UU.).</span><span data-l="en">DAZ Performance information is for guidance only and does not replace medical advice. All rights reserved. Operating company: Community16 LLC (New Mexico, USA).</span></p>
 </footer>
 <!-- c16-seo-map --><nav aria-label="Mapa del sitio" style="width:100%;text-align:center;padding:14px 8px;font-size:13px"><a href="/mapa-web.html">Mapa del sitio · Site map</a></nav><!-- /c16-seo-map -->
+<div class="mobile-dock" role="complementary" aria-label="Acceso rápido">
+  <span style="font-size:.82rem;font-weight:700;color:#fff;line-height:1.2;padding-right:8px">
+    <span data-l="es">🚀 Prueba 7 días gratis · Sin tarjeta</span>
+    <span data-l="en">🚀 7-day free trial · No card needed</span>
+  </span>
+  <a class="btn btn-gold" href="start.html" style="padding:8px 16px;font-size:.85rem;white-space:nowrap;flex-shrink:0"><span data-l="es">Empezar</span><span data-l="en">Start</span></a>
+</div>
 </body>
 </html>
