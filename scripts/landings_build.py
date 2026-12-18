@@ -782,6 +782,64 @@ def e(s):
     return html.escape(s, quote=True)
 
 
+# Cuántas calorías para ganar músculo (EE. UU., «how many calories to build muscle»; siguiente de la vuelta 23):
+# todo sale del texto en inglés de las guías ya publicadas guia-calcular-calorias-metabolismo-basal-y-actividad.html
+# (fórmulas, factores de actividad y ejemplo de 80 kg) y guia-ganar-masa-muscular-superavit-limpio.html (superávit,
+# estudio de 740 frente a 390 kcal, ritmo de ganancia y ajuste de 150 kcal); solo se añaden libras y pies
+# (80 kg = 176 lb; 180 cm = 5 ft 11 in; 0,2-0,4 kg = 0,4-0,9 lb) y la suma 2.760 + 300/500 = 3.060-3.260 kcal.
+CAL_BODY = (
+    '<section class="s" id="steps"><div class="w"><h2>Step 1 · Find your maintenance calories</h2>'
+    '<p class="lead">Your daily expenditure is made up of basal metabolism, food digestion and activity. Basal metabolism is the energy your body spends just staying alive at rest and accounts for about 60 percent of the total; digesting food is around 10 percent; the rest is your workouts and all the moving you do outside them.</p>'
+    '<p>Mifflin-St Jeor is a good choice for most people. Cunningham uses fat-free mass, so it is the most accurate if you know your body composition. Harris-Benedict, the oldest, can overestimate basal metabolism by 10 to 15 percent, especially in lean people. Always enter weight in kilos, height in centimeters and age in years, then multiply by your activity factor.</p>'
+    '<div style="overflow-x:auto"><table class="rt"><tr><th>Item</th><th>Men</th><th>Women</th></tr>'
+    '<tr><td>Mifflin-St Jeor</td><td>10 x weight + 6.25 x height - 5 x age + 5</td><td>10 x weight + 6.25 x height - 5 x age - 161</td></tr>'
+    '<tr><td>Cunningham</td><td>370 + 21.6 x fat-free mass (kg)</td><td>370 + 21.6 x fat-free mass (kg)</td></tr>'
+    '<tr><td>Sedentary</td><td>x 1.2</td><td>x 1.2</td></tr>'
+    '<tr><td>Light (1-3 days)</td><td>x 1.375</td><td>x 1.375</td></tr>'
+    '<tr><td>Moderate (3-5 days)</td><td>x 1.55</td><td>x 1.55</td></tr>'
+    '<tr><td>High (6-7 days)</td><td>x 1.725</td><td>x 1.725</td></tr>'
+    '<tr><td>Very high (two-a-days or physical job)</td><td>x 1.9</td><td>x 1.9</td></tr></table></div>'
+    '</div></section>'
+    '<section class="s"><div class="w"><h2>Step 2 · Add 300 to 500 kcal a day</h2><div class="g4">'
+    '<div class="c"><h3>+300 to 500 kcal</h3><p>To build muscle, add 300 to 500 kcal a day to your maintenance calories. That moderate surplus is enough to grow with little fat.</p></div>'
+    '<div class="c"><h3>More is not faster</h3><p>In a study in athletes, eating about 740 extra kcal a day instead of 390 gave similar lean mass gains but 15 to 20 percent more fat.</p></div>'
+    '<div class="c"><h3>Protein 1.6-2.2 g/kg</h3><p>About 0.7 to 1 g per pound of body weight. Going higher rarely adds anything.</p></div>'
+    '<div class="c"><h3>Fat 20-30% of calories</h3><p>The rest comes from carbs, about 4-5 g/kg or more (1.8 to 2.3 g per pound), to fuel hard sessions.</p></div>'
+    '</div></div></section>'
+    '<section class="s"><div class="w"><h2>Example: a 30-year-old man, 176 lb (80 kg), 5 ft 11 in (180 cm)</h2>'
+    '<div style="overflow-x:auto"><table class="rt"><tr><th>Item</th><th>Amount</th><th>Calculation</th></tr>'
+    '<tr><td>Basal metabolism (Mifflin-St Jeor)</td><td>1,780 kcal</td><td>10 x 80 + 6.25 x 180 - 5 x 30 + 5</td></tr>'
+    '<tr><td>Maintenance (lifts 4 days, desk job)</td><td>about 2,760 kcal</td><td>1,780 x 1.55</td></tr>'
+    '<tr><td>Calories to build muscle</td><td>about 3,060-3,260 kcal</td><td>2,760 + 300 to 500</td></tr>'
+    '<tr><td>Expected weekly gain</td><td>0.4-0.9 lb (0.2-0.4 kg)</td><td>0.25-0.5% of body weight</td></tr></table></div>'
+    '<p class="note" style="margin-top:14px">Remember to do the multiplications first and then the additions and subtractions. Prefer not to do the math? Use the <a href="calculadoras.html?lang=en">free calorie calculator</a>.</p>'
+    '</div></section>'
+    '<section class="s"><div class="w"><h2>Step 3 · Formulas estimate, your body decides</h2>'
+    '<p>No formula is exact: they are based on population averages, and you may sit above or below. Follow the plan for 2 to 3 weeks, review weight, measurements and how you feel, and adjust. A reasonable gain is usually 0.25 to 0.5 percent of body weight per week, closer to the top if you are a beginner. If you gain much faster, you are probably adding extra fat: cut about 150 kcal. If your weight does not move in two or three weeks, add the same amount.</p>'
+    '<p class="note" style="margin-top:14px">DAZ coach tip: weigh yourself 3 or 4 mornings a week under the same conditions and use the weekly average; it will tell you far better than any formula whether your calories are right.</p>'
+    '<div class="ctas" style="margin-top:18px"><a class="b g" href="start.html?lang=en">🎁 Get your calories and meals set free for 7 days</a></div>'
+    '<p class="note more" style="margin-top:8px"><a href="guia-calcular-calorias-metabolismo-basal-y-actividad.html?lang=en">Full guide: how to calculate your calories</a> · '
+    '<a href="guia-ganar-masa-muscular-superavit-limpio.html?lang=en">Full guide: building muscle with a lean surplus</a> · <a href="how-to-build-muscle.html">How to build muscle</a> · '
+    '<a href="how-much-protein-per-day.html">How much protein per day</a> · <a href="calorie-deficit-to-lose-fat.html">Calorie deficit to lose fat</a></p>'
+    '</div></section>')
+
+PAGES += [
+    {"file": "how-many-calories-to-build-muscle.html", "lang": "en", "pair": "guia-calcular-calorias-metabolismo-basal-y-actividad.html", "no_creds": True, "body": CAL_BODY,
+     "title": "How Many Calories to Build Muscle: Surplus Calculator Guide",
+     "desc": "How many calories to build muscle: find maintenance with Mifflin-St Jeor, add 300-500 kcal a day, and adjust every 2-3 weeks. Worked example in pounds. Free 7-day plan.",
+     "kicker": "Nutrition · Muscle gain", "h1": "How many calories to build muscle: maintenance plus 300 to 500 a day",
+     "lead": "Estimate your maintenance calories with a formula such as Mifflin-St Jeor and your activity factor, then add 300 to 500 kcal a day. Eating more does not build muscle faster; it adds fat. Check your weight every week and adjust.",
+     "points": [("Maintenance first", "Basal metabolism x activity factor gives the calories that keep your weight stable."),
+                ("+300 to 500 kcal", "A moderate surplus builds muscle with little fat."),
+                ("Your plan, free for 7 days", "Your free plan sets your workout and meals in grams, every morning on Telegram.")],
+     "faq": [("How many calories do I need to build muscle?", "Your maintenance calories plus 300 to 500 kcal a day. Estimate maintenance with a formula such as Mifflin-St Jeor multiplied by your activity factor, then adjust with your real results."),
+             ("How do I calculate my maintenance calories?", "With Mifflin-St Jeor: 10 x weight in kg + 6.25 x height in cm - 5 x age + 5 for men, or - 161 for women. Multiply by your activity factor, for example 1.55 if you train 3-5 days a week."),
+             ("Is a bigger surplus better for building muscle?", "No. In a study in athletes, eating about 740 extra kcal instead of 390 gave similar lean mass gains but 15 to 20 percent more fat."),
+             ("How fast should I gain weight when bulking?", "About 0.25 to 0.5 percent of body weight per week, closer to the top if you are a beginner. Faster usually means extra fat: cut about 150 kcal."),
+             ("How much protein do I need while building muscle?", "Between 1.6 and 2.2 g per kilo of body weight, about 0.7 to 1 g per pound."),
+             ("What happens after the 7-day free trial?", "Nothing is charged automatically. If you like it, choose a pack. If not, you just stop getting the plan.")]},
+]
+
 def page(pg):
     t = T[pg["lang"]]
     L = pg["lang"]
