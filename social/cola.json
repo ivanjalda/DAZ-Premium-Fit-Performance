@@ -172,7 +172,7 @@
   ]
  },
  "2026-12-18": {
-  "estado": "en_espera",
+  "estado": "con_fallos",
   "revisada": "2026-12-18T08:29:10.236331+00:00",
   "publicar_desde": "2026-12-18T10:29:10.236331+00:00",
   "mensaje": {
@@ -180,6 +180,13 @@
    "message_id": 1148,
    "foto": true
   },
-  "intentos": 2
+  "intentos": 3,
+  "fallos": [
+   "ig_reel: (#10) Application does not have permission for this action",
+   "fb_reel: (#100) No permission to publish the video",
+   "ig_story: (#10) Application does not have permission for this action",
+   "ig_photo: (#10) Application does not have permission for this action",
+   "fb_photo: (#200) The permission(s) publish_actions are not available. It has been deprecated. If you want to provide a way for your app users to share content to Facebook, we encourage you to use our Sharing pr"
+  ]
  }
 }
