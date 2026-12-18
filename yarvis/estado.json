@@ -3,7 +3,7 @@
  "repo": "DAZ-Premium-Fit-Performance",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-18T09:28:18+00:00",
+ "actualizado": "2026-12-18T17:41:06+00:00",
  "dominio": "dazperformance.com",
  "web": {
   "responde": true,
@@ -75,64 +75,64 @@
   ]
  },
  "ejecuciones": {
-  "daz_update.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T08:30:07Z",
-   "fallos_recientes": 0
-  },
-  "social.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T08:29:15Z",
-   "fallos_recientes": 0
-  },
-  "engine.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T08:27:46Z",
-   "fallos_recientes": 0
-  },
-  "auto-audit-repair.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T08:31:14Z",
-   "fallos_recientes": 0
-  },
   "revision.yml": {
    "resultado": "success",
-   "fecha": "2026-12-18T06:20:40Z",
-   "fallos_recientes": 0
-  },
-  "conectar-bot.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T05:55:02Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T00:30:10Z",
-   "fallos_recientes": 0
-  },
-  "social-publish.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T22:52:25Z",
+   "fecha": "2026-12-18T17:21:41Z",
    "fallos_recientes": 0
   },
   "motores80.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T16:43:28Z",
+   "fecha": "2026-12-18T16:23:14Z",
+   "fallos_recientes": 0
+  },
+  "social-publish.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T16:22:16Z",
+   "fallos_recientes": 0
+  },
+  "auto-audit-repair.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T16:23:23Z",
    "fallos_recientes": 0
   },
   "c16-seo-diario.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T15:53:13Z",
+   "fecha": "2026-12-18T15:51:38Z",
    "fallos_recientes": 0
   },
   "mejora.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T14:39:00Z",
+   "fecha": "2026-12-18T14:26:33Z",
+   "fallos_recientes": 0
+  },
+  "daz_update.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T13:42:14Z",
+   "fallos_recientes": 0
+  },
+  "conectar-bot.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T13:22:54Z",
+   "fallos_recientes": 0
+  },
+  "social.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T13:03:22Z",
+   "fallos_recientes": 0
+  },
+  "engine.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T12:12:59Z",
    "fallos_recientes": 0
   },
   "viralidad.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T11:46:42Z",
+   "fecha": "2026-12-18T11:27:36Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T09:28:24Z",
    "fallos_recientes": 0
   }
  },
