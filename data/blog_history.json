@@ -1,5 +1,22 @@
 [
   {
+    "id": "peso-muerto-rumano",
+    "category": "TÉCNICA",
+    "title": "Peso muerto rumano para isquios y glúteo",
+    "summary": "Uno de los mejores ejercicios para la cadena posterior si mantienes la espalda neutra.",
+    "points": [
+      "Lleva la cadera atrás como si cerraras una puerta con el glúteo.",
+      "Rodillas ligeramente flexionadas y fijas.",
+      "Baja hasta notar tensión en los isquios sin redondear la zona lumbar.",
+      "La barra o mancuernas pegadas a las piernas todo el recorrido."
+    ],
+    "tip": "Empieza con mancuernas ligeras y busca sentir el estiramiento, no mover mucho peso.",
+    "date": "18/12/2026",
+    "iso": "2026-12-18",
+    "read_time": "2 min",
+    "page": "blog-peso-muerto-rumano.html"
+  },
+  {
     "id": "tecnica-press-banca",
     "category": "TÉCNICA",
     "title": "Press de banca seguro y fuerte",

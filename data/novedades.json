@@ -1,16 +1,16 @@
 {
-  "fecha": "17/12/2026",
+  "fecha": "18/12/2026",
   "items": [
     {
       "t": "Guía",
-      "n": "Ejercicio con diabetes tipo 1 y tipo 2",
-      "n_en": "Exercise with Type 1 and Type 2 Diabetes",
-      "u": "guia-ejercicio-y-diabetes.html"
+      "n": "Ejercicio con hipertensión arterial",
+      "n_en": "Exercise with High Blood Pressure",
+      "u": "guia-ejercicio-e-hipertension.html"
     },
     {
       "t": "Artículo",
-      "n": "Press de banca seguro y fuerte",
-      "u": "blog-tecnica-press-banca.html"
+      "n": "Peso muerto rumano para isquios y glúteo",
+      "u": "blog-peso-muerto-rumano.html"
     },
     {
       "t": "Ejercicio",
