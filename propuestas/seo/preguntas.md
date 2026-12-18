@@ -1,6 +1,6 @@
 # Búsquedas de compra y comparación sin respuesta en la web
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-17
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -44,19 +44,10 @@
 - creatine dosage: common mistakes
 - creatine dosage: step-by-step guide
 - calorie deficit to lose fat: common mistakes
-- progressive overload: how much does it cost?
-- progressive overload: what is the best option?
 - progressive overload: common mistakes
-- progressive overload: step-by-step guide
-- how many sets per muscle per week: how much does it cost?
-- how many sets per muscle per week: what is the best option?
 - how many sets per muscle per week: common mistakes
 - how many sets per muscle per week: step-by-step guide
-- how to build muscle: how much does it cost?
-- how to build muscle: what is the best option?
 - how to build muscle: common mistakes
-- how to build muscle: step-by-step guide
-- evidence based supplements: how much does it cost?
 - evidence based supplements: what is the best option?
 - evidence based supplements: common mistakes
 - evidence based supplements: step-by-step guide

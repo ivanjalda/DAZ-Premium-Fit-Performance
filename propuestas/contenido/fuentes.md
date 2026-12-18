@@ -1,10 +1,10 @@
 # Datos sin fuente enlazada
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-17
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Añadir enlace a la fuente primaria (estudio, organismo, SEC...).
 
-- biblioteca.html: 31 cifras y 0 enlaces externos
+- biblioteca.html: 32 cifras y 0 enlaces externos
 - guia-alcohol-calorias-y-rendimiento.html: 12 cifras y 0 enlaces externos
 - guia-ayudas-ergogenicas-suplementos-con-evidencia.html: 16 cifras y 0 enlaces externos
 - guia-bcaa-y-eaa.html: 10 cifras y 0 enlaces externos

@@ -1,6 +1,6 @@
 # Preguntas sin respuesta directa
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-17
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -35,6 +35,8 @@
 | entrenamiento.html | Cómo crece el músculo: la hipertrofia explicada | 0 |
 | entrenamiento.html | Cómo estimar tu 1RM sin arriesgarte | 0 |
 | entrenamiento.html | Cómo se organiza un plan: macrociclo, mesociclo, microciclo  | 0 |
+| evidence-based-supplements.html | How supplements are graded | 23 |
+| evidence-based-supplements.html | How it works | 0 |
 | guia-adaptaciones-neurales-y-fuerza.html | Qué significa para ti | 0 |
 | guia-alcohol-calorias-y-rendimiento.html | Qué hace con tu cuerpo | 0 |
 | guia-apps-y-wearables-para-evaluarte.html | Cómo sacarles partido | 0 |
@@ -132,8 +134,11 @@
 | guia.html | Multivitamínicos: ¿los necesitas? | 0 |
 | guia.html | Cómo superar un estancamiento con la mente | 0 |
 | guia.html | ¿Quieres que lo apliquemos por ti? | 0 |
+| how-many-sets-per-muscle-per-week.html | How to find your number | 0 |
+| how-many-sets-per-muscle-per-week.html | How it works | 0 |
 | how-much-protein-per-day.html | How to spread it through the day | 0 |
 | how-much-protein-per-day.html | How it works | 0 |
+| how-to-build-muscle.html | How it works | 0 |
 | legal.html | Qué datos usamos | 0 |
 | nutricion.html | Cómo calcular tus calorías: metabolismo basal y factor de ac | 0 |
 | nutricion.html | Cómo leer las etiquetas de los alimentos | 0 |
@@ -142,8 +147,11 @@
 | online-personal-trainer.html | How it works | 0 |
 | plan-de-entrenamiento-y-dieta.html | Cómo funciona | 0 |
 | pre-workout-caffeine.html | What you need to know | 0 |
+| progressive-overload.html | How it works | 0 |
 | push-pull-legs-routine.html | How to schedule it | 16 |
 | push-pull-legs-routine.html | How it works | 0 |
+| rest-days-and-deload-week.html | What to do on a rest day | 0 |
+| rest-days-and-deload-week.html | How it works | 0 |
 | rutina-gimnasio-principiantes.html | Cómo funciona | 0 |
 | rutina-push-pull-legs.html | Cómo repartirla en la semana | 17 |
 | rutina-push-pull-legs.html | Cómo funciona | 0 |

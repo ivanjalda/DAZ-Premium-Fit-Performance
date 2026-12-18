@@ -110,6 +110,30 @@
   },
   {
    "idioma": "en",
+   "k": "progressive overload",
+   "mejor": 1.0,
+   "pagina": "progressive-overload.html"
+  },
+  {
+   "idioma": "en",
+   "k": "how many sets per muscle per week",
+   "mejor": 1.0,
+   "pagina": "how-many-sets-per-muscle-per-week.html"
+  },
+  {
+   "idioma": "en",
+   "k": "how to build muscle",
+   "mejor": 1.0,
+   "pagina": "how-to-build-muscle.html"
+  },
+  {
+   "idioma": "en",
+   "k": "evidence based supplements",
+   "mejor": 1.0,
+   "pagina": "evidence-based-supplements.html"
+  },
+  {
+   "idioma": "en",
    "k": "online nutrition coach",
    "mejor": 1.0,
    "pagina": "online-nutrition-coach.html"
@@ -121,30 +145,5 @@
    "pagina": "beginner-gym-routine.html"
   }
  ],
- "gaps": [
-  {
-   "idioma": "en",
-   "k": "progressive overload",
-   "mejor": 0.0,
-   "pagina": "workout-and-meal-plan.html"
-  },
-  {
-   "idioma": "en",
-   "k": "how many sets per muscle per week",
-   "mejor": 0.2,
-   "pagina": "how-much-protein-per-day.html"
-  },
-  {
-   "idioma": "en",
-   "k": "how to build muscle",
-   "mejor": 0.5,
-   "pagina": "calorie-deficit-to-lose-fat.html"
-  },
-  {
-   "idioma": "en",
-   "k": "evidence based supplements",
-   "mejor": 0.0,
-   "pagina": "workout-and-meal-plan.html"
-  }
- ]
+ "gaps": []
 }

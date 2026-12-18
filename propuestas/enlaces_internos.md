@@ -1,6 +1,6 @@
 # Enlaces internos sugeridos
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-17
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -31,6 +31,8 @@
 | blog-grasas-saludables-hormonas.html | guia-carbohidratos-y-grasas-por-kilo.html | Carbohidratos y grasas: cuánto comer según tu entrenamiento |
 | blog-hidratacion-rendimiento.html | guia-hidratacion-y-electrolitos.html | Hidratación y electrolitos: cuánto beber y por qué |
 | blog-hidratacion-rendimiento.html | guia-rir-y-rpe-medir-el-esfuerzo.html | RIR y RPE: cómo medir lo duro que entrenas |
+| blog-peso-muerto-rumano.html | ejercicio-peso-muerto.html | Peso muerto convencional: técnica correcta paso a paso |
+| blog-peso-muerto-rumano.html | guia-poleas-y-maquinas-del-gimnasio.html | Poleas y máquinas: cuánto peso mueves de verdad |
 | blog-proteina-diaria-cuanta.html | guia-cuanta-proteina-y-cuando-tomarla.html | Cuánta proteína necesitas y cuándo tomarla |
 | blog-proteina-diaria-cuanta.html | guia-volumen-para-hipertrofia-mev-mav-mrv.html | Cuántas series hacer para ganar músculo: MEV, MAV y MRV |
 | blog-series-por-musculo-semana.html | guia-volumen-para-hipertrofia-mev-mav-mrv.html | Cuántas series hacer para ganar músculo: MEV, MAV y MRV |
@@ -154,5 +156,3 @@
 | guia-dietas-populares-y-densidad-energetica.html | guia-variables-del-entrenamiento.html | Las variables del entrenamiento: volumen, intensidad, densidad y frecuencia |
 | guia-dietas-populares-y-densidad-energetica.html | guia-zonas-de-intensidad-en-cardio.html | Zonas de intensidad en el cardio: umbrales y cómo entrenarlas |
 | guia-digestion-y-absorcion-de-nutrientes.html | guia-zonas-de-intensidad-en-cardio.html | Zonas de intensidad en el cardio: umbrales y cómo entrenarlas |
-| guia-digestion-y-absorcion-de-nutrientes.html | guia-volumen-para-hipertrofia-mev-mav-mrv.html | Cuántas series hacer para ganar músculo: MEV, MAV y MRV |
-| guia-disciplina-frente-a-motivacion.html | guia-zonas-de-intensidad-en-cardio.html | Zonas de intensidad en el cardio: umbrales y cómo entrenarlas |

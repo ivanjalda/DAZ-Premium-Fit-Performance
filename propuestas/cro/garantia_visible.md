@@ -1,6 +1,6 @@
 # Garantía junto a cada botón
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-17
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Añadir una línea corta («7 días gratis, cancela cuando quieras») bajo el botón; solo con condiciones reales.
 
@@ -8,6 +8,7 @@
 - calorie-deficit-to-lose-fat.html
 - creatine-dosage.html
 - entrenador-personal-online.html
+- evidence-based-supplements.html
 - guia-adaptaciones-neurales-y-fuerza.html
 - guia-alcohol-calorias-y-rendimiento.html
 - guia-apps-y-wearables-para-evaluarte.html
@@ -129,7 +130,9 @@
 - guia-volumen-para-hipertrofia-mev-mav-mrv.html
 - guia-zonas-de-intensidad-en-cardio.html
 - guia.html
+- how-many-sets-per-muscle-per-week.html
 - how-much-protein-per-day.html
+- how-to-build-muscle.html
 - index.html
 - mapa-web.html
 - nutricionista-deportivo-online.html
@@ -138,7 +141,9 @@
 - plan-de-entrenamiento-y-dieta.html
 - pre-workout-caffeine.html
 - premium.html
+- progressive-overload.html
 - push-pull-legs-routine.html
+- rest-days-and-deload-week.html
 - rutina-gimnasio-principiantes.html
 - rutina-push-pull-legs.html
 - workout-and-meal-plan.html

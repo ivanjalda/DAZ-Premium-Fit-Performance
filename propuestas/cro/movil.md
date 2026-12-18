@@ -1,6 +1,6 @@
 # Conversión en móvil
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-17
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -12,5 +12,4 @@
 - nutricion.html: sin botón de conversión entre los primeros enlaces
 - rutina-gimnasio-principiantes.html: sin botón de conversión entre los primeros enlaces
 - rutina-push-pull-legs.html: sin botón de conversión entre los primeros enlaces
-- rutina.html: sin botón de conversión entre los primeros enlaces
 - suplementacion.html: sin botón de conversión entre los primeros enlaces

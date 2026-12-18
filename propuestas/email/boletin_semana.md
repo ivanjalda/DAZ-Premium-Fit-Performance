@@ -1,13 +1,13 @@
 # Boletín de la semana
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-17
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 Asunto: Lo nuevo en DAZ Performance esta semana
 
-- **Beginner gym routine: the 3-day full body plan** (2026-12-17) — A free beginner gym routine: 3-day full body workout with sets and reps, your first 8 weeks and how to progress. Want it adapted to you? Try your plan free for  → https://dazperformance.com/beginner-gym-routine.html?utm_source=email&utm_medium=social&utm_campaign=boletin
-- **Biblioteca DAZ Performance** (2026-12-17) — Biblioteca que crece cada día: técnica de ejercicios paso a paso, recetas fitness con macros y artículos con base científica. → https://dazperformance.com/biblioteca.html?utm_source=email&utm_medium=social&utm_campaign=boletin
-- **Press de banca seguro y fuerte** (2026-12-17) — Una buena posición en el banco protege los hombros y te permite mover más peso. → https://dazperformance.com/blog-tecnica-press-banca.html?utm_source=email&utm_medium=social&utm_campaign=boletin
-- **Calorie deficit to lose fat: how much, and how to calculate it** (2026-12-17) — How big a calorie deficit should be: about 20% below maintenance, losing 0.5% of your weight per week. Step-by-step calculation, examples in pounds and a free 7 → https://dazperformance.com/calorie-deficit-to-lose-fat.html?utm_source=email&utm_medium=social&utm_campaign=boletin
-- **Creatine dosage: how much to take per day** (2026-12-17) — How much creatine to take: 3-5 g a day, or an optional 20 g/day loading phase for 5-7 days. When to take it, which form to buy and the myths. Free 7-day plan. → https://dazperformance.com/creatine-dosage.html?utm_source=email&utm_medium=social&utm_campaign=boletin
+- **Biblioteca DAZ Performance** (2026-12-18) — Biblioteca que crece cada día: técnica de ejercicios paso a paso, recetas fitness con macros y artículos con base científica. → https://dazperformance.com/biblioteca.html?utm_source=email&utm_medium=social&utm_campaign=boletin
+- **Peso muerto rumano para isquios y glúteo** (2026-12-18) — Uno de los mejores ejercicios para la cadena posterior si mantienes la espalda neutra. → https://dazperformance.com/blog-peso-muerto-rumano.html?utm_source=email&utm_medium=social&utm_campaign=boletin
+- **Evidence-based supplements: what actually works and how much to take** (2026-12-18) — Evidence-based supplements for lifting: creatine 3-5 g/day, caffeine 3-6 mg/kg, beta-alanine, bicarbonate, nitrates and protein, with doses, timing and what to  → https://dazperformance.com/evidence-based-supplements.html?utm_source=email&utm_medium=social&utm_campaign=boletin
+- **Por qué ganas fuerza antes que músculo** (2026-12-18) — En los primeros meses de entrenamiento, la mayor parte de la fuerza que ganas viene del sistema nervioso, que aprende a activar mejor tus músculos. Más tar → https://dazperformance.com/guia-adaptaciones-neurales-y-fuerza.html?utm_source=email&utm_medium=social&utm_campaign=boletin
+- **Alcohol: sus calorías y cómo afecta a tus resultados** (2026-12-18) — El alcohol aporta unas 7 kcal por gramo sin nutrientes útiles y frena la recuperación. Conocer las calorías de cada bebida te ayuda a decidir con cabeza y  → https://dazperformance.com/guia-alcohol-calorias-y-rendimiento.html?utm_source=email&utm_medium=social&utm_campaign=boletin

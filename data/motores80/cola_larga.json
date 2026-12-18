@@ -1,26 +1,6 @@
 {
  "huecos": [
   {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "progressive overload price"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "evidence based supplements price"
-  },
-  {
-   "cobertura": 0.17,
-   "idioma": "en",
-   "q": "how many sets per muscle per week price"
-  },
-  {
-   "cobertura": 0.33,
-   "idioma": "en",
-   "q": "how to build muscle price"
-  },
-  {
    "cobertura": 0.6,
    "idioma": "es",
    "q": "déficit calórico para perder grasa precio"
@@ -41,24 +21,14 @@
    "q": "creatine dosage price"
   },
   {
-   "cobertura": 0.0,
+   "cobertura": 0.67,
    "idioma": "en",
-   "q": "progressive overload for beginners"
+   "q": "progressive overload price"
   },
   {
-   "cobertura": 0.0,
+   "cobertura": 0.67,
    "idioma": "en",
-   "q": "evidence based supplements for beginners"
-  },
-  {
-   "cobertura": 0.17,
-   "idioma": "en",
-   "q": "how many sets per muscle per week for beginners"
-  },
-  {
-   "cobertura": 0.33,
-   "idioma": "en",
-   "q": "how to build muscle for beginners"
+   "q": "how to build muscle price"
   },
   {
    "cobertura": 0.6,
@@ -81,19 +51,14 @@
    "q": "creatine dosage for beginners"
   },
   {
-   "cobertura": 0.25,
+   "cobertura": 0.67,
    "idioma": "en",
-   "q": "evidence based supplements step by step"
+   "q": "progressive overload for beginners"
   },
   {
-   "cobertura": 0.33,
+   "cobertura": 0.67,
    "idioma": "en",
-   "q": "progressive overload step by step"
-  },
-  {
-   "cobertura": 0.33,
-   "idioma": "en",
-   "q": "how many sets per muscle per week step by step"
+   "q": "how to build muscle for beginners"
   },
   {
    "cobertura": 0.6,
@@ -118,27 +83,7 @@
   {
    "cobertura": 0.67,
    "idioma": "en",
-   "q": "how to build muscle step by step"
-  },
-  {
-   "cobertura": 0.17,
-   "idioma": "en",
-   "q": "how many sets per muscle per week free"
-  },
-  {
-   "cobertura": 0.25,
-   "idioma": "en",
-   "q": "evidence based supplements free"
-  },
-  {
-   "cobertura": 0.33,
-   "idioma": "en",
-   "q": "progressive overload free"
-  },
-  {
-   "cobertura": 0.33,
-   "idioma": "en",
-   "q": "how to build muscle free"
+   "q": "progressive overload step by step"
   },
   {
    "cobertura": 0.6,
@@ -161,24 +106,14 @@
    "q": "creatine dosage free"
   },
   {
-   "cobertura": 0.0,
+   "cobertura": 0.67,
    "idioma": "en",
-   "q": "progressive overload example"
+   "q": "progressive overload free"
   },
   {
-   "cobertura": 0.0,
+   "cobertura": 0.67,
    "idioma": "en",
-   "q": "evidence based supplements example"
-  },
-  {
-   "cobertura": 0.17,
-   "idioma": "en",
-   "q": "how many sets per muscle per week example"
-  },
-  {
-   "cobertura": 0.33,
-   "idioma": "en",
-   "q": "how to build muscle example"
+   "q": "how to build muscle free"
   },
   {
    "cobertura": 0.6,
@@ -196,24 +131,9 @@
    "q": "creatine dosage example"
   },
   {
-   "cobertura": 0.0,
+   "cobertura": 0.67,
    "idioma": "en",
-   "q": "progressive overload calculator"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "evidence based supplements calculator"
-  },
-  {
-   "cobertura": 0.17,
-   "idioma": "en",
-   "q": "how many sets per muscle per week calculator"
-  },
-  {
-   "cobertura": 0.33,
-   "idioma": "en",
-   "q": "how to build muscle calculator"
+   "q": "progressive overload example"
   },
   {
    "cobertura": 0.6,
@@ -236,24 +156,14 @@
    "q": "creatine dosage calculator"
   },
   {
-   "cobertura": 0.0,
+   "cobertura": 0.67,
    "idioma": "en",
-   "q": "progressive overload common mistakes"
+   "q": "progressive overload calculator"
   },
   {
-   "cobertura": 0.0,
+   "cobertura": 0.67,
    "idioma": "en",
-   "q": "evidence based supplements common mistakes"
-  },
-  {
-   "cobertura": 0.14,
-   "idioma": "en",
-   "q": "how many sets per muscle per week common mistakes"
-  },
-  {
-   "cobertura": 0.25,
-   "idioma": "en",
-   "q": "how to build muscle common mistakes"
+   "q": "how to build muscle calculator"
   },
   {
    "cobertura": 0.5,
@@ -274,6 +184,16 @@
    "cobertura": 0.5,
    "idioma": "en",
    "q": "creatine dosage common mistakes"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "en",
+   "q": "progressive overload common mistakes"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "en",
+   "q": "how to build muscle common mistakes"
   },
   {
    "cobertura": 0.6,
@@ -318,6 +238,11 @@
   {
    "cobertura": 0.6,
    "idioma": "en",
+   "q": "evidence based supplements common mistakes"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "en",
    "q": "online nutrition coach common mistakes"
   },
   {
@@ -356,29 +281,19 @@
    "q": "calorie deficit to lose fat common mistakes"
   },
   {
-   "cobertura": 0.0,
+   "cobertura": 0.71,
    "idioma": "en",
-   "q": "progressive overload complete guide"
-  },
-  {
-   "cobertura": 0.0,
-   "idioma": "en",
-   "q": "evidence based supplements complete guide"
-  },
-  {
-   "cobertura": 0.14,
-   "idioma": "en",
-   "q": "how many sets per muscle per week complete guide"
-  },
-  {
-   "cobertura": 0.25,
-   "idioma": "en",
-   "q": "how to build muscle complete guide"
+   "q": "how many sets per muscle per week common mistakes"
   },
   {
    "cobertura": 0.5,
    "idioma": "en",
    "q": "creatine dosage complete guide"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "en",
+   "q": "progressive overload complete guide"
   },
   {
    "cobertura": 0.6,
@@ -454,6 +369,11 @@
    "cobertura": 0.67,
    "idioma": "en",
    "q": "calorie deficit to lose fat complete guide"
+  },
+  {
+   "cobertura": 0.71,
+   "idioma": "en",
+   "q": "how many sets per muscle per week complete guide"
   }
  ]
 }

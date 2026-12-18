@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "landings": [
   {
    "borrador": "404.html",
@@ -23,8 +23,8 @@
   },
   {
    "borrador": "evidence-based-supplements.html",
-   "cobertura": 0.0,
-   "estado": "pendiente"
+   "cobertura": 1.0,
+   "estado": "aplicada"
   },
   {
    "borrador": "glosario-en.html",
@@ -43,8 +43,8 @@
   },
   {
    "borrador": "how-many-sets-per-muscle-per-week.html",
-   "cobertura": 0.2,
-   "estado": "pendiente"
+   "cobertura": 1.0,
+   "estado": "aplicada"
   },
   {
    "borrador": "how-much-protein-per-day.html",
@@ -53,13 +53,13 @@
   },
   {
    "borrador": "how-to-build-muscle.html",
-   "cobertura": 0.5,
-   "estado": "pendiente"
+   "cobertura": 1.0,
+   "estado": "aplicada"
   },
   {
    "borrador": "progressive-overload.html",
-   "cobertura": 0.0,
-   "estado": "pendiente"
+   "cobertura": 1.0,
+   "estado": "aplicada"
   },
   {
    "borrador": "push-pull-legs-routine.html",

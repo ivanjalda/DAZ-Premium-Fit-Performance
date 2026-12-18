@@ -1,11 +1,11 @@
 # Grupos de contenido
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-17
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 ## músculo (16 páginas)
-Eje sugerido: guia-frecuencia-de-entrenamiento-por-musculo.html
+Eje sugerido: guia-como-crece-el-musculo-hipertrofia.html
 
 ## correcta (16 páginas)
 Eje sugerido: ejercicio-jalon-pecho.html
@@ -19,11 +19,11 @@ Eje sugerido: guia-entrenamiento-basado-en-velocidad.html
 ## entrenar (8 páginas)
 Eje sugerido: guia.html
 
+## nutrición (8 páginas)
+Eje sugerido: index.html
+
 ## proteína (7 páginas)
 Eje sugerido: guia-caseina-proteina-de-liberacion-lenta.html
-
-## nutrición (7 páginas)
-Eje sugerido: guia-nutricion-deportes-de-combate.html
 
 ## energía (6 páginas)
 Eje sugerido: guia-glucogeno-reservas-y-carga-de-carbohidratos.html

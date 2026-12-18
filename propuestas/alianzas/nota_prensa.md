@@ -1,15 +1,15 @@
 # Nota de prensa
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-17
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-**Beginner gym routine: the 3-day full body plan**
+**Biblioteca DAZ Performance**
 
-DAZ Performance publica beginner gym routine: the 3-day full body plan (2026-12-17). A free beginner gym routine: 3-day full body workout with sets and reps, your first 8 weeks and how to progress. Want it adapted to you? Try your plan free for 7 days.
+DAZ Performance publica biblioteca daz performance (2026-12-18). Biblioteca que crece cada día: técnica de ejercicios paso a paso, recetas fitness con macros y artículos con base científica.
 
-Más: https://dazperformance.com/beginner-gym-routine.html
+Más: https://dazperformance.com/biblioteca.html
 Contacto de prensa: contacto@dazperformance.com
 
 ### Mensaje a un periodista
-Hola, soy de DAZ Performance. Creemos que a tu audiencia le sirve «Beginner gym routine: the 3-day full body plan». Lo tienes aquí: https://dazperformance.com/beginner-gym-routine.html. Si quieres datos o una entrevista, escríbenos.
+Hola, soy de DAZ Performance. Creemos que a tu audiencia le sirve «Biblioteca DAZ Performance». Lo tienes aquí: https://dazperformance.com/biblioteca.html. Si quieres datos o una entrevista, escríbenos.
