@@ -1,5 +1,22 @@
 [
   {
+    "id": "descarga-semana",
+    "category": "RECUPERACIÓN",
+    "title": "Semana de descarga: cuándo y cómo",
+    "summary": "Bajar el volumen una semana cada cierto tiempo reduce la fatiga acumulada y ayuda a seguir progresando.",
+    "points": [
+      "Señales: estancamiento varias semanas, molestias articulares, mal sueño o poca motivación.",
+      "Cómo: misma rutina, la mitad de series y 2–3 repeticiones lejos del fallo.",
+      "Frecuencia habitual: cada 6–10 semanas, o cuando aparezcan las señales.",
+      "No es perder el tiempo: suele venir seguida de récords."
+    ],
+    "tip": "En DAZ Performance tu revisión semanal detecta la fatiga y activa la descarga automáticamente.",
+    "date": "19/12/2026",
+    "iso": "2026-12-19",
+    "read_time": "2 min",
+    "page": "blog-descarga-semana.html"
+  },
+  {
     "id": "peso-muerto-rumano",
     "category": "TÉCNICA",
     "title": "Peso muerto rumano para isquios y glúteo",
