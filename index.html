@@ -22,6 +22,8 @@
       --badge-bg: rgba(212, 175, 55, 0.12);
       --hiit-red: #ef4444;
       --cross-orange: #f97316;
+      --cross-glow: rgba(249, 115, 22, 0.25);
+      --hiit-glow: rgba(239, 68, 68, 0.25);
     }
     body { width: 100%; min-height: 100vh; overflow-x: hidden; background: var(--bg); color: #fff; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
     a { color: inherit; }
@@ -39,6 +41,10 @@
     .btn-gold { background: linear-gradient(135deg, var(--gold), var(--gold-2)); color: #0b0b0b; font-weight: 900; }
     .btn-ghost { background: rgba(255, 255, 255, 0.04); color: #fff; border-color: var(--border); }
     .btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+    .btn-orange { background: linear-gradient(135deg, #f97316, #fb923c); color: #000; font-weight: 900; }
+    .btn-orange:hover { transform: translateY(-2px); box-shadow: 0 8px 24px var(--cross-glow); }
+    .btn-red { background: linear-gradient(135deg, #ef4444, #f87171); color: #fff; font-weight: 900; }
+    .btn-red:hover { transform: translateY(-2px); box-shadow: 0 8px 24px var(--hiit-glow); }
 
     /* Hero */
     .hero { background: radial-gradient(1400px 600px at 85% -10%, rgba(212,175,55,.18), transparent 60%), linear-gradient(180deg, #131722 0%, #090a0f 100%); border-bottom: 1px solid var(--border); padding: clamp(44px, 7vw, 92px) 0; }
@@ -69,7 +75,7 @@
 
     /* General Blocks */
     .block { padding: clamp(48px, 7vw, 90px) 0; border-bottom: 1px solid var(--border); width: 100%; }
-    .head { max-width: 900px; margin-bottom: 34px; }
+    .head { max-width: 960px; margin-bottom: 34px; }
     .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
     .step { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 26px; }
     .step .n { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--badge-bg); border: 1px solid var(--border-gold); color: var(--gold); font-weight: 900; margin-bottom: 14px; font-size: 1.1rem; }
@@ -97,33 +103,67 @@
     .cred { border: 1px solid var(--border-gold); border-radius: 14px; padding: 18px; background: rgba(212,175,55,.05); }
     .cred b { display: block; color: var(--gold-2); margin-bottom: 4px; }
 
-    /* Crossfit Section */
-    .crossfit-section { background: radial-gradient(800px 400px at 10% 20%, rgba(249,115,22,.08), transparent 70%), linear-gradient(180deg, #090a0f 0%, #10121a 100%); }
-    .wod-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 22px; margin-top: 24px; }
-    .wod-card { background: var(--card); border: 1px solid rgba(249,115,22,.3); border-radius: 18px; padding: 24px; position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; }
+    /* ========================================================
+       SECCIÓN CROSSFIT COMPLETA CON WODS Y GUÍA DE EJERCICIOS
+       ======================================================== */
+    .crossfit-section { background: radial-gradient(900px 500px at 15% 15%, rgba(249,115,22,.12), transparent 70%), linear-gradient(180deg, #090a0f 0%, #10121a 100%); }
+    .cross-tabs { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 28px; }
+    .cross-tab-btn { background: var(--card); border: 1px solid var(--border); color: #cbd5e1; padding: 10px 20px; border-radius: 10px; font-weight: 800; font-size: .9rem; cursor: pointer; transition: all .2s; }
+    .cross-tab-btn:hover, .cross-tab-btn.active { background: linear-gradient(135deg, #f97316, #fb923c); color: #000; border-color: #f97316; }
+    .wod-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; margin-top: 10px; }
+    .wod-card { background: var(--card); border: 1px solid rgba(249,115,22,.32); border-radius: 18px; padding: 26px; position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
     .wod-card::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, #f97316, var(--gold)); }
-    .wod-badge { display: inline-flex; align-items: center; gap: 6px; font-size: .75rem; font-weight: 900; letter-spacing: 1px; color: #fff; background: rgba(249,115,22,.25); border: 1px solid rgba(249,115,22,.5); padding: 4px 10px; border-radius: 6px; text-transform: uppercase; margin-bottom: 12px; }
-    .wod-timer { font-size: 1.4rem; font-weight: 900; color: #f97316; margin-bottom: 14px; font-family: monospace; display: flex; align-items: center; gap: 8px; }
-    .wod-list { list-style: none; margin: 12px 0 18px; }
-    .wod-list li { font-size: .92rem; color: #e2e8f0; padding: 7px 0; border-bottom: 1px solid rgba(255,255,255,.06); display: flex; justify-content: space-between; gap: 10px; }
+    .wod-badge { display: inline-flex; align-items: center; gap: 6px; font-size: .75rem; font-weight: 900; letter-spacing: 1px; color: #fff; background: rgba(249,115,22,.25); border: 1px solid rgba(249,115,22,.5); padding: 5px 12px; border-radius: 6px; text-transform: uppercase; margin-bottom: 12px; align-self: flex-start; }
+    .wod-timer { font-size: 1.5rem; font-weight: 900; color: #f97316; margin-bottom: 14px; font-family: monospace; display: flex; align-items: center; gap: 8px; }
+    .wod-list { list-style: none; margin: 14px 0 18px; }
+    .wod-list li { font-size: .92rem; color: #e2e8f0; padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,.06); display: flex; justify-content: space-between; gap: 10px; }
     .wod-list li:last-child { border-bottom: 0; }
     .wod-list span.rep { color: var(--gold-2); font-weight: 800; }
-    .wod-note { font-size: .82rem; color: #94a3b8; font-style: italic; background: rgba(0,0,0,.35); padding: 10px 12px; border-radius: 8px; }
+    .wod-note { font-size: .84rem; color: #cbd5e1; background: rgba(0,0,0,.45); padding: 12px 14px; border-radius: 10px; border-left: 3px solid #f97316; }
 
-    /* HIIT Section */
-    .hiit-section { background: radial-gradient(800px 400px at 90% 20%, rgba(239,68,68,.08), transparent 70%), linear-gradient(180deg, #10121a 0%, #090a0f 100%); }
-    .hiit-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 22px; margin-top: 24px; }
-    .hiit-card { background: var(--card); border: 1px solid rgba(239,68,68,.3); border-radius: 18px; padding: 24px; position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; }
+    /* Guía paso a paso de CrossFit */
+    .cross-guide { margin-top: 48px; background: var(--card-alt); border: 1px solid rgba(249,115,22,.28); border-radius: 20px; padding: clamp(20px, 3.5vw, 36px); }
+    .cross-guide-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; margin-bottom: 24px; border-bottom: 1px solid rgba(255,255,255,.08); padding-bottom: 16px; }
+    .cross-guide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    .cross-step-card { background: rgba(0,0,0,.35); border: 1px solid rgba(255,255,255,.07); border-radius: 14px; padding: 20px; }
+    .cross-step-card h4 { font-size: 1.05rem; font-weight: 800; color: #f97316; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+    .cross-step-card ol { margin-left: 18px; color: #cbd5e1; font-size: .88rem; line-height: 1.6; }
+    .cross-step-card ol li { margin-bottom: 6px; }
+    .cross-step-tip { margin-top: 10px; font-size: .8rem; color: var(--gold-2); font-style: italic; }
+
+    /* ========================================================
+       SECCIÓN HIIT CON CRONÓMETRO INTERACTIVO FUNCIONAL
+       ======================================================== */
+    .hiit-section { background: radial-gradient(900px 500px at 85% 15%, rgba(239,68,68,.12), transparent 70%), linear-gradient(180deg, #10121a 0%, #090a0f 100%); }
+    .hiit-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; margin-top: 24px; }
+    .hiit-card { background: var(--card); border: 1px solid rgba(239,68,68,.32); border-radius: 18px; padding: 26px; position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
     .hiit-card::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, #ef4444, #f59e0b); }
-    .hiit-badge { display: inline-flex; align-items: center; gap: 6px; font-size: .75rem; font-weight: 900; letter-spacing: 1px; color: #fff; background: rgba(239,68,68,.25); border: 1px solid rgba(239,68,68,.5); padding: 4px 10px; border-radius: 6px; text-transform: uppercase; margin-bottom: 12px; }
-    .hiit-ratio { display: flex; gap: 10px; margin: 12px 0 16px; }
-    .hiit-box { flex: 1; text-align: center; padding: 10px; border-radius: 10px; background: rgba(0,0,0,.35); border: 1px solid rgba(255,255,255,.05); }
-    .hiit-box strong { display: block; font-size: 1.25rem; font-weight: 900; color: #ef4444; }
+    .hiit-badge { display: inline-flex; align-items: center; gap: 6px; font-size: .75rem; font-weight: 900; letter-spacing: 1px; color: #fff; background: rgba(239,68,68,.25); border: 1px solid rgba(239,68,68,.5); padding: 5px 12px; border-radius: 6px; text-transform: uppercase; margin-bottom: 12px; align-self: flex-start; }
+    .hiit-ratio { display: flex; gap: 10px; margin: 14px 0 16px; }
+    .hiit-box { flex: 1; text-align: center; padding: 12px 8px; border-radius: 10px; background: rgba(0,0,0,.4); border: 1px solid rgba(255,255,255,.05); }
+    .hiit-box strong { display: block; font-size: 1.35rem; font-weight: 900; color: #ef4444; }
     .hiit-box span { font-size: .75rem; color: #94a3b8; text-transform: uppercase; font-weight: 700; }
     .hiit-box.rest strong { color: var(--gold-2); }
-    .hiit-circuits { list-style: none; margin-bottom: 14px; }
-    .hiit-circuits li { font-size: .9rem; color: #e2e8f0; padding: 6px 0; border-bottom: 1px solid rgba(255,255,255,.05); display: flex; align-items: center; gap: 8px; }
+    .hiit-circuits { list-style: none; margin-bottom: 16px; }
+    .hiit-circuits li { font-size: .9rem; color: #e2e8f0; padding: 7px 0; border-bottom: 1px solid rgba(255,255,255,.05); display: flex; align-items: center; gap: 8px; }
     .hiit-circuits li::before { content: "⚡"; font-size: .85rem; }
+
+    /* Temporizador HIIT / Tabata Interactivo */
+    .timer-console { background: linear-gradient(145deg, #181d2c, #0e121c); border: 2px solid rgba(239,68,68,.4); border-radius: 22px; padding: clamp(20px, 4vw, 36px); margin-top: 40px; box-shadow: 0 20px 50px rgba(0,0,0,.6); position: relative; overflow: hidden; }
+    .timer-console::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 5px; background: linear-gradient(90deg, #ef4444, #f97316, var(--gold)); }
+    .timer-header { text-align: center; margin-bottom: 22px; }
+    .timer-display { background: #06070a; border: 2px solid rgba(255,255,255,.12); border-radius: 18px; padding: 24px 16px; text-align: center; margin: 18px auto; max-width: 520px; box-shadow: inset 0 0 30px rgba(0,0,0,.8); }
+    .timer-phase { font-size: 1rem; font-weight: 900; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 4px; color: #94a3b8; transition: color .2s; }
+    .timer-phase.work { color: #ef4444; text-shadow: 0 0 14px rgba(239,68,68,.5); }
+    .timer-phase.rest { color: var(--gold-2); text-shadow: 0 0 14px rgba(243,210,102,.5); }
+    .timer-phase.done { color: #4ade80; text-shadow: 0 0 14px rgba(74,222,128,.5); }
+    .timer-clock { font-size: clamp(3.4rem, 8vw, 5.6rem); font-weight: 900; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; line-height: 1; margin: 8px 0; color: #fff; }
+    .timer-rounds { font-size: 1.05rem; font-weight: 800; color: #cbd5e1; }
+    .timer-rounds span { color: var(--gold); }
+    .timer-presets { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 20px 0; }
+    .preset-btn { background: rgba(255,255,255,.05); border: 1px solid var(--border); color: #fff; padding: 8px 16px; border-radius: 8px; font-weight: 700; font-size: .85rem; cursor: pointer; transition: all .15s; }
+    .preset-btn:hover, .preset-btn.active { background: #ef4444; border-color: #ef4444; color: #fff; }
+    .timer-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 18px; }
 
     /* Interactive Exercise Catalog */
     .catalog-section { background: #0b0d14; }
@@ -278,79 +318,180 @@
   </div>
 </div>
 
-<!-- SECCIÓN CROSSFIT Y WODS -->
+<!-- ========================================================
+     SECCIÓN CROSSFIT CON RUTINAS GUIADAS Y PASO A PASO
+     ======================================================== -->
 <section class="block crossfit-section" id="crossfit">
   <div class="wrap">
     <div class="head">
-      <span class="kicker"><span class="kicker-dot" style="background:#f97316;box-shadow:0 0 10px #f97316"></span><span data-l="es">CrossFit &amp; Entrenamiento Funcional</span><span data-l="en">CrossFit &amp; Functional Training</span></span>
-      <h2><span data-l="es">WODs estructurados para potencia, resistencia y fuerza</span><span data-l="en">Structured WODs for power, stamina &amp; raw strength</span></h2>
-      <p><span data-l="es">Entrenamientos exigentes organizados con los formatos estándar de box (AMRAP, EMOM, For Time y Tabata) con escalado según tu nivel de condición física.</span><span data-l="en">Demanding workouts organized into standard box formats (AMRAP, EMOM, For Time &amp; Tabata) fully scalable to your fitness level.</span></p>
+      <span class="kicker"><span class="kicker-dot" style="background:#f97316;box-shadow:0 0 10px #f97316"></span><span data-l="es">CrossFit &amp; Functional Training</span><span data-l="en">CrossFit &amp; Functional Training</span></span>
+      <h2><span data-l="es">WODs estructurados: AMRAP, EMOM, For Time y Tabata</span><span data-l="en">Structured WODs: AMRAP, EMOM, For Time &amp; Tabata</span></h2>
+      <p><span data-l="es">Entrenamientos guiados paso a paso para desarrollar fuerza bruta, capacidad aeróbica y resistencia muscular, adaptables a cualquier nivel con pesos prescritos (Rx) y opciones escaladas (Scaled).</span><span data-l="en">Step-by-step guided workouts to build raw power, engine and stamina, scalable to any fitness level with Rx weights and scaled variations.</span></p>
     </div>
+
+    <!-- Filtro de tipo de WOD -->
+    <div class="cross-tabs">
+      <button class="cross-tab-btn active" data-wod="all"><span data-l="es">Todos los WODs</span><span data-l="en">All WODs</span></button>
+      <button class="cross-tab-btn" data-wod="amrap">AMRAP</button>
+      <button class="cross-tab-btn" data-wod="emom">EMOM</button>
+      <button class="cross-tab-btn" data-wod="fortime">FOR TIME</button>
+      <button class="cross-tab-btn" data-wod="chipper">CHIPPER</button>
+    </div>
+
     <div class="wod-grid">
-      <!-- WOD 1 -->
-      <div class="wod-card">
+      <!-- WOD 1: AMRAP -->
+      <div class="wod-card" data-wod-type="amrap">
         <div>
           <span class="wod-badge">AMRAP · As Many Rounds As Possible</span>
           <h3><span data-l="es">WOD «Tormenta MetCon»</span><span data-l="en">WOD "MetCon Storm"</span></h3>
           <div class="wod-timer">⏱️ 15:00 <span style="font-size:.85rem;color:#cbd5e1;font-weight:400">Cap</span></div>
           <p style="font-size:.88rem;margin-bottom:10px"><span data-l="es">Completa el máximo número de rondas y repeticiones posibles en 15 minutos exactos sin parar:</span><span data-l="en">Complete as many rounds and reps as possible within exactly 15 minutes non-stop:</span></p>
           <ul class="wod-list">
-            <li><span>🏋️ Dumbbell Thrusters</span><span class="rep">12 reps</span></li>
+            <li><span>🏋️ Dumbbell Thrusters (15/10 kg)</span><span class="rep">12 reps</span></li>
             <li><span>🔥 Burpees over Dumbbell</span><span class="rep">10 reps</span></li>
             <li><span>💨 Kettlebell Swings (24/16 kg)</span><span class="rep">15 reps</span></li>
             <li><span>⚡ Double Unders / Saltos dobles</span><span class="rep">30 reps</span></li>
           </ul>
         </div>
-        <div class="wod-note"><span data-l="es">💡 Ritmo: Mantén un ritmo sostenido del 80%. Descanso: 2 minutos tras terminar el crono.</span><span data-l="en">💡 Pacing: Keep a steady 80% pace. Rest: 2 minutes after timer sounds.</span></div>
+        <div class="wod-note">
+          <strong><span data-l="es">Estrategia y escalado:</span><span data-l="en">Pacing &amp; scaling:</span></strong>
+          <span data-l="es">Mantén un ritmo sostenible del 80%. Si no tienes saltos dobles, realiza 60 saltos simples o 30 saltos al disco.</span>
+          <span data-l="en">Keep an 80% sustainable pace. If lacking double unders, sub with 60 single unders or 30 plate hops.</span>
+        </div>
       </div>
 
-      <!-- WOD 2 -->
-      <div class="wod-card">
+      <!-- WOD 2: EMOM -->
+      <div class="wod-card" data-wod-type="emom">
         <div>
           <span class="wod-badge">EMOM · Every Minute On the Minute</span>
           <h3><span data-l="es">WOD «Poder de Barra»</span><span data-l="en">WOD "Barbell Engine"</span></h3>
           <div class="wod-timer">⏱️ 20:00 <span style="font-size:.85rem;color:#cbd5e1;font-weight:400">4 Rondas</span></div>
-          <p style="font-size:.88rem;margin-bottom:10px"><span data-l="es">Al inicio de cada minuto realizas el trabajo pautado. El tiempo restante del minuto es tu descanso:</span><span data-l="en">At the start of each minute, perform the prescribed reps. Remaining seconds are your rest:</span></p>
+          <p style="font-size:.88rem;margin-bottom:10px"><span data-l="es">Al inicio de cada minuto realizas las repeticiones. El tiempo restante del minuto es tu descanso:</span><span data-l="en">At the start of each minute, perform prescribed reps. Remaining seconds are pure rest:</span></p>
           <ul class="wod-list">
-            <li><span>Min 1: Clean &amp; Jerk (Cargada y envión)</span><span class="rep">5 reps (70%)</span></li>
-            <li><span>Min 2: Toes to Bar / Rodillas a codos</span><span class="rep">12 reps</span></li>
+            <li><span>Min 1: Clean &amp; Jerk (60/40 kg)</span><span class="rep">5 reps (70%)</span></li>
+            <li><span>Min 2: Toes to Bar / Rodillas al pecho</span><span class="rep">12 reps</span></li>
             <li><span>Min 3: Box Jumps / Saltos al cajón</span><span class="rep">15 reps</span></li>
             <li><span>Min 4: Remo ergómetro o Assault Bike</span><span class="rep">15 cal</span></li>
-            <li><span>Min 5: Descanso absoluto</span><span class="rep">Rest</span></li>
+            <li><span>Min 5: Descanso absoluto</span><span class="rep">REST</span></li>
           </ul>
         </div>
-        <div class="wod-note"><span data-l="es">💡 Objetivo: Completar el trabajo en menos de 40s para asegurar 20s mínimos de recuperación.</span><span data-l="en">💡 Goal: Finish reps under 40s to guarantee at least 20s of recovery per minute.</span></div>
+        <div class="wod-note">
+          <strong><span data-l="es">Estrategia y escalado:</span><span data-l="en">Pacing &amp; scaling:</span></strong>
+          <span data-l="es">Completa el trabajo en menos de 40s para asegurar 20s de descanso. Escala el Clean &amp; Jerk a peso moderado.</span>
+          <span data-l="en">Finish reps under 40s to guarantee at least 20s recovery. Scale barbell load to a weight you can cycle smoothly.</span>
+        </div>
       </div>
 
-      <!-- WOD 3 -->
-      <div class="wod-card">
+      <!-- WOD 3: FOR TIME -->
+      <div class="wod-card" data-wod-type="fortime">
         <div>
-          <span class="wod-badge">FOR TIME · Contra el reloj</span>
-          <h3><span data-l="es">WOD «Infierno Chipper»</span><span data-l="en">WOD "Chipper Fire"</span></h3>
-          <div class="wod-timer">⏱️ For Time <span style="font-size:.85rem;color:#cbd5e1;font-weight:400">Time Cap: 18'</span></div>
-          <p style="font-size:.88rem;margin-bottom:10px"><span data-l="es">Completa la lista de movimientos por orden en el menor tiempo posible:</span><span data-l="en">Complete all movements in exact sequential order in the shortest time possible:</span></p>
+          <span class="wod-badge">FOR TIME · Contra el cronómetro</span>
+          <h3><span data-l="es">WOD «Héroe Relámpago»</span><span data-l="en">WOD "Lightning Hero"</span></h3>
+          <div class="wod-timer">⏱️ For Time <span style="font-size:.85rem;color:#cbd5e1;font-weight:400">Cap: 16'</span></div>
+          <p style="font-size:.88rem;margin-bottom:10px"><span data-l="es">Completa 5 rondas completas en el menor tiempo posible:</span><span data-l="en">Complete 5 full rounds in the shortest time possible:</span></p>
           <ul class="wod-list">
-            <li><span>🏃 Carrera / Remo de apertura</span><span class="rep">400 m</span></li>
+            <li><span>🏃 Carrera rápida en cinta o asfalto</span><span class="rep">200 m</span></li>
+            <li><span>💪 Dominadas estrictas o kipping</span><span class="rep">10 reps</span></li>
+            <li><span>🏋️ Dumbbell Snatch alterno (22.5/15 kg)</span><span class="rep">14 reps</span></li>
+            <li><span>🔥 Flexiones de pecho en suelo (Push-ups)</span><span class="rep">15 reps</span></li>
+          </ul>
+        </div>
+        <div class="wod-note">
+          <strong><span data-l="es">Estrategia y escalado:</span><span data-l="en">Pacing &amp; scaling:</span></strong>
+          <span data-l="es">Divide las flexiones en series de 5 desde la ronda 2 para no fatigarte antes de tiempo. Dominadas con goma si es necesario.</span>
+          <span data-l="en">Break push-ups into sets of 5 from round 2 to avoid early burnout. Use resistance band for pull-ups if needed.</span>
+        </div>
+      </div>
+
+      <!-- WOD 4: CHIPPER -->
+      <div class="wod-card" data-wod-type="chipper">
+        <div>
+          <span class="wod-badge">CHIPPER · Lista descendente</span>
+          <h3><span data-l="es">WOD «Infierno Chipper»</span><span data-l="en">WOD "Chipper Fire"</span></h3>
+          <div class="wod-timer">⏱️ For Time <span style="font-size:.85rem;color:#cbd5e1;font-weight:400">Cap: 18'</span></div>
+          <p style="font-size:.88rem;margin-bottom:10px"><span data-l="es">Completa la lista de movimientos en estricto orden secuencial:</span><span data-l="en">Complete all movements in exact sequential order:</span></p>
+          <ul class="wod-list">
+            <li><span>🏃 Remo o carrera de apertura</span><span class="rep">500 m</span></li>
             <li><span>💪 Dominadas en barra (Pull-ups)</span><span class="rep">30 reps</span></li>
-            <li><span>🏋️ Flexiones de pecho (Push-ups)</span><span class="rep">40 reps</span></li>
-            <li><span>🦵 Sentadillas libres con aire</span><span class="rep">50 reps</span></li>
+            <li><span>🏋️ Flexiones de pecho en suelo</span><span class="rep">40 reps</span></li>
+            <li><span>🦵 Sentadillas con aire profundas</span><span class="rep">50 reps</span></li>
             <li><span>🔥 Wall Ball Shots (Balón 9/6 kg)</span><span class="rep">30 reps</span></li>
           </ul>
         </div>
-        <div class="wod-note"><span data-l="es">💡 Estrategia: Divide las dominadas y flexiones en microseries (ej. 5x6) para no quemar el agarre.</span><span data-l="en">💡 Strategy: Break pull-ups and push-ups into small sets (e.g. 5x6) to protect grip.</span></div>
+        <div class="wod-note">
+          <strong><span data-l="es">Estrategia y escalado:</span><span data-l="en">Pacing &amp; scaling:</span></strong>
+          <span data-l="es">El Chipper es una prueba mental: no corras en el primer minuto. Respira hondo y mantén series cortas y limpias.</span>
+          <span data-l="en">A chipper tests mental grit: don't sprint the opener. Take deep breaths and execute crisp, quick sets.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Guía paso a paso de los ejercicios de CrossFit -->
+    <div class="cross-guide">
+      <div class="cross-guide-head">
+        <div>
+          <h3 style="color:#fff;font-size:1.35rem;margin-bottom:4px"><span data-l="es">📖 Guía paso a paso de movimientos de CrossFit</span><span data-l="en">📖 Step-by-Step CrossFit Movement Guide</span></h3>
+          <p style="font-size:.88rem;color:var(--text-soft)"><span data-l="es">Aprende la ejecución técnica biomecánica para entrenar con total seguridad y evitar lesiones.</span><span data-l="en">Master proper biomechanical execution to train safely and prevent injuries.</span></p>
+        </div>
+        <a class="btn btn-orange" href="start.html" style="padding:10px 18px;font-size:.9rem"><span data-l="es">Recibir WODs diarios</span><span data-l="en">Get daily WODs</span></a>
+      </div>
+
+      <div class="cross-guide-grid">
+        <div class="cross-step-card">
+          <h4><span>1.</span> Thrusters (Barra o Mancuernas)</h4>
+          <ol>
+            <li><span data-l="es">Apoya la carga en posición Front Rack sobre los hombros, codos altos.</span><span data-l="en">Rest load in front rack on shoulders, elbows elevated.</span></li>
+            <li><span data-l="es">Desciende en sentadilla completa rompiendo el paralelo con el torso erguido.</span><span data-l="en">Descend into full squat breaking parallel with an upright torso.</span></li>
+            <li><span data-l="es">Extiende caderas con fuerza explosiva y transfiere la energía hacia el empuje vertical de brazos.</span><span data-l="en">Violently extend hips and transfer kinetic energy into overhead press.</span></li>
+          </ol>
+          <div class="cross-step-tip"><span data-l="es">⚠️ Error común: empujar con brazos antes de extender las caderas.</span><span data-l="en">⚠️ Common flaw: pressing with arms before hips reach lockout.</span></div>
+        </div>
+
+        <div class="cross-step-card">
+          <h4><span>2.</span> Kettlebell Swing Ruso</h4>
+          <ol>
+            <li><span data-l="es">Pies al ancho de hombros, agarre doble firme y columna vertebral en posición neutra.</span><span data-l="en">Feet shoulder-width, firm double grip and neutral spine.</span></li>
+            <li><span data-l="es">Inicia con una bisagra de cadera pura hacia atrás dejando oscilar la pesa entre muslos.</span><span data-l="en">Initiate with a sharp hip hinge pushing hips back.</span></li>
+            <li><span data-l="es">Contrae glúteos intensamente proyectando la pesa a la altura de la vista.</span><span data-l="en">Squeeze glutes hard to launch kettlebell to eye level with hip drive.</span></li>
+          </ol>
+          <div class="cross-step-tip"><span data-l="es">⚠️ Error común: flexionar rodillas como si fuera una sentadilla.</span><span data-l="en">⚠️ Common flaw: squatting the movement instead of hinging hips.</span></div>
+        </div>
+
+        <div class="cross-step-card">
+          <h4><span>3.</span> Toes to Bar / Rodillas a Pecho</h4>
+          <ol>
+            <li><span data-l="es">Cuélgate de la barra con agarre prono y activa la cintura escapular.</span><span data-l="en">Hang from pull-up bar with overhand grip and engaged scapulae.</span></li>
+            <li><span data-l="es">Realiza el balanceo controlado pasando de posición «Hollow» a «Arch».</span><span data-l="en">Maintain rhythm shifting smoothly between hollow and arch positions.</span></li>
+            <li><span data-l="es">Flexiona la cadera comprimiendo el core hasta tocar la barra con ambos pies a la vez.</span><span data-l="en">Snap hips and compress core until both toes touch the bar simultaneously.</span></li>
+          </ol>
+          <div class="cross-step-tip"><span data-l="es">⚠️ Escalado: eleva rodillas flexionadas hacia los codos hasta ganar fuerza.</span><span data-l="en">⚠️ Scaling: bring knees to elbows until core compression strengthens.</span></div>
+        </div>
+
+        <div class="cross-step-card">
+          <h4><span>4.</span> Burpee over Bar</h4>
+          <ol>
+            <li><span data-l="es">Apoya las manos en el suelo y lanza los pies atrás apoyando pecho y muslos por completo.</span><span data-l="en">Plant hands on floor, kick feet back and touch chest and thighs down.</span></li>
+            <li><span data-l="es">Empuja el suelo con fuerza y recoge los pies juntos cerca de las manos.</span><span data-l="en">Push up aggressively and jump feet forward close to your hands.</span></li>
+            <li><span data-l="es">Salta lateral o frontalmente por encima de la barra aterrizando con ambos pies amortiguados.</span><span data-l="en">Jump over barbell laterally or facing, absorbing landing smoothly.</span></li>
+          </ol>
+          <div class="cross-step-tip"><span data-l="es">⚠️ Consejo de ritmo: baja siempre a la misma velocidad sin frenar el descenso.</span><span data-l="en">⚠️ Pacing tip: stay smooth and drop directly to floor without pausing.</span></div>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- SECCIÓN HIIT: INTERVALOS DE ALTA INTENSIDAD -->
+<!-- ========================================================
+     SECCIÓN HIIT: ENTRENAMIENTOS Y CRONÓMETRO INTERACTIVO
+     ======================================================== -->
 <section class="block hiit-section" id="hiit">
   <div class="wrap">
     <div class="head">
-      <span class="kicker"><span class="kicker-dot" style="background:#ef4444;box-shadow:0 0 10px #ef4444"></span><span data-l="es">HIIT · Quema de Grasa y Capacidad Metabólica</span><span data-l="en">HIIT · Fat Burn &amp; Metabolic Conditioning</span></span>
-      <h2><span data-l="es">Entrenamientos por intervalos de máxima eficiencia</span><span data-l="en">High efficiency interval training protocols</span></h2>
-      <p><span data-l="es">Bloques de esfuerzo submáximo y pausas cronometradas diseñados para elevar el gasto calórico (efecto EPOC) y acelerar la pérdida de tejido graso sin perder masa muscular.</span><span data-l="en">Submaximal bursts with precise rest periods engineered to maximize EPOC caloric expenditure and burn stubborn fat while preserving lean muscle.</span></p>
+      <span class="kicker"><span class="kicker-dot" style="background:#ef4444;box-shadow:0 0 10px #ef4444"></span><span data-l="es">HIIT · High Intensity Interval Training</span><span data-l="en">HIIT · High Intensity Interval Training</span></span>
+      <h2><span data-l="es">Quema calórica acelerada y máxima potencia metabólica</span><span data-l="en">Accelerated caloric burn &amp; peak metabolic output</span></h2>
+      <p><span data-l="es">Circuitos de intervalos cronometrados diseñados para maximizar el consumo de oxígeno post-ejercicio (efecto EPOC). Entrena con los protocolos de abajo o activa nuestro temporizador interactivo en tiempo real.</span><span data-l="en">Timed interval circuits engineered to trigger maximum post-exercise oxygen consumption (EPOC). Follow the protocols below or launch our interactive live interval timer.</span></p>
     </div>
+
     <div class="hiit-grid">
       <!-- HIIT 1 -->
       <div class="hiit-card">
@@ -363,13 +504,13 @@
             <div class="hiit-box"><strong>4 min</strong><span><span data-l="es">Total</span><span data-l="en">Total</span></span></div>
           </div>
           <ul class="hiit-circuits">
-            <li><span>Mountain Climbers explosivos</span></li>
-            <li><span>Sprints en el sitio con rodillas altas</span></li>
-            <li><span>Plancha militar dinámica con cambio de codos</span></li>
-            <li><span>Jumping Jacks rápidos</span></li>
+            <li><span>Mountain Climbers a máxima velocidad</span></li>
+            <li><span>Sprints en el sitio con rodillas altas (High knees)</span></li>
+            <li><span>Plancha militar dinámica con cambio codo-mano</span></li>
+            <li><span>Jumping Jacks rápidos de potencia</span></li>
           </ul>
         </div>
-        <div class="wod-note"><span data-l="es">🔥 Intensidad: 95% al 100% de frecuencia cardíaca máxima durante cada intervalo de 20 segundos.</span><span data-l="en">🔥 Intensity: 95% to 100% of max heart rate during each 20-second work window.</span></div>
+        <div class="wod-note" style="border-left-color:#ef4444"><span data-l="es">🔥 Intensidad: 95% al 100% de tu frecuencia cardíaca máxima durante cada intervalo de 20s.</span><span data-l="en">🔥 Intensity: 95% to 100% max heart rate during every single 20-second push.</span></div>
       </div>
 
       <!-- HIIT 2 -->
@@ -385,32 +526,59 @@
           <ul class="hiit-circuits">
             <li><span>Zancadas con salto alterno (Jump lunges)</span></li>
             <li><span>Kettlebell Swing o mancuerna a dos manos</span></li>
-            <li><span>Battle Ropes (ondas dobles continuas)</span></li>
+            <li><span>Battle Ropes (ondas dobles continuas) o Jumping Jacks</span></li>
             <li><span>Burpees completos con salto vertical</span></li>
-            <li><span>Sombra de golpeo o skipping con cuerda</span></li>
+            <li><span>Skipping con cuerda rápida</span></li>
           </ul>
         </div>
-        <div class="wod-note"><span data-l="es">🔥 Ejecuta 3 vueltas completas al circuito. Descanso entre vueltas: 60 segundos.</span><span data-l="en">🔥 Run 3 complete rounds through the circuit. Rest 60s between rounds.</span></div>
+        <div class="wod-note" style="border-left-color:#ef4444"><span data-l="es">🔥 Ejecuta 3 vueltas completas al circuito. Descanso entre vueltas: 60 segundos.</span><span data-l="en">🔥 Run 3 complete rounds through the circuit. Rest 60s between rounds.</span></div>
       </div>
 
       <!-- HIIT 3 -->
       <div class="hiit-card">
         <div>
           <span class="hiit-badge">Piramidal 40:20 · Densidad Metabólica</span>
-          <h3><span data-l="es">Metabolic Burner con Peso Corporal</span><span data-l="en">Metabolic Bodyweight Burner</span></h3>
+          <h3><span data-l="es">Metabolic Bodyweight Burner</span><span data-l="en">Metabolic Bodyweight Burner</span></h3>
           <div class="hiit-ratio">
             <div class="hiit-box"><strong>40s</strong><span><span data-l="es">Trabajo</span><span data-l="en">Work</span></span></div>
             <div class="hiit-box rest"><strong>20s</strong><span><span data-l="es">Descanso</span><span data-l="en">Rest</span></span></div>
             <div class="hiit-box"><strong>16 min</strong><span><span data-l="es">Total</span><span data-l="en">Total</span></span></div>
           </div>
           <ul class="hiit-circuits">
-            <li><span>Sprawls explosivos sin flexión</span></li>
-            <li><span>Sentadilla búlgara rápida (20s por pierna)</span></li>
+            <li><span>Sprawls explosivos sin flexión de pecho</span></li>
+            <li><span>Sentadilla búlgara con salto (20s por pierna)</span></li>
             <li><span>Bear Crawl / Paso del oso adelante y atrás</span></li>
-            <li><span>Hollow body rock para tensión abdominal</span></li>
+            <li><span>Hollow body rocks para tensión abdominal profunda</span></li>
           </ul>
         </div>
-        <div class="wod-note"><span data-l="es">🔥 Diseñado para entrenar en casa o en cualquier espacio abierto sin necesidad de equipamiento.</span><span data-l="en">🔥 Designed for home or travel workouts with zero gear required.</span></div>
+        <div class="wod-note" style="border-left-color:#ef4444"><span data-l="es">🔥 Diseñado para entrenar en casa, hotel o exteriores con cero equipamiento necesario.</span><span data-l="en">🔥 Designed for home, travel or outdoor sessions with zero equipment required.</span></div>
+      </div>
+    </div>
+
+    <!-- TEMPORIZADOR DE INTERVALOS INTERACTIVO -->
+    <div class="timer-console" id="hiit-timer">
+      <div class="timer-header">
+        <span class="kicker" style="color:#ef4444"><span class="kicker-dot" style="background:#ef4444;box-shadow:0 0 10px #ef4444"></span><span data-l="es">Temporizador de Intervalos DAZ</span><span data-l="en">DAZ Interval Timer</span></span>
+        <h3 style="font-size:1.45rem;color:#fff"><span data-l="es">Entrena en vivo: Cronómetro Tabata &amp; HIIT</span><span data-l="en">Live Training: Tabata &amp; HIIT Timer</span></h3>
+        <p style="font-size:.9rem"><span data-l="es">Elige un protocolo preconfigurado o pulsa Iniciar para entrenar con aviso visual y sonoro automático.</span><span data-l="en">Select a preset protocol or tap Start to train with automated visual &amp; audio alerts.</span></p>
+      </div>
+
+      <div class="timer-presets">
+        <button class="preset-btn active" onclick="setTimerPreset(20, 10, 8, 'Tabata 20/10 (8 rondas)')">Tabata (20s/10s · 8R)</button>
+        <button class="preset-btn" onclick="setTimerPreset(30, 30, 6, 'HIIT 30/30 (6 rondas)')">HIIT 30/30 (6R)</button>
+        <button class="preset-btn" onclick="setTimerPreset(40, 20, 8, 'MetCon 40/20 (8 rondas)')">MetCon 40/20 (8R)</button>
+        <button class="preset-btn" onclick="setTimerPreset(45, 15, 6, 'Extremo 45/15 (6 rondas)')">Extremo 45/15 (6R)</button>
+      </div>
+
+      <div class="timer-display">
+        <div class="timer-phase" id="timer-phase-label"><span data-l="es">LISTO PARA EMPEZAR</span><span data-l="en">READY TO START</span></div>
+        <div class="timer-clock" id="timer-clock-display">00:20</div>
+        <div class="timer-rounds" id="timer-rounds-display"><span data-l="es">Ronda:</span><span data-l="en">Round:</span> <span id="cur-round">1</span> / <span id="tot-rounds">8</span></div>
+      </div>
+
+      <div class="timer-actions">
+        <button class="btn btn-red" id="timer-start-btn" onclick="toggleTimer()"><span data-l="es">▶️ Iniciar Temporizador</span><span data-l="en">▶️ Start Timer</span></button>
+        <button class="btn btn-ghost" onclick="resetTimer()"><span data-l="es">🔄 Reiniciar</span><span data-l="en">🔄 Reset</span></button>
       </div>
     </div>
   </div>
@@ -703,36 +871,241 @@
   </div>
 </section>
 
-<script src="nav.js"></script>
 <script>
+  /* ========================================================
+     LÓGICA DEL CALCULADOR DE CALORÍAS Y MACROS
+     ======================================================== */
   function runPlanner() {
-    var v = function (id, d) { var x = parseFloat(document.getElementById(id).value); return isFinite(x) ? x : d; };
-    var sex = document.getElementById("p-sex").value, age = v("p-age", 30), w = v("p-weight", 80), h = v("p-height", 175), act = v("p-act", 1.55), goal = document.getElementById("p-goal").value;
-    var tdee = (10 * w + 6.25 * h - 5 * age + (sex === "male" ? 5 : -161)) * act, pM = 2.0, fM = 0.9;
-    if (goal === "volumen") tdee += 300; else if (goal === "definicion") { tdee -= 450; pM = 2.3; fM = 0.8; }
-    var kcal = Math.round(tdee), prot = Math.round(w * pM), fat = Math.round(w * fM), carb = Math.max(40, Math.round((kcal - prot * 4 - fat * 9) / 4));
-    var en = document.documentElement.getAttribute("data-lang") === "en";
-    document.getElementById("out-kcal").textContent = kcal.toLocaleString(en ? "en-US" : "es-ES");
-    document.getElementById("out-prot").textContent = prot + " g";
-    document.getElementById("out-carb").textContent = carb + " g";
-    document.getElementById("out-fat").textContent = fat + " g";
-  }
-  (function () {
-    var en = document.documentElement.getAttribute("data-lang") === "en";
-    var O = { "p-sex": en ? ["Male", "Female"] : ["Hombre", "Mujer"],
-      "p-act": en ? ["1-2 days/week", "3-4 days/week", "5-6 days/week", "Athlete / physical job"] : ["1-2 días/semana", "3-4 días/semana", "5-6 días/semana", "Atleta / trabajo físico"],
-      "p-goal": en ? ["Build muscle (+300 kcal)", "Recomposition", "Lose fat (−450 kcal)"] : ["Ganar músculo (+300 kcal)", "Recomposición", "Perder grasa (−450 kcal)"] };
-    Object.keys(O).forEach(function (id) { var opts = document.getElementById(id).options; O[id].forEach(function (t, i) { if (opts[i]) opts[i].textContent = t; }); });
+    var v = function (id, d) {
+      var el = document.getElementById(id);
+      if (!el) return d;
+      var x = parseFloat(el.value);
+      return isFinite(x) ? x : d;
+    };
+    var sexEl = document.getElementById("p-sex");
+    var sex = sexEl ? sexEl.value : "male";
+    var age = v("p-age", 30);
+    var w = v("p-weight", 80);
+    var h = v("p-height", 175);
+    var act = v("p-act", 1.55);
+    var goalEl = document.getElementById("p-goal");
+    var goal = goalEl ? goalEl.value : "recomposicion";
 
-    // Interactive exercise filtering
-    var btns = document.querySelectorAll(".filter-btn");
-    var cards = document.querySelectorAll(".ex-card");
-    btns.forEach(function(btn) {
+    var tdee = (10 * w + 6.25 * h - 5 * age + (sex === "male" ? 5 : -161)) * act;
+    var pM = 2.0, fM = 0.9;
+    if (goal === "volumen") {
+      tdee += 300;
+    } else if (goal === "definicion") {
+      tdee -= 450;
+      pM = 2.3;
+      fM = 0.8;
+    }
+    var kcal = Math.max(1200, Math.round(tdee));
+    var prot = Math.round(w * pM);
+    var fat = Math.round(w * fM);
+    var carb = Math.max(40, Math.round((kcal - prot * 4 - fat * 9) / 4));
+
+    var en = document.documentElement.getAttribute("data-lang") === "en";
+    var elKcal = document.getElementById("out-kcal");
+    var elProt = document.getElementById("out-prot");
+    var elCarb = document.getElementById("out-carb");
+    var elFat = document.getElementById("out-fat");
+
+    if (elKcal) elKcal.textContent = kcal.toLocaleString(en ? "en-US" : "es-ES");
+    if (elProt) elProt.textContent = prot + " g";
+    if (elCarb) elCarb.textContent = carb + " g";
+    if (elFat) elFat.textContent = fat + " g";
+  }
+
+  /* ========================================================
+     TEMPORIZADOR HIIT / TABATA INTERACTIVO CON AUDIO BIP
+     ======================================================== */
+  var timerInterval = null;
+  var timerState = {
+    workTime: 20,
+    restTime: 10,
+    totalRounds: 8,
+    currentRound: 1,
+    phase: 'work', // 'work', 'rest', 'done'
+    timeLeft: 20,
+    running: false
+  };
+
+  function playTone(freq, duration) {
+    try {
+      var AudioCtx = window.AudioContext || window.webkitAudioContext;
+      if (!AudioCtx) return;
+      var ctx = new AudioCtx();
+      var osc = ctx.createOscillator();
+      var gain = ctx.createGain();
+      osc.type = "sine";
+      osc.frequency.value = freq;
+      gain.gain.setValueAtTime(0.15, ctx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + duration);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start();
+      osc.stop(ctx.currentTime + duration);
+    } catch (e) {
+      // Audio no bloqueante
+    }
+  }
+
+  function updateTimerUI() {
+    var isEn = document.documentElement.getAttribute("data-lang") === "en";
+    var clockEl = document.getElementById("timer-clock-display");
+    var phaseEl = document.getElementById("timer-phase-label");
+    var curRoundEl = document.getElementById("cur-round");
+    var totRoundsEl = document.getElementById("tot-rounds");
+    var startBtn = document.getElementById("timer-start-btn");
+
+    if (curRoundEl) curRoundEl.textContent = timerState.currentRound;
+    if (totRoundsEl) totRoundsEl.textContent = timerState.totalRounds;
+
+    var m = Math.floor(timerState.timeLeft / 60);
+    var s = timerState.timeLeft % 60;
+    var timeStr = (m < 10 ? "0" + m : m) + ":" + (s < 10 ? "0" + s : s);
+    if (clockEl) clockEl.textContent = timeStr;
+
+    if (phaseEl) {
+      phaseEl.className = "timer-phase " + timerState.phase;
+      if (timerState.phase === 'work') {
+        phaseEl.textContent = isEn ? "🔥 WORK / INTENSITY" : "🔥 ¡DALE CON TODO! (TRABAJO)";
+      } else if (timerState.phase === 'rest') {
+        phaseEl.textContent = isEn ? "😮‍💨 REST & BREATHE" : "😮‍💨 RECUPERA (DESCANSO)";
+      } else if (timerState.phase === 'done') {
+        phaseEl.textContent = isEn ? "🏆 WORKOUT COMPLETE!" : "🏆 ¡ENTRENAMIENTO COMPLETADO!";
+      } else {
+        phaseEl.textContent = isEn ? "READY TO START" : "LISTO PARA EMPEZAR";
+      }
+    }
+
+    if (startBtn) {
+      if (timerState.running) {
+        startBtn.innerHTML = isEn ? "⏸️ Pause" : "⏸️ Pausar";
+      } else if (timerState.phase === 'done') {
+        startBtn.innerHTML = isEn ? "🔄 Restart" : "🔄 Repetir";
+      } else {
+        startBtn.innerHTML = isEn ? "▶️ Start Timer" : "▶️ Iniciar Temporizador";
+      }
+    }
+  }
+
+  function setTimerPreset(work, rest, rounds, name) {
+    if (timerInterval) clearInterval(timerInterval);
+    timerState.workTime = work;
+    timerState.restTime = rest;
+    timerState.totalRounds = rounds;
+    timerState.currentRound = 1;
+    timerState.phase = 'work';
+    timerState.timeLeft = work;
+    timerState.running = false;
+
+    var btns = document.querySelectorAll(".preset-btn");
+    btns.forEach(function(b) { b.classList.remove("active"); });
+    if (window.event && window.event.target) {
+      window.event.target.classList.add("active");
+    }
+    updateTimerUI();
+  }
+
+  function toggleTimer() {
+    if (timerState.phase === 'done') {
+      resetTimer();
+    }
+    if (timerState.running) {
+      clearInterval(timerInterval);
+      timerState.running = false;
+      updateTimerUI();
+      return;
+    }
+
+    timerState.running = true;
+    playTone(880, 0.2); // Beep inicio
+    updateTimerUI();
+
+    timerInterval = setInterval(function() {
+      if (timerState.timeLeft > 1) {
+        timerState.timeLeft--;
+        if (timerState.timeLeft <= 3) {
+          playTone(440, 0.1); // Cuenta atrás
+        }
+      } else {
+        // Cambio de fase
+        if (timerState.phase === 'work') {
+          if (timerState.restTime > 0) {
+            timerState.phase = 'rest';
+            timerState.timeLeft = timerState.restTime;
+            playTone(587.33, 0.35); // Aviso descanso
+          } else {
+            advanceRound();
+          }
+        } else if (timerState.phase === 'rest') {
+          advanceRound();
+        }
+      }
+      updateTimerUI();
+    }, 1000);
+  }
+
+  function advanceRound() {
+    if (timerState.currentRound < timerState.totalRounds) {
+      timerState.currentRound++;
+      timerState.phase = 'work';
+      timerState.timeLeft = timerState.workTime;
+      playTone(880, 0.3); // Aviso nuevo round
+    } else {
+      clearInterval(timerInterval);
+      timerState.running = false;
+      timerState.phase = 'done';
+      timerState.timeLeft = 0;
+      playTone(1046.5, 0.6); // Aviso final
+    }
+  }
+
+  function resetTimer() {
+    if (timerInterval) clearInterval(timerInterval);
+    timerState.currentRound = 1;
+    timerState.phase = 'work';
+    timerState.timeLeft = timerState.workTime;
+    timerState.running = false;
+    updateTimerUI();
+  }
+
+  /* ========================================================
+     INICIALIZACIÓN GENERAL, FILTROS Y EVENTOS
+     ======================================================== */
+  document.addEventListener("DOMContentLoaded", function() {
+    runPlanner();
+    updateTimerUI();
+
+    // Filtros de WODs de CrossFit
+    var wodBtns = document.querySelectorAll(".cross-tab-btn");
+    var wodCards = document.querySelectorAll(".wod-card");
+    wodBtns.forEach(function(btn) {
       btn.addEventListener("click", function() {
-        btns.forEach(function(b) { b.classList.remove("active"); });
+        wodBtns.forEach(function(b) { b.classList.remove("active"); });
+        btn.classList.add("active");
+        var targetWod = btn.getAttribute("data-wod");
+        wodCards.forEach(function(card) {
+          if (targetWod === "all" || card.getAttribute("data-wod-type") === targetWod) {
+            card.style.display = "flex";
+          } else {
+            card.style.display = "none";
+          }
+        });
+      });
+    });
+
+    // Filtros de Catálogo de ejercicios
+    var catBtns = document.querySelectorAll(".filter-btn");
+    var exCards = document.querySelectorAll(".ex-card");
+    catBtns.forEach(function(btn) {
+      btn.addEventListener("click", function() {
+        catBtns.forEach(function(b) { b.classList.remove("active"); });
         btn.classList.add("active");
         var filter = btn.getAttribute("data-target");
-        cards.forEach(function(card) {
+        exCards.forEach(function(card) {
           if (filter === "all" || card.getAttribute("data-cat") === filter) {
             card.style.display = "flex";
           } else {
@@ -741,301 +1114,28 @@
         });
       });
     });
-  })();
-  runPlanner();
+
+    // Sincronización de idioma en selects del planner
+    var en = document.documentElement.getAttribute("data-lang") === "en";
+    var O = {
+      "p-sex": en ? ["Male", "Female"] : ["Hombre", "Mujer"],
+      "p-act": en ? ["1-2 days/week", "3-4 days/week", "5-6 days/week", "Athlete / physical job"] : ["1-2 días/semana", "3-4 días/semana", "5-6 días/semana", "Atleta / trabajo físico"],
+      "p-goal": en ? ["Build muscle (+300 kcal)", "Recomposition", "Lose fat (−450 kcal)"] : ["Ganar músculo (+300 kcal)", "Recomposición", "Perder grasa (−450 kcal)"]
+    };
+    Object.keys(O).forEach(function(id) {
+      var selectEl = document.getElementById(id);
+      if (selectEl && selectEl.options) {
+        var opts = selectEl.options;
+        O[id].forEach(function(t, i) {
+          if (opts[i]) opts[i].textContent = t;
+        });
+      }
+    });
+  });
 </script>
+<script src="nav.js"></script>
 <script src="self-heal.js"></script>
-<!-- ==========================================
-     DAZ PERFORMANCE - SECCIÓN CROSSFIT & HIIT
-     Creado por Community16 LLC
-     ========================================== -->
-<section id="daz-training-hub" class="daz-training-section">
-  <style>
-    .daz-training-section {
-      background-color: #0b0f19;
-      color: #f3f4f6;
-      font-family: 'Inter', system-ui, -apple-system, sans-serif;
-      padding: 5rem 1rem;
-      position: relative;
-      overflow: hidden;
-    }
 
-    .daz-training-section::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 100%;
-      max-width: 1200px;
-      height: 100%;
-      background: radial-gradient(circle at 50% 20%, rgba(220, 38, 38, 0.08) 0%, transparent 60%);
-      pointer-events: none;
-    }
-
-    .daz-container {
-      max-width: 1200px;
-      margin: 0 auto;
-      position: relative;
-      z-index: 2;
-    }
-
-    .daz-header {
-      text-align: center;
-      margin-bottom: 3.5rem;
-    }
-
-    .daz-badge {
-      display: inline-block;
-      background-color: rgba(220, 38, 38, 0.15);
-      color: #ef4444;
-      font-size: 0.75rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.15em;
-      padding: 0.35rem 1rem;
-      border-radius: 50px;
-      margin-bottom: 1rem;
-      border: 1px solid rgba(220, 38, 38, 0.3);
-    }
-
-    .daz-header h2 {
-      font-size: clamp(2rem, 4vw, 3rem);
-      font-weight: 900;
-      letter-spacing: -0.02em;
-      color: #ffffff;
-      margin: 0 0 1rem 0;
-      text-transform: uppercase;
-    }
-
-    .daz-header h2 span {
-      color: #ef4444;
-    }
-
-    .daz-header p {
-      font-size: 1.1rem;
-      color: #9ca3af;
-      max-width: 600px;
-      margin: 0 auto;
-      line-height: 1.6;
-    }
-
-    .daz-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 2rem;
-    }
-
-    .daz-card {
-      background: linear-gradient(145deg, #131b2e 0%, #0e1422 100%);
-      border: 1px solid rgba(255, 255, 255, 0.07);
-      border-radius: 16px;
-      padding: 2rem;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
-      position: relative;
-    }
-
-    .daz-card:hover {
-      transform: translateY(-6px);
-      border-color: rgba(239, 68, 68, 0.4);
-      box-shadow: 0 12px 30px -10px rgba(239, 68, 68, 0.2);
-    }
-
-    .daz-card-top {
-      margin-bottom: 1.5rem;
-    }
-
-    .daz-card-category {
-      font-size: 0.75rem;
-      font-weight: 600;
-      color: #ef4444;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      margin-bottom: 0.5rem;
-      display: block;
-    }
-
-    .daz-card h3 {
-      font-size: 1.35rem;
-      font-weight: 800;
-      color: #ffffff;
-      margin: 0 0 1rem 0;
-    }
-
-    .daz-metrics {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 0.75rem;
-      background: rgba(0, 0, 0, 0.25);
-      padding: 0.85rem;
-      border-radius: 10px;
-      margin-bottom: 1.25rem;
-      border: 1px solid rgba(255, 255, 255, 0.03);
-    }
-
-    .daz-metric-item span {
-      display: block;
-      font-size: 0.7rem;
-      color: #9ca3af;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-    }
-
-    .daz-metric-item strong {
-      font-size: 0.95rem;
-      color: #f3f4f6;
-      font-weight: 700;
-    }
-
-    .daz-card-body p {
-      font-size: 0.925rem;
-      color: #9ca3af;
-      line-height: 1.5;
-      margin: 0;
-    }
-
-    .daz-card-footer {
-      margin-top: 1.5rem;
-      padding-top: 1rem;
-      border-top: 1px solid rgba(255, 255, 255, 0.05);
-      font-size: 0.85rem;
-      color: #d1d5db;
-      display: flex;
-      align-items: flex-start;
-      gap: 0.5rem;
-    }
-
-    .daz-card-footer svg {
-      width: 16px;
-      height: 16px;
-      fill: #ef4444;
-      flex-shrink: 0;
-      margin-top: 2px;
-    }
-
-    @media (max-width: 768px) {
-      .daz-training-section {
-        padding: 3rem 1rem;
-      }
-      .daz-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-  </style>
-
-  <div class="daz-container">
-    <div class="daz-header">
-      <span class="daz-badge">Community16 Performance Lab</span>
-      <h2>CrossFit & HIIT <span>Elite Training</span></h2>
-      <p>Lleva tu rendimiento al siguiente nivel con nuestras rutinas de alta intensidad diseñadas para maximizar fuerza, potencia y resistencia cardiovascular.</p>
-    </div>
-
-    <div class="daz-grid">
-      <!-- Ejercicio 1 -->
-      <div class="daz-card">
-        <div class="daz-card-top">
-          <span class="daz-card-category">WOD / CrossFit</span>
-          <h3>Thrusters & Burpees Over Bar</h3>
-          <div class="daz-metrics">
-            <div class="daz-metric-item">
-              <span>Estructura</span>
-              <strong>AMRAP 15 Min</strong>
-            </div>
-            <div class="daz-metric-item">
-              <span>Intensidad</span>
-              <strong>Alta (Alta FC)</strong>
-            </div>
-          </div>
-          <div class="daz-card-body">
-            <p>10 Thrusters (43/30 kg) alternados con 10 Burpees sobre la barra. Ritmo constante desde el minuto uno.</p>
-          </div>
-        </div>
-        <div class="daz-card-footer">
-          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
-          <span><strong>Consejo Pro:</strong> No vayas al fallo en las primeras 3 rondas; mantén transiciones fluidas.</span>
-        </div>
-      </div>
-
-      <!-- Ejercicio 2 -->
-      <div class="daz-card">
-        <div class="daz-card-top">
-          <span class="daz-card-category">HIIT / Metabólico</span>
-          <h3>EMOM de Kettlebell Swings & Box Jumps</h3>
-          <div class="daz-metrics">
-            <div class="daz-metric-item">
-              <span>Estructura</span>
-              <strong>EMOM 16 Min</strong>
-            </div>
-            <div class="daz-metric-item">
-              <span>Intensidad</span>
-              <strong>Cardio / Explosivo</strong>
-            </div>
-          </div>
-          <div class="daz-card-body">
-            <p>Min 1: 20 KB Swings (24/16 kg). Min 2: 15 Box Jumps (60/50 cm). Repetir 8 veces el ciclo completo.</p>
-          </div>
-        </div>
-        <div class="daz-card-footer">
-          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
-          <span><strong>Consejo Pro:</strong> Usa la cadera en el swing, no los brazos. Aterriza amortiguando en el cajón.</span>
-        </div>
-      </div>
-
-      <!-- Ejercicio 3 -->
-      <div class="daz-card">
-        <div class="daz-card-top">
-          <span class="daz-card-category">For Time / CrossFit</span>
-          <h3>The "DT" Style Complex</h3>
-          <div class="daz-metrics">
-            <div class="daz-metric-item">
-              <span>Estructura</span>
-              <strong>5 Rondas Rápido</strong>
-            </div>
-            <div class="daz-metric-item">
-              <span>Intensidad</span>
-              <strong>Fuerza-Resistencia</strong>
-            </div>
-          </div>
-          <div class="daz-card-body">
-            <p>12 Deadlifts, 9 Hang Power Cleans y 6 Push Jerks (70/48 kg). Objetivo: bajar de los 8 minutos.</p>
-          </div>
-        </div>
-        <div class="daz-card-footer">
-          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
-          <span><strong>Consejo Pro:</strong> Divide los pesos muertos en 7+5 si es necesario para cuidar la zona lumbar.</span>
-        </div>
-      </div>
-
-      <!-- Ejercicio 4 -->
-      <div class="daz-card">
-        <div class="daz-card-top">
-          <span class="daz-card-category">Tabata / HIIT</span>
-          <h3>Core & Air Bike Blitz</h3>
-          <div class="daz-metrics">
-            <div class="daz-metric-item">
-              <span>Estructura</span>
-              <strong>Tabata (8 Rondas)</strong>
-            </div>
-            <div class="daz-metric-item">
-              <span>Intensidad</span>
-              <strong>Máxima Salida</strong>
-            </div>
-          </div>
-          <div class="daz-card-body">
-            <p>20 seg de trabajo a máxima potencia en Air Bike seguidos de 10 seg de descanso pasivo x 8 intervalos.</p>
-          </div>
-        </div>
-        <div class="daz-card-footer">
-          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
-          <span><strong>Consejo Pro:</strong> Empuja y jala con los brazos con la misma fuerza que pedaleas. ¡Sin piedad!</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
 <footer class="site-foot">
   <div class="cols">
     <div style="min-width:260px;flex:1">
@@ -1048,7 +1148,7 @@
       <h4><span data-l="es">Coaching</span><span data-l="en">Coaching</span></h4>
       <a href="#planes"><span data-l="es">Planes y precios</span><span data-l="en">Plans &amp; pricing</span></a>
       <a href="#crossfit"><span data-l="es">WODs CrossFit</span><span data-l="en">CrossFit WODs</span></a>
-      <a href="#hiit"><span data-l="es">HIIT y MetCon</span><span data-l="en">HIIT &amp; MetCon</span></a>
+      <a href="#hiit"><span data-l="es">HIIT y Temporizador</span><span data-l="en">HIIT &amp; Timer</span></a>
       <a href="#catalogo"><span data-l="es">Catálogo Ejercicios</span><span data-l="en">Exercise Database</span></a>
       <a href="perfil.html"><span data-l="es">Mi cuenta · Telegram</span><span data-l="en">My account · Telegram</span></a>
       <a href="faq.html"><span data-l="es">Preguntas frecuentes</span><span data-l="en">FAQ</span></a>
@@ -1084,7 +1184,7 @@
     </div>
   </div>
   <p style="margin-top:14px"><a href="https://www.instagram.com/dazperformance.oficial/" target="_blank" rel="noopener">Instagram @dazperformance.oficial</a></p>
-  <p class="disc"><span data-l="es">La información de DAZ Performance es orientativa y no sustituye el consejo médico. Todos los derechos reservados. Empresa propietaria: Community16 LLC (Nuevo México, EE. UU.).</span><span data-l="en">DAZ Performance information is for guidance only and does not replace medical advice. All rights reserved. Operating company: Community16 LLC (New Mexico, USA).</span></p>
+  <p class="disc"><span data-l="es">La información de DAZ Performance es orientativa y no sustituye el consejo médico. Todos los derechos reservados &copy; Community16 LLC (Nuevo México, EE. UU.).</span><span data-l="en">DAZ Performance information is for guidance only and does not replace medical advice. All rights reserved &copy; Community16 LLC (New Mexico, USA).</span></p>
 </footer>
 <!-- c16-seo-map --><nav aria-label="Mapa del sitio" style="width:100%;text-align:center;padding:14px 8px;font-size:13px"><a href="/mapa-web.html">Mapa del sitio · Site map</a></nav><!-- /c16-seo-map -->
 <div class="mobile-dock" role="complementary" aria-label="Acceso rápido">
