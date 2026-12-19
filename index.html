@@ -745,6 +745,297 @@
   runPlanner();
 </script>
 <script src="self-heal.js"></script>
+<!-- ==========================================
+     DAZ PERFORMANCE - SECCIÓN CROSSFIT & HIIT
+     Creado por Community16 LLC
+     ========================================== -->
+<section id="daz-training-hub" class="daz-training-section">
+  <style>
+    .daz-training-section {
+      background-color: #0b0f19;
+      color: #f3f4f6;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      padding: 5rem 1rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .daz-training-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100%;
+      max-width: 1200px;
+      height: 100%;
+      background: radial-gradient(circle at 50% 20%, rgba(220, 38, 38, 0.08) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    .daz-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    .daz-header {
+      text-align: center;
+      margin-bottom: 3.5rem;
+    }
+
+    .daz-badge {
+      display: inline-block;
+      background-color: rgba(220, 38, 38, 0.15);
+      color: #ef4444;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      padding: 0.35rem 1rem;
+      border-radius: 50px;
+      margin-bottom: 1rem;
+      border: 1px solid rgba(220, 38, 38, 0.3);
+    }
+
+    .daz-header h2 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+      margin: 0 0 1rem 0;
+      text-transform: uppercase;
+    }
+
+    .daz-header h2 span {
+      color: #ef4444;
+    }
+
+    .daz-header p {
+      font-size: 1.1rem;
+      color: #9ca3af;
+      max-width: 600px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    .daz-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    .daz-card {
+      background: linear-gradient(145deg, #131b2e 0%, #0e1422 100%);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 16px;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+      position: relative;
+    }
+
+    .daz-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(239, 68, 68, 0.4);
+      box-shadow: 0 12px 30px -10px rgba(239, 68, 68, 0.2);
+    }
+
+    .daz-card-top {
+      margin-bottom: 1.5rem;
+    }
+
+    .daz-card-category {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: #ef4444;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+
+    .daz-card h3 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin: 0 0 1rem 0;
+    }
+
+    .daz-metrics {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem;
+      background: rgba(0, 0, 0, 0.25);
+      padding: 0.85rem;
+      border-radius: 10px;
+      margin-bottom: 1.25rem;
+      border: 1px solid rgba(255, 255, 255, 0.03);
+    }
+
+    .daz-metric-item span {
+      display: block;
+      font-size: 0.7rem;
+      color: #9ca3af;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .daz-metric-item strong {
+      font-size: 0.95rem;
+      color: #f3f4f6;
+      font-weight: 700;
+    }
+
+    .daz-card-body p {
+      font-size: 0.925rem;
+      color: #9ca3af;
+      line-height: 1.5;
+      margin: 0;
+    }
+
+    .daz-card-footer {
+      margin-top: 1.5rem;
+      padding-top: 1rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      font-size: 0.85rem;
+      color: #d1d5db;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+
+    .daz-card-footer svg {
+      width: 16px;
+      height: 16px;
+      fill: #ef4444;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    @media (max-width: 768px) {
+      .daz-training-section {
+        padding: 3rem 1rem;
+      }
+      .daz-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+
+  <div class="daz-container">
+    <div class="daz-header">
+      <span class="daz-badge">Community16 Performance Lab</span>
+      <h2>CrossFit & HIIT <span>Elite Training</span></h2>
+      <p>Lleva tu rendimiento al siguiente nivel con nuestras rutinas de alta intensidad diseñadas para maximizar fuerza, potencia y resistencia cardiovascular.</p>
+    </div>
+
+    <div class="daz-grid">
+      <!-- Ejercicio 1 -->
+      <div class="daz-card">
+        <div class="daz-card-top">
+          <span class="daz-card-category">WOD / CrossFit</span>
+          <h3>Thrusters & Burpees Over Bar</h3>
+          <div class="daz-metrics">
+            <div class="daz-metric-item">
+              <span>Estructura</span>
+              <strong>AMRAP 15 Min</strong>
+            </div>
+            <div class="daz-metric-item">
+              <span>Intensidad</span>
+              <strong>Alta (Alta FC)</strong>
+            </div>
+          </div>
+          <div class="daz-card-body">
+            <p>10 Thrusters (43/30 kg) alternados con 10 Burpees sobre la barra. Ritmo constante desde el minuto uno.</p>
+          </div>
+        </div>
+        <div class="daz-card-footer">
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+          <span><strong>Consejo Pro:</strong> No vayas al fallo en las primeras 3 rondas; mantén transiciones fluidas.</span>
+        </div>
+      </div>
+
+      <!-- Ejercicio 2 -->
+      <div class="daz-card">
+        <div class="daz-card-top">
+          <span class="daz-card-category">HIIT / Metabólico</span>
+          <h3>EMOM de Kettlebell Swings & Box Jumps</h3>
+          <div class="daz-metrics">
+            <div class="daz-metric-item">
+              <span>Estructura</span>
+              <strong>EMOM 16 Min</strong>
+            </div>
+            <div class="daz-metric-item">
+              <span>Intensidad</span>
+              <strong>Cardio / Explosivo</strong>
+            </div>
+          </div>
+          <div class="daz-card-body">
+            <p>Min 1: 20 KB Swings (24/16 kg). Min 2: 15 Box Jumps (60/50 cm). Repetir 8 veces el ciclo completo.</p>
+          </div>
+        </div>
+        <div class="daz-card-footer">
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+          <span><strong>Consejo Pro:</strong> Usa la cadera en el swing, no los brazos. Aterriza amortiguando en el cajón.</span>
+        </div>
+      </div>
+
+      <!-- Ejercicio 3 -->
+      <div class="daz-card">
+        <div class="daz-card-top">
+          <span class="daz-card-category">For Time / CrossFit</span>
+          <h3>The "DT" Style Complex</h3>
+          <div class="daz-metrics">
+            <div class="daz-metric-item">
+              <span>Estructura</span>
+              <strong>5 Rondas Rápido</strong>
+            </div>
+            <div class="daz-metric-item">
+              <span>Intensidad</span>
+              <strong>Fuerza-Resistencia</strong>
+            </div>
+          </div>
+          <div class="daz-card-body">
+            <p>12 Deadlifts, 9 Hang Power Cleans y 6 Push Jerks (70/48 kg). Objetivo: bajar de los 8 minutos.</p>
+          </div>
+        </div>
+        <div class="daz-card-footer">
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+          <span><strong>Consejo Pro:</strong> Divide los pesos muertos en 7+5 si es necesario para cuidar la zona lumbar.</span>
+        </div>
+      </div>
+
+      <!-- Ejercicio 4 -->
+      <div class="daz-card">
+        <div class="daz-card-top">
+          <span class="daz-card-category">Tabata / HIIT</span>
+          <h3>Core & Air Bike Blitz</h3>
+          <div class="daz-metrics">
+            <div class="daz-metric-item">
+              <span>Estructura</span>
+              <strong>Tabata (8 Rondas)</strong>
+            </div>
+            <div class="daz-metric-item">
+              <span>Intensidad</span>
+              <strong>Máxima Salida</strong>
+            </div>
+          </div>
+          <div class="daz-card-body">
+            <p>20 seg de trabajo a máxima potencia en Air Bike seguidos de 10 seg de descanso pasivo x 8 intervalos.</p>
+          </div>
+        </div>
+        <div class="daz-card-footer">
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+          <span><strong>Consejo Pro:</strong> Empuja y jala con los brazos con la misma fuerza que pedaleas. ¡Sin piedad!</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 <footer class="site-foot">
   <div class="cols">
     <div style="min-width:260px;flex:1">
