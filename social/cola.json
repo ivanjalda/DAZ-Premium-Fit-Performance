@@ -188,5 +188,15 @@
    "ig_photo: (#10) Application does not have permission for this action",
    "fb_photo: (#200) The permission(s) publish_actions are not available. It has been deprecated. If you want to provide a way for your app users to share content to Facebook, we encourage you to use our Sharing pr"
   ]
+ },
+ "2026-12-19": {
+  "estado": "en_espera",
+  "revisada": "2026-12-19T08:06:24.201752+00:00",
+  "publicar_desde": "2026-12-19T10:06:24.201752+00:00",
+  "mensaje": {
+   "chat_id": 5568511513,
+   "message_id": 1159,
+   "foto": true
+  }
  }
 }
