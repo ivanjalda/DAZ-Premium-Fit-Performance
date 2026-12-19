@@ -1,10 +1,10 @@
 # Datos estructurados que faltan
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-18
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## Article (24)
+## Article (25)
 - beginner-gym-routine.html
 - biblioteca.html
 - calorie-deficit-to-lose-fat.html
@@ -13,6 +13,7 @@
 - entrenamiento.html
 - evidence-based-supplements.html
 - faq.html
+- how-many-calories-to-build-muscle.html
 - how-many-sets-per-muscle-per-week.html
 - how-much-protein-per-day.html
 - how-to-build-muscle.html
@@ -30,6 +31,7 @@
 - rutina-push-pull-legs.html
 - suplementacion.html
 
-## HowTo (1)
+## HowTo (2)
+- how-many-calories-to-build-muscle.html
 - how-to-build-muscle.html
 

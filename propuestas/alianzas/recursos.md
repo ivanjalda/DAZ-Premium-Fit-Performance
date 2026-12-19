@@ -1,6 +1,6 @@
 # Páginas de recursos para pedir enlace
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-12
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo propuesta: pedir con educación y una sola vez.
 
@@ -19,9 +19,9 @@ Consultas:
 - site:.edu "how much protein per day" recursos
 
 Activos enlazables (gratuitos y útiles):
-- RIR y RPE: cómo medir lo duro que entrenas → https://dazperformance.com/guia-rir-y-rpe-medir-el-esfuerzo.html
-- Proteína: cuántos gramos por kilo según tu objetivo → https://dazperformance.com/guia-proteina-por-kilo-segun-objetivo.html
-- Nutrición en deportes de combate: boxeo, judo, MMA y lucha → https://dazperformance.com/guia-nutricion-deportes-de-combate.html
+- Refeeds y diet breaks: pausas estratégicas en la dieta → https://dazperformance.com/guia-refeeds-y-diet-breaks.html
+- Variabilidad de la frecuencia cardiaca (VFC) → https://dazperformance.com/guia-variabilidad-de-la-frecuencia-cardiaca.html
+- Por qué ganas fuerza antes que músculo → https://dazperformance.com/guia-adaptaciones-neurales-y-fuerza.html
 
 Mensaje:
 > Hola, soy del equipo de DAZ Performance (dazperformance.com). Preparamos contenido útil sobre online personal trainer. Creemos que esta guía gratuita encaja en vuestra página de recursos. Si te encaja, te enviamos datos y ejemplos para tu audiencia. Sin compromiso.

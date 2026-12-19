@@ -1,8 +1,8 @@
 # Calidad de borradores
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-18
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Los de nota baja no deben usarse sin revisión humana.
 
-- comunidad/foros.md: nota 72; repetición 0.47; promesas 0; restos -
+- comunidad/foros.md: nota 74; repetición 0.45; promesas 0; restos -
 - marketplace/fichas.md: nota 74; repetición 0.44; promesas 0; restos -

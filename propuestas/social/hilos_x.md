@@ -1,13 +1,37 @@
 # Hilos para X/Threads
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-18
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Publicación siempre con el aviso de Telegram «🚫 No publicar».
 
-## Todos los ejercicios por músculo
-- Si haces esto con Todos los ejercicios por músculo, para ya 🧵
-- 1/ Elige objetivo, días y músculo a priorizar y te creamos la rutina completa con series, descansos, cardio y nutrición.
-- 2/ Imágenes de técnica: Free Exercise DB (dominio público). Mapa muscular, anatomía y Técnica DAZ: elaborados por DAZ Performance con entrenadores certif
-- 3/ DAZ PERFORMANCE • Asesoría deportiva online • Community16 LLC • Aviso legal • Privacidad • Términos y cancelación • Cookies • Instagram @dazperformanc
-- 4/ La información de DAZ Performance es orientativa y no sustituye el consejo médico. Consulta a tu médico antes de empezar un programa de ejercicio, una
-- Todo explicado aquí: https://dazperformance.com/ejercicios.html?utm_source=x&utm_medium=social&utm_campaign=hilo · Contenido informativo; no sustituye el consejo de un médico ni de un profesional sanitario.
+## Refeeds y diet breaks: pausas estratégicas en la dieta
+- La forma más sencilla de entender Refeeds y diet breaks: pausas estratégicas en la dieta 🧵
+- 1/ Por qué la dieta se vuelve más difícil con el tiempo
+- 2/ Qué es un refeed
+- 3/ Qué es un diet break
+- 4/ Errores comunes y caso de la mujer
+- Todo explicado aquí: https://dazperformance.com/guia-refeeds-y-diet-breaks.html?utm_source=x&utm_medium=social&utm_campaign=hilo · Contenido informativo; no sustituye el consejo de un médico ni de un profesional sanitario.
+
+## Variabilidad de la frecuencia cardiaca (VFC)
+- La forma más sencilla de entender Variabilidad de la frecuencia cardiaca (VFC) 🧵
+- 1/ Qué indica la VFC
+- 2/ Cómo medirla bien
+- 3/ Crear tu línea base
+- 4/ Cómo actuar según los datos
+- Todo explicado aquí: https://dazperformance.com/guia-variabilidad-de-la-frecuencia-cardiaca.html?utm_source=x&utm_medium=social&utm_campaign=hilo · Contenido informativo; no sustituye el consejo de un médico ni de un profesional sanitario.
+
+## Por qué ganas fuerza antes que músculo
+- La forma más sencilla de entender Por qué ganas fuerza antes que músculo 🧵
+- 1/ El cerebro aprende a usar el músculo
+- 2/ Velocidad de desarrollo de la fuerza
+- 3/ La fuerza es muy específica
+- 4/ Qué significa para ti
+- Todo explicado aquí: https://dazperformance.com/guia-adaptaciones-neurales-y-fuerza.html?utm_source=x&utm_medium=social&utm_campaign=hilo · Contenido informativo; no sustituye el consejo de un médico ni de un profesional sanitario.
+
+## Cómo está hecho un músculo y cómo se contrae
+- La forma más sencilla de entender Cómo está hecho un músculo y cómo se contrae 🧵
+- 1/ De músculo a sarcómero
+- 2/ Actina, miosina y titina
+- 3/ La contracción paso a paso
+- 4/ Por qué te importa en el gimnasio
+- Todo explicado aquí: https://dazperformance.com/guia-estructura-y-contraccion-muscular.html?utm_source=x&utm_medium=social&utm_campaign=hilo · Contenido informativo; no sustituye el consejo de un médico ni de un profesional sanitario.

@@ -1,6 +1,6 @@
 # Localización para EE. UU.
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-18
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Cambiar el texto a mano; los precios solo se proponen.
 
@@ -8,6 +8,7 @@
 - calorie-deficit-to-lose-fat.html: precio en euros
 - creatine-dosage.html: precio en euros
 - evidence-based-supplements.html: precio en euros
+- how-many-calories-to-build-muscle.html: precio en euros
 - how-many-sets-per-muscle-per-week.html: precio en euros
 - how-much-protein-per-day.html: precio en euros
 - how-to-build-muscle.html: precio en euros

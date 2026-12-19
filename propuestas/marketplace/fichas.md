@@ -1,34 +1,34 @@
 # Fichas para plataformas externas
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-18
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Crear la ficha solo con autorización del dueño y sin gastar nada.
 
-## Gumroad · Tortitas de avena y claras
-- Título: Tortitas de avena y claras — por DAZ Performance
-- Descripción: Receta fitness: tortitas de avena y claras. 420 kcal y 34 g de proteína por ración. Ideal para desayuno alto en proteína.
-- Capítulos: Ingredientes (1 ración)
+## Gumroad · Refeeds y diet breaks: pausas estratégicas en la dieta
+- Título: Refeeds y diet breaks: pausas estratégicas en la dieta — por DAZ Performance
+- Descripción: Las recargas de carbohidratos y los descansos de dieta son herramientas para aguantar mejor una definición larga. Ayudan a rellenar glucógeno, rendir en el
+- Capítulos: Por qué la dieta se vuelve más difícil con el tiempo; Qué es un refeed; Qué es un diet break; Errores comunes y caso de la mujer; Refeed frente a diet break; Claves para aplicarlo; Llévalo a la práctica; Sigue aprendiendo
 - Portada: imagen real con el logo de DAZ Performance.
-- Enlace de vuelta a la web: https://dazperformance.com/receta-tortilla-claras-avena.html?utm_source=gumroad&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://dazperformance.com/guia-refeeds-y-diet-breaks.html?utm_source=gumroad&utm_medium=social&utm_campaign=ficha
 
-## Hotmart · Tortitas de avena y claras
-- Título: Tortitas de avena y claras — por DAZ Performance
-- Descripción: Receta fitness: tortitas de avena y claras. 420 kcal y 34 g de proteína por ración. Ideal para desayuno alto en proteína.
-- Capítulos: Ingredientes (1 ración)
+## Hotmart · Refeeds y diet breaks: pausas estratégicas en la dieta
+- Título: Refeeds y diet breaks: pausas estratégicas en la dieta — por DAZ Performance
+- Descripción: Las recargas de carbohidratos y los descansos de dieta son herramientas para aguantar mejor una definición larga. Ayudan a rellenar glucógeno, rendir en el
+- Capítulos: Por qué la dieta se vuelve más difícil con el tiempo; Qué es un refeed; Qué es un diet break; Errores comunes y caso de la mujer; Refeed frente a diet break; Claves para aplicarlo; Llévalo a la práctica; Sigue aprendiendo
 - Portada: imagen real con el logo de DAZ Performance.
-- Enlace de vuelta a la web: https://dazperformance.com/receta-tortilla-claras-avena.html?utm_source=hotmart&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://dazperformance.com/guia-refeeds-y-diet-breaks.html?utm_source=hotmart&utm_medium=social&utm_campaign=ficha
 
-## Amazon KDP · Tortitas de avena y claras
-- Título: Tortitas de avena y claras — por DAZ Performance
-- Descripción: Receta fitness: tortitas de avena y claras. 420 kcal y 34 g de proteína por ración. Ideal para desayuno alto en proteína.
-- Capítulos: Ingredientes (1 ración)
+## Amazon KDP · Refeeds y diet breaks: pausas estratégicas en la dieta
+- Título: Refeeds y diet breaks: pausas estratégicas en la dieta — por DAZ Performance
+- Descripción: Las recargas de carbohidratos y los descansos de dieta son herramientas para aguantar mejor una definición larga. Ayudan a rellenar glucógeno, rendir en el
+- Capítulos: Por qué la dieta se vuelve más difícil con el tiempo; Qué es un refeed; Qué es un diet break; Errores comunes y caso de la mujer; Refeed frente a diet break; Claves para aplicarlo; Llévalo a la práctica; Sigue aprendiendo
 - Portada: imagen real con el logo de DAZ Performance.
-- Enlace de vuelta a la web: https://dazperformance.com/receta-tortilla-claras-avena.html?utm_source=amazon kdp&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://dazperformance.com/guia-refeeds-y-diet-breaks.html?utm_source=amazon kdp&utm_medium=social&utm_campaign=ficha
 
-## Etsy · Tortitas de avena y claras
-- Título: Tortitas de avena y claras — por DAZ Performance
-- Descripción: Receta fitness: tortitas de avena y claras. 420 kcal y 34 g de proteína por ración. Ideal para desayuno alto en proteína.
-- Capítulos: Ingredientes (1 ración)
+## Etsy · Refeeds y diet breaks: pausas estratégicas en la dieta
+- Título: Refeeds y diet breaks: pausas estratégicas en la dieta — por DAZ Performance
+- Descripción: Las recargas de carbohidratos y los descansos de dieta son herramientas para aguantar mejor una definición larga. Ayudan a rellenar glucógeno, rendir en el
+- Capítulos: Por qué la dieta se vuelve más difícil con el tiempo; Qué es un refeed; Qué es un diet break; Errores comunes y caso de la mujer; Refeed frente a diet break; Claves para aplicarlo; Llévalo a la práctica; Sigue aprendiendo
 - Portada: imagen real con el logo de DAZ Performance.
-- Enlace de vuelta a la web: https://dazperformance.com/receta-tortilla-claras-avena.html?utm_source=etsy&utm_medium=social&utm_campaign=ficha
+- Enlace de vuelta a la web: https://dazperformance.com/guia-refeeds-y-diet-breaks.html?utm_source=etsy&utm_medium=social&utm_campaign=ficha
 

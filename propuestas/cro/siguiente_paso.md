@@ -1,10 +1,10 @@
 # Bloque «siguiente paso»
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-18
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo enlaces internos de esta marca. Los fragmentos completos están en data/motores80/siguiente_paso.json.
 
-130 páginas sin bloque de siguiente paso. Ejemplos:
+131 páginas sin bloque de siguiente paso. Ejemplos:
 
 ### beginner-gym-routine.html
 ```html

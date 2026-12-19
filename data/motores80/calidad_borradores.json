@@ -1,11 +1,11 @@
 {
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "revisar": [
   {
    "archivo": "comunidad/foros.md",
-   "nota": 72,
+   "nota": 74,
    "promesas": 0,
-   "repeticion": 0.47,
+   "repeticion": 0.45,
    "restos": []
   },
   {

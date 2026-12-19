@@ -1,6 +1,6 @@
 # Garantía junto a cada botón
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-18
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Añadir una línea corta («7 días gratis, cancela cuando quieras») bajo el botón; solo con condiciones reales.
 
@@ -130,6 +130,7 @@
 - guia-volumen-para-hipertrofia-mev-mav-mrv.html
 - guia-zonas-de-intensidad-en-cardio.html
 - guia.html
+- how-many-calories-to-build-muscle.html
 - how-many-sets-per-muscle-per-week.html
 - how-much-protein-per-day.html
 - how-to-build-muscle.html

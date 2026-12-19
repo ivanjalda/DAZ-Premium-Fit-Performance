@@ -1,6 +1,6 @@
 # Enlaces internos sugeridos
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-18
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -24,6 +24,8 @@
 | blog-deficit-calorico-perder-grasa.html | guia-estructura-y-contraccion-muscular.html | Cómo está hecho un músculo y cómo se contrae |
 | blog-descanso-entre-series.html | guia-volumen-para-hipertrofia-mev-mav-mrv.html | Cuántas series hacer para ganar músculo: MEV, MAV y MRV |
 | blog-descanso-entre-series.html | guia-tecnicas-avanzadas-de-musculacion.html | Técnicas avanzadas: series descendentes, rest-pause, superseries, clusters y pirámides |
+| blog-descarga-semana.html | guia-zonas-de-intensidad-en-cardio.html | Zonas de intensidad en el cardio: umbrales y cómo entrenarlas |
+| blog-descarga-semana.html | guia-superar-el-estancamiento-mental.html | Cómo superar un estancamiento con la mente |
 | blog-fallo-muscular-cuando.html | guia-ganar-masa-muscular-superavit-limpio.html | Ganar masa muscular con un superávit limpio |
 | blog-frecuencia-dos-veces.html | guia-frecuencia-de-entrenamiento-por-musculo.html | Frecuencia: cuántas veces por semana entrenar cada músculo |
 | blog-frecuencia-dos-veces.html | blog-series-por-musculo-semana.html | ¿Cuántas series por músculo a la semana? |
@@ -154,5 +156,3 @@
 | guia-dieta-cetogenica-pros-y-contras.html | plan-de-entrenamiento-y-dieta.html | Un plan de entrenamiento y dieta hecho para ti, no una plantilla |
 | guia-dieta-cetogenica-pros-y-contras.html | nutricionista-deportivo-online.html | Tu dieta y tus macros, hechos para ti cada día |
 | guia-dietas-populares-y-densidad-energetica.html | guia-variables-del-entrenamiento.html | Las variables del entrenamiento: volumen, intensidad, densidad y frecuencia |
-| guia-dietas-populares-y-densidad-energetica.html | guia-zonas-de-intensidad-en-cardio.html | Zonas de intensidad en el cardio: umbrales y cómo entrenarlas |
-| guia-digestion-y-absorcion-de-nutrientes.html | guia-zonas-de-intensidad-en-cardio.html | Zonas de intensidad en el cardio: umbrales y cómo entrenarlas |

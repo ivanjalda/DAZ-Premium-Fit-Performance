@@ -1,12 +1,12 @@
 # Páginas sin fecha visible
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-18
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Añadir «Actualizado: fecha» y dateModified en el JSON-LD.
 
-30 páginas sin fecha.
+31 páginas sin fecha.
 
-- (raíz): 30 páginas
+- (raíz): 31 páginas
   - ejemplo: beginner-gym-routine.html
   - ejemplo: biblioteca.html
   - ejemplo: calculadoras.html
@@ -17,6 +17,7 @@
   - ejemplo: evidence-based-supplements.html
   - ejemplo: faq.html
   - ejemplo: guia.html
+  - ejemplo: how-many-calories-to-build-muscle.html
   - ejemplo: how-many-sets-per-muscle-per-week.html
   - ejemplo: how-much-protein-per-day.html
   - ejemplo: how-to-build-muscle.html
@@ -31,4 +32,3 @@
   - ejemplo: pre-workout-caffeine.html
   - ejemplo: premium.html
   - ejemplo: progressive-overload.html
-  - ejemplo: push-pull-legs-routine.html

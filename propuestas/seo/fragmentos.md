@@ -1,6 +1,6 @@
 # Preguntas sin respuesta directa
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-18
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -134,6 +134,7 @@
 | guia.html | Multivitamínicos: ¿los necesitas? | 0 |
 | guia.html | Cómo superar un estancamiento con la mente | 0 |
 | guia.html | ¿Quieres que lo apliquemos por ti? | 0 |
+| how-many-calories-to-build-muscle.html | How it works | 0 |
 | how-many-sets-per-muscle-per-week.html | How to find your number | 0 |
 | how-many-sets-per-muscle-per-week.html | How it works | 0 |
 | how-much-protein-per-day.html | How to spread it through the day | 0 |
