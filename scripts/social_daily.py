@@ -309,7 +309,7 @@ def run():
     link = f"{PREMIUM}?utm_source=social&utm_medium=post&utm_campaign={day}"
     en = EN.get(title, "Training, nutrition and supplements backed by science, every day on your phone.")
     caption = (f"{title.capitalize()}\n\n{lead}\n\n⭐ Packs desde 1,99 €/mes · 7 días gratis · {PREMIUM}\n\n"
-               f"🇬🇧 {en}\n{EN_CTA}\n\n{HASHTAGS}")
+               f"🇺🇸 {en}\n{EN_CTA}\n\n{HASHTAGS}")
 
     path = f"{OUT}/posts.json"
     posts = []
