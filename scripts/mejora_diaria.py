@@ -106,7 +106,7 @@ def article_page(a: dict) -> str:
 <aside class="card cta">
 <h3 style="margin-top:0">Hazlo con un plan</h3>
 <p>Sesión de entrenamiento, menú en gramos y revisión semanal personalizada en Telegram. 7 días gratis.</p>
-<a class="p" href="{BOT}" target="_blank" rel="noopener">Empezar gratis</a>
+<a class="p" href="start.html">🎁 Empieza gratis 7 días</a>
 <a class="s" href="premium.html">Ver packs desde 1,99 €/mes</a>
 <p style="margin-top:18px"><a class="s" href="ciencia.html">← Más artículos</a></p>
 </aside>
