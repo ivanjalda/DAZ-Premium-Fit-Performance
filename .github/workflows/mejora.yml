@@ -38,6 +38,10 @@ jobs:
       - name: Guía DAZ (temario del entrenador)
         run: python scripts/guia_build.py
 
+      - name: Estudio diario de la competencia (Trainwell, Future y Caliber)
+        continue-on-error: true
+        run: python scripts/competencia.py
+
       - name: Mejorar la web
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
