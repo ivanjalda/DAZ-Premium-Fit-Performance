@@ -1,4 +1,4 @@
-// DAZ Performance · Bot de Telegram (Cloudflare Worker)
+// DAZ Performance · Bot de Telegram (Cloudflare Worker modularizado)
 // - GET  /subscribers  -> lista de clientes activos (solo con ADMIN_SECRET)
 // - POST /stripe       -> aviso de Stripe cuando alguien paga o cancela Premium
 // - POST /             -> webhook de Telegram (/start, /plan, /stop, /premium, /revision, /guia, /ayuda, /peso)
@@ -69,7 +69,6 @@ const GOALS = {
 };
 
 function parseStart(payload) {
-  // formato: idioma_programa_peso_objetivo  (el programa puede llevar "_", p. ej. spec_arms)
   const p = String(payload || "").trim().split("_").filter(Boolean);
   if (p.length < 4) return null;
   const lang = p[0] === "en" ? "en" : "es";
@@ -177,9 +176,8 @@ async function handleStripe(request, env) {
   return new Response("OK");
 }
 
-const OWNER_ID = "5568511513"; // chat privado del dueño: recibe las dudas que el bot no sabe responder
+const OWNER_ID = "5568511513";
 
-// ===================== PANEL DEL DUEÑO (Telegram) =====================
 function hoyES() {
   return new Date().toLocaleDateString("en-CA", { timeZone: "Europe/Madrid" });
 }
@@ -216,7 +214,6 @@ async function setPub(env, date, status) {
   await env.DAZ_USERS.put(`pub_${date}`, JSON.stringify(cur), { expirationTtl: 60 * 86400 });
 }
 
-// Google retira modelos para cuentas nuevas (404): se prueban en orden; GEMINI_MODELS (separados por comas) los cambia.
 const MODELOS_GEMINI = ["gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.1-flash-lite", "gemini-flash-lite-latest", "gemini-flash-latest"];
 
 async function askGemini(env, question, context) {
@@ -229,7 +226,7 @@ async function askGemini(env, question, context) {
         body: JSON.stringify({ contents: [{ parts: [{ text: `Eres el asistente del dueño de DAZ Performance (web de fitness con suscripciones y bot de Telegram). Responde en español sencillo, breve y en positivo. Datos actuales:\n${context}\n\nMensaje del dueño: ${question}` }] }] }),
       });
       if (!r.ok) {
-        if ([400, 403, 404, 429, 500, 503].includes(r.status)) continue; // modelo retirado, sin cuota u ocupado
+        if ([400, 403, 404, 429, 500, 503].includes(r.status)) continue;
         return null;
       }
       const j = await r.json();
@@ -288,8 +285,6 @@ async function handleOwnerApi(request, env, url) {
   return new Response("Not found", { status: 404 });
 }
 
-// Botón "🚫 No publicar" de la vista previa (pub_no_FECHA o veto_FECHA): la cancela para siempre.
-// pub_yes_FECHA solo llega de mensajes antiguos con el botón ✅ Sí.
 async function handleCallback(env, cq) {
   const data = cq.data || "";
   const m = data.match(/^(pub_yes|pub_no|veto)_(\d{4}-\d{2}-\d{2})$/);
@@ -324,7 +319,6 @@ function sendClean(env, chatId, text) {
   return tg(env, "sendMessage", { chat_id: chatId, text, disable_web_page_preview: true, reply_markup: { remove_keyboard: true } });
 }
 
-// ---------- Revisión semanal ----------
 const CHECKIN = [
   { id: "weight", es: "⚖️ 1/7 · ¿Cuánto pesas hoy? Escribe solo el número en kg (por ejemplo 81.5); si usas libras, añade lb (por ejemplo 180 lb).", en: "⚖️ 1/7 · What do you weigh today? Type the number in lb (e.g. 180), or add kg if you use kilos (e.g. 81.5 kg).", kb: null },
   { id: "sleep", es: "😴 2/7 · ¿Cuántas horas duermes de media?", en: "😴 2/7 · How many hours do you sleep on average?", kb: [["5", "6", "7"], ["8", "9+"]] },
@@ -425,7 +419,6 @@ async function checkinStep(env, u, key, text) {
   await send(env, OWNER_ID, `📋 Revisión semanal · ${u.name} (id ${u.chat_id})\n⚖️ ${a.weight} kg · 😴 ${a.sleep} h · 💧 ${a.water} L · 🏋️ ${a.workouts} entrenos · ⚡ ${a.energy}/5 · 🍽️ ${Math.round(a.diet * 100)}% · 🏅 ${r.score}/100${notes}\nResponder: /r ${u.chat_id} tu mensaje`);
 }
 
-// ---------- Atención al cliente ----------
 const FAQ = [
   { k: ["hola", "buenas", "buenos dias", "buenos días", "hello", "hey", "hi "], es: "👋 ¡Hola! Soy el asistente de DAZ Performance. Escribe tu pregunta o usa /guia para ver tu guía personal y /revision para tu revisión semanal.", en: "👋 Hi! I'm the DAZ Performance assistant. Type your question or use /guide for your personal guide and /review for your weekly review." },
   { k: ["gracias", "thank"], es: "🙌 ¡A ti! Seguimos. Mañana tienes tu plan a primera hora.", en: "🙌 Thank you! Your plan arrives tomorrow morning." },
@@ -485,7 +478,6 @@ export default {
     if (url.pathname === "/stripe" && request.method === "POST") return handleStripe(request, env);
     if (url.pathname.startsWith("/owner/")) return handleOwnerApi(request, env, url);
 
-    // 1. GitHub Actions lee los clientes cada mañana (solo claves user_)
     if (url.pathname === "/subscribers" && request.method === "GET") {
       const auth = request.headers.get("Authorization");
       if (auth !== `Bearer ${env.ADMIN_SECRET}`) return new Response("Unauthorized", { status: 401 });
@@ -502,7 +494,6 @@ export default {
       return new Response(JSON.stringify(users), { headers: { "Content-Type": "application/json" } });
     }
 
-    // 2. Webhook de Telegram
     if (request.method === "POST") {
       let update;
       try { update = await request.json(); } catch (e) { return new Response("OK"); }
