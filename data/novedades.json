@@ -1,16 +1,16 @@
 {
-  "fecha": "19/12/2026",
+  "fecha": "20/12/2026",
   "items": [
     {
       "t": "Guía",
-      "n": "Ejercicio durante el embarazo",
-      "n_en": "Exercise During Pregnancy",
-      "u": "guia-ejercicio-durante-el-embarazo.html"
+      "n": "Entrenamiento con sobrepeso u obesidad",
+      "n_en": "Training with Overweight or Obesity",
+      "u": "guia-entrenamiento-con-sobrepeso.html"
     },
     {
       "t": "Artículo",
-      "n": "Semana de descarga: cuándo y cómo",
-      "u": "blog-descarga-semana.html"
+      "n": "Ayuno intermitente y ganancia muscular",
+      "u": "blog-ayuno-intermitente-musculo.html"
     },
     {
       "t": "Ejercicio",

@@ -1,5 +1,22 @@
 [
   {
+    "id": "ayuno-intermitente-musculo",
+    "category": "NUTRICIÓN",
+    "title": "Ayuno intermitente y ganancia muscular",
+    "summary": "El ayuno intermitente es una forma de organizar las comidas. Funciona si cumples calorías y proteína.",
+    "points": [
+      "No quema más grasa que otra dieta con las mismas calorías.",
+      "Puede ayudar a algunas personas a controlar el apetito.",
+      "Para ganar músculo, asegúrate de repartir bien la proteína en la ventana de comidas.",
+      "Si entrenas en ayunas y rindes peor, mueve la ventana alrededor del entrenamiento."
+    ],
+    "tip": "Elige el horario de comidas que puedas mantener: la adherencia gana a cualquier método.",
+    "date": "20/12/2026",
+    "iso": "2026-12-20",
+    "read_time": "2 min",
+    "page": "blog-ayuno-intermitente-musculo.html"
+  },
+  {
     "id": "descarga-semana",
     "category": "RECUPERACIÓN",
     "title": "Semana de descarga: cuándo y cómo",
