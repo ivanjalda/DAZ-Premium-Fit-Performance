@@ -80,6 +80,20 @@
     .step { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 26px; }
     .step .n { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--badge-bg); border: 1px solid var(--border-gold); color: var(--gold); font-weight: 900; margin-bottom: 14px; font-size: 1.1rem; }
 
+    /* ========================================================
+       PROGRAMA DE 12 SEMANAS - SECCIÓN DESTACADA FULL WIDTH
+       ======================================================== */
+    .program-12w-section { background: radial-gradient(1000px 600px at 50% 30%, rgba(212,175,55,.15), transparent 70%), linear-gradient(180deg, #090a0f 0%, #151924 100%); border-bottom: 1px solid var(--border-gold); }
+    .program-12w-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(30px, 5vw, 60px); align-items: center; }
+    .program-features { list-style: none; margin: 22px 0 28px; }
+    .program-features li { display: flex; gap: 12px; align-items: flex-start; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,.06); font-size: .98rem; color: #e2e8f0; }
+    .program-features li::before { content: "⭐"; font-size: .9rem; }
+    .program-card-box { background: linear-gradient(145deg, #181d2c, #0e121c); border: 2px solid var(--gold); border-radius: 24px; padding: clamp(24px, 4vw, 38px); box-shadow: 0 30px 90px rgba(0,0,0,.7); position: relative; overflow: hidden; }
+    .program-card-box::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 6px; background: linear-gradient(90deg, var(--gold), var(--gold-2), #f97316); }
+    .program-price { font-size: 2.8rem; font-weight: 900; color: var(--gold); margin: 12px 0 20px; line-height: 1; }
+    .program-price small { font-size: 1rem; color: var(--text-muted); font-weight: 700; }
+    .program-cta-group { display: flex; flex-direction: column; gap: 12px; margin-top: 20px; }
+
     /* Planes */
     .plans { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; align-items: stretch; }
     .plan { position: relative; background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 24px 20px; display: flex; flex-direction: column; }
@@ -103,9 +117,7 @@
     .cred { border: 1px solid var(--border-gold); border-radius: 14px; padding: 18px; background: rgba(212,175,55,.05); }
     .cred b { display: block; color: var(--gold-2); margin-bottom: 4px; }
 
-    /* ========================================================
-       SECCIÓN CROSSFIT COMPLETA CON WODS Y GUÍA DE EJERCICIOS
-       ======================================================== */
+    /* Crossfit */
     .crossfit-section { background: radial-gradient(900px 500px at 15% 15%, rgba(249,115,22,.12), transparent 70%), linear-gradient(180deg, #090a0f 0%, #10121a 100%); }
     .cross-tabs { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 28px; }
     .cross-tab-btn { background: var(--card); border: 1px solid var(--border); color: #cbd5e1; padding: 10px 20px; border-radius: 10px; font-weight: 800; font-size: .9rem; cursor: pointer; transition: all .2s; }
@@ -120,8 +132,6 @@
     .wod-list li:last-child { border-bottom: 0; }
     .wod-list span.rep { color: var(--gold-2); font-weight: 800; }
     .wod-note { font-size: .84rem; color: #cbd5e1; background: rgba(0,0,0,.45); padding: 12px 14px; border-radius: 10px; border-left: 3px solid #f97316; }
-
-    /* Guía paso a paso de CrossFit */
     .cross-guide { margin-top: 48px; background: var(--card-alt); border: 1px solid rgba(249,115,22,.28); border-radius: 20px; padding: clamp(20px, 3.5vw, 36px); }
     .cross-guide-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; margin-bottom: 24px; border-bottom: 1px solid rgba(255,255,255,.08); padding-bottom: 16px; }
     .cross-guide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
@@ -131,9 +141,7 @@
     .cross-step-card ol li { margin-bottom: 6px; }
     .cross-step-tip { margin-top: 10px; font-size: .8rem; color: var(--gold-2); font-style: italic; }
 
-    /* ========================================================
-       SECCIÓN HIIT CON CRONÓMETRO INTERACTIVO FUNCIONAL
-       ======================================================== */
+    /* HIIT */
     .hiit-section { background: radial-gradient(900px 500px at 85% 15%, rgba(239,68,68,.12), transparent 70%), linear-gradient(180deg, #10121a 0%, #090a0f 100%); }
     .hiit-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; margin-top: 24px; }
     .hiit-card { background: var(--card); border: 1px solid rgba(239,68,68,.32); border-radius: 18px; padding: 26px; position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
@@ -147,8 +155,6 @@
     .hiit-circuits { list-style: none; margin-bottom: 16px; }
     .hiit-circuits li { font-size: .9rem; color: #e2e8f0; padding: 7px 0; border-bottom: 1px solid rgba(255,255,255,.05); display: flex; align-items: center; gap: 8px; }
     .hiit-circuits li::before { content: "⚡"; font-size: .85rem; }
-
-    /* Temporizador HIIT / Tabata Interactivo */
     .timer-console { background: linear-gradient(145deg, #181d2c, #0e121c); border: 2px solid rgba(239,68,68,.4); border-radius: 22px; padding: clamp(20px, 4vw, 36px); margin-top: 40px; box-shadow: 0 20px 50px rgba(0,0,0,.6); position: relative; overflow: hidden; }
     .timer-console::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 5px; background: linear-gradient(90deg, #ef4444, #f97316, var(--gold)); }
     .timer-header { text-align: center; margin-bottom: 22px; }
@@ -165,7 +171,7 @@
     .preset-btn:hover, .preset-btn.active { background: #ef4444; border-color: #ef4444; color: #fff; }
     .timer-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 18px; }
 
-    /* Interactive Exercise Catalog */
+    /* Catalog */
     .catalog-section { background: #0b0d14; }
     .catalog-controls { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 28px; }
     .filter-btn { background: var(--card); border: 1px solid var(--border); color: #cbd5e1; padding: 9px 18px; border-radius: 10px; font-weight: 800; font-size: .88rem; cursor: pointer; transition: all .2s; }
@@ -219,7 +225,7 @@
 
     /* Responsive */
     @media (max-width: 1200px) { .plans { grid-template-columns: repeat(3, 1fr); } .inc, .tools, .creds { grid-template-columns: repeat(2, 1fr); } }
-    @media (max-width: 900px) { .hero-grid, .steps { grid-template-columns: 1fr; } .plans { grid-template-columns: 1fr 1fr; } .kpi-row { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 900px) { .hero-grid, .program-12w-grid, .steps { grid-template-columns: 1fr; } .plans { grid-template-columns: 1fr 1fr; } .kpi-row { grid-template-columns: repeat(2, 1fr); } }
     @media (max-width: 768px) {
       body { padding-bottom: 74px; }
       .mobile-dock {
@@ -236,7 +242,7 @@
         padding: 10px 16px;
         align-items: center;
         justify-content: space-between;
-        box-shadow: 0 -10px 25px rgba(0,0,0,0.6);
+        box-shadow: -10px 25px rgba(0,0,0,0.6);
       }
     }
     @media (max-width: 640px) { .plans, .inc, .tools, .creds { grid-template-columns: 1fr; } .wod-grid, .hiit-grid, .exercise-grid { grid-template-columns: 1fr; } }
@@ -317,6 +323,47 @@
     <span>🏢 <b>Community16 LLC</b> · <span data-l="es">EE. UU.</span><span data-l="en">USA</span></span>
   </div>
 </div>
+
+<!-- ========================================================
+     SECCIÓN DESTACADA: PROGRAMA DE 12 SEMANAS (FULL WIDTH)
+     ======================================================== -->
+<section class="block program-12w-section" id="programa-12-semanas">
+  <div class="wrap program-12w-grid">
+    <div>
+      <span class="kicker"><span class="kicker-dot" style="background:var(--gold);box-shadow:0 0 10px var(--gold)"></span><span data-l="es">Transformación Total Garantizada</span><span data-l="en">Guaranteed Total Transformation</span></span>
+      <h2><span data-l="es">Programa Intensivo de 12 Semanas <span class="g">DAZ Elite</span></span><span data-l="en">12-Week Intensive Program <span class="g">DAZ Elite</span></span></h2>
+      <p style="font-size:1.05rem;color:var(--text-soft);margin-bottom:16px">
+        <span data-l="es">Un sistema de entrenamiento progresivo, nutrición milimétrica y revisión directa con tu coach por Telegram diseñado específicamente para romper estancamientos y transformar tu físico en 3 meses.</span>
+        <span data-l="en">A progressive training system, precise nutrition, and direct check-ins with your coach via Telegram engineered specifically to break plateaus and transform your physique in 3 months.</span>
+      </p>
+      <ul class="program-features">
+        <li><span><span data-l="es">Planificación en 3 bloques de 4 semanas (Adaptación, Intensificación y Pico).</span><span data-l="en">3-phase periodization (Adaptation, Intensification &amp; Peak).</span></span></li>
+        <li><span><span data-l="es">Actualización automática de calorías, macros y cargas según tus resultados semanales.</span><span data-l="en">Automatic weekly macro and weight adjustments based on your progress.</span></span></li>
+        <li><span><span data-l="es">Acceso prioritario 24/7 al bot de Telegram y soporte directo del coach.</span><span data-l="en">24/7 priority access to the Telegram bot and direct coach support.</span></span></li>
+      </ul>
+      <div class="hero-ctas">
+        <a class="btn btn-gold" href="https://buy.stripe.com/fZueVefzC9yI0I66iq1gY2W" target="_blank" rel="noopener"><span data-l="es">⚡ Empezar Programa 12 Semanas</span><span data-l="en">⚡ Start 12-Week Program</span></a>
+      </div>
+    </div>
+    
+    <div>
+      <div class="program-card-box">
+        <span class="badge" style="background:var(--gold);color:#0b0b0b;font-weight:900;padding:5px 12px;border-radius:6px;font-size:.75rem;letter-spacing:1px"><span data-l="es">ACCESO COMPLETO 12 SEMANAS</span><span data-l="en">FULL 12-WEEK ACCESS</span></span>
+        <div class="program-price">4,99 € <small><span data-l="es">/ mes (Todo incluido)</span><span data-l="en">/ mo (All inclusive)</span></small></div>
+        <p style="font-size:.9rem;color:#d1d5db;margin-bottom:18px"><span data-l="es">Incluye entrenamiento completo en gimnasio o box, menú diario exacto en gramos, suplementación científica y acompañamiento continuo.</span><span data-l="en">Includes complete gym/box training, exact daily meal plan in grams, science-backed supplements, and continuous guidance.</span></p>
+        <ul style="list-style:none;margin-bottom:24px;">
+          <li style="padding:6px 0;font-size:.9rem;color:#e2e8f0;border-bottom:1px solid rgba(255,255,255,.05)">✓ <span data-l="es">Rutinas diarias adaptadas a tus días</span><span data-l="en">Daily routines adapted to your days</span></li>
+          <li style="padding:6px 0;font-size:.9rem;color:#e2e8f0;border-bottom:1px solid rgba(255,255,255,.05)">✓ <span data-l="es">Menús y gramos calculados con precisión</span><span data-l="en">Precise meal plans and macros in grams</span></li>
+          <li style="padding:6px 0;font-size:.9rem;color:#e2e8f0">✓ <span data-l="es">Sin permanencia · Cancela cuando quieras</span><span data-l="en">No commitment · Cancel anytime</span></li>
+        </ul>
+        <div class="program-cta-group">
+          <a class="btn btn-gold" href="https://buy.stripe.com/fZueVefzC9yI0I66iq1gY2W" target="_blank" rel="noopener"><span data-l="es">🔒 Pago Seguro con Stripe · 4,99 €/mes</span><span data-l="en">🔒 Secure Stripe Checkout · €4.99/mo</span></a>
+          <a class="btn btn-ghost" href="start.html"><span data-l="es">🎁 O prueba 7 días gratis primero</span><span data-l="en">🎁 Or try 7 days free first</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- ========================================================
      SECCIÓN CROSSFIT CON RUTINAS GUIADAS Y PASO A PASO
