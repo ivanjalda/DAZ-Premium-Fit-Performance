@@ -1,6 +1,6 @@
 # Anclas de enlaces internos
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-19
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-20
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Cambiar con el revisor o a mano; no se aplica solo.
 
@@ -12,12 +12,12 @@
 - «start free» → start.html: 15 veces
 - «dazperformance.com» → index.html: 20 veces
 - «legal» → legal.html: 20 veces
-- «aviso legal» → legal.html: 186 veces
-- «privacidad» → legal.html: 186 veces
-- «términos y cancelación» → legal.html: 186 veces
-- «cookies» → legal.html: 185 veces
-- «ver packs desde 1,99 €/mes» → premium.html: 21 veces
-- «← más artículos» → ciencia.html: 21 veces
+- «aviso legal» → legal.html: 187 veces
+- «privacidad» → legal.html: 187 veces
+- «términos y cancelación» → legal.html: 187 veces
+- «cookies» → legal.html: 186 veces
+- «ver packs desde 1,99 €/mes» → premium.html: 22 veces
+- «← más artículos» → ciencia.html: 22 veces
 - «packs desde 1,99 €/mes» → premium.html: 31 veces
 - «← biblioteca completa» → biblioteca.html: 30 veces
 - «guía daz» → guia.html: 121 veces

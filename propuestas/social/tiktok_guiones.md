@@ -1,47 +1,47 @@
 # Guiones cortos (TikTok, Reels, Shorts)
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-19
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-20
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## Día 1 · Refeeds y diet breaks: pausas estratégicas en la dieta
-- Gancho (0-3 s): Lo que casi nadie te cuenta sobre Refeeds y diet breaks: pausas estratégicas en la dieta
-- Puntos: Por qué la dieta se vuelve más difícil con el tiempo; Qué es un refeed; Qué es un diet break
-- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-refeeds-y-diet-breaks.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 1 · Dieta cetogénica: ventajas, inconvenientes y para quién es
+- Gancho (0-3 s): Lo que casi nadie te cuenta sobre Dieta cetogénica: ventajas, inconvenientes y para quién es
+- Puntos: En qué consiste; Lo que sí puede aportar; Lo que dice la ciencia sobre la grasa
+- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-dieta-cetogenica-pros-y-contras.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de DAZ Performance.
 
-## Día 2 · Variabilidad de la frecuencia cardiaca (VFC)
-- Gancho (0-3 s): 3 errores con Variabilidad de la frecuencia cardiaca (VFC) que te cuestan tiempo
-- Puntos: Qué indica la VFC; Cómo medirla bien; Crear tu línea base
-- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-variabilidad-de-la-frecuencia-cardiaca.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 2 · Carbohidratos y grasas: cuánto comer según tu entrenamiento
+- Gancho (0-3 s): 3 errores con Carbohidratos y grasas: cuánto comer según tu entrenamiento que te cuestan tiempo
+- Puntos: Carbohidratos: más carga, más combustible; Ajusta a tu tolerancia y hábitos; Grasas: nunca por debajo del mínimo
+- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-carbohidratos-y-grasas-por-kilo.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de DAZ Performance.
 
-## Día 3 · Por qué ganas fuerza antes que músculo
-- Gancho (0-3 s): Por qué ganas fuerza antes que músculo: explicado en 30 segundos
-- Puntos: El cerebro aprende a usar el músculo; Velocidad de desarrollo de la fuerza; La fuerza es muy específica
-- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-adaptaciones-neurales-y-fuerza.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 3 · Glucógeno: tus reservas de energía y cómo cargarlas
+- Gancho (0-3 s): Glucógeno: tus reservas de energía y cómo cargarlas: explicado en 30 segundos
+- Puntos: Cuánto glucógeno tienes; Glucógeno y fatiga; Cómo rellenarlo
+- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-glucogeno-reservas-y-carga-de-carbohidratos.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de DAZ Performance.
 
-## Día 4 · Cómo está hecho un músculo y cómo se contrae
-- Gancho (0-3 s): Si haces esto con Cómo está hecho un músculo y cómo se contrae, para ya
-- Puntos: De músculo a sarcómero; Actina, miosina y titina; La contracción paso a paso
-- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-estructura-y-contraccion-muscular.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 4 · RIR y RPE: cómo medir lo duro que entrenas
+- Gancho (0-3 s): Si haces esto con RIR y RPE: cómo medir lo duro que entrenas, para ya
+- Puntos: Qué son el RIR y el RPE; Por qué son tan útiles; Cómo usarlos en un mesociclo
+- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-rir-y-rpe-medir-el-esfuerzo.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de DAZ Performance.
 
-## Día 5 · Los principios del entrenamiento que debes conocer
-- Gancho (0-3 s): La forma más sencilla de entender Los principios del entrenamiento que debes conocer
-- Puntos: Individualización y participación activa; Especificidad y transferencia; Variedad y progresión
-- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-principios-del-entrenamiento.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 5 · Proteína: cuántos gramos por kilo según tu objetivo
+- Gancho (0-3 s): La forma más sencilla de entender Proteína: cuántos gramos por kilo según tu objetivo
+- Puntos: Por qué el deportista necesita más; Más proteína cuando estás a dieta; Cómo repartirla durante el día
+- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-proteina-por-kilo-segun-objetivo.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de DAZ Performance.
 
-## Día 6 · Suplementación Personalizada & Enciclopedia
-- Gancho (0-3 s): Lo que casi nadie te cuenta sobre Suplementación Personalizada & Enciclopedia
-- Puntos: Aprende con la Guía DAZ
-- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/suplementacion.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 6 · Nutrición en deportes de combate: boxeo, judo, MMA y lucha
+- Gancho (0-3 s): Lo que casi nadie te cuenta sobre Nutrición en deportes de combate: boxeo, judo, MMA y lucha
+- Puntos: Demandas del deporte; Carbohidratos y proteína; Dar el peso sin arruinar el combate
+- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-nutricion-deportes-de-combate.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de DAZ Performance.
 
-## Día 7 · Cómo estimar tu 1RM sin arriesgarte
-- Gancho (0-3 s): 3 errores con Cómo estimar tu 1RM sin arriesgarte que te cuestan tiempo
-- Puntos: El test directo; Estimación con repeticiones máximas; Estimación con repeticiones y RIR
-- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-como-estimar-tu-1rm.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
+## Día 7 · Nutrición para deportes de resistencia: carrera, ciclismo y triatlón
+- Gancho (0-3 s): 3 errores con Nutrición para deportes de resistencia: carrera, ciclismo y  que te cuestan tiempo
+- Puntos: Carbohidratos según la carga; Comer durante la prueba; Proteína y recuperación
+- Cierre: «Más en dazperformance.com»  ·  Enlace: https://dazperformance.com/guia-nutricion-deportes-de-resistencia.html?utm_source=tiktok&utm_medium=social&utm_campaign=guion
 - Imagen/vídeo: material propio real con logo de DAZ Performance.

@@ -1,12 +1,21 @@
 # Imágenes verticales para Pinterest
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-19
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-20
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Crear con foto real y el logo; nada de renders planos ni recortes feos.
 
 0 páginas ya tienen imagen vertical.
 
 Sin versión vertical:
+- guia-dieta-cetogenica-pros-y-contras.html (sin imagen propia)
+- guia-carbohidratos-y-grasas-por-kilo.html (sin imagen propia)
+- guia-glucogeno-reservas-y-carga-de-carbohidratos.html (sin imagen propia)
+- guia-rir-y-rpe-medir-el-esfuerzo.html (sin imagen propia)
+- guia-proteina-por-kilo-segun-objetivo.html (sin imagen propia)
+- guia-nutricion-deportes-de-combate.html (sin imagen propia)
+- guia-nutricion-deportes-de-resistencia.html (sin imagen propia)
+- guia-punto-critico-y-variables-biomecanicas.html (sin imagen propia)
+- guia-alcohol-calorias-y-rendimiento.html (sin imagen propia)
 - guia-refeeds-y-diet-breaks.html (sin imagen propia)
 - guia-variabilidad-de-la-frecuencia-cardiaca.html (sin imagen propia)
 - guia-adaptaciones-neurales-y-fuerza.html (sin imagen propia)
@@ -28,12 +37,3 @@ Sin versión vertical:
 - guia-mesociclos-y-semanas-de-descarga.html (sin imagen propia)
 - guia-ejercicio-e-hipertension.html (sin imagen propia)
 - guia-hidratacion-y-electrolitos.html (sin imagen propia)
-- guia-umbral-de-carga-y-sobrecarga-progresiva.html (sin imagen propia)
-- guia-proteina-whey-concentrado-y-aislado.html (sin imagen propia)
-- guia-ejercicio-durante-el-embarazo.html (sin imagen propia)
-- guia-zonas-de-intensidad-en-cardio.html (sin imagen propia)
-- guia-nutricion-natacion-y-deportes-acuaticos.html (sin imagen propia)
-- guia-perder-grasa-sin-perder-musculo.html (sin imagen propia)
-- guia-supercompensacion-y-modelos-de-adaptacion.html (sin imagen propia)
-- guia-carbohidratos-antes-y-despues-de-entrenar.html (sin imagen propia)
-- guia-sobrecarga-progresiva-y-doble-progresion.html (sin imagen propia)

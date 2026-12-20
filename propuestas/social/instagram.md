@@ -1,61 +1,61 @@
 # Instagram (7 días)
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-19
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-20
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Foto real con logo; sin renders.
 
-## Día 1 · Refeeds y diet breaks: pausas estratégicas en la dieta
-Lo que casi nadie te cuenta sobre Refeeds y diet breaks: pausas estratégicas en la dieta
+## Día 1 · Dieta cetogénica: ventajas, inconvenientes y para quién es
+Lo que casi nadie te cuenta sobre Dieta cetogénica: ventajas, inconvenientes y para quién es
 
-Carrusel: portada con logo + Por qué la dieta se vuelve más difícil con el tiempo | Qué es un refeed | Qué es un diet break | Errores comunes y caso de la mujer | Refeed frente a diet break | llamada a la acción.
-Texto: Las recargas de carbohidratos y los descansos de dieta son herramientas para aguantar mejor una definición larga. Ayudan a rellenar glucógeno, rendir en el
-#refeeds #diet #breaks #pausas #estratégicas #dieta #performance
-Link en bio: https://dazperformance.com/guia-refeeds-y-diet-breaks.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + En qué consiste | Lo que sí puede aportar | Lo que dice la ciencia sobre la grasa | Inconvenientes para quien entrena | Dieta cetogénica frente a dieta equilibrada en déficit | llamada a la acción.
+Texto: La dieta cetogénica reduce tanto los carbohidratos que el cuerpo pasa a usar grasas y cuerpos cetónicos como combustible principal. Puede ayudar a controla
+#dieta #cetogénica #ventajas #inconvenientes #quién #performance
+Link en bio: https://dazperformance.com/guia-dieta-cetogenica-pros-y-contras.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 2 · Variabilidad de la frecuencia cardiaca (VFC)
-3 errores con Variabilidad de la frecuencia cardiaca (VFC) que te cuestan tiempo
+## Día 2 · Carbohidratos y grasas: cuánto comer según tu entrenamiento
+3 errores con Carbohidratos y grasas: cuánto comer según tu entrenamiento que te cuestan tiempo
 
-Carrusel: portada con logo + Qué indica la VFC | Cómo medirla bien | Crear tu línea base | Cómo actuar según los datos | Qué hacer según tu VFC | llamada a la acción.
-Texto: La VFC mide las pequeñas variaciones de tiempo entre latidos y refleja el equilibrio entre el sistema nervioso de activación y el de descanso. Medida cada 
-#variabilidad #frecuencia #cardiaca #performance
-Link en bio: https://dazperformance.com/guia-variabilidad-de-la-frecuencia-cardiaca.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Carbohidratos: más carga, más combustible | Ajusta a tu tolerancia y hábitos | Grasas: nunca por debajo del mínimo | La fibra también cuenta | Carbohidratos diarios según la carga de entrenamiento | llamada a la acción.
+Texto: Los carbohidratos se ajustan a la carga de entrenamiento y las grasas se mantienen en un mínimo saludable. Con unas pocas cifras por kilo puedes adaptar tu
+#carbohidratos #grasas #cuánto #comer #según #entrenamiento #performance
+Link en bio: https://dazperformance.com/guia-carbohidratos-y-grasas-por-kilo.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 3 · Por qué ganas fuerza antes que músculo
-Por qué ganas fuerza antes que músculo: explicado en 30 segundos
+## Día 3 · Glucógeno: tus reservas de energía y cómo cargarlas
+Glucógeno: tus reservas de energía y cómo cargarlas: explicado en 30 segundos
 
-Carrusel: portada con logo + El cerebro aprende a usar el músculo | Velocidad de desarrollo de la fuerza | La fuerza es muy específica | Qué significa para ti | Pesas frente a saltos (estudio citado) | llamada a la acción.
-Texto: En los primeros meses de entrenamiento, la mayor parte de la fuerza que ganas viene del sistema nervioso, que aprende a activar mejor tus músculos. Más tar
-#ganas #fuerza #antes #músculo #performance
-Link en bio: https://dazperformance.com/guia-adaptaciones-neurales-y-fuerza.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Cuánto glucógeno tienes | Glucógeno y fatiga | Cómo rellenarlo | La carga de carbohidratos antes de competir | Carga de carbohidratos moderna para un corredor de 65 kg | llamada a la acción.
+Texto: El glucógeno es la glucosa que guardas en músculos e hígado. Su nivel condiciona cuánto aguantas a alta intensidad, y se puede rellenar o incluso sobrecarg
+#glucógeno #reservas #energía #cómo #cargarlas #performance
+Link en bio: https://dazperformance.com/guia-glucogeno-reservas-y-carga-de-carbohidratos.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 4 · Cómo está hecho un músculo y cómo se contrae
-Si haces esto con Cómo está hecho un músculo y cómo se contrae, para ya
+## Día 4 · RIR y RPE: cómo medir lo duro que entrenas
+Si haces esto con RIR y RPE: cómo medir lo duro que entrenas, para ya
 
-Carrusel: portada con logo + De músculo a sarcómero | Actina, miosina y titina | La contracción paso a paso | Por qué te importa en el gimnasio | Capas del músculo de fuera hacia dentro | llamada a la acción.
-Texto: El músculo esquelético supone cerca del 40% del peso corporal y está organizado como un cable formado por cables cada vez más finos. Entender esa estructur
-#cómo #está #hecho #músculo #contrae #performance
-Link en bio: https://dazperformance.com/guia-estructura-y-contraccion-muscular.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Qué son el RIR y el RPE | Por qué son tan útiles | Cómo usarlos en un mesociclo | Aprender a calibrar | Equivalencia entre RPE, RIR y sensación | llamada a la acción.
+Texto: El RIR (repeticiones en reserva) y el RPE (esfuerzo percibido) traducen a números la sensación de cada serie. Son la herramienta más práctica para autorreg
+#cómo #medir #duro #entrenas #performance
+Link en bio: https://dazperformance.com/guia-rir-y-rpe-medir-el-esfuerzo.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 5 · Los principios del entrenamiento que debes conocer
-La forma más sencilla de entender Los principios del entrenamiento que debes conocer
+## Día 5 · Proteína: cuántos gramos por kilo según tu objetivo
+La forma más sencilla de entender Proteína: cuántos gramos por kilo según tu objetivo
 
-Carrusel: portada con logo + Individualización y participación activa | Especificidad y transferencia | Variedad y progresión | Reversibilidad y efectos residuales | Efectos residuales aproximados (Issurin) | llamada a la acción.
-Texto: Individualización, especificidad, variedad, progresión y reversibilidad son reglas básicas que separan un plan eficaz de uno improvisado. Aplicadas con sen
-#principios #entrenamiento #debes #conocer #performance
-Link en bio: https://dazperformance.com/guia-principios-del-entrenamiento.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Por qué el deportista necesita más | Más proteína cuando estás a dieta | Cómo repartirla durante el día | Personas con sobrepeso y veganos | Proteína diaria recomendada por situación | llamada a la acción.
+Texto: La cantidad de proteína ideal cambia si buscas mantenerte, perder grasa o ganar músculo, y también según tu deporte. Repartirla en varias tomas al día es t
+#proteína #cuántos #gramos #kilo #según #objetivo #performance
+Link en bio: https://dazperformance.com/guia-proteina-por-kilo-segun-objetivo.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 6 · Suplementación Personalizada & Enciclopedia
-Lo que casi nadie te cuenta sobre Suplementación Personalizada & Enciclopedia
+## Día 6 · Nutrición en deportes de combate: boxeo, judo, MMA y lucha
+Lo que casi nadie te cuenta sobre Nutrición en deportes de combate: boxeo, judo, MMA y lucha
 
-Carrusel: portada con logo + Aprende con la Guía DAZ | llamada a la acción.
-Texto: DAZ Performance: entrenamientos por objetivos, nutrición, macros, suplementación y planificación atlética con datos científicos.
-#suplementación #personalizada #enciclopedia #performance
-Link en bio: https://dazperformance.com/suplementacion.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Demandas del deporte | Carbohidratos y proteína | Dar el peso sin arruinar el combate | Suplementos útiles | Recuperación tras el pesaje (atleta de 70 kg, pesaje el día anterior) | llamada a la acción.
+Texto: Los deportes de combate combinan esfuerzos explosivos, mucha intensidad y categorías de peso. La dieta debe dar energía para entrenar duro y permitir dar e
+#nutrición #deportes #combate #boxeo #judo #lucha #performance
+Link en bio: https://dazperformance.com/guia-nutricion-deportes-de-combate.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 7 · Cómo estimar tu 1RM sin arriesgarte
-3 errores con Cómo estimar tu 1RM sin arriesgarte que te cuestan tiempo
+## Día 7 · Nutrición para deportes de resistencia: carrera, ciclismo y triatlón
+3 errores con Nutrición para deportes de resistencia: carrera, ciclismo y  que te cuestan tiempo
 
-Carrusel: portada con logo + El test directo | Estimación con repeticiones máximas | Estimación con repeticiones y RIR | Cuándo hacer un test real | Ejemplo de test de 1RM progresivo (máximo esperado 100 kg) | llamada a la acción.
-Texto: Conocer tu máximo es útil para programar, pero probarlo directamente tiene riesgos y genera mucha fatiga. Los métodos indirectos, basados en repeticiones y
-#cómo #estimar #arriesgarte #performance
-Link en bio: https://dazperformance.com/guia-como-estimar-tu-1rm.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Carbohidratos según la carga | Comer durante la prueba | Proteína y recuperación | Hidratación y sodio | Carbohidratos durante el ejercicio según la duración | llamada a la acción.
+Texto: En los deportes de resistencia los carbohidratos son el combustible que más limita el rendimiento a ritmos exigentes. Comer lo suficiente, entrenar la inge
+#nutrición #deportes #resistencia #carrera #ciclismo #triatlón #performance
+Link en bio: https://dazperformance.com/guia-nutricion-deportes-de-resistencia.html?utm_source=instagram&utm_medium=social&utm_campaign=post

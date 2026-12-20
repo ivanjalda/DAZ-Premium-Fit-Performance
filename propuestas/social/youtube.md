@@ -1,70 +1,70 @@
 # YouTube
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-19
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-20
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## Refeeds y diet breaks: pausas estratégicas en la dieta
-Las recargas de carbohidratos y los descansos de dieta son herramientas para aguantar mejor una definición larga. Ayudan a rellenar glucógeno, rendir en el
+## Dieta cetogénica: ventajas, inconvenientes y para quién es
+La dieta cetogénica reduce tanto los carbohidratos que el cuerpo pasa a usar grasas y cuerpos cetónicos como combustible principal. Puede ayudar a controla
 
 Capítulos:
-00:00 Por qué la dieta se vuelve más difícil con el tiempo
-02:00 Qué es un refeed
-04:00 Qué es un diet break
-06:00 Errores comunes y caso de la mujer
-08:00 Refeed frente a diet break
+00:00 En qué consiste
+02:00 Lo que sí puede aportar
+04:00 Lo que dice la ciencia sobre la grasa
+06:00 Inconvenientes para quien entrena
+08:00 Dieta cetogénica frente a dieta equilibrada en déficit
 10:00 Claves para aplicarlo
 
-Más: https://dazperformance.com/guia-refeeds-y-diet-breaks.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://dazperformance.com/guia-dieta-cetogenica-pros-y-contras.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## Variabilidad de la frecuencia cardiaca (VFC)
-La VFC mide las pequeñas variaciones de tiempo entre latidos y refleja el equilibrio entre el sistema nervioso de activación y el de descanso. Medida cada 
+## Carbohidratos y grasas: cuánto comer según tu entrenamient
+Los carbohidratos se ajustan a la carga de entrenamiento y las grasas se mantienen en un mínimo saludable. Con unas pocas cifras por kilo puedes adaptar tu
 
 Capítulos:
-00:00 Qué indica la VFC
-02:00 Cómo medirla bien
-04:00 Crear tu línea base
-06:00 Cómo actuar según los datos
-08:00 Qué hacer según tu VFC
+00:00 Carbohidratos: más carga, más combustible
+02:00 Ajusta a tu tolerancia y hábitos
+04:00 Grasas: nunca por debajo del mínimo
+06:00 La fibra también cuenta
+08:00 Carbohidratos diarios según la carga de entrenamiento
 10:00 Claves para aplicarlo
 
-Más: https://dazperformance.com/guia-variabilidad-de-la-frecuencia-cardiaca.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://dazperformance.com/guia-carbohidratos-y-grasas-por-kilo.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## Por qué ganas fuerza antes que músculo
-En los primeros meses de entrenamiento, la mayor parte de la fuerza que ganas viene del sistema nervioso, que aprende a activar mejor tus músculos. Más tar
+## Glucógeno: tus reservas de energía y cómo cargarlas
+El glucógeno es la glucosa que guardas en músculos e hígado. Su nivel condiciona cuánto aguantas a alta intensidad, y se puede rellenar o incluso sobrecarg
 
 Capítulos:
-00:00 El cerebro aprende a usar el músculo
-02:00 Velocidad de desarrollo de la fuerza
-04:00 La fuerza es muy específica
-06:00 Qué significa para ti
-08:00 Pesas frente a saltos (estudio citado)
+00:00 Cuánto glucógeno tienes
+02:00 Glucógeno y fatiga
+04:00 Cómo rellenarlo
+06:00 La carga de carbohidratos antes de competir
+08:00 Carga de carbohidratos moderna para un corredor de 65 kg
 10:00 Claves para aplicarlo
 
-Más: https://dazperformance.com/guia-adaptaciones-neurales-y-fuerza.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://dazperformance.com/guia-glucogeno-reservas-y-carga-de-carbohidratos.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## Cómo está hecho un músculo y cómo se contrae
-El músculo esquelético supone cerca del 40% del peso corporal y está organizado como un cable formado por cables cada vez más finos. Entender esa estructur
+## RIR y RPE: cómo medir lo duro que entrenas
+El RIR (repeticiones en reserva) y el RPE (esfuerzo percibido) traducen a números la sensación de cada serie. Son la herramienta más práctica para autorreg
 
 Capítulos:
-00:00 De músculo a sarcómero
-02:00 Actina, miosina y titina
-04:00 La contracción paso a paso
-06:00 Por qué te importa en el gimnasio
-08:00 Capas del músculo de fuera hacia dentro
+00:00 Qué son el RIR y el RPE
+02:00 Por qué son tan útiles
+04:00 Cómo usarlos en un mesociclo
+06:00 Aprender a calibrar
+08:00 Equivalencia entre RPE, RIR y sensación
 10:00 Claves para aplicarlo
 
-Más: https://dazperformance.com/guia-estructura-y-contraccion-muscular.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://dazperformance.com/guia-rir-y-rpe-medir-el-esfuerzo.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## Los principios del entrenamiento que debes conocer
-Individualización, especificidad, variedad, progresión y reversibilidad son reglas básicas que separan un plan eficaz de uno improvisado. Aplicadas con sen
+## Proteína: cuántos gramos por kilo según tu objetivo
+La cantidad de proteína ideal cambia si buscas mantenerte, perder grasa o ganar músculo, y también según tu deporte. Repartirla en varias tomas al día es t
 
 Capítulos:
-00:00 Individualización y participación activa
-02:00 Especificidad y transferencia
-04:00 Variedad y progresión
-06:00 Reversibilidad y efectos residuales
-08:00 Efectos residuales aproximados (Issurin)
+00:00 Por qué el deportista necesita más
+02:00 Más proteína cuando estás a dieta
+04:00 Cómo repartirla durante el día
+06:00 Personas con sobrepeso y veganos
+08:00 Proteína diaria recomendada por situación
 10:00 Claves para aplicarlo
 
-Más: https://dazperformance.com/guia-principios-del-entrenamiento.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://dazperformance.com/guia-proteina-por-kilo-segun-objetivo.html?utm_source=youtube&utm_medium=social&utm_campaign=video

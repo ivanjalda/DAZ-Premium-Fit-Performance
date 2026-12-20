@@ -1,21 +1,11 @@
 # Búsquedas de cola larga sin página
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-19
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-20
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Cada día rota 40 combinaciones; crear solo las que tengan algo útil propio que decir.
 
 | Búsqueda | Idioma | Cobertura |
 |---|---|---|
-| progressive overload for beginners | en | 66 % |
-| how to build muscle for beginners | en | 66 % |
-| déficit calórico para perder grasa paso a paso | es | 60 % |
-| sobrecarga progresiva paso a paso | es | 66 % |
-| suplementos con evidencia paso a paso | es | 66 % |
-| creatine dosage step by step | en | 66 % |
-| progressive overload step by step | en | 66 % |
-| déficit calórico para perder grasa gratis | es | 60 % |
-| sobrecarga progresiva gratis | es | 66 % |
-| suplementos con evidencia gratis | es | 66 % |
 | creatine dosage free | en | 66 % |
 | progressive overload free | en | 66 % |
 | how to build muscle free | en | 66 % |
@@ -46,3 +36,13 @@
 | online nutrition coach common mistakes | en | 60 % |
 | beginner gym routine common mistakes | en | 60 % |
 | rutina push pull legs errores comunes | es | 66 % |
+| cuántas series por músculo a la semana errores comunes | es | 66 % |
+| cómo ganar masa muscular errores comunes | es | 66 % |
+| push pull legs routine common mistakes | en | 66 % |
+| how much protein per day common mistakes | en | 66 % |
+| calorie deficit to lose fat common mistakes | en | 66 % |
+| how many sets per muscle per week common mistakes | en | 71 % |
+| creatine dosage complete guide | en | 50 % |
+| progressive overload complete guide | en | 50 % |
+| entrenador personal online guía completa | es | 60 % |
+| plan de entrenamiento y dieta guía completa | es | 60 % |

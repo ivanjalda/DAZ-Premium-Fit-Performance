@@ -1,6 +1,6 @@
 # Enlaces internos sugeridos
 
-— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-19
+— Equipo Forja, DAZ Performance (reporta a ALTAIR) · 2026-12-20
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -10,6 +10,8 @@
 | beginner-gym-routine.html | online-nutrition-coach.html | Your macros and meal plan, done for you every day |
 | biblioteca.html | guia-repeticiones-descansos-y-orden-de-ejercicios.html | Repeticiones, descansos y orden de los ejercicios para hipertrofia |
 | biblioteca.html | guia-progresion-del-entrenamiento-de-core.html | Progresión del entrenamiento de core: ejercicios anti-movimiento |
+| blog-ayuno-intermitente-musculo.html | guia-ganar-masa-muscular-superavit-limpio.html | Ganar masa muscular con un superávit limpio |
+| blog-ayuno-intermitente-musculo.html | blog-fallo-muscular-cuando.html | ¿Hay que llegar al fallo muscular? |
 | blog-cafeina-preentreno.html | guia-que-comer-antes-durante-y-despues-de-entrenar.html | Qué comer antes, durante y después de entrenar |
 | blog-cafeina-preentreno.html | guia-carbohidratos-antes-y-despues-de-entrenar.html | Carbohidratos antes y después de entrenar |
 | blog-calentamiento-eficaz.html | guia-calentamiento-y-series-de-aproximacion.html | Calentamiento y series de aproximación |
@@ -27,6 +29,7 @@
 | blog-descarga-semana.html | guia-zonas-de-intensidad-en-cardio.html | Zonas de intensidad en el cardio: umbrales y cómo entrenarlas |
 | blog-descarga-semana.html | guia-superar-el-estancamiento-mental.html | Cómo superar un estancamiento con la mente |
 | blog-fallo-muscular-cuando.html | guia-ganar-masa-muscular-superavit-limpio.html | Ganar masa muscular con un superávit limpio |
+| blog-fallo-muscular-cuando.html | blog-ayuno-intermitente-musculo.html | Ayuno intermitente y ganancia muscular |
 | blog-frecuencia-dos-veces.html | guia-frecuencia-de-entrenamiento-por-musculo.html | Frecuencia: cuántas veces por semana entrenar cada músculo |
 | blog-frecuencia-dos-veces.html | blog-series-por-musculo-semana.html | ¿Cuántas series por músculo a la semana? |
 | blog-grasas-saludables-hormonas.html | guia-principios-del-entrenamiento.html | Los principios del entrenamiento que debes conocer |
@@ -153,6 +156,3 @@
 | guia-deportista-vegano-nutrientes-clave.html | guia-superar-el-estancamiento-mental.html | Cómo superar un estancamiento con la mente |
 | guia-dialogo-interno-y-visualizacion.html | guia-zonas-de-intensidad-en-cardio.html | Zonas de intensidad en el cardio: umbrales y cómo entrenarlas |
 | guia-dialogo-interno-y-visualizacion.html | guia-volumen-para-hipertrofia-mev-mav-mrv.html | Cuántas series hacer para ganar músculo: MEV, MAV y MRV |
-| guia-dieta-cetogenica-pros-y-contras.html | plan-de-entrenamiento-y-dieta.html | Un plan de entrenamiento y dieta hecho para ti, no una plantilla |
-| guia-dieta-cetogenica-pros-y-contras.html | nutricionista-deportivo-online.html | Tu dieta y tus macros, hechos para ti cada día |
-| guia-dietas-populares-y-densidad-energetica.html | guia-variables-del-entrenamiento.html | Las variables del entrenamiento: volumen, intensidad, densidad y frecuencia |
