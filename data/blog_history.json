@@ -1,5 +1,22 @@
 [
   {
+    "id": "fibra-y-saciedad",
+    "category": "NUTRICIÓN",
+    "title": "Fibra: el truco para pasar menos hambre en definición",
+    "summary": "La fibra aumenta la saciedad, mejora la digestión y ayuda a controlar el azúcar en sangre.",
+    "points": [
+      "Objetivo general: 25–35 g de fibra al día.",
+      "Verduras, fruta entera, legumbres, avena y cereales integrales.",
+      "Aumenta la fibra poco a poco y bebe suficiente agua.",
+      "Llenar medio plato de verdura reduce calorías sin reducir volumen."
+    ],
+    "tip": "Empieza cada comida con la verdura: llegarás al plato principal con menos hambre.",
+    "date": "21/12/2026",
+    "iso": "2026-12-21",
+    "read_time": "2 min",
+    "page": "blog-fibra-y-saciedad.html"
+  },
+  {
     "id": "ayuno-intermitente-musculo",
     "category": "NUTRICIÓN",
     "title": "Ayuno intermitente y ganancia muscular",

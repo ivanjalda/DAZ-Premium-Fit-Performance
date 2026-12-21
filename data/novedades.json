@@ -1,16 +1,16 @@
 {
-  "fecha": "20/12/2026",
+  "fecha": "21/12/2026",
   "items": [
     {
       "t": "Guía",
-      "n": "Entrenamiento con sobrepeso u obesidad",
-      "n_en": "Training with Overweight or Obesity",
-      "u": "guia-entrenamiento-con-sobrepeso.html"
+      "n": "Entrenamiento de fuerza en adolescentes",
+      "n_en": "Strength Training for Teenagers",
+      "u": "guia-entrenamiento-de-fuerza-en-adolescentes.html"
     },
     {
       "t": "Artículo",
-      "n": "Ayuno intermitente y ganancia muscular",
-      "u": "blog-ayuno-intermitente-musculo.html"
+      "n": "Fibra: el truco para pasar menos hambre en definición",
+      "u": "blog-fibra-y-saciedad.html"
     },
     {
       "t": "Ejercicio",
