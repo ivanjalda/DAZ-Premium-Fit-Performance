@@ -208,7 +208,7 @@
   ]
  },
  "2026-12-20": {
-  "estado": "en_espera",
+  "estado": "con_fallos",
   "revisada": "2026-12-20T12:36:44.154694+00:00",
   "publicar_desde": "2026-12-20T14:36:44.154694+00:00",
   "mensaje": {
@@ -216,6 +216,11 @@
    "message_id": 1170,
    "foto": true
   },
-  "intentos": 2
+  "intentos": 3,
+  "fallos": [
+   "ig_story: (#10) Application does not have permission for this action",
+   "ig_photo: (#10) Application does not have permission for this action",
+   "fb_photo: (#200) The permission(s) publish_actions are not available. It has been deprecated. If you want to provide a way for your app users to share content to Facebook, we encourage you to use our Sharing pr"
+  ]
  }
 }
